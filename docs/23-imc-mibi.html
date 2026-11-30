@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>IMC and MIBI · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li aria-current="page"><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>IMC and MIBI</h1>
+<p class="lede">Fluorescent dyes overlap in colour, which limits how many proteins one picture can show. Imaging mass cytometry (IMC) and multiplexed ion beam imaging (MIBI) swap the dyes for metal atoms and tell them apart by weight, so that dozens of antibodies can be read from a single staining.</p>
+<p class="meta">Chapter 23. Reading time about 11 minutes. Helpful first: antibodies in <a href="22-cyclic-if.html">chapter 22</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain what a metal tag is and why metals separate better than dyes.</li>
+<li>Describe how a laser (IMC) or an ion beam (MIBI) turns a tissue section into an image.</li>
+<li>Say how time-of-flight analysis sorts ions by mass.</li>
+<li>Estimate how long an area takes to scan.</li>
+<li>Name the sources of false signal and the main limits.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="metal-tags-instead-of-dyes">Metal tags instead of dyes</h2>
+<p>An atom's mass depends on how many protons and neutrons it holds. Forms of one element that differ in neutrons are called <strong>isotopes</strong>. A mass spectrometer measures the mass of charged particles, called <strong>ions</strong>, more exactly their mass divided by their charge, written <code>m/z</code>. <span class="tag general">general knowledge</span></p>
+<p>A <button type="button" class="term" data-def="A chemical carrier loaded with one chosen metal isotope and attached to an antibody as a label read by mass.">metal tag</button> is a chemical carrier loaded with one chosen isotope and fixed to an antibody. Each antibody in a panel gets a different isotope. The metals used are mostly <strong>lanthanides</strong>, a family of elements that are rare in biological tissue, so there is little natural background at their masses. <span class="tag general">general knowledge</span></p>
+<p>The idea comes from mass cytometry, which measures cells one at a time in suspension. The instrument described in 2009 uses a very hot plasma (an ionised gas) to break each cell into atoms and ions, then weighs them, and its authors judged the mass range sufficient for up to 60 distinct elemental tags<sup class="cite"><a href="#ref-bandura2009" aria-label="Reference 1">1</a></sup>.</p>
+<p>Compare the two read-outs:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Fluorescent dye</th>
+<th>Metal isotope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identified by</td>
+<td>Colour</td>
+<td>Mass</td>
+</tr>
+<tr>
+<td>Overlap between labels</td>
+<td>Broad spectra, large</td>
+<td>Neighbouring masses, small but not zero</td>
+</tr>
+<tr>
+<td>Background from tissue itself</td>
+<td>Autofluorescence</td>
+<td>Very low for rare metals <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Signal fades with light</td>
+<td>Yes <span class="tag general">general knowledge</span></td>
+<td>No <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Signal amplification</td>
+<td>Many options</td>
+<td>Limited <span class="tag general">general knowledge</span></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="turning-a-section-into-an-image">Turning a section into an image</h2>
+<p>A mass spectrometer cannot look at a whole slide at once. It samples one tiny spot, measures what came off it, and moves to the next. Each spot becomes one pixel, with a count for every tag. Reading the metals therefore builds many images at once, perfectly aligned with one another because they come from the same material. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 320" role="img" aria-labelledby="imc-t">
+<title id="imc-t">Two routes from a metal-stained section to an image. IMC uses a laser and a plasma; MIBI uses an ion beam. Both end in time-of-flight analysis.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><rect x="20" y="115" width="160" height="70" rx="8"/><rect x="240" y="40" width="180" height="70" rx="8"/><rect x="470" y="40" width="180" height="70" rx="8"/><rect x="240" y="190" width="180" height="70" rx="8"/><rect x="470" y="190" width="180" height="70" rx="8"/><rect x="710" y="115" width="170" height="70" rx="8"/></g>
+<g fill="none" stroke-width="2"><path d="M180 135L240 75M420 75H470M650 75L710 135" stroke="#47d7ff"/><path d="M180 165L240 225M420 225H470M650 225L710 165" stroke="#ffd84a" stroke-dasharray="7 5"/></g>
+<g text-anchor="middle" font-size="15"><text x="100" y="145">section stained</text><text x="100" y="167">with metals</text><text x="330" y="70">laser vaporises</text><text x="330" y="92">one spot</text><text x="560" y="70">gas to plasma:</text><text x="560" y="92">ions formed</text><text x="330" y="220">ion beam hits</text><text x="330" y="242">the surface</text><text x="560" y="220">secondary ions</text><text x="560" y="242">collected</text><text x="795" y="145">time of flight:</text><text x="795" y="167">count per mass</text><text x="450" y="28">IMC route (solid line)</text><text x="450" y="290">MIBI route (dashed line)</text></g>
+</svg>
+<figcaption>The two methods differ in how atoms leave the section. Each sampled spot becomes one pixel.</figcaption>
+</figure>
+<div class="stagebox hero" data-scene="ablation" data-label="A laser removing spots from a metal-stained section, ions flying up a tube, and an image building pixel by pixel">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">How imaging mass cytometry turns a section into pixels.</p>
+</div>
+<h3 id="imc-laser-ablation">IMC: laser ablation</h3>
+<p>In <strong>imaging mass cytometry</strong>, a section is stained with all the metal-tagged antibodies and dried. A pulsed laser then vaporises it spot by spot, which is called <button type="button" class="term" data-def="Vaporising a tiny spot of material with a laser pulse so that it can be analysed.">laser ablation</button>. A stream of gas carries each small cloud of material into the plasma of a mass cytometer, where it is atomised, ionised and weighed. The spot size, about one micrometre, sets the resolution. <span class="tag general">general knowledge</span></p>
+<p>The first report coupled antibody staining to high-resolution laser ablation and mass cytometry, imaged 32 proteins and protein modifications at subcellular resolution in human breast cancer samples, and predicted that more than 100 markers would be possible if more isotopes became available<sup class="cite"><a href="#ref-giesen2014" aria-label="Reference 2">2</a></sup>. That figure was a forecast, not a measurement.</p>
+<p>Because the laser destroys the spot it samples, a region can normally be read only once. <span class="tag general">general knowledge</span></p>
+<h3 id="mibi-ion-beam">MIBI: ion beam</h3>
+<p><strong>Multiplexed ion beam imaging</strong> replaces the laser with a focused beam of charged particles, the <strong>primary ion beam</strong>. Where it strikes, it knocks atoms and fragments off the very surface. Those that leave with a charge are <strong>secondary ions</strong>, and the technique of measuring them is <button type="button" class="term" data-def="Hitting a surface with an ion beam and weighing the charged particles knocked off it.">secondary ion mass spectrometry</button> (SIMS). The section sits in a vacuum. <span class="tag general">general knowledge</span></p>
+<p>The first MIBI paper described a capacity of up to 100 targets over a five-log dynamic range (a 100,000-fold span between weak and strong signals), and showed ten labels on FFPE breast tumour sections<sup class="cite"><a href="#ref-angelo2014" aria-label="Reference 3">3</a></sup>. A later instrument, <strong>MIBI-TOF</strong>, used brighter ion sources with time-of-flight analysis. Its developers report 36 labelled antibodies imaged together, fields of view up to 800 µm by 800 µm and resolutions down to 260 nm<sup class="cite"><a href="#ref-keren2019" aria-label="Reference 4">4</a></sup>. The finer settings cost scan time, as the same paper notes<sup class="cite"><a href="#ref-keren2019" aria-label="Reference 4">4</a></sup>.</p>
+<p>The beam removes only a thin layer, so a field can be scanned again, either to collect more counts or at a finer spot size. <span class="tag general">general knowledge</span></p>
+<h3 id="time-of-flight">Time of flight</h3>
+<p><button type="button" class="term" data-def="Measuring the mass of ions from the time they take to travel a fixed distance.">Time-of-flight</button> (TOF) analysis is a way of weighing ions by racing them. A pulse of electric field gives ions the same kick. They then drift down a tube of fixed length. Lighter ions of the same charge move faster and arrive first. The arrival time therefore gives <code>m/z</code>, and a detector counts how many arrive at each time. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: why arrival time scales with the square root of mass</summary>
+<p>An ion of charge <code>q</code> accelerated through voltage <code>V</code> gains energy <code>qV</code>. That energy becomes motion, <code>qV = ½ m v²</code>, so <code>v = √(2qV / m)</code>. For a tube of length <code>L</code> the flight time is <code>t = L × √(m / (2qV))</code>. <span class="tag general">general knowledge</span></p>
+<p>So time grows with the square root of mass over charge. Compare two singly charged ions of mass 150 and 151: the ratio of flight times is <code>√(151/150) = 1.0033</code>, a difference of 0.33%. <span class="tag teach">teaching example</span> Separating neighbouring isotopes means timing arrivals more finely than that. Real instruments add reflectors and other corrections for ions that start with slightly different energies.</p>
+</details>
+<h2 id="how-long-does-an-area-take">How long does an area take?</h2>
+<p>Point-by-point reading means time grows with area. Suppose pixels are 1 µm and the instrument reads 200 pixels per second. A region of 1 mm by 1 mm holds <code>1,000 × 1,000 = 1,000,000</code> pixels, which takes <code>1,000,000 / 200 = 5,000</code> seconds, about 83 minutes. A whole section of 15 mm by 10 mm is 150 times larger, about 208 hours or nearly nine days. <span class="tag teach">teaching example</span> Real rates differ between instruments, but the proportionality holds, and so studies usually image selected regions or <button type="button" class="term" data-def="A single block holding many small cores of tissue from different specimens.">tissue microarrays</button>. <span class="tag general">general knowledge</span></p>
+<p>Choosing regions is therefore part of the experiment. Regions picked by eye can favour what looked interesting. Decide the rule before imaging, record it, and treat patients, not regions or cells, as the replicates (see <a href="12-study-design.html">chapter 12</a>). <span class="tag general">general knowledge</span></p>
+<h2 id="what-has-been-done-with-them">What has been done with them</h2>
+<p>Two breast cancer studies show the kind of question that suits these methods: a moderate number of proteins, many patients.</p>
+<ul>
+<li>A study used IMC to measure 35 biomarkers in tumour tissue from 352 patients with breast cancer, 281 of them with long-term survival data, giving 720 images. It related cell types and their arrangement to subgroups with different outcomes<sup class="cite"><a href="#ref-jackson2020" aria-label="Reference 5">5</a></sup>.</li>
+<li>A study used MIBI-TOF to measure 36 proteins in 41 patients with triple-negative breast cancer. It described tumours where immune and tumour cells were mixed and others where they sat in separate compartments, and linked ordered immune structures at the tumour border to survival<sup class="cite"><a href="#ref-keren2018" aria-label="Reference 6">6</a></sup>.</li>
+</ul>
+<p>These are associations in particular patient groups. They do not show that the arrangement causes the outcome.</p>
+<h2 id="from-counts-to-cells">From counts to cells</h2>
+<p>The raw result is a stack of count images, one per mass. A typical path is these steps. <span class="tag general">general knowledge</span></p>
+<ol>
+<li>Remove hot pixels and background.</li>
+<li>Correct spill-over between channels.</li>
+<li>Segment cells, using a DNA label and often membrane markers.</li>
+<li>Summarise each marker per cell.</li>
+<li>Group cells into types and test which types are neighbours.</li>
+</ol>
+<p>A published protocol describes such an end-to-end workflow for multiplexed images, using the napari-imc viewer for raw IMC data, the steinbock toolkit for preprocessing, segmentation and feature extraction, and R packages including imcRtools for spatial analysis<sup class="cite"><a href="#ref-windhager2023" aria-label="Reference 7">7</a></sup>.</p>
+<p>Counts differ from fluorescence intensities in one useful way: at low signal they are small whole numbers, so a single pixel is noisy. Averaging over a cell helps. <span class="tag general">general knowledge</span> If a cell covers 80 pixels and a marker gives on average 0.5 counts per pixel, the cell total is about 40. Under simple counting noise the uncertainty is about <code>√40 ≈ 6</code>, or 16%. <span class="tag teach">teaching example</span></p>
+<h2 id="where-false-signal-comes-from">Where false signal comes from</h2>
+<p>Metal channels are much cleaner than colour channels, but not perfectly clean. A study of mass cytometry spill-over names three sources<sup class="cite"><a href="#ref-chevrier2018" aria-label="Reference 8">8</a></sup>:</p>
+<ul>
+<li><strong>Abundance sensitivity</strong>: a very strong peak leaks into the neighbouring mass.</li>
+<li><strong>Isotopic impurity</strong>: a tag labelled as one isotope contains a little of another.</li>
+<li><strong>Oxidation</strong>: a metal ion picks up an oxygen atom and appears 16 mass units higher.</li>
+</ul>
+<p>In that study's measurements, total spill-over from a single channel ranged from none to over 8%, depending on the isotope, and oxide formation was systematically lower in IMC than in suspension mass cytometry<sup class="cite"><a href="#ref-chevrier2018" aria-label="Reference 8">8</a></sup>. The authors provide a bead-based method to measure and correct spill-over<sup class="cite"><a href="#ref-chevrier2018" aria-label="Reference 8">8</a></sup>. These percentages belong to their reagents and instrument.</p>
+<p>MIBI has its own version. Secondary ions include molecular fragments, hydrides and oxides that can land on a tag's mass. The MIBI-TOF developers added an energy filter to reduce them, and in their tests the yield of such elemental adducts rarely exceeded 10% of the parent signal<sup class="cite"><a href="#ref-keren2019" aria-label="Reference 4">4</a></sup>.</p>
+<p>Practical consequence: put a dim marker on a mass that receives little spill-over, and do not place it 1 or 16 units above a very abundant one. <span class="tag general">general knowledge</span></p>
+<h2 id="how-reproducible">How reproducible?</h2>
+<p>One validation study stained and imaged a dozen serial sections of a tissue microarray with 21 samples over 12 days by MIBI-TOF, and compared them with single-marker immunohistochemistry. Across 16 targets, it reports pixel-level concordance of staining intensity with <code>R² = 0.94 ± 0.04</code>, and <code>0.85 ± 0.08</code> against single-marker immunohistochemistry on adjacent sections<sup class="cite"><a href="#ref-liu2022" aria-label="Reference 9">9</a></sup>. (<code>R²</code> near 1 means two measurements rise and fall together closely.) The authors stress that this was with well-vetted reagents and automated analysis<sup class="cite"><a href="#ref-liu2022" aria-label="Reference 9">9</a></sup>, and it comes from the group that develops the method.</p>
+<h2 id="strengths-and-limits">Strengths and limits</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Strength</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dozens of proteins from one staining and one read</td>
+<td>Panel chosen in advance; only antibodies you have</td>
+</tr>
+<tr>
+<td>Little channel overlap, very little tissue background <span class="tag general">general knowledge</span></td>
+<td>Spill-over and adducts still need checking</td>
+</tr>
+<tr>
+<td>No cycle-to-cycle registration</td>
+<td>Slow for large areas <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Works on archival FFPE tissue<sup class="cite"><a href="#ref-angelo2014" aria-label="Reference 3">3</a></sup><sup class="cite"><a href="#ref-keren2019" aria-label="Reference 4">4</a></sup></td>
+<td>Little signal amplification, so rare proteins are hard <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Stained slides can be stored before reading <span class="tag general">general knowledge</span></td>
+<td>Specialised, costly instruments <span class="tag general">general knowledge</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>Compared with <a href="22-cyclic-if.html">cyclic immunofluorescence</a>, the trade is roughly this. Cyclic methods can use ordinary microscopes and cover large areas faster, at the price of repeated chemistry and registration. Metal methods avoid cycles but read slowly and need a dedicated machine. <span class="tag general">general knowledge</span> No head-to-head comparison is cited here, so neither is called better.</p>
+<p>Both depend entirely on the antibodies. Attaching a metal carrier can change how an antibody behaves, so validation must be done on the tagged version (see the pillars in <a href="22-cyclic-if.html">chapter 22</a>). <span class="tag general">general knowledge</span></p>
+<p>Metal tags are also different from <a href="24-mass-spec-imaging.html">mass spectrometry imaging</a> without labels, where the instrument detects the tissue's own molecules.</p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;These methods measure proteins by mass spectrometry.&quot;</strong> They weigh the metal tag, not the protein. Identity comes from the antibody.</li>
+<li><strong>&quot;No spectral overlap means no cross-talk.&quot;</strong> Impurity, neighbouring-mass leakage and oxides remain.</li>
+<li><strong>&quot;IMC and mass cytometry are the same.&quot;</strong> Mass cytometry measures suspended cells and loses their positions; IMC samples a section point by point.</li>
+<li><strong>&quot;One hundred targets are routine.&quot;</strong> The figure of 100 was a stated capacity or forecast. The studies cited above used about 10 to 40.</li>
+<li><strong>&quot;A thousand cells is a thousand samples.&quot;</strong> Cells from one patient are not independent replicates.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>Why do metal tags allow more labels than dyes?</summary>
+<p>A mass spectrometer separates neighbouring isotopes far more cleanly than optical filters separate broad dye spectra.</p>
+</details>
+<details class="answer"><summary>What is the key physical difference between IMC and MIBI?</summary>
+<p>IMC vaporises material with a laser and ionises it in a plasma. MIBI strikes the surface with an ion beam and collects the secondary ions.</p>
+</details>
+<details class="answer"><summary>At 1 µm pixels and 200 pixels per second, how long does 0.5 mm by 0.5 mm take?</summary>
+<p>250,000 pixels, so 1,250 seconds, about 21 minutes. These are teaching numbers.</p>
+</details>
+<details class="answer"><summary>Channel at mass 159 shows signal in the same cells as a very bright marker at mass 143. What would you suspect?</summary>
+<p>Oxidation: 143 plus 16 is 159. Check with single-stain controls or a spill-over matrix.</p>
+</details>
+<details class="answer"><summary>Why can a heavier ion be told apart in a time-of-flight tube?</summary>
+<p>With the same energy it moves more slowly, so it arrives later.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The mechanics of laser ablation, ion sputtering, tag chemistry and typical throughput are background knowledge not checked against a source.</li>
+<li>Current commercial instruments, their names, speeds and prices are not covered.</li>
+<li>No 3D protein viewer has been built; <a href="22-cyclic-if.html">chapter 22</a> has a flat 2D map of real antibody imaging data.</li>
+<li>Several sources were checked by abstract only, as marked.</li>
+<li>Use of metal-tagged nucleic acid probes to detect RNA, and three-dimensional reconstruction, are not covered.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-bandura2009">Bandura DR, Baranov VI, Ornatsky OI, Antonov A, Kinach R, Lou X, et al. (2009). Mass cytometry: technique for real time single cell multitarget immunoassay based on inductively coupled plasma time-of-flight mass spectrometry. <i>Analytical Chemistry 81:6813</i>. <a href="https://doi.org/10.1021/ac901049w">10.1021/ac901049w</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-giesen2014">Giesen C, Wang HAO, Schapiro D, et al., Bodenmiller B (2014). Highly multiplexed imaging of tumor tissues with subcellular resolution by mass cytometry. <i>Nature Methods 11:417</i>. <a href="https://doi.org/10.1038/nmeth.2869">10.1038/nmeth.2869</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-angelo2014">Angelo M, Bendall SC, Finck R, et al., Nolan GP (2014). Multiplexed ion beam imaging of human breast tumors. <i>Nature Medicine 20:436</i>. <a href="https://doi.org/10.1038/nm.3488">10.1038/nm.3488</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-keren2019">Keren L, Bosse M, Thompson S, Risom T, Vijayaragavan K, McCaffrey E, et al. (2019). MIBI-TOF: a multiplexed imaging platform relates cellular phenotypes and tissue structure. <i>Science Advances 5:eaax5851</i>. <a href="https://doi.org/10.1126/sciadv.aax5851">10.1126/sciadv.aax5851</a><span class="how">Peer-reviewed. Abstract read; PubMed Central full text searched for resolution, field of view and adduct yields.</span></li>
+<li id="ref-jackson2020">Jackson HW, Fischer JR, Zanotelli VRT, Ali HR, Mechera R, Soysal SD, et al. (2020). The single-cell pathology landscape of breast cancer. <i>Nature 578:615</i>. <a href="https://doi.org/10.1038/s41586-019-1876-x">10.1038/s41586-019-1876-x</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-keren2018">Keren L, Bosse M, Marquez D, et al., Angelo M (2018). A structured tumor-immune microenvironment in triple negative breast cancer revealed by multiplexed ion beam imaging. <i>Cell 174:1373</i>. <a href="https://doi.org/10.1016/j.cell.2018.08.039">10.1016/j.cell.2018.08.039</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-windhager2023">Windhager J, Zanotelli VRT, Schulz D, Meyer L, Daniel M, Bodenmiller B, Eling N (2023). An end-to-end workflow for multiplexed image processing and analysis. <i>Nature Protocols 18:3565</i>. <a href="https://doi.org/10.1038/s41596-023-00881-0">10.1038/s41596-023-00881-0</a><span class="how">Peer-reviewed protocol. Abstract only checked.</span></li>
+<li id="ref-chevrier2018">Chevrier S, Crowell HL, Zanotelli VRT, Engler S, Robinson MD, Bodenmiller B (2018). Compensation of signal spillover in suspension and imaging mass cytometry. <i>Cell Systems 6:612</i>. <a href="https://doi.org/10.1016/j.cels.2018.02.010">10.1016/j.cels.2018.02.010</a><span class="how">Peer-reviewed. Abstract read; PubMed Central full text searched for spill-over sources and sizes.</span></li>
+<li id="ref-liu2022">Liu CC, Bosse M, Kong A, Kagel A, Kinders R, Hewitt SM, et al. (2022). Reproducible, high-dimensional imaging in archival human tissue by multiplexed ion beam imaging by time-of-flight (MIBI-TOF). <i>Laboratory Investigation 102:762</i>. <a href="https://doi.org/10.1038/s41374-022-00778-8">10.1038/s41374-022-00778-8</a><span class="how">Peer-reviewed. Abstract read; numbers also found in the PubMed Central full text.</span></li>
+</ol>
+
+<div class="pager"><a href="22-cyclic-if.html">Previous: 22. Cyclic immunofluorescence</a><a href="24-mass-spec-imaging.html">Next: 24. Mass spectrometry imaging</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

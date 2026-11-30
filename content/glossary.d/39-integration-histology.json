@@ -1,0 +1,4 @@
+{
+ "data integration": "Joining datasets from different assays, samples or technologies so they can be analysed together.",
+ "foundation model": "A large model pretrained on very large data and then adapted to many tasks."
+}

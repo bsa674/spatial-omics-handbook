@@ -1,0 +1,10 @@
+{
+ "sparsity": "The condition of a table in which most entries are zero.",
+ "hdst": "High-definition spatial transcriptomics: a capture array of 2 µm barcoded bead wells.",
+ "flow cell": "The glass chip inside a sequencer, on whose surface DNA clusters are made and read.",
+ "diffusion": "Spreading of molecules away from where they came from before they are captured.",
+ "spatial barcode": "A known DNA sequence that stands for a position in the sample.",
+ "umi": "Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised.",
+ "poisson distribution": "The pattern of counts when independent events happen at a steady average rate; its variance equals its mean.",
+ "sequencing saturation": "The share of reads that repeat molecules already seen."
+}

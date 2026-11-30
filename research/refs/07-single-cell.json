@@ -1,0 +1,106 @@
+{
+ "macosko2015": {
+  "authors": "Macosko EZ, Basu A, Satija R, et al., McCarroll SA",
+  "year": 2015,
+  "title": "Highly parallel genome-wide expression profiling of individual cells using nanoliter droplets",
+  "venue": "Cell 161:1202",
+  "doi": "10.1016/j.cell.2015.05.002",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "klein2015": {
+  "authors": "Klein AM, Mazutis L, Akartuna I, et al., Kirschner MW",
+  "year": 2015,
+  "title": "Droplet barcoding for single-cell transcriptomics applied to embryonic stem cells",
+  "venue": "Cell 161:1187",
+  "doi": "10.1016/j.cell.2015.04.044",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "zheng2017": {
+  "authors": "Zheng GXY, Terry JM, Belgrader P, et al., Bielas JH",
+  "year": 2017,
+  "title": "Massively parallel digital transcriptional profiling of single cells",
+  "venue": "Nature Communications 8:14049",
+  "doi": "10.1038/ncomms14049",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract. Most authors were affiliated with 10x Genomics, which sells the system."
+ },
+ "luecken2019": {
+  "authors": "Luecken MD, Theis FJ",
+  "year": 2019,
+  "title": "Current best practices in single-cell RNA-seq analysis: a tutorial",
+  "venue": "Molecular Systems Biology 15:e8746",
+  "doi": "10.15252/msb.20188746",
+  "how": "Peer-reviewed review. Abstract checked; the quality control, normalisation and gene selection statements were checked in the PubMed Central full text."
+ },
+ "vandenbrink2017": {
+  "authors": "van den Brink SC, Sage F, Vértesy Á, et al., van Oudenaarden A",
+  "year": 2017,
+  "title": "Single-cell sequencing reveals dissociation-induced gene expression in tissue subpopulations",
+  "venue": "Nature Methods 14:935",
+  "doi": "10.1038/nmeth.4437",
+  "how": "Peer-reviewed. Title and record checked in PubMed; no abstract available."
+ },
+ "denisenko2020": {
+  "authors": "Denisenko E, Guo BB, Jones M, et al., Forrest ARR",
+  "year": 2020,
+  "title": "Systematic assessment of tissue dissociation and storage biases in single-cell and single-nucleus RNA-seq workflows",
+  "venue": "Genome Biology 21:130",
+  "doi": "10.1186/s13059-020-02048-6",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "hafemeister2019": {
+  "authors": "Hafemeister C, Satija R",
+  "year": 2019,
+  "title": "Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression",
+  "venue": "Genome Biology 20:296",
+  "doi": "10.1186/s13059-019-1874-1",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "ahlmanneltze2023": {
+  "authors": "Ahlmann-Eltze C, Huber W",
+  "year": 2023,
+  "title": "Comparison of transformations for single-cell RNA-seq data",
+  "venue": "Nature Methods 20:665",
+  "doi": "10.1038/s41592-023-01814-1",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "traag2019": {
+  "authors": "Traag VA, Waltman L, van Eck NJ",
+  "year": 2019,
+  "title": "From Louvain to Leiden: guaranteeing well-connected communities",
+  "venue": "Scientific Reports 9:5233",
+  "doi": "10.1038/s41598-019-41695-z",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "becht2019": {
+  "authors": "Becht E, McInnes L, Healy J, et al., Newell EW",
+  "year": 2018,
+  "title": "Dimensionality reduction for visualizing single-cell data using UMAP",
+  "venue": "Nature Biotechnology (online 3 December 2018)",
+  "doi": "10.1038/nbt.4314",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "chari2023": {
+  "authors": "Chari T, Pachter L",
+  "year": 2023,
+  "title": "The specious art of single-cell genomics",
+  "venue": "PLoS Computational Biology 19:e1011288",
+  "doi": "10.1371/journal.pcbi.1011288",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "buenrostro2015": {
+  "authors": "Buenrostro JD, Wu B, Litzenburger UM, et al., Greenleaf WJ",
+  "year": 2015,
+  "title": "Single-cell chromatin accessibility reveals principles of regulatory variation",
+  "venue": "Nature 523:486",
+  "doi": "10.1038/nature14590",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "stoeckius2017": {
+  "authors": "Stoeckius M, Hafemeister C, Stephenson W, et al., Smibert P",
+  "year": 2017,
+  "title": "Simultaneous epitope and transcriptome measurement in single cells",
+  "venue": "Nature Methods 14:865",
+  "doi": "10.1038/nmeth.4380",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ }
+}

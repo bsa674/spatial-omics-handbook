@@ -1,0 +1,910 @@
+{
+ "14-merfish": [
+  {
+   "name": "Mouse brain MERFISH atlas (Allen)",
+   "what": "data",
+   "urls": [
+    "https://github.com/AllenInstitute/abc_atlas_access",
+    "https://alleninstitute.github.io/abc_atlas_access/intro.html"
+   ]
+  }
+ ],
+ "18-spot-arrays": [
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  },
+  {
+   "name": "Scanpy",
+   "what": "package",
+   "urls": [
+    "https://github.com/scverse/scanpy",
+    "https://scanpy.readthedocs.io/"
+   ]
+  }
+ ],
+ "22-cyclic-if": [
+  {
+   "name": "Colorectal cancer CODEX table",
+   "what": "data",
+   "urls": [
+    "https://data.mendeley.com/datasets/mpjzbtfgfr/1"
+   ]
+  },
+  {
+   "name": "Scanpy",
+   "what": "package",
+   "urls": [
+    "https://github.com/scverse/scanpy",
+    "https://scanpy.readthedocs.io/"
+   ]
+  }
+ ],
+ "24-mass-spec-imaging": [
+  {
+   "name": "Mouse kidney peptide MALDI test set",
+   "what": "data",
+   "urls": [
+    "https://zenodo.org/records/1560646"
+   ]
+  },
+  {
+   "name": "pyimzML",
+   "what": "package",
+   "urls": [
+    "https://github.com/alexandrovteam/pyimzML"
+   ]
+  }
+ ],
+ "26-epigenomics": [
+  {
+   "name": "Spatial ATAC, mouse brain (GSM6043256)",
+   "what": "data",
+   "urls": [
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6043256"
+   ]
+  },
+  {
+   "name": "Matrix",
+   "what": "R package",
+   "urls": [
+    "https://cran.r-project.org/package=Matrix"
+   ]
+  },
+  {
+   "name": "irlba",
+   "what": "R package",
+   "urls": [
+    "https://cran.r-project.org/package=irlba"
+   ]
+  },
+  {
+   "name": "png",
+   "what": "R package",
+   "urls": [
+    "https://cran.r-project.org/package=png"
+   ]
+  }
+ ],
+ "29-computing": [
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  },
+  {
+   "name": "AnnData",
+   "what": "package",
+   "urls": [
+    "https://github.com/scverse/anndata"
+   ]
+  },
+  {
+   "name": "h5py",
+   "what": "package",
+   "urls": [
+    "https://github.com/h5py/h5py"
+   ]
+  }
+ ],
+ "30-decoding": [
+  {
+   "name": "starfish",
+   "what": "package and test data",
+   "urls": [
+    "https://github.com/spacetx/starfish",
+    "https://spacetx-starfish.readthedocs.io/"
+   ]
+  }
+ ],
+ "31-segmentation": [
+  {
+   "name": "Annotated nuclei images (S-BSST265)",
+   "what": "data",
+   "urls": [
+    "https://www.ebi.ac.uk/biostudies/studies/S-BSST265"
+   ]
+  },
+  {
+   "name": "Cellpose",
+   "what": "package",
+   "urls": [
+    "https://github.com/MouseLand/cellpose"
+   ]
+  },
+  {
+   "name": "scikit-image",
+   "what": "package",
+   "urls": [
+    "https://github.com/scikit-image/scikit-image"
+   ]
+  }
+ ],
+ "32-qc-normalisation": [
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  },
+  {
+   "name": "Scanpy",
+   "what": "package",
+   "urls": [
+    "https://github.com/scverse/scanpy",
+    "https://scanpy.readthedocs.io/"
+   ]
+  },
+  {
+   "name": "harmonypy",
+   "what": "package used",
+   "urls": [
+    "https://github.com/slowkow/harmonypy"
+   ]
+  },
+  {
+   "name": "Harmony",
+   "what": "original method",
+   "urls": [
+    "https://github.com/immunogenomics/harmony"
+   ]
+  }
+ ],
+ "33-clustering-typing": [
+  {
+   "name": "MERFISH hypothalamus, Squidpy copy",
+   "what": "data",
+   "urls": [
+    "https://github.com/scverse/squidpy",
+    "https://squidpy.readthedocs.io/en/stable/api/squidpy.datasets.merfish.html"
+   ]
+  },
+  {
+   "name": "Scanpy",
+   "what": "package",
+   "urls": [
+    "https://github.com/scverse/scanpy",
+    "https://scanpy.readthedocs.io/"
+   ]
+  }
+ ],
+ "34-deconvolution": [
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  },
+  {
+   "name": "Cortex single nuclei (GSE144136)",
+   "what": "data",
+   "urls": [
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144136"
+   ]
+  },
+  {
+   "name": "spacexr (RCTD)",
+   "what": "R package",
+   "urls": [
+    "https://github.com/dmcable/spacexr",
+    "https://bioconductor.org/packages/spacexr"
+   ]
+  }
+ ],
+ "35-spatial-statistics": [
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  },
+  {
+   "name": "spdep",
+   "what": "R package",
+   "urls": [
+    "https://github.com/r-spatial/spdep",
+    "https://r-spatial.github.io/spdep/"
+   ]
+  }
+ ],
+ "36-domains-niches": [
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  },
+  {
+   "name": "MERFISH hypothalamus, Squidpy copy",
+   "what": "data",
+   "urls": [
+    "https://github.com/scverse/squidpy",
+    "https://squidpy.readthedocs.io/en/stable/api/squidpy.datasets.merfish.html"
+   ]
+  },
+  {
+   "name": "BayesSpace",
+   "what": "R package",
+   "urls": [
+    "https://github.com/edward130603/BayesSpace",
+    "https://bioconductor.org/packages/BayesSpace"
+   ]
+  }
+ ],
+ "37-communication": [
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  },
+  {
+   "name": "LIANA",
+   "what": "package and ligand-receptor table",
+   "urls": [
+    "https://github.com/scverse/liana",
+    "https://liana-py.readthedocs.io/"
+   ]
+  }
+ ],
+ "38-alignment-3d": [
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  }
+ ],
+ "41-atlases-datasets": [
+  {
+   "name": "GEO",
+   "what": "repository",
+   "urls": [
+    "https://www.ncbi.nlm.nih.gov/geo/"
+   ]
+  },
+  {
+   "name": "BioStudies",
+   "what": "repository",
+   "urls": [
+    "https://www.ebi.ac.uk/biostudies/"
+   ]
+  },
+  {
+   "name": "Image Data Resource",
+   "what": "repository",
+   "urls": [
+    "https://idr.openmicroscopy.org/"
+   ]
+  },
+  {
+   "name": "METASPACE",
+   "what": "repository",
+   "urls": [
+    "https://metaspace2020.org/"
+   ]
+  },
+  {
+   "name": "Zenodo",
+   "what": "repository",
+   "urls": [
+    "https://zenodo.org/"
+   ]
+  },
+  {
+   "name": "Dryad",
+   "what": "repository",
+   "urls": [
+    "https://datadryad.org/"
+   ]
+  },
+  {
+   "name": "Human Cell Atlas",
+   "what": "atlas",
+   "urls": [
+    "https://www.humancellatlas.org/"
+   ]
+  },
+  {
+   "name": "HuBMAP",
+   "what": "atlas",
+   "urls": [
+    "https://hubmapconsortium.org/"
+   ]
+  },
+  {
+   "name": "Human Tumor Atlas Network",
+   "what": "atlas",
+   "urls": [
+    "https://humantumoratlas.org/"
+   ]
+  },
+  {
+   "name": "Allen Brain Cell Atlas",
+   "what": "atlas",
+   "urls": [
+    "https://portal.brain-map.org/atlases-and-data/bkp/abc-atlas"
+   ]
+  },
+  {
+   "name": "Mouse brain MERFISH atlas (Allen)",
+   "what": "data",
+   "urls": [
+    "https://github.com/AllenInstitute/abc_atlas_access",
+    "https://alleninstitute.github.io/abc_atlas_access/intro.html"
+   ]
+  },
+  {
+   "name": "Allen reference atlases",
+   "what": "coordinate framework",
+   "urls": [
+    "https://atlas.brain-map.org/"
+   ]
+  },
+  {
+   "name": "MOSTA",
+   "what": "atlas",
+   "urls": [
+    "https://db.cngb.org/stomics/mosta/"
+   ]
+  },
+  {
+   "name": "STOmicsDB",
+   "what": "database",
+   "urls": [
+    "https://db.cngb.org/stomics/"
+   ]
+  },
+  {
+   "name": "Human Protein Atlas",
+   "what": "atlas",
+   "urls": [
+    "https://www.proteinatlas.org/"
+   ]
+  },
+  {
+   "name": "Kidney Precision Medicine Project",
+   "what": "atlas programme",
+   "urls": [
+    "https://www.kpmp.org/"
+   ]
+  },
+  {
+   "name": "spatialLIBD",
+   "what": "package",
+   "urls": [
+    "https://github.com/LieberInstitute/spatialLIBD",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  },
+  {
+   "name": "Museum of Spatial Transcriptomics",
+   "what": "review",
+   "urls": [
+    "https://pachterlab.github.io/LP_2021/"
+   ]
+  },
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  },
+  {
+   "name": "Colorectal cancer CODEX table",
+   "what": "data",
+   "urls": [
+    "https://data.mendeley.com/datasets/mpjzbtfgfr/1"
+   ]
+  },
+  {
+   "name": "Mouse kidney peptide MALDI test set",
+   "what": "data",
+   "urls": [
+    "https://zenodo.org/records/1560646"
+   ]
+  },
+  {
+   "name": "Spatial ATAC, mouse brain (GSM6043256)",
+   "what": "data",
+   "urls": [
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6043256"
+   ]
+  },
+  {
+   "name": "starfish",
+   "what": "package and test data",
+   "urls": [
+    "https://github.com/spacetx/starfish",
+    "https://spacetx-starfish.readthedocs.io/"
+   ]
+  },
+  {
+   "name": "Annotated nuclei images (S-BSST265)",
+   "what": "data",
+   "urls": [
+    "https://www.ebi.ac.uk/biostudies/studies/S-BSST265"
+   ]
+  },
+  {
+   "name": "MERFISH hypothalamus, Squidpy copy",
+   "what": "data",
+   "urls": [
+    "https://github.com/scverse/squidpy",
+    "https://squidpy.readthedocs.io/en/stable/api/squidpy.datasets.merfish.html"
+   ]
+  },
+  {
+   "name": "Cortex single nuclei (GSE144136)",
+   "what": "data",
+   "urls": [
+    "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144136"
+   ]
+  },
+  {
+   "name": "LIANA",
+   "what": "package and ligand-receptor table",
+   "urls": [
+    "https://github.com/scverse/liana",
+    "https://liana-py.readthedocs.io/"
+   ]
+  }
+ ],
+ "43-iss-nf": [
+  {
+   "name": "iss-nf",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/BioImageTools/iss-nf"
+   ]
+  },
+  {
+   "name": "ISS2025 (Moldia)",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/Moldia/ISS2025"
+   ]
+  },
+  {
+   "name": "ISS mouse brain",
+   "what": "test data",
+   "urls": [
+    "https://zenodo.org/records/14884160"
+   ]
+  }
+ ],
+ "44-pipefish": [
+  {
+   "name": "PIPEFISH",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/hubmapconsortium/spatial-transcriptomics-pipeline"
+   ]
+  },
+  {
+   "name": "starfish",
+   "what": "package and test data",
+   "urls": [
+    "https://github.com/spacetx/starfish",
+    "https://spacetx-starfish.readthedocs.io/"
+   ]
+  },
+  {
+   "name": "PIPEFISH example inputs",
+   "what": "test data",
+   "urls": [
+    "https://zenodo.org/records/7909295"
+   ]
+  }
+ ],
+ "45-sopa": [
+  {
+   "name": "Sopa",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/prism-oncology/sopa",
+    "https://prism-oncology.github.io/sopa/"
+   ]
+  },
+  {
+   "name": "nf-core/sopa",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/nf-core/sopa",
+    "https://nf-co.re/sopa"
+   ]
+  }
+ ],
+ "46-spacemake": [
+  {
+   "name": "spacemake",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/rajewsky-lab/spacemake",
+    "https://spacemake.readthedocs.io/"
+   ]
+  },
+  {
+   "name": "nf-core/spatialvi",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/nf-core/spatialvi",
+    "https://nf-co.re/spatialvi"
+   ]
+  }
+ ],
+ "47-mcmicro": [
+  {
+   "name": "MCMICRO",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/labsyspharm/mcmicro",
+    "https://mcmicro.org/"
+   ]
+  },
+  {
+   "name": "nf-core/mcmicro",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/nf-core/mcmicro",
+    "https://nf-co.re/mcmicro"
+   ]
+  },
+  {
+   "name": "MCMICRO example data",
+   "what": "test data",
+   "urls": [
+    "https://mcmicro.org/datasets/"
+   ]
+  }
+ ],
+ "48-opendvp": [
+  {
+   "name": "openDVP",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/CosciaLab/openDVP",
+    "https://coscialab.github.io/openDVP/"
+   ]
+  },
+  {
+   "name": "openDVP tutorial data",
+   "what": "test data",
+   "urls": [
+    "https://zenodo.org/records/15830141"
+   ]
+  }
+ ],
+ "49-msiflow-metaspace": [
+  {
+   "name": "msiFlow",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/Immunodynamics-Engel-Lab/msiflow"
+   ]
+  },
+  {
+   "name": "METASPACE",
+   "what": "annotation platform",
+   "urls": [
+    "https://github.com/metaspace2020/metaspace",
+    "https://metaspace2020.org/"
+   ]
+  },
+  {
+   "name": "msiFlow record on Zenodo",
+   "what": "data",
+   "urls": [
+    "https://zenodo.org/records/11913042"
+   ]
+  }
+ ],
+ "50-spatial-atac-code": [
+  {
+   "name": "Spatial ATAC-seq protocol code",
+   "what": "code",
+   "urls": [
+    "https://github.com/dyxmvp/Spatial_ATAC-seq"
+   ]
+  },
+  {
+   "name": "Spatial CUT&Tag code",
+   "what": "code",
+   "urls": [
+    "https://github.com/dyxmvp/spatial-CUT-Tag"
+   ]
+  }
+ ],
+ "51-magpie": [
+  {
+   "name": "MAGPIE",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/core-bioinformatics/magpie",
+    "https://core-bioinformatics.github.io/magpie/"
+   ]
+  }
+ ],
+ "52-pipelines-compared": [
+  {
+   "name": "iss-nf",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/BioImageTools/iss-nf"
+   ]
+  },
+  {
+   "name": "ISS2025 (Moldia)",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/Moldia/ISS2025"
+   ]
+  },
+  {
+   "name": "PIPEFISH",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/hubmapconsortium/spatial-transcriptomics-pipeline"
+   ]
+  },
+  {
+   "name": "starfish",
+   "what": "package and test data",
+   "urls": [
+    "https://github.com/spacetx/starfish",
+    "https://spacetx-starfish.readthedocs.io/"
+   ]
+  },
+  {
+   "name": "Sopa",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/prism-oncology/sopa",
+    "https://prism-oncology.github.io/sopa/"
+   ]
+  },
+  {
+   "name": "nf-core/sopa",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/nf-core/sopa",
+    "https://nf-co.re/sopa"
+   ]
+  },
+  {
+   "name": "spacemake",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/rajewsky-lab/spacemake",
+    "https://spacemake.readthedocs.io/"
+   ]
+  },
+  {
+   "name": "nf-core/spatialvi",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/nf-core/spatialvi",
+    "https://nf-co.re/spatialvi"
+   ]
+  },
+  {
+   "name": "MCMICRO",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/labsyspharm/mcmicro",
+    "https://mcmicro.org/"
+   ]
+  },
+  {
+   "name": "nf-core/mcmicro",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/nf-core/mcmicro",
+    "https://nf-co.re/mcmicro"
+   ]
+  },
+  {
+   "name": "openDVP",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/CosciaLab/openDVP",
+    "https://coscialab.github.io/openDVP/"
+   ]
+  },
+  {
+   "name": "msiFlow",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/Immunodynamics-Engel-Lab/msiflow"
+   ]
+  },
+  {
+   "name": "METASPACE",
+   "what": "annotation platform",
+   "urls": [
+    "https://github.com/metaspace2020/metaspace",
+    "https://metaspace2020.org/"
+   ]
+  },
+  {
+   "name": "Spatial ATAC-seq protocol code",
+   "what": "code",
+   "urls": [
+    "https://github.com/dyxmvp/Spatial_ATAC-seq"
+   ]
+  },
+  {
+   "name": "Spatial CUT&Tag code",
+   "what": "code",
+   "urls": [
+    "https://github.com/dyxmvp/spatial-CUT-Tag"
+   ]
+  },
+  {
+   "name": "MAGPIE",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/core-bioinformatics/magpie",
+    "https://core-bioinformatics.github.io/magpie/"
+   ]
+  },
+  {
+   "name": "MERlin",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/emanuega/MERlin"
+   ]
+  },
+  {
+   "name": "Polaris (deepcell-spots)",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/vanvalenlab/deepcell-spots"
+   ]
+  },
+  {
+   "name": "EASI-FISH pipeline",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/JaneliaSciComp/multifish"
+   ]
+  },
+  {
+   "name": "nf-core/molkart",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/nf-core/molkart",
+    "https://nf-co.re/molkart"
+   ]
+  },
+  {
+   "name": "nf-core/spatialaxe",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/nf-core/spatialaxe",
+    "https://nf-co.re/spatialaxe"
+   ]
+  },
+  {
+   "name": "Xenium Ranger (not opened when checked)",
+   "what": "vendor software",
+   "urls": [
+    "https://www.10xgenomics.com/support/software/xenium-ranger/latest"
+   ]
+  },
+  {
+   "name": "Space Ranger (not opened when checked)",
+   "what": "vendor software",
+   "urls": [
+    "https://www.10xgenomics.com/support/software/space-ranger/latest"
+   ]
+  },
+  {
+   "name": "SAW (Stereo-seq)",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/STOmics/SAW"
+   ]
+  },
+  {
+   "name": "Open-ST",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/rajewsky-lab/openst"
+   ]
+  },
+  {
+   "name": "steinbock",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/BodenmillerGroup/steinbock"
+   ]
+  },
+  {
+   "name": "SIMPLI",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/ciccalab/SIMPLI"
+   ]
+  },
+  {
+   "name": "TRACERx-PHLEX",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/FrancisCrickInstitute/TRACERx-PHLEX"
+   ]
+  },
+  {
+   "name": "SPACEc",
+   "what": "pipeline",
+   "urls": [
+    "https://github.com/yuqiyuqitan/SPACEc"
+   ]
+  },
+  {
+   "name": "Cardinal",
+   "what": "package",
+   "urls": [
+    "https://github.com/Cardinalverse/Cardinal"
+   ]
+  },
+  {
+   "name": "Galaxy",
+   "what": "platform",
+   "urls": [
+    "https://galaxyproject.org/"
+   ]
+  }
+ ],
+ "55-comparing-conditions": [
+  {
+   "name": "Cortex Visium sections (DLPFC)",
+   "what": "data",
+   "urls": [
+    "https://github.com/LieberInstitute/HumanPilot",
+    "https://bioconductor.org/packages/spatialLIBD"
+   ]
+  }
+ ]
+}

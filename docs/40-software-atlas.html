@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Software atlas · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li aria-current="page"><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Software atlas</h1>
+<p class="lede">There are hundreds of spatial omics packages. This chapter is a table to search, a short list of widely used tools with how to install them, and pointers to the studies that compared them.</p>
+<p class="meta">Chapter 40. A reference chapter: about 5 minutes of text, plus tables to search. Helpful first: <a href="29-computing.html">computing and file formats</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Search tools by task, language, licence and upkeep.</li>
+<li>Choose a tool by what your data and question need.</li>
+<li>Start the common tools from a few lines of code.</li>
+<li>Find comparison studies for a task.</li>
+<li>Say what these indicators do and do not show.</li>
+</ul>
+<p><strong>Evidence labels.</strong> Papers are linked inside the tables. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag vendor">preprint</span> marks a preprint.</p>
+<h2 id="how-to-read-the-atlas">How to read the atlas</h2>
+<p>The data come from a census made on <strong>25 November 2026</strong>: 255 rows, about 249 distinct packages. For 206 rows a peer-reviewed paper's DOI record was retrieved and its title matched; 12 have only a preprint; 37 are unconfirmed. By upkeep, 139 rows were active, 46 slowing, 53 dormant and 17 not checked. Full texts were not read for the census.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Licence</td>
+<td>What the repository or package file states. &quot;Not found&quot; does not mean free to use. Model weights can have other terms than code.</td>
+</tr>
+<tr>
+<td>Upkeep</td>
+<td>Active: a change within 12 months. Slowing: 12 to 24 months. Dormant: over 24 months.</td>
+</tr>
+<tr>
+<td>Paper</td>
+<td>The closest citable work, not always a paper only about that package.</td>
+</tr>
+<tr>
+<td>Native on Windows</td>
+<td>Filled for the widely used list only. &quot;Yes&quot; means a Windows package is published, not that installing was tested.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Upkeep is not quality: a finished, stable tool may change rarely, and a busy one may break often. Vendor software entries were thinly checked. <span class="tag general">general knowledge</span></p>
+<div class="widget wide atlas" data-widget="atlas" data-js="software-data.js">
+<h4>Software atlas</h4>
+<div class="filters">
+<input type="search" class="ctl" placeholder="Name or purpose" aria-label="Search tools">
+<select class="ctl" data-key="t" aria-label="Task"><option value="">Any task</option></select>
+<select class="ctl" data-key="l" aria-label="Language"><option value="">Any language</option></select>
+<select class="ctl" data-key="m" aria-label="Maintenance"><option value="">Any maintenance</option></select>
+<select class="ctl" data-key="c" aria-label="Licence"><option value="">Any licence</option></select>
+<span class="scale" data-count aria-live="polite"></span>
+</div>
+<div class="tablewrap tall">
+<table>
+<thead><tr><th>Tool</th><th>Task</th><th>Language</th><th>Licence</th><th>Upkeep</th><th>Paper</th><th>Native on Windows</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+<h2 id="choosing">Choosing</h2>
+<p>Work from the question to the tool. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 190" role="img" aria-labelledby="sw-t">
+<title id="sw-t">Choosing a tool in four steps: state the question, check what data and format you have, check what your computer and licence allow, then compare a few candidates with a simple baseline on your own data.</title>
+<rect x="20" y="50" width="185" height="70" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2"/><g font-size="15" text-anchor="middle"><text x="112" y="81">state the</text><text x="112" y="103">question</text></g><rect x="245" y="50" width="185" height="70" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2"/><g font-size="15" text-anchor="middle"><text x="337" y="81">your data and</text><text x="337" y="103">its format</text></g><rect x="470" y="50" width="185" height="70" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2"/><g font-size="15" text-anchor="middle"><text x="562" y="81">computer, size</text><text x="562" y="103">and licence</text></g><rect x="695" y="50" width="185" height="70" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2"/><g font-size="15" text-anchor="middle"><text x="787" y="81">test candidates</text><text x="787" y="103">and a baseline</text></g><path d="M209 85H235M229 79l8 6-8 6M434 85H460M454 79l8 6-8 6M659 85H685M679 79l8 6-8 6" stroke="#93a0b3" stroke-width="2.5" fill="none"/><g font-size="15" text-anchor="middle"><text x="450" y="165">popularity helps shortlist; it does not replace the last box</text></g>
+</svg>
+<figcaption>A list of tools is the starting point of a choice, not the answer to it.</figcaption>
+</figure>
+<p>Then ask: Does it read your format? Does it run on your machine and at your size? Is its licence compatible with your use? Has anyone other than its authors compared it? Can you get its results into the next step? Prefer the simplest tool that answers the question, and keep a plain baseline beside it (<a href="39-integration-histology.html">chapter 39</a>).</p>
+<h2 id="35-widely-used-tools">35 widely used tools</h2>
+<p>Chosen for relevance to spatial omics together with high citation or star counts, with a few judgement calls for core infrastructure. <strong>This is not a ranking.</strong> Many citations of general tools come from work that is not spatial. Install commands and Windows notes are copied from the census and may have changed; check each project's own instructions.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Install command or route, as recorded</th>
+<th>Native on Windows 11, as recorded</th>
+<th>On this computer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Seurat</td>
+<td><code>install.packages(&quot;Seurat&quot;)</code></td>
+<td>Yes: CRAN. R must be installed first</td>
+<td>6.0.0 installed and loads; needed CRAN binaries in place of conda's</td>
+</tr>
+<tr>
+<td>Scanpy</td>
+<td><code>pip install scanpy</code></td>
+<td>Yes: pure-Python wheel (1.13.0 needs Python &gt;=3.13)</td>
+<td>1.12.6, used in many examples</td>
+</tr>
+<tr>
+<td>Squidpy</td>
+<td><code>pip install squidpy</code> (docs); conda-forge also</td>
+<td>Yes: pure-Python wheel (Python &gt;=3.12)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Giotto Suite</td>
+<td><code>pak::pkg_install(&quot;giotto-suite/Giotto&quot;)</code> (README)</td>
+<td>Likely; GitHub source install, Rtools expected (not tested)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>SpatialData</td>
+<td><code>pip install spatialdata spatialdata-io</code></td>
+<td>Yes: pure-Python wheel</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>AnnData</td>
+<td><code>pip install anndata</code></td>
+<td>Yes: pure-Python wheel</td>
+<td>0.13.4; needs NumPy 2.1 or newer</td>
+</tr>
+<tr>
+<td>napari</td>
+<td><code>pip install &quot;napari[all]&quot;</code></td>
+<td>Yes: pure-Python wheel; Qt backend</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>QuPath</td>
+<td>MSI or ZIP from GitHub releases</td>
+<td>Yes: 64-bit Windows (docs)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Fiji</td>
+<td>download from fiji.sc</td>
+<td>Yes: Windows build offered</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>CellProfiler</td>
+<td>installer from cellprofiler.org/releases</td>
+<td>Yes: Windows .exe (4.2.8 listed there)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>ilastik</td>
+<td>installer from ilastik.org/download</td>
+<td>Yes: win64 .exe (1.4.2, 1.5.0b1)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Cellpose</td>
+<td><code>pip install &quot;cellpose[gui]&quot;</code></td>
+<td>Yes: pure-Python wheel; GPU needs CUDA PyTorch</td>
+<td>3.1.1.3 in an environment of its own (<a href="31-segmentation.html">chapter 31</a>)</td>
+</tr>
+<tr>
+<td>StarDist</td>
+<td><code>pip install stardist tensorflow</code></td>
+<td>Yes: Windows wheels. TensorFlow native-Windows GPU support is limited (from memory, not re-checked)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Mesmer (DeepCell)</td>
+<td><code>pip install deepcell</code></td>
+<td>Doubtful: source-only, Python &lt;3.11; plan on Docker or WSL2 (not tested)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Baysor</td>
+<td>release ZIP <code>baysor-0.9.0-windows-x86_64.zip</code></td>
+<td>Yes: Windows binary (docs)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>STAR / STARsolo</td>
+<td>bioconda or release binary on Linux</td>
+<td>No: Linux or macOS only (README); use WSL2</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Space Ranger</td>
+<td>tarball from 10x (registration)</td>
+<td>No: Linux (release notes, via web search)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Loupe Browser</td>
+<td>installer from 10x</td>
+<td>Yes: Windows 10+ installer (web search)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Xenium Explorer</td>
+<td>installer from 10x</td>
+<td>Yes: Windows 10+ installer (web search)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>sctransform</td>
+<td><code>install.packages(&quot;sctransform&quot;)</code></td>
+<td>Yes: CRAN</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Harmony</td>
+<td>R <code>install.packages(&quot;harmony&quot;)</code>; Python <code>harmonypy</code></td>
+<td>R: yes (CRAN). harmonypy 2.1.0 has no Windows wheel, so needs a compiler</td>
+<td>harmonypy 0.0.10; 2.x failed to build without a compiler</td>
+</tr>
+<tr>
+<td>scvi-tools</td>
+<td><code>pip install scvi-tools</code></td>
+<td>Yes: pure-Python wheel; GPU via CUDA PyTorch</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>BayesSpace</td>
+<td><code>BiocManager::install(&quot;BayesSpace&quot;)</code></td>
+<td>Yes: Bioconductor Windows binary</td>
+<td>1.20.2; one dependency came from r-universe (<a href="36-domains-niches.html">chapter 36</a>)</td>
+</tr>
+<tr>
+<td>SpaGCN</td>
+<td><code>pip install SpaGCN</code></td>
+<td>Probably; last PyPI release 2023, old pins possible</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>STAGATE</td>
+<td>clone STAGATE_pyG, <code>python setup.py install</code></td>
+<td>Unverified; needs PyTorch Geometric</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>SingleR</td>
+<td><code>BiocManager::install(&quot;SingleR&quot;)</code></td>
+<td>Yes: Bioconductor Windows binary</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>CellTypist</td>
+<td><code>pip install celltypist</code></td>
+<td>Yes: pure-Python wheel</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>RCTD / spacexr</td>
+<td><code>BiocManager::install(&quot;spacexr&quot;)</code> (Bioc API differs from GitHub dmcable/spacexr)</td>
+<td>Yes: Bioconductor Windows binary</td>
+<td>1.2.0 from Bioconductor 3.22 (<a href="34-deconvolution.html">chapter 34</a>)</td>
+</tr>
+<tr>
+<td>cell2location</td>
+<td><code>pip install cell2location</code></td>
+<td>Probably; source distribution only, GPU strongly advised (not tested)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>Tangram</td>
+<td><code>pip install tangram-sc</code></td>
+<td>Yes: pure-Python wheel (last release 2023)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>SpatialDE</td>
+<td><code>pip install spatialde</code></td>
+<td>Installs (pure wheel, 2019); may break on current SciPy (not tested)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>CellChat</td>
+<td><code>devtools::install_github(&quot;jinworks/CellChat&quot;)</code></td>
+<td>Likely; needs Rtools and several GitHub dependencies (not tested)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>CellPhoneDB</td>
+<td><code>pip install cellphonedb</code></td>
+<td>Probably: pure-Python wheel (2024 release)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>NicheNet</td>
+<td><code>devtools::install_github(&quot;saeyslab/nichenetr&quot;)</code></td>
+<td>Likely (not tested)</td>
+<td>not tried</td>
+</tr>
+<tr>
+<td>LIANA+</td>
+<td><code>pip install liana</code></td>
+<td>Yes: pure-Python wheel</td>
+<td>not installed; only its interaction table is used (<a href="37-communication.html">chapter 37</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="first-steps-in-code">First steps in code</h2>
+<p>Only code that has been run here is given. The three below were run on small made-up data to check that they execute; they show the order of steps, not good settings. For other tools, follow the project's documentation.</p>
+<p><strong>Scanpy and AnnData</strong> (Python), from a count table to groups and a saved file:</p>
+<pre><code class="language-python">import anndata as ad
+import scanpy as sc
+
+adata = ad.read_h5ad(&quot;your_data.h5ad&quot;)      # raw counts
+sc.pp.filter_genes(adata, min_cells=3)
+sc.pp.normalize_total(adata, target_sum=1e4)
+sc.pp.log1p(adata)
+sc.pp.highly_variable_genes(adata, n_top_genes=2000)
+sc.pp.pca(adata, n_comps=30)
+sc.pp.neighbors(adata)
+sc.tl.leiden(adata, flavor=&quot;igraph&quot;, n_iterations=2, directed=False)
+adata.write_h5ad(&quot;result.h5ad&quot;)
+</code></pre>
+<p><strong>Harmony</strong> (Python, harmonypy 0.0.10), correcting components between samples:</p>
+<pre><code class="language-python">import harmonypy, numpy as np
+
+result = harmonypy.run_harmony(adata.obsm[&quot;X_pca&quot;], adata.obs, &quot;sample&quot;)
+corrected = np.asarray(result.Z_corr).T
+</code></pre>
+<p><strong>Seurat</strong> (R), from a count matrix to groups:</p>
+<pre><code class="language-r">library(Seurat)
+obj &lt;- CreateSeuratObject(counts = counts)   # genes in rows, spots or cells in columns
+obj &lt;- NormalizeData(obj)
+obj &lt;- FindVariableFeatures(obj)
+obj &lt;- ScaleData(obj)
+obj &lt;- RunPCA(obj, npcs = 20)
+obj &lt;- FindNeighbors(obj, dims = 1:20)
+obj &lt;- FindClusters(obj, resolution = 0.5)
+</code></pre>
+<p>Longer working scripts are in the <code>examples</code> folder of this book:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Script</th>
+<th>Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Segmentation with Cellpose</td>
+<td><code>10_segment_and_assign.py</code></td>
+<td><a href="31-segmentation.html">31</a></td>
+</tr>
+<tr>
+<td>Deconvolution with RCTD</td>
+<td><code>13_deconvolution_rctd.R</code></td>
+<td><a href="34-deconvolution.html">34</a></td>
+</tr>
+<tr>
+<td>Moran's I with spdep</td>
+<td><code>14_spatial_statistics_check.R</code></td>
+<td><a href="35-spatial-statistics.html">35</a></td>
+</tr>
+<tr>
+<td>Domains with BayesSpace</td>
+<td><code>15_domains_bayesspace.R</code></td>
+<td><a href="36-domains-niches.html">36</a></td>
+</tr>
+<tr>
+<td>Quality control and clustering with Scanpy</td>
+<td><code>04_visium_qc_clustering.py</code></td>
+<td><a href="18-spot-arrays.html">18</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Some of these have not yet been run on their real data; each chapter says so.</p>
+<h2 id="windows">Windows</h2>
+<ul>
+<li>CRAN and Bioconductor binaries need no compiler. Packages installed from GitHub may need Rtools. <span class="tag general">general knowledge</span></li>
+<li>Some Python packages have no Windows build for every version; harmonypy 2.x failed here for that reason.</li>
+<li>Installing two large libraries into one environment can break either. Here, installing Cellpose lowered the NumPy version, which later broke AnnData until it was restored. A separate environment per heavy tool avoids this.</li>
+<li>Several aligners and most workflow pipelines expect Linux; use a Linux machine, WSL2 or containers. <span class="tag general">general knowledge</span></li>
+</ul>
+<h2 id="comparison-studies-by-task">Comparison studies by task</h2>
+<p>These records were found by title searches of Europe PMC or PubMed. <strong>Their findings were not read for this table</strong>; where a chapter reports a result, it cites the study there. The list is not exhaustive.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Study</th>
+<th>Year and venue</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Platforms</td>
+<td>Systematic comparison of sequencing-based spatial transcriptomic methods</td>
+<td>2024, Nat Methods</td>
+<td><a href="https://doi.org/10.1038/s41592-024-02325-3">DOI</a></td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>Subcellular platforms across human tumors</td>
+<td>2025, Nat Commun</td>
+<td><a href="https://doi.org/10.1038/s41467-025-64292-3">DOI</a></td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>Imaging platforms in FFPE tissues</td>
+<td>2025, Nat Commun</td>
+<td><a href="https://doi.org/10.1038/s41467-025-64990-y">DOI</a></td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>Imaging single-cell platforms, FFPE tumors</td>
+<td>2025, Nat Commun</td>
+<td><a href="https://doi.org/10.1038/s41467-025-63414-1">DOI</a></td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>Technologies using tumor cryosections</td>
+<td>2025, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-025-03624-4">DOI</a></td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>SpatialBenchVisium</td>
+<td>2025, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-025-03543-4">DOI</a></td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>Technical comparison across six cancer types</td>
+<td>2026, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-026-03937-y">DOI</a></td>
+</tr>
+<tr>
+<td>Xenium best practice</td>
+<td>Quality assessment and best-practice workflows</td>
+<td>2025, Nat Methods</td>
+<td><a href="https://doi.org/10.1038/s41592-025-02617-2">DOI</a></td>
+</tr>
+<tr>
+<td>Segmentation (ST)</td>
+<td>Benchmarking segmentation methods for spatial transcriptomics</td>
+<td>2026, Nat Methods</td>
+<td><a href="https://doi.org/10.1038/s41592-026-03272-x">DOI</a></td>
+</tr>
+<tr>
+<td>Segmentation (general)</td>
+<td>Multimodality cell segmentation challenge</td>
+<td>2024, Nat Methods</td>
+<td><a href="https://doi.org/10.1038/s41592-024-02233-6">DOI</a></td>
+</tr>
+<tr>
+<td>Segmentation (general)</td>
+<td>Systematic evaluation of computational methods for cell segmentation</td>
+<td>2026, Brief Bioinform</td>
+<td><a href="https://doi.org/10.1093/bib/bbag066">DOI</a></td>
+</tr>
+<tr>
+<td>Spot detection</td>
+<td>Quantitative comparison of spot detection in fluorescence microscopy (old)</td>
+<td>2010, IEEE Trans Med Imaging</td>
+<td><a href="https://doi.org/10.1109/tmi.2009.2025127">DOI</a></td>
+</tr>
+<tr>
+<td>Registration</td>
+<td>ANHIR histological registration challenge</td>
+<td>2020, IEEE Trans Med Imaging</td>
+<td><a href="https://doi.org/10.1109/tmi.2020.2986331">DOI</a></td>
+</tr>
+<tr>
+<td>Registration</td>
+<td>RegWSI, winner of ACROBAT 2023 (method paper, challenge context)</td>
+<td>2024, Comput Methods Programs Biomed</td>
+<td><a href="https://doi.org/10.1016/j.cmpb.2024.108187">DOI</a></td>
+</tr>
+<tr>
+<td>Spatial clustering / domains</td>
+<td>Benchmarking spatial clustering methods</td>
+<td>2024, Nat Methods</td>
+<td><a href="https://doi.org/10.1038/s41592-024-02215-8">DOI</a></td>
+</tr>
+<tr>
+<td>Clustering, alignment, integration</td>
+<td>Hu et al.</td>
+<td>2024, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-024-03361-0">DOI</a></td>
+</tr>
+<tr>
+<td>Domains and domain-specific SVGs</td>
+<td>Kang et al.</td>
+<td>2025, Nucleic Acids Res</td>
+<td><a href="https://doi.org/10.1093/nar/gkaf303">DOI</a></td>
+</tr>
+<tr>
+<td>Domains</td>
+<td>Explanatory benchmark of domain detection (preprint)</td>
+<td>2026, bioRxiv</td>
+<td><a href="https://doi.org/10.64898/2026.03.12.710462">DOI</a></td>
+</tr>
+<tr>
+<td>Niches</td>
+<td>Niche identification via domain segmentation (preprint)</td>
+<td>2026, bioRxiv</td>
+<td><a href="https://doi.org/10.64898/2026.02.27.708202">DOI</a></td>
+</tr>
+<tr>
+<td>SVG</td>
+<td>Systematic benchmarking of SVG methods</td>
+<td>2025, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-025-03731-2">DOI</a></td>
+</tr>
+<tr>
+<td>SVG</td>
+<td>Algorithms for SVG identification</td>
+<td>2025, Bioinformatics</td>
+<td><a href="https://doi.org/10.1093/bioinformatics/btaf131">DOI</a></td>
+</tr>
+<tr>
+<td>SVG</td>
+<td>Evaluating SVG detection methods</td>
+<td>2024, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-023-03145-y">DOI</a></td>
+</tr>
+<tr>
+<td>SVG</td>
+<td>Disparities in SVG calling</td>
+<td>2023, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-023-03045-1">DOI</a></td>
+</tr>
+<tr>
+<td>SVG (cell-type specific)</td>
+<td>Yao et al.</td>
+<td>2026, Brief Bioinform</td>
+<td><a href="https://doi.org/10.1093/bib/bbag190">DOI</a></td>
+</tr>
+<tr>
+<td>Deconvolution</td>
+<td>Comprehensive benchmarking with guidelines</td>
+<td>2023, Nat Commun</td>
+<td><a href="https://doi.org/10.1038/s41467-023-37168-7">DOI</a></td>
+</tr>
+<tr>
+<td>Deconvolution, mapping, imputation</td>
+<td>Li et al., integration methods</td>
+<td>2022, Nat Methods</td>
+<td><a href="https://doi.org/10.1038/s41592-022-01480-9">DOI</a></td>
+</tr>
+<tr>
+<td>Deconvolution</td>
+<td>Spotless</td>
+<td>2024, eLife</td>
+<td><a href="https://doi.org/10.7554/elife.88431">DOI</a></td>
+</tr>
+<tr>
+<td>Deconvolution</td>
+<td>Robustness under cell-type mismatch</td>
+<td>2026, Brief Bioinform</td>
+<td><a href="https://doi.org/10.1093/bib/bbag594">DOI</a></td>
+</tr>
+<tr>
+<td>Cell typing (Xenium)</td>
+<td>Cheng et al.</td>
+<td>2025, BMC Bioinformatics</td>
+<td><a href="https://doi.org/10.1186/s12859-025-06044-0">DOI</a></td>
+</tr>
+<tr>
+<td>Cell typing</td>
+<td>Hierarchies and cell states (preprint)</td>
+<td>2026, bioRxiv</td>
+<td><a href="https://doi.org/10.64898/2026.06.16.732716">DOI</a></td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>Benchmarking alignment methods</td>
+<td>2026, Nat Comput Sci</td>
+<td><a href="https://doi.org/10.1038/s43588-026-00977-z">DOI</a></td>
+</tr>
+<tr>
+<td>Alignment / 3D</td>
+<td>3D alignment and registration (preprint)</td>
+<td>2026, bioRxiv</td>
+<td><a href="https://doi.org/10.64898/2026.11.23.768628">DOI</a></td>
+</tr>
+<tr>
+<td>Multi-slice integration</td>
+<td>Dong et al.</td>
+<td>2025, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-025-03796-z">DOI</a></td>
+</tr>
+<tr>
+<td>Batch correction</td>
+<td>Batch integration on a cancer atlas (preprint)</td>
+<td>2026, bioRxiv</td>
+<td><a href="https://doi.org/10.64898/2026.01.12.699017">DOI</a></td>
+</tr>
+<tr>
+<td>Cell-cell communication (spatial)</td>
+<td>Tools for cellular crosstalk in spatial data</td>
+<td>2026, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-026-04063-5">DOI</a></td>
+</tr>
+<tr>
+<td>Cell-cell communication</td>
+<td>Evaluation using spatial information</td>
+<td>2022, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-022-02783-y">DOI</a></td>
+</tr>
+<tr>
+<td>Cell-cell communication (scRNA-seq)</td>
+<td>Dimitrov et al., methods and resources</td>
+<td>2022, Nat Commun</td>
+<td><a href="https://doi.org/10.1038/s41467-022-30755-0">DOI</a></td>
+</tr>
+<tr>
+<td>Cell-cell communication</td>
+<td>SpatialCCCbench (preprint)</td>
+<td>2026, bioRxiv</td>
+<td><a href="https://doi.org/10.64898/2026.05.19.724475">DOI</a></td>
+</tr>
+<tr>
+<td>Histology to expression</td>
+<td>Translational potential of expression prediction</td>
+<td>2025, Nat Commun</td>
+<td><a href="https://doi.org/10.1038/s41467-025-56618-y">DOI</a></td>
+</tr>
+<tr>
+<td>Simulators</td>
+<td>Multi-task benchmarking of simulation models</td>
+<td>2025, Genome Biol</td>
+<td><a href="https://doi.org/10.1186/s13059-025-03505-w">DOI</a></td>
+</tr>
+<tr>
+<td>Simulators</td>
+<td>BEASTsim</td>
+<td>2026, Brief Bioinform</td>
+<td><a href="https://doi.org/10.1093/bib/bbag144">DOI</a></td>
+</tr>
+<tr>
+<td>MSI (batch correction)</td>
+<td>Batch correction for large-scale MSI</td>
+<td>2026, Anal Chem</td>
+<td><a href="https://doi.org/10.1021/acs.analchem.5c04371">DOI</a></td>
+</tr>
+<tr>
+<td>MSI (software)</td>
+<td>Data analysis platforms for MALDI-TOF imaging</td>
+<td>2020, J Am Soc Mass Spectrom</td>
+<td><a href="https://doi.org/10.1021/jasms.0c00039">DOI</a></td>
+</tr>
+<tr>
+<td>MSI (clustering)</td>
+<td>Spatial clustering for spatial metabolomics</td>
+<td>2026, Metabolites</td>
+<td><a href="https://doi.org/10.3390/metabo16050348">DOI</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>No comparison was located for spatial multi-omics integration, spatial epigenomics, spatial quality control or normalisation as such, spatial statistics, or imaging proteomics. That is the limit of a title search, not proof there is none.</p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Popular is not the same as best.</strong></li>
+<li><strong>A licence is not implied by public code.</strong></li>
+<li><strong>A tool that installs is not a tool that has been validated on your data.</strong></li>
+<li><strong>Version numbers matter</strong>: the same function can change its defaults.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>A repository has no licence file. May you reuse its code?</summary>
+<p>Not safely by default. Public does not mean licensed; ask the authors.</p>
+</details>
+<details class="answer"><summary>A tool is marked dormant. Should you avoid it?</summary>
+<p>Not automatically. Check that it installs, gives correct results on a test, and that someone could fix it if it does not.</p>
+</details>
+<details class="answer"><summary>Why record versions of every package in an analysis?</summary>
+<p>Defaults and behaviour change between versions, so the same script can give different results later.</p>
+</details>
+<details class="answer"><summary>Where would you look before trusting a benchmark's winner?</summary>
+<p>At which tissues, platforms, metrics and versions it used, and whether any resembles your data.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The census was not rechecked for this chapter; indicators are as of 25 November 2026 and download counts were not collected.</li>
+<li>Only the tools listed under &quot;On this computer&quot; were installed. All other install commands are untested.</li>
+<li>Copy-number and trajectory tools, and some newer packages, are missing from the census.</li>
+<li>The comparison table gives records, not findings.</li>
+<li>The advice on choosing is standard knowledge, not checked against a source.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<p>This chapter rests on the census of 25 November 2026, the linked records in its tables, and what happened when tools were installed on the computer used for this book.</p>
+
+<div class="pager"><a href="39-integration-histology.html">Previous: 39. Integration and histology</a><a href="41-atlases-datasets.html">Next: 41. Atlases and datasets</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/software-data.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

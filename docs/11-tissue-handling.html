@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Tissue handling · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li aria-current="page"><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Tissue handling</h1>
+<p class="lede">A spatial experiment measures the tissue as it was when preservation stopped its chemistry, plus whatever handling did to it afterwards. This chapter follows a specimen from removal to slide and shows where RNA, protein and structure are lost.</p>
+<p class="meta">Chapter 11. Reading time about 15 minutes. Helpful first: <a href="03-cells-tissues.html">cells and tissues</a> and <a href="04-molecules.html">the molecules measured</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Compare fresh frozen, fixed frozen and FFPE tissue.</li>
+<li>Say what RIN and DV200 measure and what they miss.</li>
+<li>Explain permeabilisation and decalcification, and why both need testing.</li>
+<li>Recognise common artefacts such as folds, tears and ice damage.</li>
+<li>Check which preservation a method has actually been used on.</li>
+<li>Write a handling record that travels with each block.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers. <span class="tag vendor">vendor claim</span> marks a company's own statement.</p>
+<h2 id="the-problem-tissue-does-not-wait">The problem: tissue does not wait</h2>
+<p>Once a piece of tissue loses its blood supply, its cells are still active for a while. They respond to the lack of oxygen, and their enzymes begin to digest their own contents, a process called <button type="button" class="term" data-def="The digestion of a tissue by its own enzymes after it loses its blood supply.">autolysis</button>. Among those enzymes are <button type="button" class="term" data-def="An enzyme that cuts RNA.">RNases</button>, which cut RNA <span class="tag general">general knowledge</span>.</p>
+<p>The time between loss of blood supply and preservation is the <button type="button" class="term" data-def="Loss of blood supply; in handling, the time a tissue spends without it before preservation.">ischaemia</button> time. It is often split in two. <strong>Warm ischaemia</strong> is time at body temperature, for example while a vessel is clamped during surgery. <strong>Cold ischaemia</strong> is time after removal, before freezing or fixing <span class="tag general">general knowledge</span>.</p>
+<p>Ischaemia can change measurements even when RNA still looks intact <span class="tag general">general knowledge</span>. How much depends on the tissue and the genes: in post-mortem tissue from many donors, many genes changed over fairly short intervals, differently in different tissues<sup class="cite"><a href="#ref-ferreira2018" aria-label="Reference 1">1</a></sup>.</p>
+<p>A second example, from living patients:</p>
+<ul>
+<li>In biopsies from 10 patients with colorectal tumours, some transcripts had measurably changed after 15 minutes, and handling procedures significantly affected the expression profile<sup class="cite"><a href="#ref-bray2010" aria-label="Reference 2">2</a></sup>.</li>
+</ul>
+<p>So a gene can go up because the tissue was waiting. If tumour samples always wait longer than normal samples, you will see a &quot;tumour signature&quot; that is partly a waiting signature. <a href="12-study-design.html">Chapter 12</a> treats this as a confounding problem.</p>
+<p>The practical rule is to preserve quickly, in the same way for every sample, and to write down the times.</p>
+<h2 id="three-ways-to-preserve">Three ways to preserve</h2>
+<figure class="diagram">
+<svg viewBox="0 0 900 370" role="img" aria-labelledby="th-t">
+<title id="th-t">A tissue specimen goes one of two main ways: snap freezing then cryostat sectioning, or formalin fixation, paraffin embedding and microtome sectioning. Both end as a thin section on a slide.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5">
+<rect x="20" y="150" width="150" height="60" rx="8"/>
+<rect x="230" y="50" width="180" height="60" rx="8"/>
+<rect x="450" y="50" width="200" height="60" rx="8"/>
+<rect x="230" y="250" width="180" height="60" rx="8"/>
+<rect x="450" y="250" width="200" height="60" rx="8"/>
+<rect x="720" y="150" width="160" height="60" rx="8"/>
+</g>
+<g fill="none" stroke="#47d7ff" stroke-width="2">
+<path d="M170 165L230 85"/><path d="M410 80H450"/><path d="M650 80L750 150"/>
+</g>
+<g fill="none" stroke="#ffd84a" stroke-width="2" stroke-dasharray="7 5">
+<path d="M170 195L230 275"/><path d="M410 280H450"/><path d="M650 280L750 210"/>
+</g>
+<g text-anchor="middle" font-size="15">
+<text x="95" y="178">Fresh tissue</text><text x="95" y="198">clock running</text>
+<text x="320" y="76">Snap freeze</text><text x="320" y="96">embed in OCT</text>
+<text x="550" y="76">Cryostat section</text><text x="550" y="96">often about 10 µm</text>
+<text x="320" y="276">Formalin fix</text><text x="320" y="296">embed in paraffin</text>
+<text x="550" y="276">Microtome section</text><text x="550" y="296">often about 5 µm</text>
+<text x="800" y="178">Section on</text><text x="800" y="198">slide</text>
+<text x="440" y="28" style="fill:#47d7ff">frozen route (solid line)</text>
+<text x="440" y="345" style="fill:#ffd84a">FFPE route (dashed line)</text>
+<text x="440" y="185">Third route: fix first, then freeze (fixed frozen)</text>
+</g>
+</svg>
+<figcaption>The two main routes from specimen to slide. Thicknesses are typical figures from particular protocols, not rules.</figcaption>
+</figure>
+<h3 id="fresh-frozen">Fresh frozen</h3>
+<p>The specimen is frozen quickly, without chemical fixation, usually in a support medium called <button type="button" class="term" data-def="Optimal cutting temperature compound: a water-soluble medium that supports tissue while it is frozen and cut.">OCT</button> compound, and stored at −80 °C <span class="tag general">general knowledge</span>. Freezing stops enzymes but does not destroy them. A maker of one imaging platform warns that RNases can become active again when frozen tissue thaws, and advises as few freeze and thaw cycles as possible<sup class="cite"><a href="#ref-vizgen2022" aria-label="Reference 3">3</a></sup> <span class="tag vendor">vendor claim</span>.</p>
+<p><strong>Speed of freezing matters.</strong> Water that freezes slowly forms large <button type="button" class="term" data-def="A crystal of frozen water; large ones formed by slow freezing damage cells.">ice crystals</button>, which tear cells apart. Under the microscope this shows as holes, often described as a Swiss cheese pattern, or as clefts between and inside cells<sup class="cite"><a href="#ref-taqi2018" aria-label="Reference 4">4</a></sup>. Large specimens cannot be frozen quickly all the way through<sup class="cite"><a href="#ref-taqi2018" aria-label="Reference 4">4</a></sup>.</p>
+<h3 id="formalin-fixation-and-paraffin-embedding">Formalin fixation and paraffin embedding</h3>
+<p><button type="button" class="term" data-def="A solution of formaldehyde in water, used to preserve tissue.">Formalin</button> is a solution of formaldehyde in water. Formaldehyde forms <button type="button" class="term" data-def="A chemical bridge joining two molecules or two parts of one molecule.">crosslinks</button>, chemical bridges that tie proteins and other molecules together. This <button type="button" class="term" data-def="Chemical or physical treatment that stops decay and holds molecules in place.">fixation</button> stops decay and keeps shape very well. The tissue is then dehydrated, cleared and soaked in molten paraffin wax to make a block. This is <button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button>, the usual form of hospital archives<sup class="cite"><a href="#ref-gracia2021" aria-label="Reference 5">5</a></sup>.</p>
+<p>The price is damage to RNA of two different kinds.</p>
+<ol>
+<li><strong>Chemical modification.</strong> Formaldehyde adds small groups to the bases of RNA and can link bases together. In test experiments, much of the simpler modification could be reversed by heating in formalin-free buffer<sup class="cite"><a href="#ref-masuda1999" aria-label="Reference 6">6</a></sup>. A study of rat tissue noted that part of the crosslinking is irreversible, and found that modification limited copying of RNA into DNA even when the RNA was fairly long<sup class="cite"><a href="#ref-vonahlfen2007" aria-label="Reference 7">7</a></sup>.</li>
+<li><strong>Fragmentation.</strong> RNA breaks into shorter pieces. In the same rat study, this came from decay before the fixative arrived, and from storage of the blocks, especially warm storage<sup class="cite"><a href="#ref-vonahlfen2007" aria-label="Reference 7">7</a></sup>.</li>
+</ol>
+<p>That study is worth knowing in detail, with the caveat that it used rat tissue and measured performance by RT-PCR (copying RNA to DNA and amplifying it), not by any spatial method<sup class="cite"><a href="#ref-vonahlfen2007" aria-label="Reference 7">7</a></sup>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>What was seen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Specimen size</td>
+<td>Whole organs about 1 cm thick gave strongly fragmented RNA; pieces of 3 to 4 mm gave relatively intact RNA</td>
+</tr>
+<tr>
+<td>Fixation time</td>
+<td>After 72 hours, the longest amplifiable product was mostly about 400 to 600 nucleotides, against up to 800 after overnight fixation</td>
+</tr>
+<tr>
+<td>Block storage</td>
+<td>After one year, blocks kept at 4 °C still had RIN about 5 to 6; those kept at room temperature or 37 °C were far more fragmented</td>
+</tr>
+</tbody>
+</table></div>
+<p>The authors recommend fixing as soon as possible, keeping pieces about 5 mm thick or thinner and avoiding over-fixation<sup class="cite"><a href="#ref-vonahlfen2007" aria-label="Reference 7">7</a></sup>. Size matters because formalin has to diffuse inwards. The middle of a large block can rot while the surface is already fixed.</p>
+<h3 id="fixed-frozen">Fixed frozen</h3>
+<p>Here tissue is fixed first, usually in paraformaldehyde (a purer source of formaldehyde), soaked in sugar solution to limit ice damage, and then frozen <span class="tag general">general knowledge</span>. The platform maker cited above reports fewer RNase problems than with fresh frozen tissue, but also that sections can be harder to keep stuck to the slide<sup class="cite"><a href="#ref-vizgen2022" aria-label="Reference 3">3</a></sup> <span class="tag vendor">vendor claim</span>.</p>
+<h2 id="cutting-cryostat-and-microtome">Cutting: cryostat and microtome</h2>
+<p>A <button type="button" class="term" data-def="An instrument that cuts very thin slices from a block of tissue.">microtome</button> is a precision slicer. A <button type="button" class="term" data-def="A microtome inside a freezer chamber, for cutting frozen blocks.">cryostat</button> is a microtome inside a freezer, used for frozen blocks. Paraffin blocks are cut on a microtome at room temperature, and each slice is floated on a warm water bath to flatten it before it is picked up on a slide <span class="tag general">general knowledge</span>.</p>
+<div class="stagebox hero" data-scene="cryosection" data-label="A blade cutting two neighbouring sections from a frozen tissue block, laid side by side on a glass slide">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">Cutting serial sections from a frozen block, and why neighbouring sections do not hold the same cells.</p>
+</div>
+<p><strong>Thickness</strong> is a trade-off. A thicker section holds more molecules. It also stacks cells on top of each other, so that signal from two cells can look like one. A thinner section reduces overlap but cuts most nuclei and cells into parts <span class="tag general">general knowledge</span>.</p>
+<p>Protocols specify a value, and you should follow the one for your assay:</p>
+<ul>
+<li>One 10x Genomics guide for Visium on FFPE (CG000408, Rev E) recommends 5 µm<sup class="cite"><a href="#ref-tenx408" aria-label="Reference 8">8</a></sup> <span class="tag vendor">vendor claim</span>.</li>
+<li>A Vizgen note for MERFISH on frozen tissue calls for 10 µm<sup class="cite"><a href="#ref-vizgen2022" aria-label="Reference 3">3</a></sup> <span class="tag vendor">vendor claim</span>.</li>
+<li>Adapted imaging methods can use much thicker tissue (see <a href="16-amplification-3d.html">chapter 16</a>).</li>
+</ul>
+<p>Thickness also affects comparison: a 10 µm section holds about twice the tissue volume under each patch of slide that a 5 µm section does, so counts per patch are not directly comparable <span class="tag general">general knowledge</span>.</p>
+<p>Cut <strong>serial sections</strong> (neighbouring slices, kept in order) when you want to compare methods or stains. They are neighbours, not copies: a cell in one section may be absent from the next <span class="tag general">general knowledge</span>.</p>
+<h2 id="rna-quality-rin-and-dv200">RNA quality: RIN and DV200</h2>
+<p>Before spending money on a slide, labs usually extract RNA from a few spare sections and measure how intact it is. The extract is separated by size, and software reads the trace.</p>
+<p><strong><button type="button" class="term" data-def="RNA integrity number, a software score of how intact an extracted RNA sample is.">RIN</button></strong>, the RNA integrity number, runs from 1 (degraded) to 10 (intact). It was built by training a model on electrophoresis traces, using several features of the trace and not just the ratio of the two large ribosomal RNA bands<sup class="cite"><a href="#ref-schroeder2006" aria-label="Reference 9">9</a></sup>.</p>
+<p><strong><button type="button" class="term" data-def="The percentage of RNA fragments longer than 200 nucleotides.">DV200</button></strong> is the percentage of RNA fragments longer than 200 nucleotides. In one comparison of 71 samples from FFPE tissue, fresh frozen tissue and cell lines, DV200 tracked the amount of sequencing library obtained more closely than a RIN-like score did<sup class="cite"><a href="#ref-matsubara2020" aria-label="Reference 10">10</a></sup>. That study measured library yield from extracted RNA, not spatial data.</p>
+<p>Published thresholds belong to a particular product, document version and sample type:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Sample and assay</th>
+<th>Guidance given</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10x Genomics CG000408 Rev E<sup class="cite"><a href="#ref-tenx408" aria-label="Reference 8">8</a></sup> <span class="tag vendor">vendor claim</span></td>
+<td>FFPE, Visium</td>
+<td>DV200 above 50% makes a successful library more likely</td>
+</tr>
+<tr>
+<td>Vizgen application note<sup class="cite"><a href="#ref-vizgen2022" aria-label="Reference 3">3</a></sup> <span class="tag vendor">vendor claim</span></td>
+<td>Frozen tissue, MERSCOPE</td>
+<td>RIN above 7 optimal; 5 to 7 usable with possible loss of detection; below 5 unacceptable; DV200 above 70% optimal</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both were read on 25 November 2026. Newer versions and other products may differ, so look up the current document for your assay.</p>
+<p>The two numbers need not agree. The Vizgen note shows a sample with RIN 2.5, which it would call unacceptable, whose DV200 was 74.64%, above its optimal mark<sup class="cite"><a href="#ref-vizgen2022" aria-label="Reference 3">3</a></sup> <span class="tag vendor">vendor claim</span>. Decide before measuring which number rules, and for which kind of tissue.</p>
+<p><strong>What these numbers miss.</strong> RIN and DV200 describe an average over all the RNA extracted, mostly ribosomal. They say nothing about where in the section the damage is. A team adapting a capture method to FFPE found that both metrics predicted sequencing quality less well than they had hoped: one block with DV200 of 68%, later found to have been fixed for 5 days, gave a poor library, and some samples with very low RIN still worked<sup class="cite"><a href="#ref-gracia2021" aria-label="Reference 5">5</a></sup>.</p>
+<p>So treat them as a screen that catches bad blocks, not as a promise about good ones.</p>
+<details class="deeper"><summary>Go deeper: why intact-looking RNA can still fail</summary>
+<p>Size traces see breaks in the RNA backbone, not chemical groups attached to bases. Capture slides that grab the <button type="button" class="term" data-def="A run of A bases added to the 3' end of most animal messenger RNAs.">poly(A) tail</button>, the run of A bases at the end of most messenger RNAs, also lose fragments that no longer carry it. The FFPE team listed possible loss of the tail among the things RIN and DV200 do not account for<sup class="cite"><a href="#ref-gracia2021" aria-label="Reference 5">5</a></sup>. Methods using short probes may tolerate fragmentation better, but still need the target to be accessible <span class="tag general">general knowledge</span>.</p>
+</details>
+<h2 id="permeabilisation">Permeabilisation</h2>
+<p>A fixed or frozen cell is still a bag of membranes and protein mesh. <button type="button" class="term" data-def="Making membranes and protein mesh porous so that molecules can move in or out.">Permeabilisation</button> opens it up, using detergents, alcohol or protein-digesting enzymes, so that probes can get in or RNA can get out <span class="tag general">general knowledge</span>.</p>
+<p>The two directions differ:</p>
+<ul>
+<li><strong>Imaging methods</strong> want probes to get in while RNA stays put. For example, the MERFISH note above fixes fresh frozen sections in paraformaldehyde and then permeabilises them in 70% ethanol<sup class="cite"><a href="#ref-vizgen2022" aria-label="Reference 3">3</a></sup> <span class="tag vendor">vendor claim</span>.</li>
+<li><strong>Capture-array methods</strong> want RNA to leave the section and bind to primers on the slide directly below <span class="tag general">general knowledge</span>.</li>
+</ul>
+<p>For capture methods the timing is a balance. Too short, and little RNA comes out. Too long, and RNA drifts sideways before it binds, blurring the map, or is damaged <span class="tag general">general knowledge</span>. The best time depends on the tissue, so protocols include an optimisation step<sup class="cite"><a href="#ref-gracia2021" aria-label="Reference 5">5</a></sup>. A common test uses fluorescent nucleotides to show where RNA has been captured and how sharply the signal follows the tissue <span class="tag general">general knowledge</span>.</p>
+<p>On FFPE there is an extra step first: the wax is removed and crosslinks are partly reversed by heating in buffer<sup class="cite"><a href="#ref-gracia2021" aria-label="Reference 5">5</a></sup>.</p>
+<h2 id="decalcification">Decalcification</h2>
+<p>Bone and calcified lesions are too hard to cut. <button type="button" class="term" data-def="Removing calcium from bone or calcified tissue so that it can be cut.">Decalcification</button> removes the calcium. Strong acids work fast but harm nucleic acids. In a study of formalin-fixed bone biopsies, hydrochloric and nitric acid gave significantly lower yield and integrity of DNA and RNA than EDTA (a gentler agent that binds calcium) or formic acid<sup class="cite"><a href="#ref-singh2013" aria-label="Reference 11">11</a></sup>. The measurements were by PCR after 2 hours of treatment, not by a spatial assay.</p>
+<p>Acids act faster on tissue that is poorly fixed, and too long a treatment also spoils staining<sup class="cite"><a href="#ref-taqi2018" aria-label="Reference 4">4</a></sup>. Record the agent and the duration. Never compare decalcified with non-decalcified samples as if preparation were irrelevant.</p>
+<h2 id="tissue-microarrays">Tissue microarrays</h2>
+<p>A <button type="button" class="term" data-def="A single block holding many small cores of tissue from different specimens.">tissue microarray</button> (TMA) is a paraffin block holding many small cylinders punched from other blocks. One section of it then carries many patients. The method was introduced with up to 1,000 tumour cores in one block<sup class="cite"><a href="#ref-kononen1998" aria-label="Reference 12">12</a></sup>. More recently, a multiplexed antibody imaging method, CODEX, was adapted to FFPE microarrays and used on 140 tissue regions from 35 colorectal cancer patients<sup class="cite"><a href="#ref-schurch2020" aria-label="Reference 13">13</a></sup>.</p>
+<p>The gain is that many samples share one slide and one run, which reduces run-to-run differences between them. The cost is that a small core may miss the interesting region, and a tumour varies from place to place <span class="tag general">general knowledge</span>. Cores can also be lost or folded during processing <span class="tag general">general knowledge</span>. If all cases sit on one array and all controls on another, the benefit is gone.</p>
+<h2 id="artefacts">Artefacts</h2>
+<p>An <button type="button" class="term" data-def="A feature of an image or dataset caused by handling or measurement, not by biology.">artefact</button> is something in the image or data that comes from handling, not from biology.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Artefact</th>
+<th>Usual cause</th>
+<th>Why it matters for spatial data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fold or wrinkle</td>
+<td>Uneven stretching or a wavy section on the water bath<sup class="cite"><a href="#ref-taqi2018" aria-label="Reference 4">4</a></sup><sup class="cite"><a href="#ref-tenx408" aria-label="Reference 8">8</a></sup></td>
+<td>Two layers on top of each other: double signal, false &quot;dense region&quot;</td>
+</tr>
+<tr>
+<td>Tear or score</td>
+<td>Nicked blade, hard particles, rough handling<sup class="cite"><a href="#ref-taqi2018" aria-label="Reference 4">4</a></sup></td>
+<td>Missing tissue and broken neighbourhoods</td>
+</tr>
+<tr>
+<td>Venetian blind, chatter</td>
+<td>Blade vibration or a dry, brittle block<sup class="cite"><a href="#ref-taqi2018" aria-label="Reference 4">4</a></sup><sup class="cite"><a href="#ref-tenx408" aria-label="Reference 8">8</a></sup></td>
+<td>Stripes of unequal thickness that look like layers</td>
+</tr>
+<tr>
+<td>Ice crystal holes</td>
+<td>Slow freezing or oversized specimen<sup class="cite"><a href="#ref-taqi2018" aria-label="Reference 4">4</a></sup></td>
+<td>Damaged cell outlines, unreliable <button type="button" class="term" data-def="Deciding which pixels or molecules belong to which cell.">segmentation</button></td>
+</tr>
+<tr>
+<td>Crush</td>
+<td>Squeezing with instruments<sup class="cite"><a href="#ref-taqi2018" aria-label="Reference 4">4</a></sup></td>
+<td>Distorted nuclei that mislead cell typing</td>
+</tr>
+<tr>
+<td>Floater</td>
+<td>A fragment from another sample, for example from a dirty water bath<sup class="cite"><a href="#ref-taqi2018" aria-label="Reference 4">4</a></sup></td>
+<td>Cells that do not belong to this patient</td>
+</tr>
+<tr>
+<td>Detachment</td>
+<td>Poor adhesion; several block and handling factors<sup class="cite"><a href="#ref-tenx408" aria-label="Reference 8">8</a></sup></td>
+<td>Loss of tissue during washes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Effects in the right-hand column are reasoning from how the measurements work <span class="tag general">general knowledge</span>.</p>
+<p>Look at every section, usually with a <button type="button" class="term" data-def="Haematoxylin and eosin, the routine tissue stain that colours nuclei blue-purple and cytoplasm and matrix pink.">H&amp;E</button> stain of it or of its neighbour, and mark damaged areas <strong>before</strong> analysis. Marking them after seeing the results invites you to delete what you do not like.</p>
+<p>Imaging methods add their own demands. Some remove most of the tissue during preparation, which limits what you can do with the slide afterwards<sup class="cite"><a href="#ref-rademacher2025" aria-label="Reference 14">14</a></sup>.</p>
+<h2 id="which-methods-accept-what">Which methods accept what</h2>
+<p>&quot;Accepts&quot; below means that the cited work used that material. It does not mean that other materials fail, or that every product version behaves the same.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method or platform</th>
+<th>Material shown in the cited source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Digital spatial profiling (region-of-interest method, <a href="20-roi-methods.html">chapter 20</a>)</td>
+<td>FFPE<sup class="cite"><a href="#ref-merritt2020" aria-label="Reference 15">15</a></sup></td>
+</tr>
+<tr>
+<td>CODEX antibody imaging</td>
+<td>FFPE tissue microarrays<sup class="cite"><a href="#ref-schurch2020" aria-label="Reference 13">13</a></sup></td>
+</tr>
+<tr>
+<td>Poly(A) capture on barcoded slides, adapted protocol</td>
+<td>FFPE<sup class="cite"><a href="#ref-gracia2021" aria-label="Reference 5">5</a></sup></td>
+</tr>
+<tr>
+<td>Xenium, MERSCOPE, CosMx</td>
+<td>FFPE, compared head to head; samples were not screened for RNA integrity first<sup class="cite"><a href="#ref-wang2025" aria-label="Reference 16">16</a></sup></td>
+</tr>
+<tr>
+<td>Four imaging platforms and Visium</td>
+<td>Frozen tumour sections<sup class="cite"><a href="#ref-rademacher2025" aria-label="Reference 14">14</a></sup></td>
+</tr>
+<tr>
+<td>MERSCOPE</td>
+<td>Vendor guidance for fresh frozen and fixed frozen<sup class="cite"><a href="#ref-vizgen2022" aria-label="Reference 3">3</a></sup> <span class="tag vendor">vendor claim</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>Before sending samples, read the current protocol for your platform and ask the facility which materials it has run on your organ.</p>
+<h2 id="worked-example-screening-four-blocks">Worked example: screening four blocks</h2>
+<p>All values are invented. <span class="tag teach">teaching example</span> A lab planning a frozen-tissue imaging run adopts the vendor RIN bands above.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Cold ischaemia</th>
+<th>RIN</th>
+<th>H&amp;E look</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>15 min</td>
+<td>8.4</td>
+<td>Intact</td>
+<td>Use</td>
+</tr>
+<tr>
+<td>B</td>
+<td>20 min</td>
+<td>6.1</td>
+<td>Intact</td>
+<td>Use with caution</td>
+</tr>
+<tr>
+<td>C</td>
+<td>25 min</td>
+<td>7.8</td>
+<td>Ice holes in the centre</td>
+<td>Use only if the undamaged margin holds the region of interest</td>
+</tr>
+<tr>
+<td>D</td>
+<td>3 h</td>
+<td>7.2</td>
+<td>Intact</td>
+<td>RIN passes, but the delay differs from the others</td>
+</tr>
+</tbody>
+</table></div>
+<p>If D is the only diseased sample, no analysis can separate disease from delay.</p>
+<h2 id="checklist">Checklist</h2>
+<p><strong>Before collection</strong></p>
+<ol>
+<li>Chosen assay, and its current protocol, read.</li>
+<li>Preservation route fixed and identical across groups.</li>
+<li>Ethics approval and consent in place for human tissue.</li>
+</ol>
+<p><strong>At collection</strong></p>
+<ol start="4">
+<li>Times of clamping or death, removal, and freezing or fixing recorded.</li>
+<li>Pieces small enough to freeze or fix quickly.</li>
+<li>Fixative type, fixation duration and temperature recorded.</li>
+<li>Decalcification agent and duration recorded, if used.</li>
+</ol>
+<p><strong>Storage and cutting</strong></p>
+<ol start="8">
+<li>Storage temperature, date and freeze and thaw cycles logged.</li>
+<li>Clean blade and RNase-aware technique; thickness set and recorded.</li>
+<li>Serial sections numbered in order.</li>
+</ol>
+<p><strong>Before the run</strong></p>
+<ol start="11">
+<li>RIN or DV200 measured where tissue allows.</li>
+<li>H&amp;E checked and damaged areas marked.</li>
+<li>Permeabilisation or pre-treatment tested on spare sections.</li>
+<li>Cases and controls mixed across slides and days (see <a href="12-study-design.html">chapter 12</a>).</li>
+</ol>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;Frozen means preserved for ever.&quot;</strong> Freezing slows chemistry. Thawing restarts it.</li>
+<li><strong>&quot;High RIN means good data.&quot;</strong> It does not report delay effects, local damage or chemical modification.</li>
+<li><strong>&quot;FFPE RNA is useless.&quot;</strong> Several methods work on it, though blocks vary greatly.</li>
+<li><strong>&quot;One protocol's threshold is a law.&quot;</strong> It applies to that assay and document version.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. A large specimen is dropped whole into formalin. What can go wrong in its centre?</summary>
+<p>The fixative diffuses inwards slowly, so the centre can undergo autolysis before it is fixed, while the surface may be over-fixed.</p>
+</details>
+<details class="answer"><summary>2. What does DV200 = 40% mean?</summary>
+<p>40% of the measured RNA fragments are longer than 200 nucleotides. It does not mean that 40% of genes will be detected.</p>
+</details>
+<details class="answer"><summary>3. Why is permeabilisation time more delicate for a capture slide than a simple yes or no?</summary>
+<p>RNA must leave the section and bind close to where it started. Too little treatment releases little; too much can let it spread or damage it.</p>
+</details>
+<details class="answer"><summary>4. A bone study uses nitric acid for some samples and EDTA for others. Why is this a problem?</summary>
+<p>The agents differ greatly in their effect on nucleic acids, so the preparation is mixed up with whatever else differs between the samples.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Many sources were checked at abstract level only; the reference list says which.</li>
+<li>No controlled comparison of section thickness across spatial platforms was found in this search.</li>
+<li>Current thresholds for newer Visium and Xenium workflows were not checked.</li>
+<li>The 10x Genomics guide was read when this chapter was drafted. It was not opened again at the final check, because the company site had refused automated requests.</li>
+<li>Preservation for protein, mass spectrometry and epigenomic methods is left to chapters <a href="22-cyclic-if.html">22</a> to <a href="26-epigenomics.html">26</a>, and freezing temperatures and biosafety to local protocols.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-ferreira2018">Ferreira PG, Muñoz-Aguirre M, Reverter F, et al., Guigó R (2018). The effects of death and post-mortem cold ischemia on human tissue transcriptomes. <i>Nature Communications 9:490</i>. <a href="https://doi.org/10.1038/s41467-017-02772-x">10.1038/s41467-017-02772-x</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-bray2010">Bray SE, Paulin FEM, Fong SC, et al., Kernohan NM (2010). Gene expression in colorectal neoplasia: modifications induced by tissue ischaemic time and tissue handling protocol. <i>Histopathology 56:240</i>. <a href="https://doi.org/10.1111/j.1365-2559.2009.03470.x">10.1111/j.1365-2559.2009.03470.x</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-vizgen2022">Vizgen (2022). Preserving and determining tissue quality for MERFISH measurements performed with MERSCOPE (application note 91700107 Rev A). <i>Vizgen application note</i>. <a href="https://vizgen.com/wp-content/uploads/2022/10/91700107_Application-Note_Preserving-and-Determining-Tissue-Quality-for-MERFISH-Measurements-Performed-with-MERSCOPE_Rev-A.pdf">https://vizgen.com/wp-content/uploads/2022/10/91700107_Application-Note_Preserving-and-Determining-Tissue-Quality-for-MERFISH-Measurements-Performed-with-MERSCOPE_Rev-A.pdf</a><span class="how">Vendor document. Full text read, accessed 25 November 2026. Year taken from the web address.</span></li>
+<li id="ref-taqi2018">Taqi SA, Sami SA, Sami LB, Zaki SA (2018). A review of artifacts in histopathology. <i>Journal of Oral and Maxillofacial Pathology 22:279</i>. <a href="https://doi.org/10.4103/jomfp.JOMFP_125_15">10.4103/jomfp.JOMFP_125_15</a><span class="how">Peer-reviewed review. Checked against the PubMed Central full text.</span></li>
+<li id="ref-gracia2021">Gracia Villacampa E, Larsson L, Mirzazadeh R, et al., Lundeberg J (2021). Genome-wide spatial expression profiling in formalin-fixed tissues. <i>Cell Genomics 1:100065</i>. <a href="https://doi.org/10.1016/j.xgen.2021.100065">10.1016/j.xgen.2021.100065</a><span class="how">Peer-reviewed. Statements on RNA quality metrics and permeabilisation checked in the full text.</span></li>
+<li id="ref-masuda1999">Masuda N, Ohnishi T, Kawamoto S, Monden M, Okubo K (1999). Analysis of chemical modification of RNA from formalin-fixed samples and optimization of molecular biology applications for such samples. <i>Nucleic Acids Research 27:4436</i>. <a href="https://doi.org/10.1093/nar/27.22.4436">10.1093/nar/27.22.4436</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-vonahlfen2007">von Ahlfen S, Missel A, Bendrat K, Schlumpberger M (2007). Determinants of RNA quality from FFPE samples. <i>PLoS ONE 2:e1261</i>. <a href="https://doi.org/10.1371/journal.pone.0001261">10.1371/journal.pone.0001261</a><span class="how">Peer-reviewed. Numbers checked against the full text. Authors are at a company that sells RNA kits.</span></li>
+<li id="ref-tenx408">10x Genomics (2023). Visium Spatial Gene Expression for FFPE: tissue preparation guide (CG000408 Rev E). <i>10x Genomics demonstrated protocol</i>. <a href="https://cdn.10xgenomics.com/image/upload/v1695417742/support-documents/CG000408_Demonstrated_Protocol_VisiumSpatialProtocolsFFPE_TissuePreparationGuide_RevE.pdf">https://cdn.10xgenomics.com/image/upload/v1695417742/support-documents/CG000408_Demonstrated_Protocol_VisiumSpatialProtocolsFFPE_TissuePreparationGuide_RevE.pdf</a><span class="how">Vendor document. Relevant sections read, accessed 25 November 2026. Revision dated September 2023.</span></li>
+<li id="ref-schroeder2006">Schroeder A, Mueller O, Stocker S, et al., Ragg T (2006). The RIN: an RNA integrity number for assigning integrity values to RNA measurements. <i>BMC Molecular Biology 7:3</i>. <a href="https://doi.org/10.1186/1471-2199-7-3">10.1186/1471-2199-7-3</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-matsubara2020">Matsubara T, Soh J, Morita M, et al., Hirasawa A (2020). DV200 index for assessing RNA integrity in next-generation sequencing. <i>BioMed Research International 2020:9349132</i>. <a href="https://doi.org/10.1155/2020/9349132">10.1155/2020/9349132</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-singh2013">Singh VM, Salunga RC, Huang VJ, et al., Peterson MR (2013). Analysis of the effect of various decalcification agents on the quantity and quality of nucleic acid (DNA and RNA) recovered from bone biopsies. <i>Annals of Diagnostic Pathology 17:322</i>. <a href="https://doi.org/10.1016/j.anndiagpath.2013.02.001">10.1016/j.anndiagpath.2013.02.001</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-kononen1998">Kononen J, Bubendorf L, Kallioniemi A, et al., Kallioniemi OP (1998). Tissue microarrays for high-throughput molecular profiling of tumor specimens. <i>Nature Medicine 4:844</i>. <a href="https://doi.org/10.1038/nm0798-844">10.1038/nm0798-844</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-schurch2020">Schürch CM, Bhate SS, Barlow GL, et al., Nolan GP (2020). Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front. <i>Cell 182:1341</i>. <a href="https://doi.org/10.1016/j.cell.2020.07.005">10.1016/j.cell.2020.07.005</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-rademacher2025">Rademacher A, Huseynov A, Bortolomeazzi M, et al., Mallm JP, Rippe K (2025). Comparison of spatial transcriptomics technologies using tumor cryosections. <i>Genome Biology 26:176</i>. <a href="https://doi.org/10.1186/s13059-025-03624-4">10.1186/s13059-025-03624-4</a><span class="how">Peer-reviewed. Abstract and the quoted comparisons checked in the full text.</span></li>
+<li id="ref-merritt2020">Merritt CR, Ong GT, Church SE, et al., Beechem JM (2020). Multiplex digital spatial profiling of proteins and RNA in fixed tissue. <i>Nature Biotechnology 38:586</i>. <a href="https://doi.org/10.1038/s41587-020-0472-9">10.1038/s41587-020-0472-9</a><span class="how">Peer-reviewed. Checked against the PubMed abstract. Most authors are at the company selling the method.</span></li>
+<li id="ref-wang2025">Wang H, Huang R, Nelson J, et al., Farhi SL (2025). Systematic benchmarking of imaging spatial transcriptomics platforms in FFPE tissues. <i>Nature Communications 16:10215</i>. <a href="https://doi.org/10.1038/s41467-025-64990-y">10.1038/s41467-025-64990-y</a><span class="how">Peer-reviewed. Abstract and the quoted comparisons checked in the full text.</span></li>
+</ol>
+
+<div class="pager"><a href="10-metrics.html">Previous: 10. Metrics</a><a href="12-study-design.html">Next: 12. Study design</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+ "multi-omics": "Measuring two or more kinds of molecule, such as RNA and protein, in the same study, ideally in the same cells or places.",
+ "dbit-seq": "Deterministic barcoding in tissue: two sets of crossing microfluidic channels give each tissue pixel its own pair of DNA barcodes.",
+ "mass spectrometry imaging": "Recording a mass spectrum at many positions across a tissue section, giving a map for each molecular mass.",
+ "image registration": "Moving or reshaping one image so that matching structures line up with another.",
+ "thin-plate spline": "A way of bending an image smoothly so that chosen landmark points move to their target positions."
+}

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Xenium · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li aria-current="page"><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Xenium</h1>
+<p class="lede">Xenium is 10x Genomics' imaging platform. It counts chosen RNAs where they sit, using probes that are closed into circles, copied many times and read over repeated cycles.</p>
+<p class="meta">Chapter C2. Reading time about 9 minutes. Helpful first: <a href="15-in-situ-sequencing.html">in situ sequencing and padlock probes</a>.</p>
+<div class="stagebox hero" data-scene="padlock" data-label="A padlock probe binding an RNA, being ligated, amplified into a ball and read with changing colours">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">A padlock probe is closed on its RNA, copied many times and read as a bright spot that changes colour over cycles.</p>
+</div>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain the steps from probe to decoded transcript.</li>
+<li>Read the controls and quality values in a Xenium result.</li>
+<li>Separate company evidence from independent evidence.</li>
+<li>Recognise spillover and why it matters.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag vendor">vendor claim</span> marks company statements, read on 25 November 2026. <span class="tag general">general knowledge</span> marks background not checked against a source here. Products change quickly: treat every specification as a snapshot.</p>
+<h2 id="the-chemistry">The chemistry</h2>
+<ol>
+<li>A 5 µm section is placed on a Xenium slide<sup class="cite"><a href="#ref-janesick2023" aria-label="Reference 1">1</a></sup>.</li>
+<li>Gene-specific DNA probes bind their RNA and are ligated into circles<sup class="cite"><a href="#ref-janesick2023" aria-label="Reference 1">1</a></sup>. These are <button type="button" class="term" data-def="A single DNA strand whose two ends pair with neighbouring stretches of a target, so that they can be joined into a circle.">padlock probes</button>.</li>
+<li><button type="button" class="term" data-def="Copying a circular template again and again with a polymerase, giving one long strand made of repeats.">Rolling circle amplification</button> copies each circle many times<sup class="cite"><a href="#ref-janesick2023" aria-label="Reference 1">1</a></sup>.</li>
+<li>Fluorescent probes read the copies over repeated cycles of imaging; the pattern across cycles is decoded into a gene.</li>
+</ol>
+<p>Because only chosen genes have probes, Xenium is a targeted method. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 170" role="img">
+<title>Xenium data from images to cells</title>
+<rect x="20" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#6ee7a0" stroke-width="2"/>
+<text x="92" y="80" font-size="14" fill="currentColor" text-anchor="middle">images from</text>
+<text x="92" y="100" font-size="14" fill="currentColor" text-anchor="middle">many cycles</text>
+<path d="M169 85 H195 M187 79 L195 85 L187 91" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<rect x="199" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#6ee7a0" stroke-width="2"/>
+<text x="271" y="80" font-size="14" fill="currentColor" text-anchor="middle">decoded</text>
+<text x="271" y="100" font-size="14" fill="currentColor" text-anchor="middle">transcripts</text>
+<path d="M348 85 H374 M366 79 L374 85 L366 91" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<rect x="378" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#6ee7a0" stroke-width="2"/>
+<text x="450" y="80" font-size="14" fill="currentColor" text-anchor="middle">keep those</text>
+<text x="450" y="100" font-size="14" fill="currentColor" text-anchor="middle">above Q20</text>
+<path d="M526 85 H552 M544 79 L552 85 L544 91" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<rect x="556" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#6ee7a0" stroke-width="2"/>
+<text x="629" y="80" font-size="14" fill="currentColor" text-anchor="middle">draw cells</text>
+<text x="629" y="100" font-size="14" fill="currentColor" text-anchor="middle">(segmentation)</text>
+<path d="M705 85 H731 M723 79 L731 85 L723 91" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<rect x="735" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#6ee7a0" stroke-width="2"/>
+<text x="808" y="80" font-size="14" fill="currentColor" text-anchor="middle">cell by gene</text>
+<text x="808" y="100" font-size="14" fill="currentColor" text-anchor="middle">table</text>
+</svg>
+<figcaption>Each arrow involves choices that change the final counts.</figcaption>
+</figure>
+<h2 id="from-images-to-a-table">From images to a table</h2>
+<p>The instrument decodes spots and gives each transcript a quality score, written as Q; analyses often keep only transcripts above a threshold such as Q20<sup class="cite"><a href="#ref-janesick2023" aria-label="Reference 1">1</a></sup>. Some probes and some codewords are reserved as controls that should never be seen, which gives an estimate of false calls<sup class="cite"><a href="#ref-janesick2023" aria-label="Reference 1">1</a></sup>.</p>
+<p>Cells are then drawn and transcripts assigned to them. In the first paper, nuclei stained with DAPI were expanded outwards by up to 15 µm or until they met another cell<sup class="cite"><a href="#ref-janesick2023" aria-label="Reference 1">1</a></sup>. That is a guess about where cytoplasm lies, and it matters for every downstream number. <span class="tag general">general knowledge</span></p>
+<h2 id="products-and-dates">Products and dates</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>What</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>December 2022</td>
+<td>Platform launched, with the Xenium Analyzer instrument and panels of hundreds of genes</td>
+<td>Release<sup class="cite"><a href="#ref-tenx2022xenium" aria-label="Reference 2">2</a></sup> <span class="tag vendor">vendor claim</span></td>
+</tr>
+<tr>
+<td>By 2025</td>
+<td>Xenium Prime 5K, a panel of 5,001 human genes</td>
+<td>Used and described in a benchmark<sup class="cite"><a href="#ref-ren2025" aria-label="Reference 3">3</a></sup></td>
+</tr>
+<tr>
+<td>August 2025</td>
+<td>Xenium Protein: RNA and protein in the same cell and section in one run, with protein subpanels</td>
+<td>Release<sup class="cite"><a href="#ref-tenx2025xprotein" aria-label="Reference 4">4</a></sup> <span class="tag vendor">vendor claim</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>10x has since launched a separate whole-transcriptome platform, <a href="c3-atera.html">Atera</a>.</p>
+<h2 id="the-first-paper-company-authors">The first paper (company authors)</h2>
+<p>It used development chemistry and a prototype instrument on FFPE human breast cancer, with a 313-gene panel (280 from a breast panel plus 33 added) and 15 cycles of images<sup class="cite"><a href="#ref-janesick2023" aria-label="Reference 1">1</a></sup>.</p>
+<ul>
+<li>Negative control probes were 0.026% and decoding controls 0.01% of transcripts at Q20 or better.</li>
+<li>On the same 313 genes, the median was 62 genes detected per cell, against 34 for single-cell sequencing of fixed material.</li>
+<li>Visium, which covers the whole transcriptome, gave 3.6 times more transcripts in total over the shared region.</li>
+</ul>
+<h2 id="independent-evidence">Independent evidence</h2>
+<p>Each study describes its own tissue, panels and software versions.</p>
+<p><strong>Across 25 datasets.</strong> With default segmentation there were on average 186.6 reads per cell and 76.8% of reads were assigned to cells, with no obvious difference between fresh frozen and FFPE sections. Detection efficiency was 1.2 to 1.5 times that of single-cell sequencing with Chromium v2 chemistry, depending on metric and region<sup class="cite"><a href="#ref-marcosalas2025" aria-label="Reference 5">5</a></sup>.</p>
+<p><strong>Against other platforms.</strong> On colon, liver and ovarian tumours, Xenium 5K was more sensitive than CosMx 6K for several marker genes and showed a lower share of negative control signal. Across whole panels the answer depended on the tumour: higher than CosMx in liver, lower in ovary<sup class="cite"><a href="#ref-ren2025" aria-label="Reference 3">3</a></sup>.</p>
+<p><strong>A different result.</strong> In FFPE intestine from people with and without inflammatory bowel disease, CosMx tended to detect more efficiently than Xenium on commercial panels, and Xenium's performance was associated with tissue type, block quality and panel size<sup class="cite"><a href="#ref-li2026ibd" aria-label="Reference 6">6</a></sup>. The two companies' panels, tissues and metrics differ between these studies, so neither settles the question. <a href="17-commercial-imaging.html">Chapter 17</a> discusses more comparisons.</p>
+<h2 id="two-things-to-watch">Two things to watch</h2>
+<p><strong>Bigger panels can lose sensitivity per gene.</strong> On 194 genes shared between a targeted lung panel and the 5K panel, the 5K assay detected considerably fewer transcripts. The authors say this probably reflects protocol changes, such as fewer probes to limit optical crowding<sup class="cite"><a href="#ref-bilous2026" aria-label="Reference 7">7</a></sup>.</p>
+<p><strong>Spillover.</strong> Molecules from a neighbouring cell can be counted as your cell's own. In more than 40 breast and lung tumour sections, small cells with little RNA, such as T cells, next to malignant cells that release much RNA were especially vulnerable<sup class="cite"><a href="#ref-bilous2026" aria-label="Reference 7">7</a></sup>. This can look like an interaction between cell types. The same authors propose a correction method, called SPLIT<sup class="cite"><a href="#ref-bilous2026" aria-label="Reference 7">7</a></sup>.</p>
+<h2 id="worked-numbers-reading-a-control-rate">Worked numbers: reading a control rate</h2>
+<p>A run yields 1,000,000 transcripts passing the quality threshold, of which 260 are negative control probes. <span class="tag teach">teaching example</span> That is 0.026%. It does not mean 99.974% of the real calls are correct: controls estimate one kind of error, not spillover, wrong segmentation or molecules that were never detected. <span class="tag general">general knowledge</span></p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>A high transcript count per cell can include a neighbour's molecules.</strong></li>
+<li><strong>A gene absent from the panel is not absent from the tissue.</strong></li>
+<li><strong>Q20 is a decoding quality, not a measure of sensitivity.</strong></li>
+<li><strong>Results from one panel do not carry over to another.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Why is rolling circle amplification needed?</summary>
+<p>One probe gives too little light. Copying the circle many times lets many fluorescent probes bind in one place.</p>
+</details>
+<details class="answer"><summary>2. A T cell next to a tumour appears to express a tumour gene. What would you check?</summary>
+<p>Whether the molecules lie at the cell boundary, whether the result survives nucleus-only counting or a contamination correction, and whether protein staining agrees.</p>
+</details>
+<details class="answer"><summary>3. Why might 5,000 genes not be better than 300 for your question?</summary>
+<p>Per-gene detection can be lower on the larger panel. If your genes fit in a small one, you may count more of each.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>10x Genomics' product pages refused automated access, so current run time, imageable area, panel catalogue and prices are not stated.</li>
+<li>Press releases were read through a summarising tool; check exact wording at the source.</li>
+<li>Software versions change decoding and segmentation. Record yours.</li>
+<li>No Xenium analysis has been run for this handbook yet.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-janesick2023">Janesick A, Shelansky R, Gottscho AD, et al., Taylor SEB (2023). High resolution mapping of the tumor microenvironment using integrated single-cell, spatial and in situ analysis. <i>Nature Communications 14:8353</i>. <a href="https://doi.org/10.1038/s41467-023-43458-x">10.1038/s41467-023-43458-x</a><span class="how">Peer-reviewed. Written by 10x Genomics staff. Selected sections of the PubMed Central full text.</span></li>
+<li id="ref-tenx2022xenium">10x Genomics (2022). 10x Genomics commercially launches Xenium platform for in situ analysis. <i>PR Newswire, 8 December 2022</i>. <a href="https://www.prnewswire.com/news-releases/10x-genomics-commercially-launches-xenium-platform-for-in-situ-analysis-301698748.html">https://www.prnewswire.com/news-releases/10x-genomics-commercially-launches-xenium-platform-for-in-situ-analysis-301698748.html</a><span class="how">Vendor press release, read through a summarising fetch tool. Accessed 25 November 2026.</span></li>
+<li id="ref-ren2025">Ren P, Zhang R, Wang Y, et al., Zeng Z (2025). Systematic benchmarking of high-throughput subcellular spatial transcriptomics platforms across human tumors. <i>Nature Communications 16:9232</i>. <a href="https://doi.org/10.1038/s41467-025-64292-3">10.1038/s41467-025-64292-3</a><span class="how">Peer-reviewed. Abstract checked; sample preparation, negative control and diffusion statements checked in the full text.</span></li>
+<li id="ref-tenx2025xprotein">10x Genomics (2025). 10x Genomics launches Xenium Protein. <i>PR Newswire, 19 August 2025</i>. <a href="https://www.prnewswire.com/news-releases/10x-genomics-launches-xenium-protein-advancing-spatial-biology-by-enabling-same-cell-rna-and-protein-analysis-302532774.html">https://www.prnewswire.com/news-releases/10x-genomics-launches-xenium-protein-advancing-spatial-biology-by-enabling-same-cell-rna-and-protein-analysis-302532774.html</a><span class="how">Vendor press release, read through a summarising fetch tool. Accessed 25 November 2026.</span></li>
+<li id="ref-marcosalas2025">Marco Salas S, Kuemmerle LB, Mattsson-Langseth C, et al., Nilsson M (2025). Optimizing Xenium In Situ data utility by quality assessment and best-practice analysis workflows. <i>Nature Methods 22:813</i>. <a href="https://doi.org/10.1038/s41592-025-02617-2">10.1038/s41592-025-02617-2</a><span class="how">Peer-reviewed. Abstract checked; detection efficiency, specificity and competing interest statements checked in the full text.</span></li>
+<li id="ref-li2026ibd">Li Y, Wei C, Yang W, et al., Dulai PS (2026). Spatial transcriptomics atlas of inflammatory bowel disease to guide implementation in research consortiums and clinical trials. <i>Nature Communications 17 (online 2026)</i>. <a href="https://doi.org/10.1038/s41467-026-72482-w">10.1038/s41467-026-72482-w</a><span class="how">Peer-reviewed. Platform comparison results, discussion and competing interests checked in the full text.</span></li>
+<li id="ref-bilous2026">Bilous M, Buszta D, Bac J, et al., Gottardo R (2026). Resolving sensitivity, specificity and signal contamination in Xenium spatial transcriptomics. <i>Nature Methods 23:1152</i>. <a href="https://doi.org/10.1038/s41592-026-03089-8">10.1038/s41592-026-03089-8</a><span class="how">Peer-reviewed. Selected results and discussion checked in the PubMed Central full text.</span></li>
+</ol>
+
+<div class="pager"><a href="c1-visium.html">Previous: C1. Visium and Visium HD</a><a href="c3-atera.html">Next: C3. Atera</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

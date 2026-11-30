@@ -1,0 +1,441 @@
+{
+ "parts": [
+  {
+   "title": "Start here",
+   "chapters": [
+    {
+     "n": 1,
+     "title": "How to use this handbook",
+     "file": "01-how-to-use",
+     "done": true
+    },
+    {
+     "n": 2,
+     "title": "Spatial omics in 20 minutes",
+     "file": "02-twenty-minutes",
+     "done": true
+    },
+    {
+     "n": "S",
+     "title": "Set up and download",
+     "file": "00-setup",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Foundations",
+   "chapters": [
+    {
+     "n": 3,
+     "title": "Cells, tissues, histology",
+     "file": "03-cells-tissues",
+     "done": true
+    },
+    {
+     "n": 4,
+     "title": "The molecules",
+     "file": "04-molecules",
+     "done": true
+    },
+    {
+     "n": 5,
+     "title": "Microscopy and fluorescence",
+     "file": "05-microscopy",
+     "done": true
+    },
+    {
+     "n": 6,
+     "title": "Sequencing and barcodes",
+     "file": "06-sequencing",
+     "done": true
+    },
+    {
+     "n": 7,
+     "title": "Single-cell omics",
+     "file": "07-single-cell",
+     "done": true
+    },
+    {
+     "n": 8,
+     "title": "The maths you need",
+     "file": "08-maths",
+     "done": true
+    },
+    {
+     "n": 9,
+     "title": "History and family tree",
+     "file": "09-history",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Planning an experiment",
+   "chapters": [
+    {
+     "n": 10,
+     "title": "Metrics",
+     "file": "10-metrics",
+     "done": true
+    },
+    {
+     "n": 11,
+     "title": "Tissue handling",
+     "file": "11-tissue-handling",
+     "done": true
+    },
+    {
+     "n": 12,
+     "title": "Study design",
+     "file": "12-study-design",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Imaging transcriptomics",
+   "chapters": [
+    {
+     "n": 13,
+     "title": "From smFISH to combinatorial barcodes",
+     "file": "13-smfish",
+     "done": true
+    },
+    {
+     "n": 14,
+     "title": "MERFISH and error-correcting codes",
+     "file": "14-merfish",
+     "done": true
+    },
+    {
+     "n": 15,
+     "title": "In situ sequencing",
+     "file": "15-in-situ-sequencing",
+     "done": true
+    },
+    {
+     "n": 16,
+     "title": "Amplification and thick tissue",
+     "file": "16-amplification-3d",
+     "done": true
+    },
+    {
+     "n": 17,
+     "title": "Commercial in situ platforms",
+     "file": "17-commercial-imaging",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Capture and sequencing",
+   "chapters": [
+    {
+     "n": 18,
+     "title": "Spot and bead arrays",
+     "file": "18-spot-arrays",
+     "done": true
+    },
+    {
+     "n": 19,
+     "title": "High-resolution arrays",
+     "file": "19-high-resolution",
+     "done": true
+    },
+    {
+     "n": 20,
+     "title": "Region-of-interest methods",
+     "file": "20-roi-methods",
+     "done": true
+    },
+    {
+     "n": 21,
+     "title": "Imaging-free methods",
+     "file": "21-imaging-free",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Commercial platforms",
+   "chapters": [
+    {
+     "n": "C1",
+     "title": "Visium and Visium HD",
+     "file": "c1-visium",
+     "done": true
+    },
+    {
+     "n": "C2",
+     "title": "Xenium",
+     "file": "c2-xenium",
+     "done": true
+    },
+    {
+     "n": "C3",
+     "title": "Atera",
+     "file": "c3-atera",
+     "done": true
+    },
+    {
+     "n": "C4",
+     "title": "CosMx and GeoMx",
+     "file": "c4-cosmx-geomx",
+     "done": true
+    },
+    {
+     "n": "C5",
+     "title": "More platforms and newcomers",
+     "file": "c5-more-platforms",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Beyond RNA",
+   "chapters": [
+    {
+     "n": 22,
+     "title": "Cyclic immunofluorescence",
+     "file": "22-cyclic-if",
+     "done": true
+    },
+    {
+     "n": 23,
+     "title": "IMC and MIBI",
+     "file": "23-imc-mibi",
+     "done": true
+    },
+    {
+     "n": 24,
+     "title": "Mass spectrometry imaging",
+     "file": "24-mass-spec-imaging",
+     "done": true
+    },
+    {
+     "n": 25,
+     "title": "Proteomics by mass spectrometry",
+     "file": "25-ms-proteomics",
+     "done": true
+    },
+    {
+     "n": 26,
+     "title": "Spatial epigenomics",
+     "file": "26-epigenomics",
+     "done": true
+    },
+    {
+     "n": 27,
+     "title": "Spatial genomics",
+     "file": "27-genomics",
+     "done": true
+    },
+    {
+     "n": 28,
+     "title": "Multi-omics",
+     "file": "28-multi-omics",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "From raw data to cells",
+   "chapters": [
+    {
+     "n": 29,
+     "title": "Computing and file formats",
+     "file": "29-computing",
+     "done": true
+    },
+    {
+     "n": 30,
+     "title": "Registration and decoding",
+     "file": "30-decoding",
+     "done": true
+    },
+    {
+     "n": 31,
+     "title": "Segmentation",
+     "file": "31-segmentation",
+     "done": true
+    },
+    {
+     "n": 32,
+     "title": "QC and normalisation",
+     "file": "32-qc-normalisation",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Analysis",
+   "chapters": [
+    {
+     "n": 33,
+     "title": "Clustering and cell typing",
+     "file": "33-clustering-typing",
+     "done": true
+    },
+    {
+     "n": 34,
+     "title": "Deconvolution",
+     "file": "34-deconvolution",
+     "done": true
+    },
+    {
+     "n": 35,
+     "title": "Spatial statistics",
+     "file": "35-spatial-statistics",
+     "done": true
+    },
+    {
+     "n": 36,
+     "title": "Domains and niches",
+     "file": "36-domains-niches",
+     "done": true
+    },
+    {
+     "n": 37,
+     "title": "Cell-cell communication",
+     "file": "37-communication",
+     "done": true
+    },
+    {
+     "n": 38,
+     "title": "Alignment, 3D, trajectories",
+     "file": "38-alignment-3d",
+     "done": true
+    },
+    {
+     "n": 39,
+     "title": "Integration and histology",
+     "file": "39-integration-histology",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Software, data, applications",
+   "chapters": [
+    {
+     "n": 40,
+     "title": "Software atlas",
+     "file": "40-software-atlas",
+     "done": true
+    },
+    {
+     "n": 41,
+     "title": "Atlases and datasets",
+     "file": "41-atlases-datasets",
+     "done": true
+    },
+    {
+     "n": 42,
+     "title": "Applications",
+     "file": "42-applications",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Pipeline case studies",
+   "chapters": [
+    {
+     "n": 43,
+     "title": "iss-nf",
+     "file": "43-iss-nf",
+     "done": true
+    },
+    {
+     "n": 44,
+     "title": "PIPEFISH",
+     "file": "44-pipefish",
+     "done": true
+    },
+    {
+     "n": 45,
+     "title": "Sopa",
+     "file": "45-sopa",
+     "done": true
+    },
+    {
+     "n": 46,
+     "title": "spacemake",
+     "file": "46-spacemake",
+     "done": true
+    },
+    {
+     "n": 47,
+     "title": "MCMICRO",
+     "file": "47-mcmicro",
+     "done": true
+    },
+    {
+     "n": 48,
+     "title": "openDVP",
+     "file": "48-opendvp",
+     "done": true
+    },
+    {
+     "n": 49,
+     "title": "msiFlow and METASPACE",
+     "file": "49-msiflow-metaspace",
+     "done": true
+    },
+    {
+     "n": 50,
+     "title": "Spatial ATAC code",
+     "file": "50-spatial-atac-code",
+     "done": true
+    },
+    {
+     "n": 51,
+     "title": "MAGPIE",
+     "file": "51-magpie",
+     "done": true
+    },
+    {
+     "n": 52,
+     "title": "Pipelines compared",
+     "file": "52-pipelines-compared",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Practice",
+   "chapters": [
+    {
+     "n": 53,
+     "title": "Choosing and critical reading",
+     "file": "53-choosing-reading",
+     "done": true
+    },
+    {
+     "n": 54,
+     "title": "Projects and glossary",
+     "file": "54-projects-glossary",
+     "done": true
+    }
+   ]
+  },
+  {
+   "title": "Further topics",
+   "chapters": [
+    {
+     "n": 55,
+     "title": "Comparing conditions",
+     "file": "55-comparing-conditions",
+     "done": true
+    },
+    {
+     "n": 56,
+     "title": "Newer and specialist areas",
+     "file": "56-newer-areas",
+     "done": true
+    }
+   ]
+  }
+ ]
+}

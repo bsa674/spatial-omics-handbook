@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Imaging-free methods · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li aria-current="page"><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Imaging-free methods</h1>
+<p class="lede">Most spatial methods learn position with a microscope, or from a slide whose barcode positions were read under one. Another family gets position from molecular clues instead: which tags met which, or which expression profiles resemble known places. This chapter explains what such methods recover and how far to trust it.</p>
+<p class="meta">Chapter 21. Reading time about 10 minutes. Helpful first: <a href="07-single-cell.html">single-cell omics</a> and <a href="18-spot-arrays.html">spot and bead arrays</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain how proximity between DNA tags can be turned into a picture.</li>
+<li>Describe how Slide-tags and sci-Space give dissociated nuclei a position.</li>
+<li>Explain computational mapping, with and without a reference.</li>
+<li>Separate measured positions from inferred ones.</li>
+<li>Say what is gained and lost, and how to test a reconstruction.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented or illustrative numbers.</p>
+<h2 id="three-different-meanings-of-quot-imaging-free-quot">Three different meanings of &quot;imaging-free&quot;</h2>
+<p>The label covers methods that are quite unlike one another.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Source of position</th>
+<th>Is position measured?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proximity reconstruction</td>
+<td>Which DNA tags became linked</td>
+<td>Inferred from a physical measurement</td>
+</tr>
+<tr>
+<td>Tagging before dissociation</td>
+<td>Barcodes delivered to cells or nuclei in place</td>
+<td>Measured, if the barcode positions are known</td>
+</tr>
+<tr>
+<td>Computational mapping</td>
+<td>Similarity of expression to a reference, or to neighbours</td>
+<td>Predicted</td>
+</tr>
+</tbody>
+</table></div>
+<p>&quot;Imaging-free&quot; describes how coordinates are obtained. Some of these experiments still take a stained image for histology. <span class="tag general">general knowledge</span></p>
+<h2 id="dna-microscopy-a-picture-from-who-met-whom">DNA microscopy: a picture from who met whom</h2>
+<p>Imagine a crowd in the dark where each person can shake hands only with those nearby. If you collect a list of all handshakes, you can work out who stood near whom, and draw a rough floor plan. <button type="button" class="term" data-def="Inferring where molecules were from how often their DNA tags became joined, without optics.">DNA microscopy</button> does this with molecules.</p>
+<p>In the first demonstration, each <button type="button" class="term" data-def="One RNA copy made from a gene. A cell can hold many transcripts of the same gene.">transcript</button> in a sample was tagged with a random sequence, making each molecule unique. A second reaction in place copied the tagged molecules and joined copies from different molecules end to end, adding another random tag to mark each joining event. Copies spread by <button type="button" class="term" data-def="Spreading of molecules away from where they came from before they are captured.">diffusion</button>, so nearby molecules joined more often. After sequencing, an algorithm turned the frequencies of joining into relative positions, and produced images of transcripts at cellular resolution together with their sequences<sup class="cite"><a href="#ref-weinstein2019" aria-label="Reference 1">1</a></sup>.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 320" role="img" aria-labelledby="if-t">
+<title id="if-t">Position from neighbourliness. Barcoded points swap tags with near neighbours, sequencing counts how often each pair met, and an algorithm lays the points out so that frequent partners sit close together.</title>
+<g stroke="#47d7ff" fill="none"><path d="M60 100L120 80M60 100L110 160M120 80L110 160" stroke-width="5"/><path d="M120 80L190 120M110 160L190 120" stroke-width="3"/><path d="M190 120L230 190M110 160L230 190" stroke-width="1" stroke-dasharray="5 4"/></g>
+<g fill="#ffd84a"><circle cx="60" cy="100" r="12"/><circle cx="120" cy="80" r="12"/><circle cx="110" cy="160" r="12"/><circle cx="190" cy="120" r="12"/><circle cx="230" cy="190" r="12"/></g>
+<g stroke="#93a0b3" stroke-width="2" fill="none"><path d="M272 130h58m-9-6l9 6-9 6M570 130h58m-9-6l9 6-9 6"/></g>
+<rect x="350" y="60" width="200" height="150" fill="#121822" stroke="#93a0b3"/>
+<g font-size="15"><text x="370" y="90">pair     reads</text><text x="370" y="120">A with B   90</text><text x="370" y="145">B with C   40</text><text x="370" y="170">C with D    6</text><text x="370" y="195">A with D    0</text></g>
+<g fill="#6ee7a0"><circle cx="680" cy="150" r="12"/><circle cx="725" cy="100" r="12"/><circle cx="780" cy="145" r="12"/><circle cx="855" cy="190" r="12"/></g>
+<g font-size="15" text-anchor="middle"><text x="680" y="185">A</text><text x="725" y="85">B</text><text x="780" y="180">C</text><text x="855" y="225">D</text><text x="145" y="40">1. neighbours swap tags</text><text x="450" y="40">2. sequence and count</text><text x="760" y="40">3. infer a layout</text><text x="145" y="250">thick lines: close pairs</text><text x="450" y="250">invented counts</text><text x="760" y="260">shape, not orientation</text><text x="450" y="300">No lens is involved: only which tags were found joined together.</text></g>
+</svg>
+<figcaption>The logic of reconstruction from proximity. The counts are invented; real data involve very many points and noisy links.</figcaption>
+</figure>
+<p>Two points follow from the principle:</p>
+<ul>
+<li>The output is <strong>relative</strong>. A list of distances cannot say which way is up. A layout can be rotated, shifted or mirrored without changing any distance, so orientation needs outside information. <span class="tag general">general knowledge</span></li>
+<li>Stretches with few molecules, such as gaps between cells, give few links, and the layout across them is poorly constrained. <span class="tag general">general knowledge</span></li>
+</ul>
+<div class="stagebox hero" data-scene="network" data-label="Molecules linked to their neighbours, scattered, then laid out again from the links alone">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Simulation computed in your browser. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">Rebuilding positions from nothing but who is linked to whom.</p>
+</div>
+<p>The 3D simulation shows the principle only. It counts the fewest links between every pair of points and lays them out to match, which is not the algorithm of any study cited here. <span class="tag teach">teaching example</span></p>
+<p>A related theoretical study described how a surface covered in barcoded DNA colonies could be reconstructed from which neighbouring colonies fused, treating the data as a network and showing in simulation that images can be recovered from it<sup class="cite"><a href="#ref-hoffecker2019" aria-label="Reference 2">2</a></sup>.</p>
+<p>A later study extended DNA microscopy to three dimensions. A network of linked DNA barcodes was formed inside intact zebrafish embryos, and positions were inferred from roughly ten million molecules. The inferred images recapitulated the embryo's shape and known expression patterns<sup class="cite"><a href="#ref-qian2026" aria-label="Reference 3">3</a></sup>.</p>
+<h2 id="building-the-array-without-imaging-it">Building the array without imaging it</h2>
+<p>The same logic can locate the beads of a capture array. Instead of reading each bead's barcode under a microscope, molecules are allowed to diffuse between positions, and dimensionality reduction (compressing a large table of measurements into a few coordinates) is used to recover where each barcode was. The authors checked the results against positions obtained by imaging and reported high fidelity on areas up to centimetres across<sup class="cite"><a href="#ref-hu2026" aria-label="Reference 4">4</a></sup>. The attraction is that a laboratory without specialised imaging equipment can index large arrays.</p>
+<details class="deeper"><summary>Go deeper: from distances to coordinates</summary>
+<p>Take three points with pairwise distances 3, 4 and 5 units <span class="tag teach">teaching example</span>. Only one triangle shape fits: a right-angled one. Place the first point anywhere, the second 3 units away in any direction, and the third is then fixed except for a choice of two mirror images. With thousands of points the same idea holds, and methods such as multidimensional scaling or spectral embedding find the layout that best fits all the pairwise evidence at once. <span class="tag general">general knowledge</span></p>
+<p>Real data do not give distances. They give noisy counts that fall off with distance in an unknown way. Errors can bend or fold the layout while keeping local neighbourhoods correct, so check large-scale geometry separately from local order. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="tagging-cells-before-taking-them-apart">Tagging cells before taking them apart</h2>
+<p>Single-cell methods give rich profiles but need tissue broken into cells or nuclei, which loses position <span class="tag general">general knowledge</span>. The remedy here is to label each cell or nucleus with an address first.</p>
+<h3 id="slide-tags">Slide-tags</h3>
+<p><button type="button" class="term" data-def="A method that releases bead-borne spatial barcodes into a tissue section so that nuclei carry an address into single-nucleus sequencing.">Slide-tags</button> places a 20 µm fresh-frozen section on a layer of beads like those of Slide-seq, whose positions are already known. Ultraviolet light cuts the <button type="button" class="term" data-def="A known DNA sequence that stands for a position in the sample.">spatial barcode</button> strands free; they diffuse into the tissue and associate with nuclei. The nuclei are then isolated and run through an ordinary single-nucleus assay, which reads the address along with the RNA<sup class="cite"><a href="#ref-russell2024" aria-label="Reference 5">5</a></sup>. Each nucleus typically picks up barcodes from many beads, and its position is estimated from the cluster of those barcodes<sup class="cite"><a href="#ref-russell2024" aria-label="Reference 5">5</a></sup>.</p>
+<p>In mouse hippocampus, the authors positioned nuclei with better than 10 µm resolution, with data quality like ordinary single-nucleus RNA sequencing. They also applied it to human brain, tonsil and melanoma, and combined RNA with open chromatin and T cell receptor sequencing in melanoma<sup class="cite"><a href="#ref-russell2024" aria-label="Reference 5">5</a></sup>.</p>
+<p>Note the yield. In the hippocampus experiment 839 nucleus profiles received a position, <strong>50.5% of the nuclei profiled</strong><sup class="cite"><a href="#ref-russell2024" aria-label="Reference 5">5</a></sup>. About half therefore had data but no address. This is one experiment; but always ask whether the nuclei that could be placed differ from those that could not.</p>
+<p>Slide-tags beads still have their positions read by sequencing under a microscope in the original design, so the tissue experiment avoids imaging for position but array manufacture does not<sup class="cite"><a href="#ref-russell2024" aria-label="Reference 5">5</a></sup>. Computational array reconstruction is one way to remove that step<sup class="cite"><a href="#ref-hu2026" aria-label="Reference 4">4</a></sup>.</p>
+<p>Because the unit is a real nucleus, there is no mixed spot to deconvolve. An independent comparison of capture-based methods likewise remarked that Slide-tags offers true single-cell resolution, in contrast with fine-grained arrays limited by sensitivity and diffusion<sup class="cite"><a href="#ref-you2024" aria-label="Reference 6">6</a></sup>. Cell contamination within droplets and doublets, as in any single-nucleus assay, remain possible <span class="tag general">general knowledge</span>.</p>
+<h3 id="sci-space">sci-Space</h3>
+<p>sci-Space transfers position-specific DNA labels to nuclei in a section and then profiles them by combinatorial single-cell sequencing. Applied to mouse embryos, it gave approximate coordinates and transcriptomes for about 120,000 nuclei<sup class="cite"><a href="#ref-srivatsan2021" aria-label="Reference 7">7</a></sup>. The word &quot;approximate&quot; is the authors'. It suits large-scale patterns, such as gradients along the body, better than questions about which two cells touch. <span class="tag general">general knowledge</span></p>
+<h2 id="computational-reconstruction">Computational reconstruction</h2>
+<p>The third family adds no spatial label at all. It starts from ordinary single-cell data and asks where each cell probably came from.</p>
+<h3 id="with-a-reference-map">With a reference map</h3>
+<p>If you already know where a set of marker genes is expressed, from <button type="button" class="term" data-def="Finding a chosen sequence inside fixed cells or tissue by letting a labelled complementary strand pair with it.">in situ hybridization</button>, you can match each cell's profile against that map. Early versions of this idea include:</p>
+<ul>
+<li><strong>Seurat</strong> (its first purpose), which mapped 851 single cells from dissociated zebrafish embryos using known in situ patterns<sup class="cite"><a href="#ref-satija2015" aria-label="Reference 8">8</a></sup>.</li>
+<li>A method for the brain of a marine worm, which assigned cells to precise locations with a reported success rate of 81% using a gene expression atlas<sup class="cite"><a href="#ref-achim2015" aria-label="Reference 9">9</a></sup>.</li>
+<li><strong>DistMap</strong>, which built a &quot;virtual&quot; fruit fly embryo with about 8,000 expressed genes per cell, predicting spatial expression close to single-cell resolution<sup class="cite"><a href="#ref-karaiskos2017" aria-label="Reference 10">10</a></sup>.</li>
+</ul>
+<p>These work well where anatomy is stereotyped, meaning much the same from one individual to the next. A tumour has no reference map of that kind. <span class="tag general">general knowledge</span> Today the reference is often a measured spatial dataset; tools that spread single-cell profiles onto it are compared in a benchmark of 16 integration methods on 45 paired and 32 simulated datasets, where the best performers differed between predicting gene patterns and estimating cell type mixtures<sup class="cite"><a href="#ref-li2022" aria-label="Reference 11">11</a></sup>. <a href="39-integration-histology.html">Chapter 39</a> will cover integration.</p>
+<h3 id="with-little-or-no-reference">With little or no reference</h3>
+<p><strong>novoSpaRc</strong> assumes that, often though not always, cells that are near each other have more similar expression than cells far apart. It searches for an arrangement of cells in a chosen shape that best respects this, using a mathematical tool called <button type="button" class="term" data-def="Mathematics for finding the least costly way to match one distribution of things to another.">optimal transport</button>, and it can use marker information if any exists. The authors reconstructed patterns in liver and intestinal lining, fly and zebrafish embryos, cerebellum and kidney<sup class="cite"><a href="#ref-nitzan2019" aria-label="Reference 12">12</a></sup>.</p>
+<p>The assumption is its limit. Sharp boundaries, cell types scattered among others (immune cells, for example) and repeated structures all break the link between similarity and nearness. You must also supply the target shape. The result gives each cell a set of probabilities over positions, not a measured coordinate. <span class="tag general">general knowledge</span></p>
+<h2 id="what-is-gained-and-what-is-lost">What is gained and what is lost</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>Gains</th>
+<th>Losses or risks <span class="tag general">general knowledge</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DNA microscopy<sup class="cite"><a href="#ref-weinstein2019" aria-label="Reference 1">1</a></sup></td>
+<td>No optics; sequence and position together; extends to 3D<sup class="cite"><a href="#ref-qian2026" aria-label="Reference 3">3</a></sup></td>
+<td>Relative layout; complex chemistry and inference</td>
+</tr>
+<tr>
+<td>Reconstructed arrays<sup class="cite"><a href="#ref-hu2026" aria-label="Reference 4">4</a></sup></td>
+<td>Large areas without imaging equipment</td>
+<td>Distortion of geometry</td>
+</tr>
+<tr>
+<td>Slide-tags<sup class="cite"><a href="#ref-russell2024" aria-label="Reference 5">5</a></sup></td>
+<td>Full single-nucleus assays, several modalities</td>
+<td>Cytoplasmic RNA and many nuclei without position are lost</td>
+</tr>
+<tr>
+<td>sci-Space<sup class="cite"><a href="#ref-srivatsan2021" aria-label="Reference 7">7</a></sup></td>
+<td>Very many nuclei over large areas</td>
+<td>Coarse coordinates</td>
+</tr>
+<tr>
+<td>Computational mapping<sup class="cite"><a href="#ref-satija2015" aria-label="Reference 8">8</a></sup><sup class="cite"><a href="#ref-nitzan2019" aria-label="Reference 12">12</a></sup></td>
+<td>Re-uses existing data at no bench cost</td>
+<td>Predictions that can look convincing when wrong</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-test-a-reconstruction">How to test a reconstruction</h2>
+<p><span class="tag general">general knowledge</span></p>
+<ol>
+<li>Compare with an independent measurement: imaging of a few genes on a neighbouring section, or known anatomy.</li>
+<li>Hold out genes. Reconstruct without them and see whether their patterns are predicted.</li>
+<li>Do not use the same genes to place cells and then report their pattern as a discovery.</li>
+<li>Shuffle or perturb the input and see how much of the structure survives.</li>
+<li>Report the fraction of cells or molecules that received no position, and how they differ.</li>
+<li>Never treat a predicted neighbourhood as evidence that two cells were in contact.</li>
+</ol>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;Imaging-free means no spatial measurement.&quot;</strong> Proximity methods measure physical closeness; purely computational mapping does not.</li>
+<li><strong>&quot;A reconstructed picture has a correct orientation.&quot;</strong> Distances alone cannot give it.</li>
+<li><strong>&quot;Single-cell data plus mapping equals spatial data.&quot;</strong> Mapped positions are estimates that inherit the reference's gaps.</li>
+<li><strong>&quot;More cells make a wrong assumption right.&quot;</strong> They make the wrong answer look smoother.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Why can DNA microscopy not tell a sample from its mirror image?</summary>
+<p>Its evidence is about which molecules are close, and mirroring leaves every distance unchanged.</p>
+</details>
+<details class="answer"><summary>2. What does Slide-tags measure that Slide-seq does not, and vice versa?</summary>
+<p>Slide-tags gives a profile per nucleus. Slide-seq captures RNA released from the section onto beads, including cytoplasmic RNA, but mixes it by position rather than by cell.</p>
+</details>
+<details class="answer"><summary>3. When would you distrust novoSpaRc?</summary>
+<p>When neighbouring cells are expected to differ sharply, such as immune cells infiltrating a tumour, or when the tissue shape is unknown.</p>
+</details>
+<details class="answer"><summary>4. A paper shows that its mapped data reproduce a marker pattern used for mapping. Does this validate it?</summary>
+<p>No. The pattern was an input. Validation needs genes or measurements that were held out.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Most sources were checked at abstract level. Slide-tags details come from relevant passages of its full text.</li>
+<li>The statement about how Slide-tags bead positions are obtained rests on the paper's description of Slide-seq arrays; later or commercial versions may differ.</li>
+<li>No independent head-to-head test of proximity reconstruction methods was found or searched for in depth.</li>
+<li>Resolution and accuracy figures for DNA microscopy and for array reconstruction were not read from full texts and are not quoted.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-weinstein2019">Weinstein JA, Regev A, Zhang F (2019). DNA microscopy: optics-free spatio-genetic imaging by a stand-alone chemical reaction. <i>Cell 178:229</i>. <a href="https://doi.org/10.1016/j.cell.2019.05.019">10.1016/j.cell.2019.05.019</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-hoffecker2019">Hoffecker IT, Yang Y, Bernardinelli G, Orponen P, Högberg B (2019). A computational framework for DNA sequencing microscopy. <i>PNAS 116:19282</i>. <a href="https://doi.org/10.1073/pnas.1821178116">10.1073/pnas.1821178116</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-qian2026">Qian N, Weinstein JA (2026). Spatial transcriptomic imaging of an intact organism using volumetric DNA microscopy. <i>Nature Biotechnology 44:222</i>. <a href="https://doi.org/10.1038/s41587-025-02613-z">10.1038/s41587-025-02613-z</a><span class="how">Peer-reviewed (online 2025). Checked against the PubMed abstract.</span></li>
+<li id="ref-hu2026">Hu C, Borji M, Marrero GJ, et al., Chen F (2026). Scalable spatial transcriptomics through computational array reconstruction. <i>Nature Biotechnology 44:215</i>. <a href="https://doi.org/10.1038/s41587-025-02612-0">10.1038/s41587-025-02612-0</a><span class="how">Peer-reviewed (online 2025). Checked against the PubMed abstract.</span></li>
+<li id="ref-russell2024">Russell AJC, Weir JA, Nadaf NM, et al., Chen F (2024). Slide-tags enables single-nucleus barcoding for multimodal spatial genomics. <i>Nature 625:101</i>. <a href="https://doi.org/10.1038/s41586-023-06837-4">10.1038/s41586-023-06837-4</a><span class="how">Peer-reviewed. Abstract and relevant passages of the PubMed Central full text checked.</span></li>
+<li id="ref-you2024">You Y, Fu Y, Li L, et al., Tian L (2024). Systematic comparison of sequencing-based spatial transcriptomic methods. <i>Nature Methods 21:1743</i>. <a href="https://doi.org/10.1038/s41592-024-02325-3">10.1038/s41592-024-02325-3</a><span class="how">Peer-reviewed. Abstract checked; design, downsampling and diffusion statements checked in the full text.</span></li>
+<li id="ref-srivatsan2021">Srivatsan SR, Regier MC, Barkan E, et al., Trapnell C (2021). Embryo-scale, single-cell spatial transcriptomics. <i>Science 373:111</i>. <a href="https://doi.org/10.1126/science.abb9536">10.1126/science.abb9536</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-satija2015">Satija R, Farrell JA, Gennert D, Schier AF, Regev A (2015). Spatial reconstruction of single-cell gene expression data. <i>Nature Biotechnology 33:495</i>. <a href="https://doi.org/10.1038/nbt.3192">10.1038/nbt.3192</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-achim2015">Achim K, Pettit JB, Saraiva LR, et al., Marioni JC (2015). High-throughput spatial mapping of single-cell RNA-seq data to tissue of origin. <i>Nature Biotechnology 33:503</i>. <a href="https://doi.org/10.1038/nbt.3209">10.1038/nbt.3209</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-karaiskos2017">Karaiskos N, Wahle P, Alles J, et al., Zinzen RP (2017). The Drosophila embryo at single-cell transcriptome resolution. <i>Science 358:194</i>. <a href="https://doi.org/10.1126/science.aan3235">10.1126/science.aan3235</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-li2022">Li B, Zhang W, Guo C, et al., Qu K (2022). Benchmarking spatial and single-cell transcriptomics integration methods for transcript distribution prediction and cell type deconvolution. <i>Nature Methods 19:662</i>. <a href="https://doi.org/10.1038/s41592-022-01480-9">10.1038/s41592-022-01480-9</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-nitzan2019">Nitzan M, Karaiskos N, Friedman N, Rajewsky N (2019). Gene expression cartography. <i>Nature 576:132</i>. <a href="https://doi.org/10.1038/s41586-019-1773-3">10.1038/s41586-019-1773-3</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="20-roi-methods.html">Previous: 20. Region-of-interest methods</a><a href="c1-visium.html">Next: C1. Visium and Visium HD</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

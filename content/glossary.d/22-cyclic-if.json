@@ -1,0 +1,7 @@
+{
+ "plex": "The number of different targets measured in the same sample.",
+ "autofluorescence": "Light that tissue emits by itself, without any added dye.",
+ "spectral overlap": "The overlap between the colour ranges of different dyes, which lets one appear in another's channel.",
+ "antibody": "An immune-system protein that binds one particular target, used in the laboratory to mark that target.",
+ "epitope": "The small part of a target that an antibody recognises."
+}

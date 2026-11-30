@@ -1,0 +1,98 @@
+{
+ "lin2018": {
+  "authors": "Lin JR, Izar B, Wang S, Yapp C, Mei S, Shah PM, Santagata S, Sorger PK",
+  "year": 2018,
+  "title": "Highly multiplexed immunofluorescence imaging of human tissues and tumors using t-CyCIF and conventional optical microscopes",
+  "venue": "eLife 7:e31657",
+  "doi": "10.7554/eLife.31657",
+  "how": "Peer-reviewed. Abstract read; PubMed Central full text searched for the passages on cycle steps, bleaching conditions, background and tissue loss."
+ },
+ "goltsev2018": {
+  "authors": "Goltsev Y, Samusik N, Kennedy-Darling J, Bhate S, Hale M, Vazquez G, Black S, Nolan GP",
+  "year": 2018,
+  "title": "Deep profiling of mouse splenic architecture with CODEX multiplexed imaging",
+  "venue": "Cell 174:968",
+  "doi": "10.1016/j.cell.2018.07.010",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "black2021": {
+  "authors": "Black S, Phillips D, Hickey JW, Kennedy-Darling J, Venkataraaman VG, Samusik N, Goltsev Y, Schürch CM, Nolan GP",
+  "year": 2021,
+  "title": "CODEX multiplexed tissue imaging with DNA-conjugated antibodies",
+  "venue": "Nature Protocols 16:3802",
+  "doi": "10.1038/s41596-021-00556-8",
+  "how": "Peer-reviewed protocol. Abstract read; PubMed Central full text searched for the passages on reporters and stripping."
+ },
+ "gut2018": {
+  "authors": "Gut G, Herrmann MD, Pelkmans L",
+  "year": 2018,
+  "title": "Multiplexed protein maps link subcellular organization to cellular states",
+  "venue": "Science 361:eaar7042",
+  "doi": "10.1126/science.aar7042",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "radtke2020": {
+  "authors": "Radtke AJ, Kandov E, Lowekamp B, Speranza E, Chu CJ, Gola A, et al.",
+  "year": 2020,
+  "title": "IBEX: A versatile multiplex optical imaging approach for deep phenotyping and spatial analysis of cells in complex tissues",
+  "venue": "PNAS 117:33455",
+  "doi": "10.1073/pnas.2018488117",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "radtke2022": {
+  "authors": "Radtke AJ, Chu CJ, Yaniv Z, Yao L, Marr J, Beuschel RT, et al.",
+  "year": 2022,
+  "title": "IBEX: an iterative immunolabeling and chemical bleaching method for high-content imaging of diverse tissues",
+  "venue": "Nature Protocols 17:378",
+  "doi": "10.1038/s41596-021-00644-9",
+  "how": "Peer-reviewed protocol. Abstract read; PubMed Central full text searched for the bleaching conditions."
+ },
+ "angelo2014": {
+  "authors": "Angelo M, Bendall SC, Finck R, Hale MB, Hitzman C, Borowsky AD, et al.",
+  "year": 2014,
+  "title": "Multiplexed ion beam imaging of human breast tumors",
+  "venue": "Nature Medicine 20:436",
+  "doi": "10.1038/nm.3488",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "uhlen2016": {
+  "authors": "Uhlen M, Bandrowski A, Carr S, Edwards A, Ellenberg J, Lundberg E, et al.",
+  "year": 2016,
+  "title": "A proposal for validation of antibodies",
+  "venue": "Nature Methods 13:823",
+  "doi": "10.1038/nmeth.3995",
+  "how": "Peer-reviewed. Abstract read; PubMed Central full text searched for the five pillars."
+ },
+ "hickey2022": {
+  "authors": "Hickey JW, Neumann EK, Radtke AJ, Camarillo JM, Beuschel RT, Albanese A, et al.",
+  "year": 2022,
+  "title": "Spatial mapping of protein composition and tissue organization: a primer for multiplexed antibody-based imaging",
+  "venue": "Nature Methods 19:284",
+  "doi": "10.1038/s41592-021-01316-y",
+  "how": "Peer-reviewed Perspective. Abstract read; PubMed Central full text searched for the validation passages."
+ },
+ "muhlich2022": {
+  "authors": "Muhlich JL, Chen YA, Yapp C, Russell D, Santagata S, Sorger PK",
+  "year": 2022,
+  "title": "Stitching and registering highly multiplexed whole-slide images of tissues and tumors using ASHLAR",
+  "venue": "Bioinformatics 38:4613",
+  "doi": "10.1093/bioinformatics/btac544",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "schurch2020": {
+  "authors": "Schürch CM, Bhate SS, Barlow GL, et al., Nolan GP",
+  "year": 2020,
+  "title": "Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front",
+  "venue": "Cell 182:1341",
+  "doi": "10.1016/j.cell.2020.07.005",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "schurch2020data": {
+  "authors": "Schürch CM, Bhate SS, Barlow GL, et al., Nolan GP",
+  "year": 2020,
+  "title": "Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front (dataset)",
+  "venue": "Mendeley Data (CC BY 4.0)",
+  "doi": "10.17632/mpjzbtfgfr.1",
+  "how": "Dataset description read and the table downloaded (checksum matched) and analysed, 25 November 2026."
+ }
+}

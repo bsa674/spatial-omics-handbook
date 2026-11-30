@@ -1,0 +1,82 @@
+{
+ "kiselev2019": {
+  "authors": "Kiselev VY, Andrews TS, Hemberg M",
+  "year": 2019,
+  "title": "Challenges in unsupervised clustering of single-cell RNA-seq data",
+  "venue": "Nature Reviews Genetics 20:273",
+  "doi": "10.1038/s41576-018-0088-9",
+  "how": "Peer-reviewed review. Abstract only checked."
+ },
+ "chari2023": {
+  "authors": "Chari T, Pachter L",
+  "year": 2023,
+  "title": "The specious art of single-cell genomics",
+  "venue": "PLoS Computational Biology 19:e1011288",
+  "doi": "10.1371/journal.pcbi.1011288",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "aran2019": {
+  "authors": "Aran D, Looney AP, Liu L, et al., Bhattacharya M",
+  "year": 2019,
+  "title": "Reference-based analysis of lung single-cell sequencing reveals a transitional profibrotic macrophage",
+  "venue": "Nature Immunology 20:163",
+  "doi": "10.1038/s41590-018-0276-y",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "abdelaal2019": {
+  "authors": "Abdelaal T, Michielsen L, Cats D, Hoogduin D, Mei H, Reinders MJT, Mahfouz A",
+  "year": 2019,
+  "title": "A comparison of automatic cell identification methods for single-cell RNA sequencing data",
+  "venue": "Genome Biology 20:194",
+  "doi": "10.1186/s13059-019-1795-z",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "clarke2021": {
+  "authors": "Clarke ZA, Andrews TS, Atif J, et al., Bader GD",
+  "year": 2021,
+  "title": "Tutorial: guidelines for annotating single-cell transcriptomic maps using automated and manual methods",
+  "venue": "Nature Protocols 16:2749",
+  "doi": "10.1038/s41596-021-00534-0",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "traag2019": {
+  "authors": "Traag VA, Waltman L, van Eck NJ",
+  "year": 2019,
+  "title": "From Louvain to Leiden: guaranteeing well-connected communities",
+  "venue": "Scientific Reports 9:5233",
+  "doi": "10.1038/s41598-019-41695-z",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "qian2020": {
+  "authors": "Qian X, Harris KD, Hauling T, Nicoloutsopoulos D, Munoz-Manchado AB, Skene N, Hjerling-Leffler J, Nilsson M",
+  "year": 2020,
+  "title": "Probabilistic cell typing enables fine mapping of closely related cell types in situ",
+  "venue": "Nature Methods 17:101",
+  "doi": "10.1038/s41592-019-0631-4",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "moffitt2018": {
+  "authors": "Moffitt JR, Bambah-Mukku D, Eichhorn SW, et al., Zhuang X",
+  "year": 2018,
+  "title": "Molecular, spatial, and functional single-cell profiling of the hypothalamic preoptic region",
+  "venue": "Science 362:eaau5324",
+  "doi": "10.1126/science.aau5324",
+  "how": "Peer-reviewed. Checked against the main text; supplement not retrieved."
+ },
+ "palla2022squidpy": {
+  "authors": "Palla G, Spitzer H, Klein M, Fischer D, Schaar AC, Kuemmerle LB, et al.",
+  "year": 2022,
+  "title": "Squidpy: a scalable framework for spatial omics analysis",
+  "venue": "Nature Methods 19:171",
+  "doi": "10.1038/s41592-021-01358-2",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "neufeld2024": {
+  "authors": "Neufeld A, Gao LL, Popp J, Battle A, Witten D",
+  "year": 2023,
+  "title": "Inference after latent variable estimation for single-cell RNA sequencing data",
+  "venue": "Biostatistics 25:270",
+  "doi": "10.1093/biostatistics/kxac047",
+  "how": "Peer-reviewed. Abstract only checked."
+ }
+}

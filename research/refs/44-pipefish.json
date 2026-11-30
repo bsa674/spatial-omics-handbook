@@ -1,0 +1,50 @@
+{
+ "axelrod2021": {
+  "authors": "Axelrod S, Cai M, Carr AJ, Freeman J, Ganguli D, Kiggins JT, Long B, Tung T, Yamauchi KA",
+  "year": 2021,
+  "title": "starfish: scalable pipelines for image-based transcriptomics",
+  "venue": "Journal of Open Source Software 6:2440",
+  "doi": "10.21105/joss.02440",
+  "how": "Peer-reviewed software paper. Record checked on Crossref; the data loader and example pipeline were read in the project repository, accessed 2026-11-26."
+ },
+ "cisar2023pipe": {
+  "authors": "Cisar C, Keener N, Ruffalo M, Paten B",
+  "year": 2023,
+  "title": "A unified pipeline for FISH spatial transcriptomics",
+  "venue": "Cell Genomics 3:100384",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1016/j.xgen.2023.100384"
+ },
+ "gataric2021": {
+  "authors": "Gataric M, Park JS, Li T, et al., Gerstung M",
+  "year": 2021,
+  "title": "PoSTcode: Probabilistic image-based spatial transcriptomics decoder",
+  "venue": "bioRxiv",
+  "doi": "10.1101/2021.10.12.464086",
+  "how": "Preprint, version 1. Abstract only checked, from the bioRxiv record."
+ },
+ "pipefishdata": {
+  "authors": "PIPEFISH authors",
+  "year": 2026,
+  "title": "Example inputs for the PIPEFISH spatial transcriptomics pipeline",
+  "venue": "Zenodo record",
+  "how": "File list, sizes and licence read from this record and from record 7647746, accessed 2026-11-26.",
+  "url": "https://zenodo.org/records/7909295"
+ },
+ "pipefishrepo": {
+  "authors": "HuBMAP Consortium",
+  "year": 2026,
+  "title": "PIPEFISH, the HuBMAP spatial transcriptomics pipeline: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/hubmapconsortium/spatial-transcriptomics-pipeline"
+ },
+ "starfishrepo": {
+  "authors": "spacetx",
+  "year": 2026,
+  "title": "starfish",
+  "venue": "Software repository",
+  "how": "Release information noted on 2026-11-25, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/spacetx/starfish"
+ }
+}

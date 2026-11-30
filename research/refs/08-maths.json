@@ -1,0 +1,98 @@
+{
+ "anders2010": {
+  "authors": "Anders S, Huber W",
+  "year": 2010,
+  "title": "Differential expression analysis for sequence count data",
+  "venue": "Genome Biology 11:R106",
+  "doi": "10.1186/gb-2010-11-10-r106",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "choudhary2022": {
+  "authors": "Choudhary S, Satija R",
+  "year": 2022,
+  "title": "Comparison and evaluation of statistical error models for scRNA-seq",
+  "venue": "Genome Biology 23:27",
+  "doi": "10.1186/s13059-021-02584-9",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "townes2019": {
+  "authors": "Townes FW, Hicks SC, Aryee MJ, Irizarry RA",
+  "year": 2019,
+  "title": "Feature selection and dimension reduction for single-cell RNA-Seq based on a multinomial model",
+  "venue": "Genome Biology 20:295",
+  "doi": "10.1186/s13059-019-1861-6",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "svensson2020": {
+  "authors": "Svensson V",
+  "year": 2020,
+  "title": "Droplet scRNA-seq is not zero-inflated",
+  "venue": "Nature Biotechnology 38:147",
+  "doi": "10.1038/s41587-019-0379-5",
+  "how": "Peer-reviewed. Title and record checked in PubMed; no abstract available."
+ },
+ "lause2021": {
+  "authors": "Lause J, Berens P, Kobak D",
+  "year": 2021,
+  "title": "Analytic Pearson residuals for normalization of single-cell RNA-seq UMI data",
+  "venue": "Genome Biology 22:258",
+  "doi": "10.1186/s13059-021-02451-7",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "ahlmanneltze2023": {
+  "authors": "Ahlmann-Eltze C, Huber W",
+  "year": 2023,
+  "title": "Comparison of transformations for single-cell RNA-seq data",
+  "venue": "Nature Methods 20:665",
+  "doi": "10.1038/s41592-023-01814-1",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "jolliffe2016": {
+  "authors": "Jolliffe IT, Cadima J",
+  "year": 2016,
+  "title": "Principal component analysis: a review and recent developments",
+  "venue": "Philosophical Transactions of the Royal Society A 374:20150202",
+  "doi": "10.1098/rsta.2015.0202",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract."
+ },
+ "benjamini1995": {
+  "authors": "Benjamini Y, Hochberg Y",
+  "year": 1995,
+  "title": "Controlling the false discovery rate: a practical and powerful approach to multiple testing",
+  "venue": "Journal of the Royal Statistical Society B 57:289",
+  "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+  "how": "Peer-reviewed. Record and abstract checked through the Crossref DOI record."
+ },
+ "storey2003": {
+  "authors": "Storey JD, Tibshirani R",
+  "year": 2003,
+  "title": "Statistical significance for genomewide studies",
+  "venue": "PNAS 100:9440",
+  "doi": "10.1073/pnas.1530509100",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "squair2021": {
+  "authors": "Squair JW, Gautier M, Kathe C, et al., Courtine G",
+  "year": 2021,
+  "title": "Confronting false discoveries in single-cell differential expression",
+  "venue": "Nature Communications 12:5692",
+  "doi": "10.1038/s41467-021-25960-2",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "moran1950": {
+  "authors": "Moran PAP",
+  "year": 1950,
+  "title": "Notes on continuous stochastic phenomena",
+  "venue": "Biometrika 37:17",
+  "doi": "10.1093/biomet/37.1-2.17",
+  "how": "Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as the origin of the statistic."
+ },
+ "svensson2018": {
+  "authors": "Svensson V, Teichmann SA, Stegle O",
+  "year": 2018,
+  "title": "SpatialDE: identification of spatially variable genes",
+  "venue": "Nature Methods 15:343",
+  "doi": "10.1038/nmeth.4636",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ }
+}

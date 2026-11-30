@@ -1,0 +1,138 @@
+{
+ "preibisch2009": {
+  "authors": "Preibisch S, Saalfeld S, Tomancak P",
+  "year": 2009,
+  "title": "Globally optimal stitching of tiled 3D microscopic image acquisitions",
+  "venue": "Bioinformatics 25:1463",
+  "doi": "10.1093/bioinformatics/btp184",
+  "how": "Peer-reviewed. Full text read on PubMed Central."
+ },
+ "guizar2008": {
+  "authors": "Guizar-Sicairos M, Thurman ST, Fienup JR",
+  "year": 2008,
+  "title": "Efficient subpixel image registration algorithms",
+  "venue": "Optics Letters 33:156",
+  "doi": "10.1364/ol.33.000156",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "muhlich2022": {
+  "authors": "Muhlich JL, Chen YA, Yapp C, Russell D, Santagata S, Sorger PK",
+  "year": 2022,
+  "title": "Stitching and registering highly multiplexed whole-slide images of tissues and tumors using ASHLAR",
+  "venue": "Bioinformatics 38:4613",
+  "doi": "10.1093/bioinformatics/btac544",
+  "how": "Peer-reviewed. Relevant passages of the PubMed Central full text read."
+ },
+ "horl2019": {
+  "authors": "Hörl D, Rojas Rusak F, Preusser F, et al., Preibisch S",
+  "year": 2019,
+  "title": "BigStitcher: reconstructing high-resolution image datasets of cleared and expanded samples",
+  "venue": "Nature Methods 16:870",
+  "doi": "10.1038/s41592-019-0501-0",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "mueller2013": {
+  "authors": "Mueller F, Senecal A, Tantale K, et al., Zimmer C",
+  "year": 2013,
+  "title": "FISH-quant: automatic counting of transcripts in 3D FISH images",
+  "venue": "Nature Methods 10:277",
+  "doi": "10.1038/nmeth.2406",
+  "how": "Peer-reviewed letter. Title and record checked; no abstract available."
+ },
+ "thompson2002": {
+  "authors": "Thompson RE, Larson DR, Webb WW",
+  "year": 2002,
+  "title": "Precise nanometer localization analysis for individual fluorescent probes",
+  "venue": "Biophysical Journal 82:2775",
+  "doi": "10.1016/S0006-3495(02)75618-X",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "bahry2022": {
+  "authors": "Bahry E, Breimann L, Zouinkhi M, et al., Preibisch S",
+  "year": 2022,
+  "title": "RS-FISH: precise, interactive, fast, and scalable FISH spot detection",
+  "venue": "Nature Methods 19:1563",
+  "doi": "10.1038/s41592-022-01669-y",
+  "how": "Peer-reviewed. Full text read on PubMed Central; supplement not retrieved."
+ },
+ "eichenberger2021": {
+  "authors": "Eichenberger BT, Zhan Y, Rempfler M, Giorgetti L, Chao JA",
+  "year": 2021,
+  "title": "deepBlink: threshold-independent detection and localization of diffraction-limited spots",
+  "venue": "Nucleic Acids Research 49:7292",
+  "doi": "10.1093/nar/gkab546",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "dominguez2025": {
+  "authors": "Dominguez Mantes A, Herrera A, Khven I, et al., Weigert M",
+  "year": 2025,
+  "title": "Spotiflow: accurate and efficient spot detection for fluorescence microscopy with deep stereographic flow regression",
+  "venue": "Nature Methods 22:1495",
+  "doi": "10.1038/s41592-025-02662-x",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "laubscher2024": {
+  "authors": "Laubscher E, Wang X, Razin N, et al., Van Valen D",
+  "year": 2024,
+  "title": "Accurate single-molecule spot detection for image-based spatial transcriptomics with weakly supervised deep learning",
+  "venue": "Cell Systems 15:475",
+  "doi": "10.1016/j.cels.2024.04.006",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "smal2010": {
+  "authors": "Smal I, Loog M, Niessen W, Meijering E",
+  "year": 2010,
+  "title": "Quantitative comparison of spot detection methods in fluorescence microscopy",
+  "venue": "IEEE Transactions on Medical Imaging 29:282",
+  "doi": "10.1109/TMI.2009.2025127",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "gataric2021": {
+  "authors": "Gataric M, Park JS, Li T, et al., Gerstung M",
+  "year": 2021,
+  "title": "PoSTcode: Probabilistic image-based spatial transcriptomics decoder",
+  "venue": "bioRxiv",
+  "doi": "10.1101/2021.10.12.464086",
+  "how": "Preprint, version 1. Abstract only checked, from the bioRxiv record."
+ },
+ "chen2021bardensr": {
+  "authors": "Chen S, Loper J, Chen X, Vaughan A, Zador AM, Paninski L",
+  "year": 2021,
+  "title": "BARcode DEmixing through Non-negative Spatial Regression (BarDensr)",
+  "venue": "PLoS Computational Biology 17:e1008256",
+  "doi": "10.1371/journal.pcbi.1008256",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "gyllborg2020": {
+  "authors": "Gyllborg D, Langseth CM, Qian X, Choi E, Marco Salas S, Hilscher MM, Lein ES, Nilsson M",
+  "year": 2020,
+  "title": "Hybridization-based in situ sequencing (HybISS) for spatially resolved transcriptomics in human and mouse brain tissue",
+  "venue": "Nucleic Acids Research 48:e112",
+  "doi": "10.1093/nar/gkaa792",
+  "how": "Peer-reviewed. Checked against the PubMed Central full text (for chapter 15)."
+ },
+ "lee2024iss": {
+  "authors": "Lee H, Langseth CM, Marco Salas S, Sariyar S, Metousis A, Rueda-Alana E, et al., Nilsson M",
+  "year": 2024,
+  "title": "Open-source, high-throughput targeted in situ transcriptomics for developmental and tissue biology",
+  "venue": "Development 151:dev202448",
+  "doi": "10.1242/dev.202448",
+  "how": "Peer-reviewed. Checked against the PubMed Central full text (for chapter 15)."
+ },
+ "ke2013": {
+  "authors": "Ke R, Mignardi M, Pacureanu A, Svedlund J, Botling J, Wählby C, Nilsson M",
+  "year": 2013,
+  "title": "In situ sequencing for RNA analysis in preserved tissue and cells",
+  "venue": "Nature Methods 10:857",
+  "doi": "10.1038/nmeth.2563",
+  "how": "Peer-reviewed. Abstract only checked. That the example images come from this study is stated in the source code of the starfish data loader."
+ },
+ "axelrod2021": {
+  "authors": "Axelrod S, Cai M, Carr AJ, Freeman J, Ganguli D, Kiggins JT, Long B, Tung T, Yamauchi KA",
+  "year": 2021,
+  "title": "starfish: scalable pipelines for image-based transcriptomics",
+  "venue": "Journal of Open Source Software 6:2440",
+  "doi": "10.21105/joss.02440",
+  "how": "Peer-reviewed software paper. Record checked on Crossref; the data loader and example pipeline were read in the project repository, accessed 2026-11-26."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "magpierepo": {
+  "authors": "core-bioinformatics",
+  "year": 2026,
+  "title": "MAGPIE: README and environment file",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/core-bioinformatics/magpie"
+ },
+ "magpiesnake": {
+  "authors": "core-bioinformatics",
+  "year": 2026,
+  "title": "MAGPIE Snakefile",
+  "venue": "Source file",
+  "how": "File read, accessed 2026-11-26.",
+  "url": "https://github.com/core-bioinformatics/magpie/blob/main/Snakefile"
+ },
+ "magpietut": {
+  "authors": "core-bioinformatics",
+  "year": 2026,
+  "title": "MAGPIE tutorial on an SMA mouse brain sample",
+  "venue": "Documentation",
+  "how": "Part of the page read, accessed 2026-11-26.",
+  "url": "https://core-bioinformatics.github.io/magpie/tutorial/SMA_tutorial.html"
+ },
+ "vicari2024": {
+  "authors": "Vicari M, Mirzazadeh R, Nilsson A, Shariatgorji R, Bjärterot P, Larsson L, et al.",
+  "year": 2024,
+  "title": "Spatial multimodal analysis of transcriptomes and metabolomes in tissues",
+  "venue": "Nature Biotechnology 42:1046",
+  "doi": "10.1038/s41587-023-01937-y",
+  "how": "Peer-reviewed. Full text read on PubMed Central."
+ },
+ "williams2026": {
+  "authors": "Williams EC, Franzén L, Olsson Lindvall M, Hamm G, Oag S, Majumder MM, et al.",
+  "year": 2026,
+  "title": "Spatially resolved integrative analysis of transcriptomic and metabolomic changes in tissue injury studies",
+  "venue": "Nature Communications 17:205",
+  "doi": "10.1038/s41467-025-68003-w",
+  "how": "Peer-reviewed. Abstract read; method and alignment tests searched in the PubMed Central full text."
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "blampey2024": {
+  "authors": "Blampey Q, Mulder K, Gardet M, et al., Cournède PH",
+  "year": 2024,
+  "title": "Sopa: a technology-invariant pipeline for analyses of image-based spatial omics",
+  "venue": "Nature Communications 15:4981",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1038/s41467-024-48981-z"
+ },
+ "marconato2025": {
+  "authors": "Marconato L, Palla G, Yamauchi KA, Virshup I, Heidari E, Treis T, et al.",
+  "year": 2025,
+  "title": "SpatialData: an open and universal data framework for spatial omics",
+  "venue": "Nature Methods 22:58",
+  "doi": "10.1038/s41592-024-02212-x",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "marcosalas2025": {
+  "authors": "Marco Salas S, Kuemmerle LB, Mattsson-Langseth C, et al., Nilsson M",
+  "year": 2025,
+  "title": "Optimizing Xenium In Situ data utility by quality assessment and best-practice analysis workflows",
+  "venue": "Nature Methods 22:813",
+  "doi": "10.1038/s41592-025-02617-2",
+  "how": "Peer-reviewed. Abstract checked; detection efficiency, specificity and competing interest statements checked in the full text."
+ },
+ "nextflowdoc": {
+  "authors": "Nextflow",
+  "year": 2026,
+  "title": "Installation",
+  "venue": "Documentation",
+  "how": "Documentation page read, accessed 2026-11-26.",
+  "url": "https://www.nextflow.io/docs/latest/install.html"
+ },
+ "sopalib": {
+  "authors": "prism-oncology",
+  "year": 2026,
+  "title": "Sopa Python package: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/prism-oncology/sopa"
+ },
+ "sopanf": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/sopa: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/nf-core/sopa"
+ },
+ "sopatest": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/sopa: test profile configuration",
+  "venue": "Configuration file",
+  "how": "File read, accessed 2026-11-26.",
+  "url": "https://github.com/nf-core/sopa/blob/master/conf/test.config"
+ },
+ "sopausage": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/sopa: usage",
+  "venue": "Documentation",
+  "how": "Documentation page read, accessed 2026-11-26.",
+  "url": "https://github.com/nf-core/sopa/blob/master/docs/usage.md"
+ }
+}

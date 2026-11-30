@@ -1,0 +1,90 @@
+{
+ "cable2022": {
+  "authors": "Cable DM, Murray E, Zou LS, et al., Irizarry RA",
+  "year": 2022,
+  "title": "Robust decomposition of cell type mixtures in spatial transcriptomics",
+  "venue": "Nature Biotechnology 40:517",
+  "doi": "10.1038/s41587-021-00830-w",
+  "how": "Peer-reviewed. Abstract and relevant passages of the PubMed Central full text checked."
+ },
+ "kleshchevnikov2022": {
+  "authors": "Kleshchevnikov V, Shmatko A, Dann E, et al., Bayraktar OA",
+  "year": 2022,
+  "title": "Cell2location maps fine-grained cell types in spatial transcriptomics",
+  "venue": "Nature Biotechnology 40:661",
+  "doi": "10.1038/s41587-021-01139-4",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "li2022": {
+  "authors": "Li B, Zhang W, Guo C, et al., Qu K",
+  "year": 2022,
+  "title": "Benchmarking spatial and single-cell transcriptomics integration methods for transcript distribution prediction and cell type deconvolution",
+  "venue": "Nature Methods 19:662",
+  "doi": "10.1038/s41592-022-01480-9",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "maynard2021": {
+  "authors": "Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE",
+  "year": 2021,
+  "title": "Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex",
+  "venue": "Nature Neuroscience 24:425",
+  "doi": "10.1038/s41593-020-00787-0",
+  "how": "Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text."
+ },
+ "nagy2020": {
+  "authors": "Nagy C, Maitra M, Tanti A, et al., Turecki G",
+  "year": 2020,
+  "title": "Single-nucleus transcriptomics of the prefrontal cortex in major depressive disorder implicates oligodendrocyte precursor cells and excitatory neurons",
+  "venue": "Nature Neuroscience 23:771",
+  "doi": "10.1038/s41593-020-0621-y",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "sangaram2024": {
+  "authors": "Sang-Aram C, Browaeys R, Seurinck R, Saeys Y",
+  "year": 2024,
+  "title": "Spotless, a reproducible pipeline for benchmarking cell type deconvolution in spatial transcriptomics",
+  "venue": "eLife 12:RP88431",
+  "doi": "10.7554/eLife.88431",
+  "how": "Peer-reviewed. Abstract and relevant passages of the PubMed Central full text checked."
+ },
+ "li2023deconv": {
+  "authors": "Li H, Zhou J, Li Z, et al., Gao X",
+  "year": 2023,
+  "title": "A comprehensive benchmarking with practical guidelines for cellular deconvolution of spatial transcriptomics",
+  "venue": "Nature Communications 14:1548",
+  "doi": "10.1038/s41467-023-37168-7",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "maden2023": {
+  "authors": "Maden SK, Kwon SH, Huuki-Myers LA, Collado-Torres L, Hicks SC, Maynard KR",
+  "year": 2023,
+  "title": "Challenges and opportunities to computationally deconvolve heterogeneous tissue with varying cell sizes using single-cell RNA-sequencing datasets",
+  "venue": "Genome Biology 24:288",
+  "doi": "10.1186/s13059-023-03123-4",
+  "how": "Peer-reviewed review. Abstract only checked."
+ },
+ "elosuabayes2021": {
+  "authors": "Elosua-Bayes M, Nieto P, Mereu E, Gut I, Heyn H",
+  "year": 2021,
+  "title": "SPOTlight: seeded NMF regression to deconvolute spatial transcriptomics spots with single-cell transcriptomes",
+  "venue": "Nucleic Acids Research 49:e50",
+  "doi": "10.1093/nar/gkab043",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "biancalani2021": {
+  "authors": "Biancalani T, Scalia G, Buffoni L, et al., Regev A",
+  "year": 2021,
+  "title": "Deep learning and alignment of spatially resolved single-cell transcriptomes with Tangram",
+  "venue": "Nature Methods 18:1352",
+  "doi": "10.1038/s41592-021-01264-7",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "ma2022card": {
+  "authors": "Ma Y, Zhou X",
+  "year": 2022,
+  "title": "Spatially informed cell-type deconvolution for spatial transcriptomics",
+  "venue": "Nature Biotechnology 40:1349",
+  "doi": "10.1038/s41587-022-01273-7",
+  "how": "Peer-reviewed. Abstract only checked."
+ }
+}

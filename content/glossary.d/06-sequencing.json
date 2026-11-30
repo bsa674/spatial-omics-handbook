@@ -1,0 +1,16 @@
+{
+ "read": "One stretch of sequence reported by a sequencer.",
+ "cluster": "In sequencing, a small patch of identical DNA copies that gives a signal bright enough to image; in analysis, a group of similar cells or locations.",
+ "phred score": "A base quality score equal to minus ten times the base-10 logarithm of the estimated error probability.",
+ "cdna": "Complementary DNA, a DNA copy made from RNA by reverse transcriptase.",
+ "reverse transcription": "Making a DNA copy of an RNA.",
+ "poly(a) tail": "A run of A bases added to the 3' end of most animal messenger RNAs.",
+ "library": "The collection of DNA molecules, with adapters, prepared for sequencing.",
+ "pcr": "Polymerase chain reaction: repeated heating and cooling cycles that copy DNA many times.",
+ "umi": "Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised.",
+ "sequencing saturation": "The share of reads that repeat molecules already seen.",
+ "spatial barcode": "A known DNA sequence that stands for a position in the sample.",
+ "fastq": "A text format holding sequencing reads and a quality score for every base.",
+ "alignment": "Finding where in a reference sequence a read matches.",
+ "count matrix": "A table of the number of molecules of each gene in each cell or location."
+}

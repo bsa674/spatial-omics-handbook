@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Region-of-interest methods · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li aria-current="page"><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Region-of-interest methods</h1>
+<p class="lede">Not every question needs a map of everything. Often you already know which structures matter and want a good molecular profile of each. Region-of-interest methods let you choose a place first, by looking at it, and measure it second.</p>
+<p class="meta">Chapter 20. Reading time about 10 minutes. Helpful first: <a href="03-cells-tissues.html">cells, tissues and histology</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain how laser capture microdissection, GeoMx DSP, Tomo-seq and light-based tagging select material.</li>
+<li>Say what each one reports and what spatial information it loses.</li>
+<li>Read a limit-of-detection statement without over-trusting it.</li>
+<li>Plan how many regions and how many subjects a study needs to separate.</li>
+<li>Decide when a region-level method beats a map.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented or illustrative numbers.</p>
+<h2 id="the-idea">The idea</h2>
+<p>A <button type="button" class="term" data-def="An area chosen on an image to be measured as one unit.">region of interest</button> (ROI) is an area you pick on an image: a tumour nest, a kidney glomerulus, one layer of cortex. Everything inside it is measured together. You give up knowing where within the region a molecule was, and you give up everything outside. In return, material from many cells is pooled, and your measurement effort goes exactly where the question is. <span class="tag general">general knowledge</span></p>
+<p>Compare this with the capture arrays of <a href="18-spot-arrays.html">chapters 18</a> and <a href="19-high-resolution.html">19</a>, which sample a whole area on a fixed grid that knows nothing about anatomy.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 330" role="img" aria-labelledby="roi-t">
+<title id="roi-t">Four ways to get molecules from a chosen place: cut it out with a laser, release tags from it with light, slice the whole sample serially, or mark its cells with light and sort them later.</title>
+<g fill="#121822" stroke="#93a0b3"><rect x="20" y="80" width="190" height="120"/><rect x="243" y="80" width="190" height="120"/><rect x="466" y="80" width="190" height="120"/><rect x="689" y="80" width="190" height="120"/></g>
+<circle cx="115" cy="140" r="34" fill="none" stroke="#ff6bd0" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="338" cy="140" r="34" fill="none" stroke="#47d7ff" stroke-width="3"/>
+<g stroke="#47d7ff" stroke-width="2" fill="none"><path d="M318 90l8 22M338 86v26M358 90l-8 22"/></g>
+<g fill="#ffd84a"><circle cx="322" cy="135" r="4"/><circle cx="342" cy="147" r="4"/><circle cx="352" cy="130" r="4"/></g>
+<path d="M498 80v120M530 80v120M562 80v120M594 80v120M626 80v120" stroke="#6ee7a0" stroke-width="2"/>
+<g fill="#6ee7a0"><circle cx="760" cy="125" r="12"/><circle cx="785" cy="150" r="12"/><circle cx="755" cy="165" r="12"/></g>
+<g fill="none" stroke="#93a0b3" stroke-width="2"><circle cx="830" cy="115" r="12"/><circle cx="842" cy="168" r="12"/><circle cx="715" cy="110" r="12"/></g>
+<g font-size="15" text-anchor="middle"><text x="115" y="50">cut</text><text x="338" y="50">release by light</text><text x="561" y="50">slice serially</text><text x="784" y="50">mark by light</text><text x="115" y="230">laser removes the</text><text x="115" y="252">outlined piece</text><text x="338" y="230">tags freed only</text><text x="338" y="252">where lit</text><text x="561" y="230">each slice is one</text><text x="561" y="252">position on an axis</text><text x="784" y="230">filled cells are lit,</text><text x="784" y="252">then sorted out</text><text x="450" y="310">In every case a person or a rule decides the place before molecules are read.</text></g>
+</svg>
+<figcaption>Four routes to region-level data. Schematic.</figcaption>
+</figure>
+<h2 id="laser-capture-microdissection">Laser capture microdissection</h2>
+<p><button type="button" class="term" data-def="Using a laser under a microscope to lift chosen cells or regions out of a tissue section.">Laser capture microdissection</button> (LCM) is the oldest of these and still widely used. <span class="tag general">general knowledge</span> The original 1996 version laid a thin plastic film over a tissue section on a slide. A pulse from an infrared (carbon dioxide) laser activated the film above the chosen cells, which stuck to it and could be lifted away<sup class="cite"><a href="#ref-emmertbuck1996" aria-label="Reference 1">1</a></sup>. Other instruments instead use an ultraviolet laser to cut around the target and then collect the freed piece <span class="tag general">general knowledge</span>.</p>
+<p>What you get is a physical sample. Any downstream assay that works with tiny inputs can be used on it. <span class="tag general">general knowledge</span></p>
+<ul>
+<li><strong>RNA.</strong> LCM-seq places fixed captured cells directly into lysis buffer, skipping RNA extraction, and then sequences full-length messenger RNA. The authors showed it on mouse and human post-mortem neurons, down to single captured cells<sup class="cite"><a href="#ref-nichterwitz2016" aria-label="Reference 2">2</a></sup>. Geo-seq is a published protocol combining LCM with single-cell RNA sequencing methods to profile small numbers of cells; sample to sequence takes about five days<sup class="cite"><a href="#ref-chen2017geoseq" aria-label="Reference 3">3</a></sup>.</li>
+<li><strong>Protein.</strong> <button type="button" class="term" data-def="A workflow that picks cells from images, cuts them out with a laser and analyses their proteins by mass spectrometry.">Deep Visual Proteomics</button> uses image analysis based on artificial intelligence to choose cells or nuclei, cuts them out automatically with a laser, and analyses them by very sensitive mass spectrometry. In archived melanoma tissue it traced protein changes from normal melanocytes to invasive cancer<sup class="cite"><a href="#ref-mund2022" aria-label="Reference 4">4</a></sup>. <a href="25-ms-proteomics.html">Chapter 25</a> goes further.</li>
+</ul>
+<p>The costs: cutting is slow compared with array capture, tiny samples lose material at every transfer, the heat or light and the time on the microscope stage can damage molecules, and cells above or below the target in the section come along. <span class="tag general">general knowledge</span></p>
+<h2 id="geomx-digital-spatial-profiler">GeoMx Digital Spatial Profiler</h2>
+<p><button type="button" class="term" data-def="A method that frees DNA tags from antibodies or probes by shining light on chosen areas, then counts the tags.">Digital Spatial Profiling</button> (DSP) does not cut anything out. Antibodies or RNA <button type="button" class="term" data-def="A short synthetic DNA strand designed to bind one chosen sequence.">probes</button> are each joined to a DNA tag through a <button type="button" class="term" data-def="A chemical bond that breaks when light of a suitable wavelength shines on it.">photocleavable linker</button>, a bond that light breaks. The slide is stained with a few fluorescent markers so you can see the tissue. You draw regions, the instrument shines ultraviolet light on one of them, the tags released there are collected and counted<sup class="cite"><a href="#ref-zimmerman2022" aria-label="Reference 5">5</a></sup>, and then it moves to the next. The method works on <button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button> sections<sup class="cite"><a href="#ref-merritt2020" aria-label="Reference 6">6</a></sup>.</p>
+<p>The first paper, from the company that developed it, described regions from 1 to about 5,000 cells and profiled up to 44 proteins and 96 genes using a barcode counter, or 1,412 genes using sequencing. RNA detection was feasible down to about 600 individual transcripts in a region<sup class="cite"><a href="#ref-merritt2020" aria-label="Reference 6">6</a></sup>.</p>
+<p>A region can be split by marker. For instance, light can be directed only at pixels stained as epithelium, then only at the rest, giving two profiles from the same area. Each lit area is often called an <button type="button" class="term" data-def="The exact set of pixels lit to release tags for one profile.">area of illumination</button>. <span class="tag general">general knowledge</span> The split is only as clean as the stain and the optics: cells are three-dimensional and interleaved, so some signal crosses over. <span class="tag general">general knowledge</span></p>
+<h3 id="whole-transcriptome-panels-and-reading-quot-detected-quot">Whole transcriptome panels, and reading &quot;detected&quot;</h3>
+<p>A later paper, also with company authors, extended DSP to probe sets covering most protein-coding genes: 18,815 probes for human, with 139 <button type="button" class="term" data-def="A probe against a sequence that should not be present, used to measure false signal.">negative control probes</button> that target sequences absent from the samples<sup class="cite"><a href="#ref-zimmerman2022" aria-label="Reference 5">5</a></sup>.</p>
+<p>A gene was called detected when its count rose above a threshold set from those negative probes (two standard deviations above their geometric mean). In tests on cell line pellets, compared with bulk RNA sequencing of the same lines, sensitivity for expressed genes with the human panel depended strongly on region size<sup class="cite"><a href="#ref-zimmerman2022" aria-label="Reference 5">5</a></sup>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Region diameter</th>
+<th>Sensitivity, human panel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>50 µm</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>200 µm</td>
+<td>68%</td>
+</tr>
+<tr>
+<td>400 µm</td>
+<td>81%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The authors reported specificity above 95% at this threshold, and noted that very lowly expressed genes were not well quantified in very small regions<sup class="cite"><a href="#ref-zimmerman2022" aria-label="Reference 5">5</a></sup>. These are cell pellets, not your tissue. For small regions, an undetected gene is weak evidence of absence.</p>
+<p>Why size matters follows from area. A 200 µm circle covers about 31,000 µm². If each cell occupies about 100 µm² of section <span class="tag teach">teaching example</span>, that is around 300 cells; a 50 µm circle holds about 20.</p>
+<h2 id="tomo-seq-position-by-slicing">Tomo-seq: position by slicing</h2>
+<p><button type="button" class="term" data-def="RNA sequencing of consecutive whole slices, so that position is given by slice order.">Tomo-seq</button>, or RNA tomography, gets position from the order of slices. A sample is cut into thin frozen sections along one axis, each whole section is sequenced with a low-input method, and the profiles are laid out in order. Combining series cut along different axes, from different individuals of the same stage, lets software reconstruct a 3D pattern <span class="tag general">general knowledge</span>. The method, with mathematical reconstruction, was used to build 3D atlases of zebrafish embryos at three developmental stages<sup class="cite"><a href="#ref-junker2014" aria-label="Reference 7">7</a></sup>.</p>
+<p>It needs no special array or instrument beyond a <button type="button" class="term" data-def="A microtome inside a freezer chamber, for cutting frozen blocks.">cryostat</button> and sequencing. <span class="tag general">general knowledge</span> One series gives a one-dimensional profile: it cannot tell left from right within a slice. The 3D reconstruction is a computed estimate that assumes individuals are alike and can be oriented consistently, which suits embryos far better than tumours. <span class="tag general">general knowledge</span></p>
+<h2 id="tagging-with-light">Tagging with light</h2>
+<p>A family of methods uses light to mark chosen cells so that they can be recognised later.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>What light does</th>
+<th>Sample</th>
+<th>Shown in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TIVA<sup class="cite"><a href="#ref-lovatt2014" aria-label="Reference 8">8</a></sup></td>
+<td>Activates a tag that then captures mRNA</td>
+<td>Live tissue</td>
+<td>Single neurons in culture and in mouse and human tissue</td>
+</tr>
+<tr>
+<td>NICHE-seq<sup class="cite"><a href="#ref-medaglia2017" aria-label="Reference 9">9</a></sup></td>
+<td>Switches on a fluorescent reporter</td>
+<td>Live tissue from reporter mice</td>
+<td>Immune niches in spleen, lymph follicles and tumour</td>
+</tr>
+<tr>
+<td>ZipSeq<sup class="cite"><a href="#ref-hu2020" aria-label="Reference 10">10</a></sup></td>
+<td>Uncages DNA so barcodes can be added to cell surfaces</td>
+<td>Live cells and tissue sections</td>
+<td>Wound healing, lymph node, tumour</td>
+</tr>
+<tr>
+<td>Light-Seq<sup class="cite"><a href="#ref-kishi2022" aria-label="Reference 11">11</a></sup></td>
+<td>Crosslinks DNA barcodes onto cDNA in place</td>
+<td>Fixed cells and tissue</td>
+<td>Mouse retina</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>NICHE-seq</strong> lights up a niche under a two-photon microscope, then profiles the glowing cells by single-cell RNA sequencing<sup class="cite"><a href="#ref-medaglia2017" aria-label="Reference 9">9</a></sup>. The tissue is dissociated and the marked cells are sorted <span class="tag general">general knowledge</span>, so you learn which cells were in the niche but not their arrangement inside it.</p>
+<p><strong>ZipSeq</strong> prints barcodes onto living cells in successive patterns of light, so several regions can be marked in turn and then separated computationally after single-cell sequencing. In a tumour it showed a differentiation trajectory of myeloid and T cells from the periphery inward<sup class="cite"><a href="#ref-hu2020" aria-label="Reference 10">10</a></sup>.</p>
+<p><strong>Light-Seq</strong> barcodes chosen cells in fixed tissue and leaves the sample intact. The authors found markers for a very rare retinal neuron type from only four to eight cells per section<sup class="cite"><a href="#ref-kishi2022" aria-label="Reference 11">11</a></sup>.</p>
+<p>The live-tissue methods need cells that stay alive during imaging, and NICHE-seq needs genetically engineered animals, so they do not apply to archived human samples. <span class="tag general">general knowledge</span> Selection followed by dissociation also loses fragile cells. <span class="tag general">general knowledge</span></p>
+<h2 id="comparing-the-options">Comparing the options</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Material</th>
+<th>Spatial unit</th>
+<th>Genes chosen in advance?</th>
+<th>Tissue left for reuse? <span class="tag general">general knowledge</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LCM<sup class="cite"><a href="#ref-emmertbuck1996" aria-label="Reference 1">1</a></sup></td>
+<td>Cut pieces</td>
+<td>Drawn shape</td>
+<td>Depends on the assay</td>
+<td>Partly</td>
+</tr>
+<tr>
+<td>GeoMx DSP<sup class="cite"><a href="#ref-merritt2020" aria-label="Reference 6">6</a></sup></td>
+<td>Released tags</td>
+<td>Lit area</td>
+<td>Yes, by probe or antibody panel</td>
+<td>Largely</td>
+</tr>
+<tr>
+<td>Tomo-seq<sup class="cite"><a href="#ref-junker2014" aria-label="Reference 7">7</a></sup></td>
+<td>Whole slices</td>
+<td>Slice</td>
+<td>No <span class="tag general">general knowledge</span></td>
+<td>No</td>
+</tr>
+<tr>
+<td>Light tagging (table above)</td>
+<td>Marked cells</td>
+<td>Lit pattern</td>
+<td>No <span class="tag general">general knowledge</span></td>
+<td>Varies</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="when-a-region-is-the-right-choice">When a region is the right choice</h2>
+<p>Choose a region-level method when <span class="tag general">general knowledge</span>:</p>
+<ul>
+<li>the structure is known and visible, such as glomeruli, tumour margin or germinal centres;</li>
+<li>you want to compare that structure across many patients;</li>
+<li>samples are archived and many, and mapping every square millimetre would cost too much;</li>
+<li>the readout needs more material than a single cell gives, as proteomics often does.</li>
+</ul>
+<p>Choose a map when you do not know which places matter, when the arrangement of individual cells is the question, or when structures cannot be recognised with the stains you have. <span class="tag general">general knowledge</span></p>
+<h3 id="design-count-subjects-not-regions">Design: count subjects, not regions</h3>
+<p>Suppose you compare responders with non-responders, with 8 patients per group, 4 regions per patient and 2 segments per region <span class="tag teach">teaching example</span>. That makes 128 profiles but only 16 independent subjects. Regions from one patient resemble each other, so treating all 128 as independent makes differences look far more certain than they are. Use a <button type="button" class="term" data-def="A statistical model with terms for both the effects of interest and the grouping of observations, such as by individual.">mixed model</button> with patient as a grouping term, or add the counts up per patient and segment (<button type="button" class="term" data-def="Adding up counts from many cells of one individual, so that each individual gives one profile.">pseudobulk</button>) first. <span class="tag general">general knowledge</span></p>
+<p>Also decide the rules for placing regions before looking at the results, ideally by someone who does not know the patient group. Hand-picked regions can encode the conclusion you hoped for. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: mixtures inside a region</summary>
+<p>A region of 300 cells is a small bulk sample. If group A's regions contain more immune cells than group B's, immune genes will differ even if no cell changed its behaviour <span class="tag teach">teaching example</span>. Splitting by marker reduces this, deconvolution against a single-cell reference can estimate what remains, and counting nuclei per region tells you how much material each profile came from. Also check each region's background: counts from negative control probes that rise in some slides but not others can create apparent differences, especially for weakly expressed genes. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;GeoMx gives single-cell data.&quot;</strong> It gives one profile per lit area. A very small area can be one cell, but sensitivity falls as areas shrink.</li>
+<li><strong>&quot;A marker-based segment is a pure cell type.&quot;</strong> It is enriched for it.</li>
+<li><strong>&quot;Not detected means not expressed.&quot;</strong> It means not above the background threshold.</li>
+<li><strong>&quot;Region methods are obsolete now that maps are fine-grained.&quot;</strong> They answer a different question and remain practical for large cohorts. <span class="tag general">general knowledge</span></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. What does DSP remove from the slide, and what stays?</summary>
+<p>The released DNA tags are removed and counted; the tissue stays on the slide.</p>
+</details>
+<details class="answer"><summary>2. Why can one Tomo-seq series not give a 2D map?</summary>
+<p>Each whole slice is pooled, so only the position along the cutting axis is known.</p>
+</details>
+<details class="answer"><summary>3. You need protein profiles of a few hundred morphologically odd nuclei in archived tissue. Which route fits?</summary>
+<p>Image-guided laser microdissection with mass spectrometry, as in Deep Visual Proteomics.</p>
+</details>
+<details class="answer"><summary>4. A study reports 128 regions from 16 patients. What is the sample size for comparing patient groups?</summary>
+<ol start="16">
+<li>The regions help estimate each patient's value but are not independent subjects.</li>
+</ol>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Apart from the DSP whole-transcriptome paper, whose relevant passages were read, sources were checked at abstract level.</li>
+<li>Current GeoMx products, panel sizes, ownership and vendor specifications were not checked.</li>
+<li>Independent benchmarks comparing DSP with other methods are not reviewed here.</li>
+<li>Descriptions of ultraviolet laser cutting and of segment splitting by marker are background knowledge.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-emmertbuck1996">Emmert-Buck MR, Bonner RF, Smith PD, et al., Liotta LA (1996). Laser capture microdissection. <i>Science 274:998</i>. <a href="https://doi.org/10.1126/science.274.5289.998">10.1126/science.274.5289.998</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-nichterwitz2016">Nichterwitz S, Chen G, Aguila Benitez J, et al., Hedlund E (2016). Laser capture microscopy coupled with Smart-seq2 for precise spatial transcriptomic profiling. <i>Nature Communications 7:12139</i>. <a href="https://doi.org/10.1038/ncomms12139">10.1038/ncomms12139</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-chen2017geoseq">Chen J, Suo S, Tam PP, et al., Jing N (2017). Spatial transcriptomic analysis of cryosectioned tissue samples with Geo-seq. <i>Nature Protocols 12:566</i>. <a href="https://doi.org/10.1038/nprot.2017.003">10.1038/nprot.2017.003</a><span class="how">Peer-reviewed protocol. Checked against the PubMed abstract.</span></li>
+<li id="ref-mund2022">Mund A, Coscia F, Kriston A, et al., Mann M (2022). Deep Visual Proteomics defines single-cell identity and heterogeneity. <i>Nature Biotechnology 40:1231</i>. <a href="https://doi.org/10.1038/s41587-022-01302-5">10.1038/s41587-022-01302-5</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-zimmerman2022">Zimmerman SM, Fropf R, Kulasekara BR, et al., Beechem JM (2022). Spatially resolved whole transcriptome profiling in human and mouse tissue using Digital Spatial Profiling. <i>Genome Research 32:1892</i>. <a href="https://doi.org/10.1101/gr.276206.121">10.1101/gr.276206.121</a><span class="how">Peer-reviewed. Company authors. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+<li id="ref-merritt2020">Merritt CR, Ong GT, Church SE, et al., Beechem JM (2020). Multiplex digital spatial profiling of proteins and RNA in fixed tissue. <i>Nature Biotechnology 38:586</i>. <a href="https://doi.org/10.1038/s41587-020-0472-9">10.1038/s41587-020-0472-9</a><span class="how">Peer-reviewed. Checked against the PubMed abstract. Most authors are at the company selling the method.</span></li>
+<li id="ref-junker2014">Junker JP, Noël ES, Guryev V, et al., van Oudenaarden A (2014). Genome-wide RNA tomography in the zebrafish embryo. <i>Cell 159:662</i>. <a href="https://doi.org/10.1016/j.cell.2014.09.038">10.1016/j.cell.2014.09.038</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-lovatt2014">Lovatt D, Ruble BK, Lee J, et al., Eberwine J (2014). Transcriptome in vivo analysis (TIVA) of spatially defined single cells in live tissue. <i>Nature Methods 11:190</i>. <a href="https://doi.org/10.1038/nmeth.2804">10.1038/nmeth.2804</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-medaglia2017">Medaglia C, Giladi A, Stoler-Barak L, et al., Amit I (2017). Spatial reconstruction of immune niches by combining photoactivatable reporters and scRNA-seq. <i>Science 358:1622</i>. <a href="https://doi.org/10.1126/science.aao4277">10.1126/science.aao4277</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-hu2020">Hu KH, Eichorst JP, McGinnis CS, et al., Krummel MF (2020). ZipSeq: barcoding for real-time mapping of single cell transcriptomes. <i>Nature Methods 17:833</i>. <a href="https://doi.org/10.1038/s41592-020-0880-2">10.1038/s41592-020-0880-2</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-kishi2022">Kishi JY, Liu N, West ER, et al., Yin P (2022). Light-Seq: light-directed in situ barcoding of biomolecules in fixed cells and tissues for spatially indexed sequencing. <i>Nature Methods 19:1393</i>. <a href="https://doi.org/10.1038/s41592-022-01604-1">10.1038/s41592-022-01604-1</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="19-high-resolution.html">Previous: 19. High-resolution arrays</a><a href="21-imaging-free.html">Next: 21. Imaging-free methods</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

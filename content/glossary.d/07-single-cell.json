@@ -1,0 +1,22 @@
+{
+"single-cell rna sequencing": "Measuring the RNA of many cells while keeping track of which cell each molecule came from; often written scRNA-seq.",
+"dissociation": "Breaking a tissue into a suspension of separate cells, usually with enzymes and mechanical force.",
+"droplet": "A tiny water drop in oil that acts as a separate reaction chamber for one cell.",
+"cell barcode": "A short DNA sequence shared by all molecules captured in one droplet, used to group reads by cell.",
+"umi": "Unique molecular identifier: a short random sequence that tags one original molecule so that copies made later are counted once.",
+"count matrix": "A table with one row per cell and one column per gene (or the reverse), holding the number of molecules detected.",
+"library": "The prepared collection of DNA fragments that is loaded onto a sequencer.",
+"doublet": "Two cells that were captured together and are mistakenly recorded as one.",
+"ambient rna": "RNA floating free in the cell suspension that gets captured along with real cells.",
+"quality control": "Checks that find and remove poor measurements before analysis.",
+"normalisation": "Adjusting counts so that cells measured with different total numbers of molecules can be compared.",
+"highly variable genes": "Genes whose counts differ between cells more than expected for their average level.",
+"principal component analysis": "A method that replaces many correlated measurements with a few new axes that keep as much of the variation as possible.",
+"k-nearest-neighbour graph": "A network in which each cell is linked to the k cells most similar to it.",
+"clustering": "Grouping cells so that members of a group are more alike than cells in different groups.",
+"umap": "Uniform manifold approximation and projection: a method that draws high-dimensional data as a two-dimensional map.",
+"annotation": "Giving each cluster or cell a biological name, such as a cell type.",
+"marker gene": "A gene whose expression helps to recognise a particular cell type or state.",
+"chromatin accessibility": "How open a stretch of DNA is to proteins, which hints at whether it is being used.",
+"antibody": "A protein that binds one particular target, used here as a detector for another protein."
+}

@@ -1,0 +1,31 @@
+<figure class="diagram">
+<svg viewBox="0 0 900 300" role="img">
+<title>Two RNA molecules receive different UMIs, are copied unequally by PCR, and are counted as two</title>
+<g stroke-width="8" fill="none">
+<path d="M40 90 H150" stroke="#47d7ff"/><path d="M150 90 H185" stroke="#ffd84a"/>
+<path d="M40 200 H150" stroke="#47d7ff"/><path d="M150 200 H185" stroke="#ff6bd0" stroke-dasharray="9 4"/>
+<path d="M360 40 H470 M360 65 H470 M360 90 H470 M360 115 H470 M360 140 H470" stroke="#47d7ff"/>
+<path d="M470 40 H505 M470 65 H505 M470 90 H505 M470 115 H505 M470 140 H505" stroke="#ffd84a"/>
+<path d="M360 200 H470 M360 225 H470" stroke="#47d7ff"/>
+<path d="M470 200 H505 M470 225 H505" stroke="#ff6bd0" stroke-dasharray="9 4"/>
+</g>
+<g fill="none" stroke="#93a0b3" stroke-width="2">
+<path d="M215 90 H335 M325 82 L337 90 L325 98"/>
+<path d="M215 200 H335 M325 192 L337 200 L325 208"/>
+<path d="M535 140 H625 M615 132 L627 140 L615 148"/>
+</g>
+<rect x="650" y="90" width="210" height="100" rx="8" fill="#121822" stroke="#6ee7a0" stroke-width="2"/>
+<g font-size="15" fill="currentColor" text-anchor="middle">
+<text x="112" y="65">molecule 1, UMI X</text>
+<text x="112" y="175">molecule 2, UMI Y</text>
+<text x="275" y="75">PCR</text>
+<text x="275" y="185">PCR</text>
+<text x="432" y="22">5 reads with X</text>
+<text x="432" y="262">2 reads with Y</text>
+<text x="755" y="125">collapse by UMI</text>
+<text x="755" y="152">7 reads</text>
+<text x="755" y="175">= 2 molecules</text>
+</g>
+</svg>
+<figcaption>Solid tags are UMI X, broken tags UMI Y. Unequal copying changes the number of reads but not the number of distinct UMIs.</figcaption>
+</figure>

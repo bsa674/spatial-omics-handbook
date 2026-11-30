@@ -1,0 +1,13 @@
+{
+ "region of interest": "An area chosen on an image to be measured as one unit.",
+ "deep visual proteomics": "A workflow that picks cells from images, cuts them out with a laser and analyses their proteins by mass spectrometry.",
+ "digital spatial profiling": "A method that frees DNA tags from antibodies or probes by shining light on chosen areas, then counts the tags.",
+ "photocleavable linker": "A chemical bond that breaks when light of a suitable wavelength shines on it.",
+ "area of illumination": "The exact set of pixels lit to release tags for one profile.",
+ "tomo-seq": "RNA sequencing of consecutive whole slices, so that position is given by slice order.",
+ "laser capture microdissection": "Using a laser under a microscope to lift chosen cells or regions out of a tissue section.",
+ "negative control probe": "A probe against a sequence that should not be present, used to measure false signal.",
+ "cryostat": "A microtome inside a freezer chamber, for cutting frozen blocks.",
+ "mixed model": "A statistical model with terms for both the effects of interest and the grouping of observations, such as by individual.",
+ "pseudobulk": "Adding up counts from many cells of one individual, so that each individual gives one profile."
+}

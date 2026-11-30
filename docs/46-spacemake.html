@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>spacemake · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li aria-current="page"><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>spacemake: from reads to a spatial count matrix</h1>
+<p class="lede">Sequencing-based methods produce reads, each carrying a barcode that stands for a place. A pipeline must read the barcode, map the rest to a genome and count. spacemake does this for several technologies with one configuration system.</p>
+<p class="meta">Chapter 46. Reading time about 6 minutes. Helpful first: <a href="06-sequencing.html">sequencing and barcodes</a>, <a href="18-spot-arrays.html">spot and bead arrays</a> and <a href="19-high-resolution.html">high-resolution arrays</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Follow a read from FASTQ file to a place in a count matrix.</li>
+<li>Say what a barcode flavour, a run mode and a puck mean in spacemake.</li>
+<li>Set up a project, a species and a sample.</li>
+<li>Know the hardware limits before you start.</li>
+<li>Compare it with the Nextflow route for Visium.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background or advice not checked against a source here. <strong>Nothing in this chapter was installed or run.</strong></p>
+<h2 id="the-problem">The problem</h2>
+<p>Processing software was often tied to one technology. spacemake, built with Snakemake and Python, aims to handle Visium, Slide-seq, Seq-scope and other sequencing methods, and to run several samples at once even when they come from different methods<sup class="cite"><a href="#ref-sztanka2022" aria-label="Reference 1">1</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goes in</td>
+<td>Paired <button type="button" class="term" data-def="A text format holding sequencing reads and a quality score for every base.">FASTQ</button> files, a genome and gene annotation, the barcode positions, optionally an image<sup class="cite"><a href="#ref-sztanka2022" aria-label="Reference 1">1</a>,<a href="#ref-spacemakedoc" aria-label="Reference 2">2</a></sup></td>
+</tr>
+<tr>
+<td>Comes out</td>
+<td>A count matrix per spatial unit, clustering and a web report<sup class="cite"><a href="#ref-sztanka2022" aria-label="Reference 1">1</a></sup></td>
+</tr>
+<tr>
+<td>Not included</td>
+<td>Segmentation of cells from your images in the basic route, and study-level comparisons <span class="tag general">general knowledge</span></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram">
+<svg viewBox="0 0 900 212" role="img" aria-labelledby="fl46-t">
+<title id="fl46-t">Flow of spacemake. Steps in order: raw reads (FASTQ); extract barcodes (CB and UMI); trim and map (Dropseq-tools, STAR); count matrix (per spatial unit); mesh or bins (hexagons, circles); filter, cluster (Scanpy); report (web page).</title>
+<rect x="16" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#93a0b3" stroke-width="2.5" stroke-dasharray="2 5"/><rect x="242" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="468" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="694" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="694" y="124" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="468" y="124" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="242" y="124" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/>
+<path class="flow" d="M206 50H242M432 50H468M658 50H694M789 88V124M694 162H658M468 162H432" stroke="#6ee7a0" stroke-width="3" fill="none"/>
+<path d="M233 43L242 50L233 57M459 43L468 50L459 57M685 43L694 50L685 57M782 115L789 124L796 115M667 155L658 162L667 169M441 155L432 162L441 169" stroke="#6ee7a0" stroke-width="3" fill="none"/>
+<g font-size="15" text-anchor="middle"><text x="111" y="45">raw reads</text><text x="111" y="69" font-size="14">FASTQ</text><text x="337" y="45">extract barcodes</text><text x="337" y="69" font-size="14">CB and UMI</text><text x="563" y="45">trim and map</text><text x="563" y="69" font-size="14">Dropseq-tools, STAR</text><text x="789" y="45">count matrix</text><text x="789" y="69" font-size="14">per spatial unit</text><text x="789" y="157">mesh or bins</text><text x="789" y="181" font-size="14">hexagons, circles</text><text x="563" y="157">filter, cluster</text><text x="563" y="181" font-size="14">Scanpy</text><text x="337" y="157">report</text><text x="337" y="181" font-size="14">web page</text></g>
+</svg>
+<figcaption>Follow the moving line from the first box. Solid box: run by software in this pipeline. Long dashes: done by a person. Dots: input, output or an outside tool.</figcaption>
+</figure>
+<h2 id="step-by-step">Step by step</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What happens<sup class="cite"><a href="#ref-sztanka2022" aria-label="Reference 1">1</a></sup></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Extract</td>
+<td>The spatial barcode and the <button type="button" class="term" data-def="Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised.">UMI</button> are cut from one read, according to the declared layout, and attached to the other read</td>
+</tr>
+<tr>
+<td>Trim and map</td>
+<td>Dropseq-tools removes adapters and tails; STAR maps to the genome</td>
+</tr>
+<tr>
+<td>Assign genes</td>
+<td>Each mapped read is labelled with the gene it falls in; a read matching several genes is discarded</td>
+</tr>
+<tr>
+<td>Count</td>
+<td>Unique molecules per gene per barcode</td>
+</tr>
+<tr>
+<td>Pool (optional)</td>
+<td>Neighbouring barcodes can be summed into a mesh of hexagons or circles</td>
+</tr>
+<tr>
+<td>Analyse</td>
+<td>Filtering and clustering with Scanpy; reports made with R Markdown</td>
+</tr>
+</tbody>
+</table></div>
+<p>Extra modules cover joining histology images, merging replicates, long reads for troubleshooting, mapping a single-cell reference with novoSpaRc, and <strong>saturation analysis</strong><sup class="cite"><a href="#ref-sztanka2022" aria-label="Reference 1">1</a></sup>. In the last, the reads are subsampled in steps to see whether more sequencing would still add molecules<sup class="cite"><a href="#ref-sztanka2022" aria-label="Reference 1">1</a></sup>.</p>
+<h2 id="run-it-yourself">Run it yourself</h2>
+<p>This pipeline needs Linux and a large machine. A figure of at least 128 GB of memory appeared in search-result text for a related tutorial, but it was <strong>not confirmed</strong> on the page itself; treat memory as the first thing to check. Setup is on <a href="00-setup.html">Set up and download</a>. The commands follow the documentation<sup class="cite"><a href="#ref-spacemakedoc" aria-label="Reference 2">2</a></sup> and <strong>have not been tried</strong>.</p>
+<p>The documented route that needs the least installing uses a ready-made Apptainer image:</p>
+<pre><code class="language-bash">wget https://bimsbstatic.mdc-berlin.de/rajewsky/containers/spacemake/smmain.sif
+alias spacemake=&quot;apptainer run -B /tmp --writable-tmpfs $PWD/smmain.sif&quot;
+
+mkdir my_project &amp;&amp; cd my_project
+spacemake init                       # with conda installs, add --dropseq-tools &lt;folder&gt;
+
+spacemake config add_species --name mouse \
+    --sequence genome.fa --annotation genes.gtf
+
+spacemake projects add-sample \
+    --project-id demo --sample-id s1 \
+    --R1 s1_R1.fastq.gz --R2 s1_R2.fastq.gz \
+    --species mouse --puck &lt;puck name&gt; \
+    --run-mode &lt;mode&gt; --barcode-flavor &lt;flavour&gt;
+
+spacemake run --cores 8 --keep-going
+</code></pre>
+<p>The words to understand:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>barcode flavour</td>
+<td>Where in the reads the barcode and UMI sit</td>
+</tr>
+<tr>
+<td>run mode</td>
+<td>A named set of processing choices</td>
+</tr>
+<tr>
+<td>puck</td>
+<td>The surface layout: the size of its spots or beads and area</td>
+</tr>
+</tbody>
+</table></div>
+<p>List what ships with the software before inventing your own<sup class="cite"><a href="#ref-spacemakedoc" aria-label="Reference 2">2</a></sup>:</p>
+<pre><code class="language-bash">spacemake config list-barcode-flavors
+spacemake config list-run-modes
+spacemake run --cores 8 --dryrun       # show the commands without running them
+</code></pre>
+<p>Settings to play with: the mesh type and size, the filtering thresholds in a run mode, whether intronic and multi-mapping reads are counted, and <code>spacemake run downsample</code> for saturation<sup class="cite"><a href="#ref-sztanka2022" aria-label="Reference 1">1</a>,<a href="#ref-spacemakedoc" aria-label="Reference 2">2</a></sup>.</p>
+<p>No small public example run was identified that fits an ordinary computer. The repository contains tiny data for its unit tests, run with <code>python spacemake/unittests.py</code><sup class="cite"><a href="#ref-spacemakerepo" aria-label="Reference 3">3</a></sup>. For your own trial, start with a few million reads subsampled from a public dataset. <span class="tag general">general knowledge</span></p>
+<h2 id="a-lighter-route-for-visium-nf-core-spatialvi">A lighter route for Visium: nf-core/spatialvi</h2>
+<p>nf-core/spatialvi is a Nextflow pipeline for Visium data, starting either from reads, by running Space Ranger, or from Space Ranger's output<sup class="cite"><a href="#ref-spatialvi" aria-label="Reference 4">4</a></sup>. Its built-in test uses a small human reference and is capped at 4 processors, 12 GB and one hour<sup class="cite"><a href="#ref-spatialvitest" aria-label="Reference 5">5</a></sup>.</p>
+<pre><code class="language-bash">nextflow run nf-core/spatialvi -r dev -profile test,docker --outdir results_test
+</code></pre>
+<p>Cautions<sup class="cite"><a href="#ref-spatialvi" aria-label="Reference 4">4</a></sup>:</p>
+<ul>
+<li>On 26 November 2026 the current pipeline had <strong>no release</strong>. The only release tag, 0.1.0 from 2023, is an earlier pipeline by other authors under the same name. The command above uses the development branch, which can change at any time.</li>
+<li>Space Ranger needs about 64 GB and 8 threads when run on real reads.</li>
+<li>To start from processed data, the samplesheet has two columns, <code>sample</code> and <code>spaceranger_dir</code>.</li>
+</ul>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>spacemake</th>
+<th>nf-core/spatialvi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Technologies</td>
+<td>Several, configurable</td>
+<td>Visium, including HD</td>
+</tr>
+<tr>
+<td>Aligner</td>
+<td>STAR with Dropseq-tools</td>
+<td>Space Ranger</td>
+</tr>
+<tr>
+<td>Engine</td>
+<td>Snakemake</td>
+<td>Nextflow</td>
+</tr>
+<tr>
+<td>Release</td>
+<td>0.9.6, October 2026</td>
+<td>None yet</td>
+</tr>
+<tr>
+<td>Licence</td>
+<td>GPL-2.0</td>
+<td>MIT (Space Ranger has its own)</td>
+</tr>
+</tbody>
+</table></div>
+<p>No head-to-head comparison was found. <span class="tag general">general knowledge</span></p>
+<h2 id="maintenance-and-limits">Maintenance and limits</h2>
+<p>spacemake 0.9.6 is dated 30 October 2026<sup class="cite"><a href="#ref-spacemakerepo" aria-label="Reference 3">3</a></sup>. The documentation of its quick start describes version 0.9.1b, so options may have changed<sup class="cite"><a href="#ref-spacemakedoc" aria-label="Reference 2">2</a></sup>. It depends on Dropseq-tools, which is included in the container but must be downloaded separately for other installs<sup class="cite"><a href="#ref-spacemakedoc" aria-label="Reference 2">2</a></sup>.</p>
+<details class="deeper"><summary>Go deeper: why the barcode list matters</summary>
+<p>A read's barcode is matched against the list of barcodes known to be on the surface, with their positions. Sequencing errors mean some barcodes match nothing or two things. How tolerant the matching is trades lost reads against reads placed in the wrong location. A wrong list, or a list for another array, gives an almost empty matrix, which is a useful first symptom. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>A read maps to a gene and a barcode maps to a place</strong>; the two are looked up separately.</li>
+<li><strong>A mesh unit is not a cell.</strong></li>
+<li><strong>Saturation says whether more reads would help</strong>, not whether the tissue was good.</li>
+<li><strong>A test profile that passes does not size your real run.</strong></li>
+<li><strong>Two Visium pipelines may give different counts</strong> from the same reads.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>The matrix is nearly empty but mapping looks fine. What do you check?</summary>
+<p>The barcode layout and the list of barcode positions: reads are probably not being assigned to places.</p>
+</details>
+<details class="answer"><summary>Why discard reads that match several genes?</summary>
+<p>Their gene cannot be decided. The cost is that genes with close relatives are under-counted.</p>
+</details>
+<details class="answer"><summary>The saturation curve is still rising steeply. Meaning?</summary>
+<p>The library holds more molecules than were read, so more sequencing would add counts.</p>
+</details>
+<details class="answer"><summary>What does `--dryrun` give you?</summary>
+<p>The list of steps and commands that would run, a cheap check of the configuration.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>spacemake</td><td>pipeline</td><td><a href="https://github.com/rajewsky-lab/spacemake">github.com/rajewsky-lab/spacemake</a><br><a href="https://spacemake.readthedocs.io/">spacemake.readthedocs.io</a></td></tr>
+<tr><td>nf-core/spatialvi</td><td>pipeline</td><td><a href="https://github.com/nf-core/spatialvi">github.com/nf-core/spatialvi</a><br><a href="https://nf-co.re/spatialvi">nf-co.re/spatialvi</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Nothing was installed or run. The container address was read from the documentation and not fetched.</li>
+<li>The 128 GB figure is unconfirmed. Memory use for human or mouse genomes was not measured.</li>
+<li>Space Ranger's documentation was not read; the maker's site refuses automated fetches.</li>
+<li>Other pipelines for Stereo-seq, Slide-seq and Open-ST exist and are listed in <a href="52-pipelines-compared.html">chapter 52</a>.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-sztanka2022">Sztanka-Toth TR, Jens M, Karaiskos N, Rajewsky N (2022). Spacemake: processing and analysis of large-scale spatial transcriptomics data. <i>GigaScience 11:giac064</i>. <a href="https://doi.org/10.1093/gigascience/giac064">10.1093/gigascience/giac064</a><span class="how">Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.</span></li>
+<li id="ref-spacemakedoc">Rajewsky laboratory (2026). spacemake documentation: installation, initialisation, quick start and running. <i>Documentation</i>. <a href="https://spacemake.readthedocs.io/">https://spacemake.readthedocs.io/</a><span class="how">Documentation page read, accessed 2026-11-26.</span></li>
+<li id="ref-spacemakerepo">rajewsky-lab (2026). spacemake. <i>Software repository</i>. <a href="https://github.com/rajewsky-lab/spacemake">https://github.com/rajewsky-lab/spacemake</a><span class="how">Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.</span></li>
+<li id="ref-spatialvi">nf-core (2026). nf-core/spatialvi, development branch: README and usage. <i>Software repository</i>. <a href="https://github.com/nf-core/spatialvi/tree/dev">https://github.com/nf-core/spatialvi/tree/dev</a><span class="how">Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.</span></li>
+<li id="ref-spatialvitest">nf-core (2026). nf-core/spatialvi: test profile configuration. <i>Configuration file</i>. <a href="https://github.com/nf-core/spatialvi/blob/dev/conf/test.config">https://github.com/nf-core/spatialvi/blob/dev/conf/test.config</a><span class="how">File read, accessed 2026-11-26.</span></li>
+</ol>
+
+<div class="pager"><a href="45-sopa.html">Previous: 45. Sopa</a><a href="47-mcmicro.html">Next: 47. MCMICRO</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

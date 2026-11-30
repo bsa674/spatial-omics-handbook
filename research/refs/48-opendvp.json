@@ -1,0 +1,42 @@
+{
+ "mund2022": {
+  "authors": "Mund A, Coscia F, Kriston A, et al., Mann M",
+  "year": 2022,
+  "title": "Deep Visual Proteomics defines single-cell identity and heterogeneity",
+  "venue": "Nature Biotechnology 40:1231",
+  "doi": "10.1038/s41587-022-01302-5",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "nimo2026": {
+  "authors": "Nimo J, Fritzsche S, Valdes DS, et al., Coscia F",
+  "year": 2026,
+  "title": "OpenDVP: an experimental and computational framework for community-empowered deep visual proteomics",
+  "venue": "Nature Methods 23:2250",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1038/s41592-026-03262-z"
+ },
+ "opendvpdata": {
+  "authors": "openDVP authors",
+  "year": 2026,
+  "title": "openDVP tutorial dataset",
+  "venue": "Zenodo record",
+  "how": "File size and licence read from the record; the contents are as described in the research notes, not opened, accessed 2026-11-26.",
+  "url": "https://zenodo.org/records/15830141"
+ },
+ "opendvpdocs": {
+  "authors": "CosciaLab",
+  "year": 2026,
+  "title": "openDVP tutorials",
+  "venue": "Documentation",
+  "how": "Tutorial titles only checked, accessed 2026-11-26.",
+  "url": "https://coscialab.github.io/openDVP/Tutorials/index.html"
+ },
+ "opendvprepo": {
+  "authors": "CosciaLab",
+  "year": 2026,
+  "title": "openDVP: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/CosciaLab/openDVP"
+ }
+}

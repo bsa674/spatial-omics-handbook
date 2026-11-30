@@ -1,0 +1,82 @@
+{
+ "dong2022": {
+  "authors": "Dong K, Zhang S",
+  "year": 2022,
+  "title": "Deciphering spatial domains from spatially resolved transcriptomics with an adaptive graph attention auto-encoder",
+  "venue": "Nature Communications 13:1739",
+  "doi": "10.1038/s41467-022-29439-6",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "hu2021": {
+  "authors": "Hu J, Li X, Coleman K, et al., Li M",
+  "year": 2021,
+  "title": "SpaGCN: integrating gene expression, spatial location and histology to identify spatial domains and spatially variable genes by graph convolutional network",
+  "venue": "Nature Methods 18:1342",
+  "doi": "10.1038/s41592-021-01255-8",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "kang2025": {
+  "authors": "Kang L, Zhang Q, Qian F, Liang J, Wu X",
+  "year": 2025,
+  "title": "Benchmarking computational methods for detecting spatial domains and domain-specific spatially variable genes from spatial transcriptomics data",
+  "venue": "Nucleic Acids Research 53:gkaf303",
+  "doi": "10.1093/nar/gkaf303",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "long2023": {
+  "authors": "Long Y, Ang KS, Li M, et al., Chen J",
+  "year": 2023,
+  "title": "Spatially informed clustering, integration, and deconvolution of spatial transcriptomics with GraphST",
+  "venue": "Nature Communications 14:1155",
+  "doi": "10.1038/s41467-023-36796-3",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "maynard2021": {
+  "authors": "Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE",
+  "year": 2021,
+  "title": "Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex",
+  "venue": "Nature Neuroscience 24:425",
+  "doi": "10.1038/s41593-020-00787-0",
+  "how": "Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text."
+ },
+ "moffitt2018": {
+  "authors": "Moffitt JR, Bambah-Mukku D, Eichhorn SW, et al., Zhuang X",
+  "year": 2018,
+  "title": "Molecular, spatial, and functional single-cell profiling of the hypothalamic preoptic region",
+  "venue": "Science 362:eaau5324",
+  "doi": "10.1126/science.aau5324",
+  "how": "Peer-reviewed. Checked against the main text; supplement not retrieved."
+ },
+ "schurch2020": {
+  "authors": "Schürch CM, Bhate SS, Barlow GL, et al., Nolan GP",
+  "year": 2020,
+  "title": "Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front",
+  "venue": "Cell 182:1341",
+  "doi": "10.1016/j.cell.2020.07.005",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "singhal2024": {
+  "authors": "Singhal V, Chou N, Lee J, et al., Prabhakar S",
+  "year": 2024,
+  "title": "BANKSY unifies cell typing and tissue domain segmentation for scalable spatial omics data analysis",
+  "venue": "Nature Genetics 56:431",
+  "doi": "10.1038/s41588-024-01664-3",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "yuan2024": {
+  "authors": "Yuan Z, Zhao F, Lin S, et al., Zhao Y",
+  "year": 2024,
+  "title": "Benchmarking spatial clustering methods with spatially resolved transcriptomics data",
+  "venue": "Nature Methods 21:712",
+  "doi": "10.1038/s41592-024-02215-8",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "zhao2021": {
+  "authors": "Zhao E, Stone MR, Ren X, et al., Gottardo R",
+  "year": 2021,
+  "title": "Spatial transcriptomics at subspot resolution with BayesSpace",
+  "venue": "Nature Biotechnology 39:1375",
+  "doi": "10.1038/s41587-021-00935-2",
+  "how": "Peer-reviewed. Abstract only checked."
+ }
+}

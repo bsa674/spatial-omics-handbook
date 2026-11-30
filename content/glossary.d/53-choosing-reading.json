@@ -1,0 +1,8 @@
+{
+ "ffpe": "Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.",
+ "pilot study": "A small trial run made before the main experiment to check that it can work.",
+ "negative control": "A probe or barcode that should match nothing, so that any signal from it measures error.",
+ "pseudoreplication": "Treating measurements from the same individual as if they were independent individuals.",
+ "deconvolution": "Estimating the shares of cell types that make up a mixed measurement.",
+ "foundation model": "A large model pretrained on very large data and then adapted to many tasks."
+}

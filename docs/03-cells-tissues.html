@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Cells, tissues, histology · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li aria-current="page"><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Cells, tissues, histology</h1>
+<p class="lede">Spatial omics measures molecules inside slices of tissue, so every result is a statement about cells, their surroundings and the way the slice was cut. This chapter gives that background from zero.</p>
+<p class="meta">Chapter 3. Reading time about 11 minutes. Helpful first: nothing.</p>
+<div class="stagebox hero" data-scene="tissue" data-label="A block of tissue cut into thin sections, then one section stained and coloured by cell type">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">A block of tissue is cut into thin sections. One section is stained and then coloured by cell type.</p>
+</div>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Name the main parts of a cell and say which molecules are found where.</li>
+<li>Recognise the four basic tissue types and say why real organs mix them.</li>
+<li>Explain how a piece of tissue becomes a stained slide, and what is lost on the way.</li>
+<li>Read an H&amp;E image at a beginner's level and know what a pathologist adds.</li>
+<li>Tell apart &quot;cell type&quot; and &quot;cell state&quot;, and say why neighbours matter.</li>
+</ul>
+<h2 id="the-cell">The cell</h2>
+<p>A <strong>cell</strong> is the smallest unit that can keep itself alive and respond to its surroundings. A human body holds a great many of them: one compilation estimated about 36 trillion in a representative 70 kg man, 28 trillion in a 60 kg woman and 17 trillion in a ten-year-old child, with cells differing widely in size<sup class="cite"><a href="#ref-hatton2023" aria-label="Reference 1">1</a></sup>. These are estimates assembled from published sources, not counts of a person.</p>
+<p>Most animal cells are somewhere between a few and a few tens of micrometres across. <span class="tag general">general knowledge</span> A <strong>micrometre</strong> (µm) is a thousandth of a millimetre. Some are far from round: a nerve cell can send a thin extension over very long distances, and a skeletal muscle fibre is a long cylinder with many nuclei. <span class="tag general">general knowledge</span></p>
+<p>The parts you will meet again are these. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it is</th>
+<th>Why it matters in spatial omics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plasma membrane</td>
+<td>A thin double layer of <button type="button" class="term" data-def="A water-avoiding molecule such as a fat or a membrane phospholipid.">lipid</button> molecules around the cell, studded with proteins</td>
+<td>It is the true cell boundary, often hard to see</td>
+</tr>
+<tr>
+<td><button type="button" class="term" data-def="The contents of a cell between its outer membrane and its nucleus.">Cytoplasm</button></td>
+<td>Everything inside the membrane but outside the nucleus</td>
+<td>Most messenger RNA is translated here</td>
+</tr>
+<tr>
+<td>Nucleus</td>
+<td>A membrane-bound compartment holding the DNA</td>
+<td>Easy to stain, so it anchors many methods for finding cells</td>
+</tr>
+<tr>
+<td>Nucleolus</td>
+<td>A dense body inside the nucleus where ribosome parts are made</td>
+<td>Visible in good stains</td>
+</tr>
+<tr>
+<td>Ribosomes</td>
+<td>Small machines that build proteins from RNA</td>
+<td>Ribosomal RNA is most of a cell's RNA</td>
+</tr>
+<tr>
+<td>Mitochondria</td>
+<td>Compartments that supply much of the cell's chemical energy; they carry their own small DNA</td>
+<td>The share of mitochondrial RNA is used as a quality signal</td>
+</tr>
+<tr>
+<td>Endoplasmic reticulum and Golgi apparatus</td>
+<td>Membrane systems that make, modify and sort proteins and lipids</td>
+<td>Secreted and membrane proteins pass through them</td>
+</tr>
+</tbody>
+</table></div>
+<p>Outside the cells is the <button type="button" class="term" data-def="The meshwork of proteins and sugar-rich molecules outside cells that holds tissue together.">extracellular matrix</button>: a meshwork of proteins such as collagen, with sugar-rich molecules, that holds tissue together and carries signals. <span class="tag general">general knowledge</span> It has no nuclei of its own, and in tissues such as tendon or scar it can fill large areas of a section with few cells in them. <span class="tag general">general knowledge</span></p>
+<p>Red blood cells in mammals lose their nucleus as they mature, so a method that finds cells by their nuclei will not see them. <span class="tag general">general knowledge</span></p>
+<h2 id="tissues">Tissues</h2>
+<p>A <button type="button" class="term" data-def="Cells and their matrix organised to do a particular job.">tissue</button> is a group of cells, with their matrix, that is organised to do a job. Textbooks sort animal tissues into four basic kinds. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Basic type</th>
+<th>What it does</th>
+<th>Typical look</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><button type="button" class="term" data-def="A sheet of tightly joined cells that covers a surface or lines a tube or gland.">Epithelium</button></td>
+<td>Covers surfaces and lines tubes; absorbs and secretes</td>
+<td>Cells packed tightly in sheets, resting on a thin <button type="button" class="term" data-def="A thin sheet of matrix on which an epithelium rests.">basement membrane</button></td>
+<td>Skin surface, gut lining, glands</td>
+</tr>
+<tr>
+<td>Connective tissue</td>
+<td>Supports, connects, stores and defends</td>
+<td>Scattered cells in plenty of matrix</td>
+<td>Dermis, bone, cartilage, fat, blood</td>
+</tr>
+<tr>
+<td>Muscle</td>
+<td>Contracts</td>
+<td>Long cells arranged in bundles</td>
+<td>Skeletal muscle, heart, gut wall</td>
+</tr>
+<tr>
+<td>Nervous tissue</td>
+<td>Carries and processes signals</td>
+<td>Neurons with long processes, plus support cells called glia</td>
+<td>Brain, spinal cord, nerves</td>
+</tr>
+</tbody>
+</table></div>
+<p>An organ combines several of these. The wall of the intestine, for instance, has an epithelial lining, a connective layer under it containing blood vessels and immune cells, and layers of muscle with nerves between them. <span class="tag general">general knowledge</span></p>
+<p>Two words describe how an organ is built. The <strong>parenchyma</strong> is the tissue that does the organ's characteristic work, such as liver cells in the liver. The <button type="button" class="term" data-def="The supporting framework of an organ or tumour: connective tissue, vessels and the cells within them.">stroma</button> is the supporting framework around it. <span class="tag general">general knowledge</span> In tumours, the stroma and the immune cells within it are often as interesting as the cancer cells, which is one reason spatial methods are popular in cancer research. <span class="tag general">general knowledge</span></p>
+<h2 id="from-tissue-to-section">From tissue to section</h2>
+<p>A <button type="button" class="term" data-def="The study of tissue structure under the microscope.">histology</button> <button type="button" class="term" data-def="A thin slice of tissue, usually mounted on a glass slide.">section</button> is a very thin slice of tissue mounted on a glass slide. <strong>Histology</strong> is the study of tissue structure under the microscope. Light passes poorly through a thick lump of tissue, and overlapping layers of cells make an image unreadable, so we cut it thin. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 260" role="img">
+<title>From a piece of tissue to a block, a thin section and a stained slide</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="2">
+<path d="M40 100 Q60 60 110 75 Q165 70 160 125 Q165 170 105 165 Q35 175 40 100 Z"/>
+<rect x="265" y="75" width="140" height="100" rx="4"/>
+<rect x="500" y="85" width="130" height="80"/>
+<rect x="710" y="85" width="160" height="80" rx="4"/>
+</g>
+<path d="M300 125 Q320 95 355 108 Q385 125 360 150 Q315 165 300 125 Z" fill="#0b0f15" stroke="#47d7ff" stroke-width="2"/>
+<path d="M535 125 Q555 95 590 108 Q615 125 595 148 Q550 162 535 125 Z" fill="#0b0f15" stroke="#47d7ff" stroke-width="2"/>
+<path d="M755 125 Q775 95 810 108 Q840 125 815 150 Q770 162 755 125 Z" fill="#0b0f15" stroke="#ff6bd0" stroke-width="2"/>
+<g fill="#47d7ff">
+<circle cx="775" cy="118" r="4"/><circle cx="795" cy="135" r="4"/><circle cx="808" cy="122" r="4"/><circle cx="782" cy="144" r="4"/>
+</g>
+<path d="M395 60 L520 70" stroke="#ffd84a" stroke-width="4" fill="none"/>
+<g fill="none" stroke="#93a0b3" stroke-width="2">
+<path d="M180 125 H245 M235 117 L247 125 L235 133"/>
+<path d="M420 125 H482 M472 117 L484 125 L472 133"/>
+<path d="M645 125 H695 M685 117 L697 125 L685 133"/>
+</g>
+<g font-size="15" fill="currentColor" text-anchor="middle">
+<text x="100" y="205">1. Tissue piece</text>
+<text x="100" y="227">fix or freeze</text>
+<text x="335" y="205">2. Block</text>
+<text x="335" y="227">in wax or OCT</text>
+<text x="565" y="205">3. Thin section</text>
+<text x="565" y="227">a few µm thick</text>
+<text x="790" y="205">4. Slide</text>
+<text x="790" y="227">stained or assayed</text>
+<text x="457" y="40">blade (microtome)</text>
+</g>
+</svg>
+<figcaption>Each step can change the molecules or the shape of the tissue. The section keeps two dimensions well and almost loses the third.</figcaption>
+</figure>
+<p>There are two common routes. <span class="tag general">general knowledge</span></p>
+<p><strong>Formalin-fixed, paraffin-embedded (<button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button>).</strong> The processing steps are preservation, dehydration, clearing and infiltration with paraffin wax<sup class="cite"><a href="#ref-feldman2014" aria-label="Reference 2">2</a></sup>. In practice, the tissue is placed in formalin, which cross-links molecules and stops decay; this step is called <button type="button" class="term" data-def="Chemical or physical treatment that stops decay and holds molecules in place.">fixation</button>. Water is then removed with alcohol, the alcohol is replaced by a solvent that mixes with wax, and the tissue is soaked in molten wax. <span class="tag general">general knowledge</span> The hardened block is cut on a <strong>microtome</strong>, a precision slicing machine, often at about 4 to 5 µm. <span class="tag general">general knowledge</span> Blocks keep for years at room temperature and hospitals hold very large archives of them. <span class="tag general">general knowledge</span></p>
+<p><strong>Fresh frozen.</strong> The tissue is frozen quickly, often supported in a gel-like medium called OCT, and cut cold in a <strong>cryostat</strong>, a microtome inside a freezer, often at about 10 µm. <span class="tag general">general knowledge</span> RNA is usually better preserved, while shape and fine detail often look worse than in FFPE. <span class="tag general">general knowledge</span></p>
+<p>Neither route is neutral. The quality of any stain depends on how the specimen was preserved and processed<sup class="cite"><a href="#ref-feldman2014" aria-label="Reference 2">2</a></sup>, and the same applies to molecular measurements. <span class="tag general">general knowledge</span> <a href="11-tissue-handling.html">Chapter 11</a> deals with handling in detail.</p>
+<p>One word causes confusion. In histology processing, &quot;clearing&quot; means replacing alcohol with a solvent that wax can follow. <span class="tag general">general knowledge</span> In <a href="14-merfish.html">chapter 14</a>, <button type="button" class="term" data-def="Removing proteins and lipids so tissue becomes transparent and less autofluorescent.">clearing</button> means removing proteins and lipids from a mounted sample. They are different steps.</p>
+<h3 id="what-a-slice-does-to-cells">What a slice does to cells</h3>
+<p>A section is thinner than many cells. A knife passes through cells wherever they happen to lie, so a section contains caps, middles and edges.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 300" role="img">
+<title>Side view of three cells cut by one section, and what each leaves in the slice</title>
+<rect x="40" y="120" width="560" height="60" fill="#0b0f15" stroke="#ffd84a" stroke-width="2" stroke-dasharray="8 5"/>
+<g fill="none" stroke="#47d7ff" stroke-width="2">
+<circle cx="140" cy="150" r="60"/>
+<circle cx="320" cy="100" r="60"/>
+<circle cx="500" cy="215" r="60"/>
+</g>
+<g fill="#121822" stroke="#ff6bd0" stroke-width="2">
+<circle cx="140" cy="150" r="22"/>
+<circle cx="320" cy="90" r="22"/>
+<circle cx="500" cy="215" r="22"/>
+</g>
+<g font-size="15" fill="currentColor" text-anchor="middle">
+<text x="140" y="75">cell A</text>
+<text x="320" y="28">cell B</text>
+<text x="500" y="295">cell C</text>
+</g>
+<g font-size="15" fill="currentColor">
+<text x="620" y="60">Side view of the tissue.</text>
+<text x="620" y="85">Dashed band: the section.</text>
+<text x="620" y="130">A: nucleus is in the slice.</text>
+<text x="620" y="158">B: mostly cytoplasm,</text>
+<text x="620" y="180">nucleus left behind.</text>
+<text x="620" y="215">C: only a small cap,</text>
+<text x="620" y="237">easy to miss.</text>
+</g>
+</svg>
+<figcaption>Small circles are nuclei. The same kind of cell can look quite different depending on where the knife passed.</figcaption>
+</figure>
+<p>This has consequences that return throughout the handbook:</p>
+<ul>
+<li>A cell in the image may be only part of a cell. Its molecule count is lower for that reason alone.</li>
+<li>Some cell profiles have no nucleus in the plane, although the cell has one.</li>
+<li>Parts of two cells can lie on top of each other within the thickness of the slice.</li>
+<li>The size of a profile is not the size of the cell.</li>
+</ul>
+<p>As a rough illustration, treat a cell as a 10 µm sphere and cut 5 µm sections <span class="tag teach">teaching example</span>. The cell spans 10 µm in depth, so it must appear in at least two sections, usually three. No single section holds all of it.</p>
+<p>A section also removes the third dimension. A tube cut across looks like a ring; cut along, it looks like two parallel walls. <span class="tag general">general knowledge</span> Stacking many sections can rebuild a volume, but the slices must be aligned and the tissue may have stretched or torn. <a href="38-alignment-3d.html">Chapter 38</a> covers this.</p>
+<h2 id="staining-and-h-amp-e">Staining and H&amp;E</h2>
+<p>Unstained thin sections are nearly colourless, so dyes are added. <span class="tag general">general knowledge</span> The routine stain in pathology is <strong>haematoxylin and eosin</strong>, written <button type="button" class="term" data-def="Haematoxylin and eosin, the routine tissue stain that colours nuclei blue-purple and cytoplasm and matrix pink.">H&amp;E</button>, which has been used for at least a century and still underpins cancer diagnosis<sup class="cite"><a href="#ref-fischer2008" aria-label="Reference 3">3</a></sup><sup class="cite"><a href="#ref-feldman2014" aria-label="Reference 2">2</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Dye</th>
+<th>Colour</th>
+<th>What it mainly marks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Haematoxylin</td>
+<td>Blue-purple</td>
+<td>Nucleic acids, so mostly nuclei; the chemistry is not fully understood</td>
+</tr>
+<tr>
+<td>Eosin</td>
+<td>Pink</td>
+<td>Proteins, without much specificity, so cytoplasm and matrix</td>
+</tr>
+</tbody>
+</table></div>
+<p>This summary follows a standard protocol article<sup class="cite"><a href="#ref-fischer2008" aria-label="Reference 3">3</a></sup>. The same article notes finer points: nucleoli take up eosin, cytoplasm packed with ribosomes looks bluish, and the pattern of dense chromatin in a nucleus carries diagnostic information<sup class="cite"><a href="#ref-fischer2008" aria-label="Reference 3">3</a></sup>.</p>
+<p>H&amp;E tells you about shape and arrangement. It does not name molecules: two cells that look alike may express very different genes. <span class="tag general">general knowledge</span> To see one particular protein, pathologists use <button type="button" class="term" data-def="Detecting a chosen protein in a tissue section with an antibody that produces a visible signal.">immunohistochemistry</button>, in which an antibody binds the protein and produces a visible colour or light. <span class="tag general">general knowledge</span> Antibodies are introduced in <a href="04-molecules.html">chapter 4</a>.</p>
+<p>Haematoxylin is incompatible with immunofluorescence, so one workflow stains a neighbouring (<strong>serial</strong>) section with H&amp;E and uses the other for fluorescence<sup class="cite"><a href="#ref-fischer2008" aria-label="Reference 3">3</a></sup>. Remember that a serial section is a different slice: it holds partly different cells. Whether H&amp;E can be done on the very same section as a molecular assay depends on the assay, so check its protocol. <span class="tag general">general knowledge</span></p>
+<h2 id="the-pathologist-s-view">The pathologist's view</h2>
+<p>A <button type="button" class="term" data-def="A doctor who diagnoses disease by examining tissues and cells.">pathologist</button> is a doctor who diagnoses disease by examining tissue and cells. A beginner sees pink and purple shapes. A trained eye reads them in layers, roughly from far to near. <span class="tag general">general knowledge</span></p>
+<ol>
+<li><strong>Whole slide.</strong> Which organ is this? Where are the edges? Are there folds, tears, bubbles or empty areas?</li>
+<li><strong>Architecture.</strong> Are glands, layers and ducts arranged as they should be? Has something invaded where it does not belong?</li>
+<li><strong>Cells.</strong> What mix of cells is present? Are there clusters of immune cells, which often appear as many small dark nuclei?</li>
+<li><strong>Nuclei.</strong> Do size, shape and chromatin vary more than normal? Are many cells dividing?</li>
+<li><strong>Damage.</strong> Is there <button type="button" class="term" data-def="Uncontrolled cell death, usually with the cell contents spilling out.">necrosis</button> (uncontrolled cell death), bleeding or scarring?</li>
+</ol>
+<p>For a spatial omics project this view is worth having early. A pathologist can mark tumour, normal tissue and necrotic areas before the experiment, so that the expensive measurement lands on the right region, and can later judge whether a computed &quot;cluster&quot; matches a real structure. <span class="tag general">general knowledge</span> Annotations are expert judgements: two pathologists may not draw the same line. <span class="tag general">general knowledge</span></p>
+<h2 id="cell-types-and-cell-states">Cell types and cell states</h2>
+<p>A <button type="button" class="term" data-def="A class of cells sharing a lasting identity in structure, function, origin and active genes.">cell type</button> is a class of cells that share a lasting identity: structure, function, developmental origin and a characteristic pattern of active genes. A liver cell and a neuron are different types. A <button type="button" class="term" data-def="A changeable condition of a cell, such as dividing, stressed or activated.">cell state</button> is a condition a cell is in that can change, such as dividing, stressed, activated or resting. <span class="tag general">general knowledge</span></p>
+<p>The line between them is not sharp. One review describes cell types as the basic functional units of an organism, with properties at many levels that make them hard to define and classify, and argues for grounding classification in evolution and development<sup class="cite"><a href="#ref-zeng2022" aria-label="Reference 4">4</a></sup>. Single-cell measurements allow states and the transitions between them to be described in detail, often pictured as cells moving over a &quot;landscape&quot; of possibilities<sup class="cite"><a href="#ref-trapnell2015" aria-label="Reference 5">5</a></sup>. The Human Cell Atlas project set out to define all human cell types by their molecular profiles and to connect these with classical descriptions such as location and shape<sup class="cite"><a href="#ref-regev2017" aria-label="Reference 6">6</a></sup>.</p>
+<p>In practice, a &quot;cell type&quot; label in a dataset is usually the result of an analysis: cells are grouped by similarity of their measured molecules, and a person or a program names the groups using <button type="button" class="term" data-def="A gene whose activity is characteristic of a particular cell type or state.">marker genes</button>, genes known to be characteristic of a type. <span class="tag general">general knowledge</span> Three cautions follow:</p>
+<ul>
+<li>The number of groups depends on settings the analyst chose.</li>
+<li>A label is only as good as the reference and the markers behind it.</li>
+<li>A strong state signal, such as a stress response caused by slow handling, can be mistaken for a separate type. <span class="tag general">general knowledge</span></li>
+</ul>
+<p><a href="33-clustering-typing.html">Chapter 33</a> returns to this.</p>
+<h2 id="why-the-neighbourhood-matters">Why the neighbourhood matters</h2>
+<p>Grinding up a tissue and measuring it gives an average. Separating it into single cells keeps the cells apart but throws away where they were. <span class="tag general">general knowledge</span> Yet position changes what a cell does. Cells receive signals by touching one another, by molecules that diffuse a short way, and by contact with the matrix; they also differ in their access to oxygen and nutrients depending on the distance to a blood vessel. <span class="tag general">general knowledge</span></p>
+<p>A cell's <button type="button" class="term" data-def="The cells and matrix surrounding a given cell, within a stated distance or number of neighbours.">neighbourhood</button> is the set of cells and matrix around it. A recurring local mix of cell types is often called a <button type="button" class="term" data-def="A recurring local mix of cell types around a cell.">niche</button>. Published analyses define these in different ways, so always check the definition. Review authors have grouped the computational questions of spatial analysis by length scale, from features inside a cell to comparisons between whole samples<sup class="cite"><a href="#ref-palla2022" aria-label="Reference 7">7</a></sup>.</p>
+<p>Two studies show why this is more than description:</p>
+<ul>
+<li>In 41 patients with triple-negative breast cancer, imaging of 36 proteins found tumours where immune and cancer cells were mixed and others where they sat in separate compartments; ordered immune structures at the border were associated with compartmentalisation and linked to survival<sup class="cite"><a href="#ref-keren2018" aria-label="Reference 8">8</a></sup>.</li>
+<li>In colorectal cancer, imaging of 56 proteins in tissue cores from 35 advanced-stage patients identified nine recurring &quot;cellular neighbourhoods&quot;. How some of these were arranged and coupled was associated with outcomes<sup class="cite"><a href="#ref-schurch2020" aria-label="Reference 9">9</a></sup>.</li>
+</ul>
+<p>Both report associations in specific patient groups. Neither shows that moving cells around would change what happens to a patient.</p>
+<details class="deeper"><summary>Go deeper: why sections mislead counting</summary>
+<p>Suppose a tissue holds large and small cells in equal numbers per volume. A thin knife is more likely to pass through a large cell than a small one, because the large cell spans more depth. Counting profiles in one section therefore over-represents large cells. <span class="tag general">general knowledge</span></p>
+<p>A worked case <span class="tag teach">teaching example</span>: large cells are 20 µm across, small cells 8 µm, sections 5 µm. Counting any overlap as a profile, the chance that a given cell appears in a section is proportional to its diameter plus the section thickness, so 25 to 13. A true 1 : 1 mixture would look like about 1.9 : 1. Real profiles that barely touch the section may be too faint to detect, which changes the figure.</p>
+<p>The field that corrects for this is called stereology. Most spatial omics analyses report counts per section without such a correction, so compare like with like. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>A section is not the tissue.</strong> It is one thin plane through it.</li>
+<li><strong>A nucleus is not a cell.</strong> Methods that start from nuclei have to estimate where each cell ends.</li>
+<li><strong>Pink and purple are not molecular identities.</strong> H&amp;E shows structure.</li>
+<li><strong>A cluster is not automatically a cell type.</strong> It is a group produced by an analysis.</li>
+<li><strong>Neighbouring is not the same as interacting.</strong> Closeness makes signalling possible but does not demonstrate it.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Why might a cell in a 5 µm section show no nucleus?</summary>
+<p>The knife may have cut a part of the cell that lies above or below its nucleus.</p>
+</details>
+<details class="answer"><summary>2. In an H&E image, what is mostly blue-purple and what is mostly pink?</summary>
+<p>Nuclei and other nucleic-acid-rich material take up haematoxylin and look blue-purple. Cytoplasm and extracellular matrix take up eosin and look pink to varying degrees.</p>
+</details>
+<details class="answer"><summary>3. Which basic tissue type lines the gut, and which lies just under it?</summary>
+<p>Epithelium lines it. Connective tissue, with vessels and immune cells, lies underneath.</p>
+</details>
+<details class="answer"><summary>4. A study finds a group of immune cells expressing stress genes. Is this a new cell type?</summary>
+<p>Not necessarily. It may be a state, possibly caused by handling. You would want to see it in independent samples and with different processing before calling it a type.</p>
+</details>
+<details class="answer"><summary>5. You have FFPE blocks stored for years and a lab that prefers fresh frozen tissue. What is the trade-off?</summary>
+<p>The archive offers many samples with known outcomes and good shape, but molecules may be cross-linked and degraded. Fresh frozen usually preserves RNA better but must be collected and stored cold.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Cell sizes, section thicknesses, the description of tissue types and of the pathologist's reading order are standard background and were not checked against a source.</li>
+<li>Sources were checked at abstract level only; the reference list says so for each.</li>
+<li>Special stains, immunohistochemistry protocols, plant, bacterial and fungal tissue, and organoids are not covered.</li>
+<li>The H&amp;E descriptions come from one protocol article; staining varies between laboratories and scanners.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-hatton2023">Hatton IA, Galbraith ED, Merleau NSC, Miettinen TP, Smith BM, Shander JA (2023). The human cell count and size distribution. <i>PNAS 120:e2303077120</i>. <a href="https://doi.org/10.1073/pnas.2303077120">10.1073/pnas.2303077120</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-feldman2014">Feldman AT, Wolfe D (2014). Tissue processing and hematoxylin and eosin staining. <i>Methods in Molecular Biology 1180:31</i>. <a href="https://doi.org/10.1007/978-1-4939-1050-2_3">10.1007/978-1-4939-1050-2_3</a><span class="how">Book-series protocol chapter. Checked against the PubMed abstract.</span></li>
+<li id="ref-fischer2008">Fischer AH, Jacobson KA, Rose J, Zeller R (2008). Hematoxylin and eosin staining of tissue and cell sections. <i>CSH Protocols 2008:pdb.prot4986</i>. <a href="https://doi.org/10.1101/pdb.prot4986">10.1101/pdb.prot4986</a><span class="how">Protocol article. Checked against the PubMed abstract.</span></li>
+<li id="ref-zeng2022">Zeng H (2022). What is a cell type and how to define it?. <i>Cell 185:2739</i>. <a href="https://doi.org/10.1016/j.cell.2022.06.031">10.1016/j.cell.2022.06.031</a><span class="how">Peer-reviewed review. Checked against the PubMed abstract.</span></li>
+<li id="ref-trapnell2015">Trapnell C (2015). Defining cell types and states with single-cell genomics. <i>Genome Research 25:1491</i>. <a href="https://doi.org/10.1101/gr.190595.115">10.1101/gr.190595.115</a><span class="how">Peer-reviewed review. Checked against the PubMed abstract.</span></li>
+<li id="ref-regev2017">Regev A, Teichmann SA, Lander ES, et al., Human Cell Atlas Meeting Participants (2017). The Human Cell Atlas. <i>eLife 6:e27041</i>. <a href="https://doi.org/10.7554/eLife.27041">10.7554/eLife.27041</a><span class="how">Published position article. Checked against the PubMed abstract.</span></li>
+<li id="ref-palla2022">Palla G, Fischer DS, Regev A, Theis FJ (2022). Spatial components of molecular tissue biology. <i>Nature Biotechnology 40:308</i>. <a href="https://doi.org/10.1038/s41587-021-01182-1">10.1038/s41587-021-01182-1</a><span class="how">Peer-reviewed review. Checked against the PubMed abstract.</span></li>
+<li id="ref-keren2018">Keren L, Bosse M, Marquez D, et al., Angelo M (2018). A structured tumor-immune microenvironment in triple negative breast cancer revealed by multiplexed ion beam imaging. <i>Cell 174:1373</i>. <a href="https://doi.org/10.1016/j.cell.2018.08.039">10.1016/j.cell.2018.08.039</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-schurch2020">Schürch CM, Bhate SS, Barlow GL, et al., Nolan GP (2020). Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front. <i>Cell 182:1341</i>. <a href="https://doi.org/10.1016/j.cell.2020.07.005">10.1016/j.cell.2020.07.005</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="00-setup.html">Previous: S. Set up and download</a><a href="04-molecules.html">Next: 4. The molecules</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

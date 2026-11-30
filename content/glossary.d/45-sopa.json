@@ -1,0 +1,4 @@
+{
+ "patch": "A piece of a large image processed on its own, usually overlapping its neighbours.",
+ "spatialdata": "A common format and Python library for holding images, shapes, points and tables of spatial data together."
+}

@@ -1,0 +1,58 @@
+{
+ "metaspacerepo": {
+  "authors": "metaspace2020",
+  "year": 2026,
+  "title": "METASPACE",
+  "venue": "Software repository",
+  "how": "Release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/metaspace2020/metaspace"
+ },
+ "msiflowdata": {
+  "authors": "msiFlow authors",
+  "year": 2026,
+  "title": "msiFlow example data",
+  "venue": "Zenodo record",
+  "how": "File list, sizes and licence read from the record, accessed 2026-11-26.",
+  "url": "https://zenodo.org/records/11913042"
+ },
+ "msiflowrepo": {
+  "authors": "Immunodynamics-Engel-Lab",
+  "year": 2026,
+  "title": "msiFlow: README and demo configuration files",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/Immunodynamics-Engel-Lab/msiflow"
+ },
+ "palmer2017": {
+  "authors": "Palmer A, Phapale P, Chernyavsky I, Lavigne R, Fay D, Tarasov A, et al.",
+  "year": 2017,
+  "title": "FDR-controlled metabolite annotation for high-resolution imaging mass spectrometry",
+  "venue": "Nature Methods 14:57",
+  "doi": "10.1038/nmeth.4072",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "spangenberg2025": {
+  "authors": "Spangenberg P, Bessler S, Widera L, et al., Engel DR",
+  "year": 2025,
+  "title": "msiFlow: automated workflows for reproducible and scalable multimodal mass spectrometry imaging and microscopy data analysis",
+  "venue": "Nature Communications 16:1065",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1038/s41467-024-55306-7"
+ },
+ "spangenberg2026": {
+  "authors": "Spangenberg P, Bessler S, Hanschmann EM, et al., Engel DR",
+  "year": 2026,
+  "title": "msiFlow 2.0: extending mass spectrometry imaging workflows with mass recalibration, annotation, batch correction, and visual quality control",
+  "venue": "bioRxiv (preprint)",
+  "how": "Preprint, not peer reviewed. Title, authors and abstract checked.",
+  "doi": "10.64898/2026.11.11.765722"
+ },
+ "wadie2024": {
+  "authors": "Wadie B, Stuart L, Rath CM, et al., Alexandrov T",
+  "year": 2024,
+  "title": "METASPACE-ML: context-specific metabolite annotation for imaging mass spectrometry using machine learning",
+  "venue": "Nature Communications 15:9110",
+  "how": "Peer-reviewed. Abstract only checked.",
+  "doi": "10.1038/s41467-024-52213-9"
+ }
+}

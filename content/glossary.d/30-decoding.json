@@ -1,0 +1,16 @@
+{
+ "barcode": "A designed pattern, here of on and off signals across imaging rounds, that identifies a gene.",
+ "top-hat filter": "An image filter that removes structures wider than a chosen size, keeping small bright spots.",
+ "point spread function": "The blurred shape a microscope records for a single point of light.",
+ "image registration": "Moving or reshaping one image so that matching structures line up with another.",
+ "tile": "One camera field in a larger mosaic of overlapping images.",
+ "stitching": "Placing overlapping image tiles in their correct relative positions to form one large image.",
+ "chromatic aberration": "A small displacement between colours caused by the optics bending them differently.",
+ "phase correlation": "A way of finding the shift between two images using their Fourier transforms.",
+ "affine transformation": "A mapping that may shift, rotate, scale and shear an image while keeping straight lines straight.",
+ "fiducial": "A stable reference object, such as a fluorescent bead, used to align images taken at different times.",
+ "amplicon": "The DNA product of an amplification reaction; here the ball of repeats made from one circle.",
+ "laplacian of gaussian": "A filter that smooths an image and then picks out blob-like spots of a chosen size.",
+ "code book": "The list that says which barcode stands for which gene.",
+ "blank barcode": "A barcode assigned to no probe, so that any detection of it is a mistake."
+}

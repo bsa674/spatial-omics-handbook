@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Spatial omics in 20 minutes · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li aria-current="page"><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Spatial omics in 20 minutes</h1>
+<p class="lede">A tissue is an arrangement, not a soup. Spatial omics measures many molecules at once while keeping track of where each came from. This chapter gives the whole picture in one pass; the rest of the handbook fills it in.</p>
+<p class="meta">Chapter 2. Reading time about 10 minutes, plus the 3D view. Helpful first: nothing.</p>
+<div class="stagebox hero" data-scene="zoom" data-label="Zooming from an organ to a tissue section, cells, one cell and a single RNA molecule, then showing the resulting data">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">From an organ down to a single molecule, then back to the data: which molecules were found and where.</p>
+</div>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Say what spatial omics measures and why position matters.</li>
+<li>Name the four ways methods keep track of position.</li>
+<li>Weigh the trade-offs between breadth, detail, area and sensitivity.</li>
+<li>Describe the data that comes out and the main steps that turn it into findings.</li>
+<li>Ask the right first questions of any spatial study.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to the reference list, which says how each source was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="why-position-matters">Why position matters</h2>
+<p>Cells with the same DNA behave differently, and part of what makes them behave as they do is where they are: which cells touch them, how far they are from a blood vessel, which layer of an organ they sit in. Pathologists have read arrangement from stained sections for well over a century, but an ordinary stain names very few molecules. <span class="tag general">general knowledge</span></p>
+<p>The main way to measure thousands of genes in individual cells, <button type="button" class="term" data-def="Measuring the RNA of many cells while keeping track of which cell each molecule came from; often written scRNA-seq.">single-cell RNA sequencing</button>, first takes the tissue apart, and the arrangement is lost. Taking it apart can also change what is measured: in a study of mouse kidney, different dissociation and storage protocols favoured different cell types<sup class="cite"><a href="#ref-denisenko2020" aria-label="Reference 1">1</a></sup>. <a href="07-single-cell.html">Chapter 7</a> explains this method.</p>
+<p><strong>Spatial omics</strong> keeps both: many molecules, and their places. &quot;Omics&quot; means measuring a whole class of molecules at once, or at least a large part of it. <span class="tag general">general knowledge</span></p>
+<p>A small illustration <span class="tag teach">teaching example</span>. Two tumour samples each contain 20% immune cells. In one, the immune cells are mixed among the tumour cells. In the other, they form a ring outside it. Any method that grinds up or dissociates the tissue would report the same 20% for both. Only a measurement that keeps position can tell them apart.</p>
+<h2 id="what-can-be-measured">What can be measured</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Molecule</th>
+<th>What it tells you</th>
+<th>How it is usually recognised</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RNA</td>
+<td>Which genes are being read</td>
+<td>Matching DNA probes, or capture and sequencing</td>
+</tr>
+<tr>
+<td>Protein</td>
+<td>Which machinery is present</td>
+<td>Antibodies, or mass of the protein's pieces</td>
+</tr>
+<tr>
+<td>Chromatin</td>
+<td>Which DNA is open or marked</td>
+<td>Enzymes that tag DNA, then sequencing</td>
+</tr>
+<tr>
+<td>DNA</td>
+<td>Gains, losses and lineages of cells</td>
+<td>Probes or sequencing</td>
+</tr>
+<tr>
+<td>Metabolites and lipids</td>
+<td>What chemistry is going on</td>
+<td>Their own mass</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each is a different question. An RNA map is not a protein map: transcript levels alone often fail to predict protein levels<sup class="cite"><a href="#ref-liu2016" aria-label="Reference 2">2</a></sup>. <a href="04-molecules.html">Chapter 4</a> introduces the molecules.</p>
+<h2 id="four-ways-to-keep-track-of-position">Four ways to keep track of position</h2>
+<figure class="diagram">
+<svg viewBox="0 0 900 360" role="img">
+<title>Four ways of keeping track of position: image molecules where they are, capture them onto a barcoded surface, cut out chosen regions, or scan the surface point by point</title>
+<g fill="#121822" stroke-width="2">
+<rect x="20" y="20" width="415" height="150" rx="8" stroke="#47d7ff"/>
+<rect x="465" y="20" width="415" height="150" rx="8" stroke="#6ee7a0"/>
+<rect x="20" y="190" width="415" height="150" rx="8" stroke="#ffd84a"/>
+<rect x="465" y="190" width="415" height="150" rx="8" stroke="#ff6bd0"/>
+</g>
+<g fill="#0b0f15" stroke="#93a0b3" stroke-width="2">
+<rect x="45" y="75" width="110" height="60"/>
+<rect x="490" y="70" width="110" height="34"/>
+<rect x="45" y="245" width="110" height="60"/>
+<rect x="490" y="245" width="110" height="60"/>
+</g>
+<g fill="#47d7ff"><circle cx="65" cy="95" r="5"/><circle cx="95" cy="118" r="5"/><circle cx="130" cy="90" r="5"/></g>
+<path d="M85 45 H115 L108 68 H92 Z" fill="none" stroke="#93a0b3" stroke-width="2"/>
+<path d="M515 110 V125 M545 110 V125 M575 110 V125 M509 119 L515 126 L521 119 M539 119 L545 126 L551 119 M569 119 L575 126 L581 119" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<g stroke="#6ee7a0" stroke-width="2" fill="none"><path d="M490 140 H600 M505 140 V132 M520 140 V132 M535 140 V132 M550 140 V132 M565 140 V132 M580 140 V132"/></g>
+<path d="M70 262 H115 V292 H70 Z" fill="none" stroke="#ffd84a" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M100 245 V222 M94 230 L100 221 L106 230" stroke="#ffd84a" stroke-width="2" fill="none"/>
+<g stroke="#222b38" stroke-width="1.5"><path d="M490 265 H600 M490 285 H600 M512 245 V305 M534 245 V305 M556 245 V305 M578 245 V305"/></g>
+<path d="M523 205 V272 M515 262 L523 273 L531 262" stroke="#ff6bd0" stroke-width="2" fill="none"/>
+<g fill="currentColor" font-size="16">
+<text x="180" y="52">1. Image in place</text>
+<text x="625" y="52">2. Capture by position</text>
+<text x="180" y="222">3. Cut out regions</text>
+<text x="625" y="222">4. Scan point by point</text>
+</g>
+<g fill="currentColor" font-size="14">
+<text x="180" y="85">microscope looks at</text>
+<text x="180" y="105">labelled molecules</text>
+<text x="180" y="135">position: seen directly</text>
+<text x="625" y="85">molecules move onto a</text>
+<text x="625" y="105">barcoded surface</text>
+<text x="625" y="135">position: read in sequence</text>
+<text x="180" y="255">a chosen piece is lifted</text>
+<text x="180" y="275">out and analysed</text>
+<text x="180" y="305">position: you chose it</text>
+<text x="625" y="255">laser or beam samples</text>
+<text x="625" y="275">one spot at a time</text>
+<text x="625" y="305">position: where it aimed</text>
+</g>
+</svg>
+<figcaption>Almost every method in this handbook is a version of one of these four, or a combination. Schematic.</figcaption>
+</figure>
+<h3 id="1-image-the-molecules-where-they-are">1. Image the molecules where they are</h3>
+<p>Labelled probes or antibodies bind their targets in the section, and a microscope records where the light comes from. A microscope can separate only a few colours at once, so methods repeat: label, image, remove the label, and again. <button type="button" class="term" data-def="An imaging method that identifies many RNAs with error-tolerant barcodes read over rounds of imaging.">MERFISH</button> gives each gene a barcode read over many rounds, designed so that some reading errors can be detected and corrected<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 3">3</a></sup>. For proteins, one approach tags antibodies with DNA and reveals them in cycles<sup class="cite"><a href="#ref-goltsev2018" aria-label="Reference 4">4</a></sup>.</p>
+<p>You get fine positions, often finer than a cell. In exchange you usually choose the targets beforehand, and imaging a large area takes time. <span class="tag general">general knowledge</span> See <a href="14-merfish.html">chapter 14</a> for MERFISH and <a href="05-microscopy.html">chapter 5</a> for the microscope itself.</p>
+<h3 id="2-capture-molecules-onto-a-barcoded-surface">2. Capture molecules onto a barcoded surface</h3>
+<p>A section is laid on a surface covered in DNA primers. Each location has its own <button type="button" class="term" data-def="A known DNA sequence that stands for a position in the sample.">spatial barcode</button>. RNA from the tissue binds, the barcode becomes part of the copied molecule, and a sequencer later reads gene and place together. This was shown with an array of spots in 2016<sup class="cite"><a href="#ref-stahl2016" aria-label="Reference 5">5</a></sup>; <button type="button" class="term" data-def="A method that captures RNA onto a surface covered in barcoded beads of known position.">Slide-seq</button> used barcoded beads to reach a scale comparable to single cells<sup class="cite"><a href="#ref-rodriques2019slideseq" aria-label="Reference 6">6</a></sup>.</p>
+<p>No gene list is needed in advance. In exchange, a capture location need not match a cell, and only part of the RNA is captured. <span class="tag general">general knowledge</span> Related chemistry uses channels pressed against the section to write barcodes into it, for example to map open chromatin<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 7">7</a></sup> or histone marks<sup class="cite"><a href="#ref-deng2022cuttag" aria-label="Reference 8">8</a></sup>.</p>
+<h3 id="3-cut-out-regions">3. Cut out regions</h3>
+<p><button type="button" class="term" data-def="Using a laser under a microscope to lift chosen cells or regions out of a tissue section.">Laser capture microdissection</button> lifts chosen cells from a section under the microscope<sup class="cite"><a href="#ref-emmertbuck1996" aria-label="Reference 9">9</a></sup>, and they are then analysed like any small sample. Position is known because you chose it. You learn only about the regions you picked. <span class="tag general">general knowledge</span></p>
+<h3 id="4-scan-the-surface">4. Scan the surface</h3>
+<p>A laser or beam visits one point after another. In <button type="button" class="term" data-def="Recording the masses of molecules released from many positions across a surface to map where each mass occurs.">mass spectrometry imaging</button>, molecules released at each point are weighed, which maps many kinds of molecule without labels<sup class="cite"><a href="#ref-buchberger2018" aria-label="Reference 10">10</a></sup>. <button type="button" class="term" data-def="Imaging tissue stained with metal-tagged antibodies by ablating it spot by spot with a laser and weighing the metals.">Imaging mass cytometry</button> instead stains with metal-tagged antibodies and reads the metals after laser ablation<sup class="cite"><a href="#ref-giesen2014" aria-label="Reference 11">11</a></sup>.</p>
+<h2 id="the-trade-offs">The trade-offs</h2>
+<p>Four properties pull against one another. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Property</th>
+<th>The question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Breadth (plex)</td>
+<td>How many different molecules can be measured?</td>
+</tr>
+<tr>
+<td>Detail (resolution)</td>
+<td>How small a distance can be separated?</td>
+</tr>
+<tr>
+<td>Area</td>
+<td>How much tissue can be covered?</td>
+</tr>
+<tr>
+<td>Sensitivity</td>
+<td>What share of the molecules present is detected?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Gaining on one usually costs on another, in money, time or both. A figure quoted for one of them says nothing about the rest, and depends on the tissue and how it was preserved. <a href="10-metrics.html">Chapter 10</a> defines these properly. <span class="tag general">general knowledge</span></p>
+<p>A useful habit is to start from the biological question <span class="tag teach">teaching example</span>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>What it needs most</th>
+<th>A reasonable family to consider</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Which genes mark an unknown region?</td>
+<td>Breadth</td>
+<td>Capture on a barcoded surface</td>
+</tr>
+<tr>
+<td>Which of 300 known genes does each cell express?</td>
+<td>Detail</td>
+<td>Imaging in place</td>
+</tr>
+<tr>
+<td>Where does a drug and its breakdown products go?</td>
+<td>Label-free chemistry</td>
+<td>Mass spectrometry imaging</td>
+</tr>
+<tr>
+<td>What does this one rare structure contain?</td>
+<td>Selected material</td>
+<td>Cutting out regions</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are starting points for discussion, not recommendations of products.</p>
+<h2 id="what-the-data-look-like">What the data look like</h2>
+<p>Whatever the method, you usually end with three things. <span class="tag general">general knowledge</span></p>
+<ol>
+<li>A <button type="button" class="term" data-def="A table of the number of molecules of each gene in each cell or location.">count matrix</button> or intensity table: how much of each molecule at each location or in each cell.</li>
+<li>Coordinates: where each location or cell is.</li>
+<li>An image of the same or a neighbouring section.</li>
+</ol>
+<p>Imaging methods first give a list of individual molecules with positions, which must then be assigned to cells. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>cell</th>
+<th>x (µm)</th>
+<th>y (µm)</th>
+<th>gene A</th>
+<th>gene B</th>
+<th>gene C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>10</td>
+<td>12</td>
+<td>8</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>18</td>
+<td>13</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>3</td>
+<td>40</td>
+<td>55</td>
+<td>0</td>
+<td>5</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<p>The numbers are invented <span class="tag teach">teaching example</span>. Cells 1 and 2 look alike and sit side by side; cell 3 differs in both ways.</p>
+<h2 id="from-data-to-findings">From data to findings</h2>
+<p>The analysis usually runs in this order. <span class="tag general">general knowledge</span></p>
+<ol>
+<li><strong>Process raw data.</strong> Turn images or sequencing reads into molecules and positions.</li>
+<li><strong>Define the units.</strong> Outline cells in images (<button type="button" class="term" data-def="Deciding which pixels or molecules belong to which cell.">segmentation</button>), or take spots and bins as they are.</li>
+<li><strong>Quality control.</strong> Remove damaged areas, empty locations and obvious artefacts.</li>
+<li><strong>Normalise.</strong> Allow for differences in total counts.</li>
+<li><strong>Group and name.</strong> Cluster similar units and give them cell type or region names.</li>
+<li><strong>Use the positions.</strong> Find genes with spatial patterns, recurring neighbourhoods, and who sits next to whom.</li>
+<li><strong>Compare samples.</strong> Test differences between individuals, not between cells.</li>
+</ol>
+<p>Step 7 deserves a warning now. A thousand cells from one patient are one patient. Methods that ignore variation between biological replicates can report many differences where none exist<sup class="cite"><a href="#ref-squair2021" aria-label="Reference 12">12</a></sup>. <a href="08-maths.html">Chapter 8</a> shows why.</p>
+<p>Each step involves choices that change the answer, which is why later chapters spend so long on them. <span class="tag general">general knowledge</span></p>
+<h2 id="how-old-is-this-field">How old is this field?</h2>
+<p>The names are recent; the ingredients are not. A review that catalogued the literature traced spatial gene expression work back to 1987<sup class="cite"><a href="#ref-moses2022" aria-label="Reference 13">13</a></sup>. In situ hybridization, microdissection and mass spectrometry imaging all predate the term &quot;spatial omics&quot;. <a href="09-history.html">Chapter 9</a> draws the family tree.</p>
+<h2 id="five-questions-to-ask-of-any-spatial-study">Five questions to ask of any spatial study</h2>
+<ol>
+<li><strong>What was measured</strong>, and was the list of targets chosen in advance?</li>
+<li><strong>What is one data point</strong>: a molecule, a cell, a spot, a pixel or a region?</li>
+<li><strong>How much was missed?</strong> Which cells, genes or areas are absent, and how would the authors know?</li>
+<li><strong>How many independent samples</strong> support the conclusion?</li>
+<li><strong>Was anything checked another way</strong>, for instance by staining?</li>
+</ol>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Spatial does not mean single-cell.</strong> Many methods measure spots or pixels that hold parts of several cells.</li>
+<li><strong>Whole transcriptome does not mean every molecule.</strong> It describes which genes could be detected.</li>
+<li><strong>A coloured map is not a photograph.</strong> It is the result of processing and naming choices.</li>
+<li><strong>Neighbours are not proof of communication.</strong> Being close makes an interaction possible, not certain.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Why can single-cell sequencing not answer where a cell type is?</summary>
+<p>The tissue is taken apart before measurement, so positions are lost. A cell barcode identifies a droplet, not a place.</p>
+</details>
+<details class="answer"><summary>2. In which of the four routes is position read by a sequencer?</summary>
+<p>Capture by position: the spatial barcode is part of the sequenced molecule.</p>
+</details>
+<details class="answer"><summary>3. A method reports 5,000 genes. Does that tell you its sensitivity?</summary>
+<p>No. Breadth is how many genes can be measured. Sensitivity is the share of molecules detected.</p>
+</details>
+<details class="answer"><summary>4. A study compares 40,000 cells from one patient with 40,000 from one control. How strong is a claim about the disease?</summary>
+<p>Weak. There is one individual per group, whatever the number of cells.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>This is an overview. The general statements are developed, and where possible sourced, in later chapters.</li>
+<li>The sizes in the 3D view are rough orders of magnitude from general knowledge, and its shapes are not to scale.</li>
+<li>Cited papers were checked in this handbook's earlier chapters or reference ledger, mostly at abstract level; the reference list says how.</li>
+<li>No method or product is ranked or recommended.</li>
+</ul>
+<h2 id="where-to-go-next">Where to go next</h2>
+<p>Read the foundations in order, from <a href="03-cells-tissues.html">cells and tissues</a> to <a href="09-history.html">history</a>, if the words above were new. If you already know them, go to the method you care about, then come back to <a href="08-maths.html">the maths</a> when an analysis step puzzles you.</p>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-denisenko2020">Denisenko E, Guo BB, Jones M, et al., Forrest ARR (2020). Systematic assessment of tissue dissociation and storage biases in single-cell and single-nucleus RNA-seq workflows. <i>Genome Biology 21:130</i>. <a href="https://doi.org/10.1186/s13059-020-02048-6">10.1186/s13059-020-02048-6</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-liu2016">Liu Y, Beyer A, Aebersold R (2016). On the dependency of cellular protein levels on mRNA abundance. <i>Cell 165:535</i>. <a href="https://doi.org/10.1016/j.cell.2016.03.014">10.1016/j.cell.2016.03.014</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-chen2015">Chen KH, Boettiger AN, Moffitt JR, Wang S, Zhuang X (2015). Spatially resolved, highly multiplexed RNA profiling in single cells. <i>Science 348:aaa6090</i>. <a href="https://doi.org/10.1126/science.aaa6090">10.1126/science.aaa6090</a><span class="how">Peer-reviewed. Numbers checked against the PubMed Central full text.</span></li>
+<li id="ref-goltsev2018">Goltsev Y, Samusik N, Kennedy-Darling J, et al., Nolan GP (2018). Deep profiling of mouse splenic architecture with CODEX multiplexed imaging. <i>Cell 174:968</i>. <a href="https://doi.org/10.1016/j.cell.2018.07.010">10.1016/j.cell.2018.07.010</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-stahl2016">Ståhl PL, Salmén F, Vickovic S, et al., Frisén J (2016). Visualization and analysis of gene expression in tissue sections by spatial transcriptomics. <i>Science 353:78</i>. <a href="https://doi.org/10.1126/science.aaf2403">10.1126/science.aaf2403</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-rodriques2019slideseq">Rodriques SG, Stickels RR, Goeva A, et al., Chen F, Macosko EZ (2019). Slide-seq: a scalable technology for measuring genome-wide expression at high spatial resolution. <i>Science 363:1463</i>. <a href="https://doi.org/10.1126/science.aaw1219">10.1126/science.aaw1219</a><span class="how">Peer-reviewed. Numbers checked against the PubMed Central full text.</span></li>
+<li id="ref-deng2022atac">Deng Y, Bartosovic M, Ma S, et al., Fan R (2022). Spatial profiling of chromatin accessibility in mouse and human tissues. <i>Nature 609:375</i>. <a href="https://doi.org/10.1038/s41586-022-05094-1">10.1038/s41586-022-05094-1</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-deng2022cuttag">Deng Y, Bartosovic M, Kukanja P, et al., Fan R (2022). Spatial-CUT&amp;Tag: spatially resolved chromatin modification profiling at the cellular level. <i>Science 375:681</i>. <a href="https://doi.org/10.1126/science.abg7216">10.1126/science.abg7216</a><span class="how">Peer-reviewed. Method steps checked against the PubMed Central full text.</span></li>
+<li id="ref-emmertbuck1996">Emmert-Buck MR, Bonner RF, Smith PD, et al., Liotta LA (1996). Laser capture microdissection. <i>Science 274:998</i>. <a href="https://doi.org/10.1126/science.274.5289.998">10.1126/science.274.5289.998</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-buchberger2018">Buchberger AR, DeLaney K, Johnson J, Li L (2018). Mass spectrometry imaging: a review of emerging advancements and future insights. <i>Analytical Chemistry 90:240</i>. <a href="https://doi.org/10.1021/acs.analchem.7b04733">10.1021/acs.analchem.7b04733</a><span class="how">Peer-reviewed review. The sentences relied on were checked in the PubMed Central full text; the whole review was not read.</span></li>
+<li id="ref-giesen2014">Giesen C, Wang HAO, Schapiro D, et al., Bodenmiller B (2014). Highly multiplexed imaging of tumor tissues with subcellular resolution by mass cytometry. <i>Nature Methods 11:417</i>. <a href="https://doi.org/10.1038/nmeth.2869">10.1038/nmeth.2869</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-squair2021">Squair JW, Gautier M, Kathe C, et al., Courtine G (2021). Confronting false discoveries in single-cell differential expression. <i>Nature Communications 12:5692</i>. <a href="https://doi.org/10.1038/s41467-021-25960-2">10.1038/s41467-021-25960-2</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-moses2022">Moses L, Pachter L (2022). Museum of spatial transcriptomics. <i>Nature Methods 19:534</i>. <a href="https://doi.org/10.1038/s41592-022-01409-2">10.1038/s41592-022-01409-2</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="01-how-to-use.html">Previous: 1. How to use this handbook</a><a href="00-setup.html">Next: S. Set up and download</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

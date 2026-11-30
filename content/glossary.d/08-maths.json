@@ -1,0 +1,20 @@
+{
+"count data": "Measurements that are whole numbers of things detected: 0, 1, 2 and so on.",
+"mean": "The sum of the values divided by how many there are.",
+"variance": "The average squared distance of values from their mean, a measure of spread.",
+"poisson distribution": "The pattern of counts when independent events happen at a steady average rate; its variance equals its mean.",
+"negative binomial distribution": "A count pattern like the Poisson but with extra spread, so that the variance exceeds the mean.",
+"overdispersion": "More variation in counts than a Poisson model predicts.",
+"pseudo-count": "A small number added to every count so that the logarithm of zero is never needed.",
+"principal component analysis": "A method that replaces many correlated measurements with a few new axes that keep as much of the variation as possible.",
+"k-nearest-neighbour graph": "A network in which each cell is linked to the k cells most similar to it.",
+"null hypothesis": "The default claim that there is no effect or difference, which a test tries to cast doubt on.",
+"p-value": "The probability, if the null hypothesis were true, of a result at least as extreme as the one seen.",
+"permutation test": "A test that shuffles the group labels many times to see what differences arise by chance.",
+"multiple testing": "Carrying out many tests at once, which makes some small p-values appear by chance alone.",
+"false discovery rate": "The expected share of false positives among the results you call positive.",
+"biological replicate": "An independent individual or sample, as opposed to a repeated measurement of the same one.",
+"pseudoreplication": "Treating measurements from the same individual as if they were independent individuals.",
+"correlation": "A number from -1 to 1 describing how closely two measurements follow a straight-line relationship.",
+"spatial autocorrelation": "The tendency of nearby locations to have more similar, or more different, values than locations picked at random."
+}

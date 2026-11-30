@@ -1,0 +1,42 @@
+{
+ "you2024": {
+  "authors": "You Y, Fu Y, Li L, et al., Tian L",
+  "year": 2024,
+  "title": "Systematic comparison of sequencing-based spatial transcriptomic methods",
+  "venue": "Nature Methods 21:1743",
+  "doi": "10.1038/s41592-024-02325-3",
+  "how": "Peer-reviewed. Abstract checked; design, downsampling and diffusion statements checked in the full text."
+ },
+ "ren2025": {
+  "authors": "Ren P, Zhang R, Wang Y, et al., Zeng Z",
+  "year": 2025,
+  "title": "Systematic benchmarking of high-throughput subcellular spatial transcriptomics platforms across human tumors",
+  "venue": "Nature Communications 16:9232",
+  "doi": "10.1038/s41467-025-64292-3",
+  "how": "Peer-reviewed. Abstract checked; sample preparation, negative control and diffusion statements checked in the full text."
+ },
+ "marcosalas2025": {
+  "authors": "Marco Salas S, Kuemmerle LB, Mattsson-Langseth C, et al., Nilsson M",
+  "year": 2025,
+  "title": "Optimizing Xenium In Situ data utility by quality assessment and best-practice analysis workflows",
+  "venue": "Nature Methods 22:813",
+  "doi": "10.1038/s41592-025-02617-2",
+  "how": "Peer-reviewed. Abstract checked; detection efficiency, specificity and competing interest statements checked in the full text."
+ },
+ "vickovic2019": {
+  "authors": "Vickovic S, Eraslan G, Salmén F, et al., Ståhl PL",
+  "year": 2019,
+  "title": "High-definition spatial transcriptomics for in situ tissue profiling",
+  "venue": "Nature Methods 16:987",
+  "doi": "10.1038/s41592-019-0548-y",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "oliveira2025": {
+  "authors": "Oliveira MF, Romero JP, Chung M, et al., Taylor SEB",
+  "year": 2025,
+  "title": "High-definition spatial transcriptomic profiling of immune cell populations in colorectal cancer",
+  "venue": "Nature Genetics 57:1512",
+  "doi": "10.1038/s41588-025-02193-3",
+  "how": "Peer-reviewed. Checked against the PubMed abstract. Authored by the company that sells the platform."
+ }
+}

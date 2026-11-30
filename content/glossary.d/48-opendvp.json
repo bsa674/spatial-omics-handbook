@@ -1,0 +1,4 @@
+{
+ "anndata": "A Python data structure holding a table of measurements with notes on its rows and columns.",
+ "contour": "The outline of a shape to be cut, given as a list of points."
+}

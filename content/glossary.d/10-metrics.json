@@ -1,0 +1,16 @@
+{
+"resolution": "The smallest distance at which two things can still be told apart.",
+"pixel": "The smallest unit of position that a measurement records; in capture methods also called a bin or spot.",
+"pitch": "The distance from the centre of one spot or pixel to the centre of the next.",
+"sensitivity": "How much of what is really there a method detects.",
+"detection efficiency": "The share of target molecules that a method records, usually estimated against a reference method.",
+"specificity": "How well a method avoids recording things that are not there or putting them in the wrong place.",
+"false discovery rate": "The expected share of false positives among the results you call positive.",
+"negative control": "A probe or barcode that should match nothing, so that any signal from it measures error.",
+"plex": "The number of different targets measured in one experiment.",
+"throughput": "How much tissue or how many samples can be processed in a given time.",
+"diffusion": "Spreading of molecules away from where they came from before they are captured.",
+"sequencing depth": "The number of sequencing reads spent on a sample.",
+"saturation": "The point at which more sequencing mostly rereads molecules already seen.",
+"benchmark": "A study that runs several methods on comparable material and measures them the same way."
+}

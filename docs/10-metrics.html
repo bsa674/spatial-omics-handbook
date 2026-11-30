@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Metrics · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li aria-current="page"><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Metrics</h1>
+<p class="lede">Every spatial method is advertised with a few numbers: resolution, genes, sensitivity, area. Each can be defined and measured in several ways, so two honest figures may not be comparable. This chapter says what each number means, how it is measured and where comparisons go wrong.</p>
+<p class="meta">Chapter 10. Reading time about 12 minutes. Helpful first: the maths you need (<a href="08-maths.html">chapter 8</a>) and history and family tree (<a href="09-history.html">chapter 9</a>).</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Tell pixel size apart from effective resolution.</li>
+<li>Say what a detection efficiency is measured against.</li>
+<li>Estimate a false discovery rate from negative controls.</li>
+<li>Work out the area covered and the rough imaging time of an experiment.</li>
+<li>Read a benchmark and list what limits its conclusions.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to the reference list, which says how each source was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="resolution-pixels-and-spots">Resolution, pixels and spots</h2>
+<p><button type="button" class="term" data-def="The smallest separation at which two objects can still be told apart.">Resolution</button> is the smallest separation at which two things can be told apart. A <button type="button" class="term" data-def="The smallest unit of position that a measurement records; in capture methods also called a bin or spot.">pixel</button> (or bin, or spot) is the unit in which positions are recorded. They are often quoted as if they were the same.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 330" role="img" aria-labelledby="mr-t">
+<title id="mr-t">Three different quantities. Capture spots separated by gaps; a fine grid of bins smaller than a cell; and molecules spreading sideways from their cell before being captured.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><rect x="20" y="20" width="270" height="220" rx="8"/><rect x="315" y="20" width="270" height="220" rx="8"/><rect x="610" y="20" width="270" height="220" rx="8"/></g>
+<g fill="none" stroke="#ffd84a" stroke-width="2"><circle cx="90" cy="80" r="35"/><circle cx="210" cy="80" r="35"/><circle cx="90" cy="180" r="35"/><circle cx="210" cy="180" r="35"/></g>
+<g fill="#47d7ff"><circle cx="80" cy="72" r="9"/><circle cx="100" cy="90" r="9"/><circle cx="148" cy="130" r="9"/><circle cx="160" cy="120" r="9"/><circle cx="215" cy="85" r="9"/></g>
+<g stroke="#222b38" stroke-width="1.5" fill="none"><path d="M360 50h180M360 70h180M360 90h180M360 110h180M360 130h180M360 150h180M360 170h180M360 190h180M360 210h180M360 50v160M380 50v160M400 50v160M420 50v160M440 50v160M460 50v160M480 50v160M500 50v160M520 50v160M540 50v160"/></g>
+<ellipse cx="450" cy="130" rx="55" ry="45" fill="none" stroke="#47d7ff" stroke-width="2.5"/>
+<ellipse cx="715" cy="130" rx="42" ry="38" fill="none" stroke="#47d7ff" stroke-width="2.5"/>
+<g fill="#ff6bd0"><circle cx="705" cy="120" r="5"/><circle cx="725" cy="140" r="5"/><circle cx="712" cy="146" r="5"/><circle cx="778" cy="115" r="5"/><circle cx="800" cy="160" r="5"/><circle cx="830" cy="130" r="5"/><circle cx="660" cy="180" r="5"/></g>
+<g stroke="#93a0b3" stroke-width="1.5" fill="none"><path d="M740 122h28l-7-5m7 5l-7 5M732 150l45 10M692 150l-24 22"/></g>
+<g text-anchor="middle" font-size="15">
+<text x="155" y="265">spot size and spacing</text>
+<text x="450" y="265">pixel or bin size</text>
+<text x="745" y="265">diffusion</text>
+<text x="155" y="292">gaps are not measured</text>
+<text x="450" y="292">many bins per cell,</text><text x="450" y="312">few molecules per bin</text>
+<text x="745" y="292">molecules land away</text><text x="745" y="312">from their cell</text>
+</g>
+</svg>
+<figcaption>Pixel size says how finely positions are labelled. Effective resolution also depends on spacing, sampling and how far molecules travel. Blue outlines are cells. Schematic.</figcaption>
+</figure>
+<p><strong>Imaging methods.</strong> A light microscope cannot separate points much closer than about <code>0.61 × wavelength / NA</code>, where NA (numerical aperture) describes how widely the objective lens gathers light. For 600 nm light and NA 1.4 this is about 260 nm <span class="tag general">general knowledge</span>. A single isolated spot can be located far more precisely than that, but two molecules closer than the limit still merge.</p>
+<p><strong>Capture methods.</strong> Position comes from the barcoded surface. Both the size of a feature and the <button type="button" class="term" data-def="The distance from the centre of one spot or pixel to the centre of the next.">pitch</button>, the distance between centres, matter. A comparison of sequencing-based methods preferred spot spacing over spot size as the measure of physical resolution<sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup>.</p>
+<p>A worked case: spots 55 µm across with 100 µm between centres, in a hexagonal pattern <span class="tag general">general knowledge</span>. Each spot covers <code>3.14 × 27.5² = 2,376 µm²</code>. Each spot's share of the surface is <code>0.866 × 100² = 8,660 µm²</code>. So the spots cover about 27% of the area, and tissue between them is largely unsampled.</p>
+<p><strong>Smaller is not free.</strong> Splitting a surface into smaller pixels spreads the same molecules over more of them. Going from 10 µm to 2 µm pixels gives 25 times as many pixels with, on average, one twenty-fifth of the molecules each <span class="tag teach">teaching example</span>. Users then often combine neighbouring bins, which gives resolution back. An early bead array reported barcodes at 2 µm resolution<sup class="cite"><a href="#ref-vickovic2019" aria-label="Reference 2">2</a></sup>. A study of a newer commercial slide, written by the company that sells it, describes single-cell-scale resolution in formalin-fixed human colorectal cancer<sup class="cite"><a href="#ref-oliveira2025" aria-label="Reference 3">3</a></sup> <span class="tag vendor">vendor claim</span>. Neither statement means each 2 µm unit holds a usable cell profile.</p>
+<h2 id="diffusion">Diffusion</h2>
+<p>In capture methods RNA must leave the cells and reach the surface. <button type="button" class="term" data-def="Spreading of molecules away from where they came from before they are captured.">Diffusion</button> sideways on the way blurs the map, however fine the barcodes are.</p>
+<p><strong>How it is measured.</strong> Pick a gene with a sharp known boundary in a well-understood tissue and measure how far its signal trails past the edge, for example by the distance over which one side of the signal profile falls, taken at half its maximum<sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup>. Another way is to count transcripts that appear outside the tissue as a function of distance from its edge<sup class="cite"><a href="#ref-ren2025" aria-label="Reference 4">4</a></sup>.</p>
+<div class="stagebox hero" data-scene="diffusion" data-label="Molecules from two tissue territories dropping onto a capture surface with increasing sideways drift, and then read in large squares">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">How sideways drift and large pixels each blur a sharp boundary. Distances are invented.</p>
+</div>
+<p><strong>What benchmarks found.</strong> A study of 11 sequencing-based methods on mouse brain, olfactory bulb and embryonic eye reported that diffusion varied between methods and between tissues and strongly affected effective resolution. One method, Stereo-seq, showed severe spreading in one comparison and the best control in another tissue. The authors also found that permeabilisation time, the step that opens the tissue to let RNA out, had a large effect<sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup>.</p>
+<p>So a diffusion figure belongs to a tissue and a protocol, not to a platform alone.</p>
+<h2 id="sensitivity-and-detection-efficiency">Sensitivity and detection efficiency</h2>
+<p><button type="button" class="term" data-def="How much of what is really there a method detects.">Sensitivity</button> is how much of what is present gets detected. <button type="button" class="term" data-def="The share of target molecules that a method records, usually estimated against a reference method.">Detection efficiency</button> expresses it as a fraction, but the true number of molecules in a cell is unknown. Every figure is therefore a ratio to a <strong>reference</strong>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Reference</th>
+<th>How the ratio is made</th>
+<th>Weakness</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>smFISH on the same genes</td>
+<td>Molecules per cell, method ÷ smFISH</td>
+<td>Only a few genes; smFISH is not perfect either <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Single-cell RNA sequencing</td>
+<td>Counts per cell, method ÷ scRNA-seq</td>
+<td>scRNA-seq itself misses most molecules <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Another platform</td>
+<td>Counts for shared genes</td>
+<td>Says nothing absolute</td>
+</tr>
+<tr>
+<td>Total counts per area</td>
+<td>UMIs or molecules in a matched region</td>
+<td>Depends on tissue, region size and sequencing</td>
+</tr>
+</tbody>
+</table></div>
+<p>Example: smFISH finds 40 molecules of a gene per cell and a new method finds 12, so the efficiency relative to smFISH is <code>12 / 40 = 30%</code> <span class="tag teach">teaching example</span>.</p>
+<p>Reported values show why the reference matters. The first MERFISH paper found a ratio of about 0.82 to smFISH across 15 genes in cultured cells<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>. In a later study a library of high-abundance RNAs detected on average about 21% of smFISH counts without sample expansion and about 100% with it, so crowding, not chemistry alone, set the number<sup class="cite"><a href="#ref-wang2018" aria-label="Reference 6">6</a></sup>. An analysis of Xenium on mouse brain put its detection efficiency at 1.2 to 1.5 times that of single-cell RNA sequencing (Chromium version 2), depending on metric and region<sup class="cite"><a href="#ref-marcosalas2025" aria-label="Reference 7">7</a></sup>. That is a different yardstick, and the three figures cannot be lined up. One senior author of the Xenium analysis was an adviser to 10x Genomics when it was first submitted<sup class="cite"><a href="#ref-marcosalas2025" aria-label="Reference 7">7</a></sup>.</p>
+<p><strong>Sequencing depth.</strong> For capture methods, counts rise with the number of reads. <button type="button" class="term" data-def="Pixels reaching the maximum recordable value, so brighter detail is lost.">Saturation</button> is reached when extra reads mostly repeat known molecules. In the 11-method study none of the runs reached saturation, from 300 million to 4 billion reads, and the ranking of sensitivity changed once data were downsampled to equal numbers of reads<sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup>. Ask whether a comparison matched reads, area and tissue.</p>
+<h2 id="specificity-and-false-discovery">Specificity and false discovery</h2>
+<p><button type="button" class="term" data-def="How well a method avoids recording things that are not there or putting them in the wrong place.">Specificity</button> is the other half. A method can look sensitive by counting noise.</p>
+<h3 id="negative-controls">Negative controls</h3>
+<p>A <button type="button" class="term" data-def="A probe or barcode that should match nothing, so that any signal from it measures error.">negative control</button> is a probe that matches nothing in the sample, or a barcode that no probe carries (called a blank). Any count from it is an error. A simple estimate of the <button type="button" class="term" data-def="The expected share of false positives among the results you call positive.">false discovery rate</button> compares rates per code <span class="tag general">general knowledge</span>.</p>
+<p>Invented example: 500 genes, 50 blanks; 1,000,000 gene calls and 1,000 blank calls. <span class="tag teach">teaching example</span></p>
+<ol>
+<li>Calls per blank: <code>1,000 / 50 = 20</code></li>
+<li>Average calls per gene: <code>1,000,000 / 500 = 2,000</code></li>
+<li>Estimated share of a typical gene's calls that are false: <code>20 / 2,000 = 1%</code></li>
+</ol>
+<p>The blank share of all calls is only <code>1,000 / 1,001,000 = 0.1%</code>, ten times smaller, because there are ten times fewer blanks than genes. Rare genes fare worse than the average: a gene with only 40 calls would be half noise.</p>
+<p>Published data show the same distinction: in a MERFISH experiment on about 10,000 genes, 1.1% of detected barcodes were blanks while the estimated misidentification rate was about 4%<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 8">8</a></sup>.</p>
+<p>Different kinds of control catch different errors. One benchmark found that negative probes gave stronger signal than negative codes on the two imaging platforms it examined, and concluded that nonspecific probe binding was the main source of background<sup class="cite"><a href="#ref-ren2025" aria-label="Reference 4">4</a></sup>.</p>
+<h3 id="specificity-from-biology">Specificity from biology</h3>
+<p>Another approach asks whether genes that never appear together in a cell, according to single-cell data, stay apart in the spatial data. One study calls the share of such pairs that stay apart &quot;negative co-expression purity&quot;. All the technologies it compared averaged above 0.8. Xenium, similar to the best in detection efficiency there, scored slightly below the other commercial platforms on this measure, except CosMx<sup class="cite"><a href="#ref-marcosalas2025" aria-label="Reference 7">7</a></sup>. This measure also picks up segmentation mistakes, since a wrongly drawn boundary mixes two cells.</p>
+<h2 id="plex">Plex</h2>
+<p><button type="button" class="term" data-def="The number of different targets measured in one experiment.">Plex</button> is the number of targets. It may mean genes designed into a panel, genes detected, or genes detected well enough to use. These can differ greatly <span class="tag general">general knowledge</span>.</p>
+<p>seqFISH+ imaged 10,000 genes, with a reported detection efficiency of 49%<sup class="cite"><a href="#ref-eng2019" aria-label="Reference 9">9</a></sup>. Raising plex has costs: more optical crowding, longer experiments, or fewer probes per gene. The authors of one benchmark name crowding as a limiting factor for larger panels<sup class="cite"><a href="#ref-ren2025" aria-label="Reference 4">4</a></sup>. &quot;Whole transcriptome&quot; in a capture method means no gene was chosen in advance, not that every expressed gene is detected in every pixel <span class="tag general">general knowledge</span>.</p>
+<h2 id="area-and-throughput">Area and throughput</h2>
+<p><button type="button" class="term" data-def="How much tissue or how many samples can be processed in a given time.">Throughput</button> is tissue or samples per unit time. For imaging it follows from simple arithmetic. <span class="tag teach">teaching example</span></p>
+<ul>
+<li>One camera field of 0.2 × 0.2 mm is 0.04 mm².</li>
+<li>A 1 cm² section is 100 mm², so <code>100 / 0.04 = 2,500</code> fields (ignoring overlap).</li>
+<li>With 16 rounds that is 40,000 field visits.</li>
+<li>At 2 seconds each, imaging takes 80,000 seconds, about 22 hours, before any washing.</li>
+</ul>
+<p>Halving the area halves this time. Imaging several focal depths multiplies it. Capture methods image little, but the area is limited by the slide, and a larger area needs more reads to keep the same depth. <span class="tag general">general knowledge</span></p>
+<h2 id="cost-drivers">Cost drivers</h2>
+<p>Prices change too fast and differ too much between sites to quote. The structure is more stable <span class="tag general">general knowledge</span>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Driver</th>
+<th>Imaging methods</th>
+<th>Capture methods</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Per experiment</td>
+<td>Probe panel, reagents, slide</td>
+<td>Slide or array, library kit</td>
+</tr>
+<tr>
+<td>Grows with area</td>
+<td>Instrument time, data storage</td>
+<td>Sequencing reads, number of slides</td>
+</tr>
+<tr>
+<td>Grows with plex</td>
+<td>Probe design, more rounds</td>
+<td>Little (no panel), except probe-based kits</td>
+</tr>
+<tr>
+<td>Equipment</td>
+<td>Dedicated or custom microscope</td>
+<td>Imaging for histology, access to a sequencer</td>
+</tr>
+<tr>
+<td>Often forgotten</td>
+<td>Computing, staff time, failed runs, pilot sections</td>
+<td>The same</td>
+</tr>
+</tbody>
+</table></div>
+<p>Compare cost per <strong>usable biological replicate</strong>, not per cell. One expensive section from one patient cannot show how patients differ (<a href="12-study-design.html">chapter 12</a>).</p>
+<h2 id="how-comparisons-mislead">How comparisons mislead</h2>
+<p><span class="tag general">general knowledge</span> unless cited:</p>
+<ol>
+<li><strong>Different panels.</strong> Total counts depend on which genes were chosen. Compare shared genes only.</li>
+<li><strong>Different tissue or preservation.</strong> In one tumour benchmark the capture method Stereo-seq was run on fresh-frozen tissue, while Visium HD, CosMx and Xenium used formalin-fixed paraffin-embedded (<button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button>) blocks from the same tumours<sup class="cite"><a href="#ref-ren2025" aria-label="Reference 4">4</a></sup>. A difference involving Stereo-seq mixes platform with preservation.</li>
+<li><strong>Different units.</strong> Per cell, per µm², per spot and per read give different winners.</li>
+<li><strong>Different segmentation.</strong> Larger cell outlines collect more molecules. One study restricted its efficiency comparison to a conservative nucleus-based segmentation to reduce this effect<sup class="cite"><a href="#ref-marcosalas2025" aria-label="Reference 7">7</a></sup>.</li>
+<li><strong>More counts, more noise.</strong> In a colon, liver and ovarian tumour study, CosMx with a panel of about 6,000 genes detected more transcripts in total than Xenium with about 5,000, but showed more negative control signal<sup class="cite"><a href="#ref-ren2025" aria-label="Reference 4">4</a></sup>.</li>
+<li><strong>Versions and dates.</strong> Chemistry and software change; a result describes one version.</li>
+<li><strong>Who ran it.</strong> Note vendor authorship and which method the authors developed.</li>
+</ol>
+<details class="deeper"><summary>Go deeper: three benchmarks, side by side</summary>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Material</th>
+<th>What it compared</th>
+<th>One finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wang 2025<sup class="cite"><a href="#ref-wang2025" aria-label="Reference 10">10</a></sup></td>
+<td>FFPE tissue microarrays, 17 tumour and 16 normal tissue types</td>
+<td>Xenium, MERSCOPE, CosMx</td>
+<td>On matched genes Xenium gave higher counts per gene without losing specificity</td>
+</tr>
+<tr>
+<td>Rademacher 2025<sup class="cite"><a href="#ref-rademacher2025" aria-label="Reference 11">11</a></sup></td>
+<td>Frozen sections of one tumour type, medulloblastoma</td>
+<td>RNAscope HiPlex, Molecular Cartography, MERSCOPE, Xenium, Visium</td>
+<td>Reimaging slides afterwards improved segmentation</td>
+</tr>
+<tr>
+<td>Marco Salas 2025<sup class="cite"><a href="#ref-marcosalas2025" aria-label="Reference 7">7</a></sup></td>
+<td>Mouse brain for the platform comparison</td>
+<td>Xenium against other imaging methods</td>
+<td>Commercial platforms had very similar detection efficiency</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first reports a sensitivity advantage and the third reports similar efficiency. This is not necessarily a contradiction: tissue, preservation, genes, versions and calculation differ. It does show that no single number settles the question.</p>
+</details>
+<h2 id="a-checklist-for-any-metric">A checklist for any metric</h2>
+<ol>
+<li>What exactly was counted, and per what unit?</li>
+<li>Against which reference?</li>
+<li>On which tissue, preserved how, and when?</li>
+<li>Were depth, area and gene set matched?</li>
+<li>How were errors estimated?</li>
+<li>How many independent samples?</li>
+</ol>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Pixel size is not resolution.</strong> Diffusion, spacing and low counts can make it much coarser.</li>
+<li><strong>Subcellular is not single-cell.</strong> Assigning molecules to cells is a separate step.</li>
+<li><strong>More genes detected is not better by itself.</strong> Check negative controls.</li>
+<li><strong>A ratio to scRNA-seq above 1 is not above 100% capture.</strong> The reference misses molecules too.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. A method has 1 µm barcodes and molecules drift 10 µm. What resolution should you expect?</summary>
+<p>Closer to the drift than to the barcode size. Fine barcodes cannot undo movement that happened before capture.</p>
+</details>
+<details class="answer"><summary>2. 200 genes, 20 blanks, 400,000 gene calls, 800 blank calls. Estimate the false share for a typical gene.</summary>
+<p>Per blank <code>800 / 20 = 40</code>; per gene <code>400,000 / 200 = 2,000</code>; <code>40 / 2,000 = 2%</code>.</p>
+</details>
+<details class="answer"><summary>3. Platform A reports twice the counts per cell of platform B. Name three things to check.</summary>
+<p>Whether the genes are the same, whether cell outlines are comparable, and whether negative controls are also higher. Tissue and preservation too.</p>
+</details>
+<details class="answer"><summary>4. Why downsample sequencing data before comparing capture methods?</summary>
+<p>Counts depend on reads spent. Matching reads compares what each method yields for similar sequencing cost, though unsaturated runs could gain more with more reads.</p>
+</details>
+<details class="answer"><summary>5. How long does the imaging example take for 0.5 cm² and 8 rounds?</summary>
+<p>1,250 fields × 8 = 10,000 visits × 2 s = 20,000 s, about 5.6 hours.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>No prices are given; none were verified.</li>
+<li>Spot dimensions in the coverage example, the optical limit formula and the false discovery estimate are general background.</li>
+<li>The benchmarks were not read end to end. Abstracts and the passages behind each quoted statement were checked; supplements were not.</li>
+<li>The 3D scene shows geometry only. Its drift distances are invented and no platform is being modelled.</li>
+<li>The preservation of the tissues in the 11-method study and of the mouse brain data in the Xenium analysis was not checked.</li>
+<li>The MERFISH figures from Chen 2015 and Xia 2019 and the seqFISH+ figure rely on the checks recorded for <a href="14-merfish.html">chapter 14</a>.</li>
+<li>Protein and metabolite metrics are left to chapters <a href="22-cyclic-if.html">22</a> to <a href="25-ms-proteomics.html">25</a>.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-you2024">You Y, Fu Y, Li L, et al., Tian L (2024). Systematic comparison of sequencing-based spatial transcriptomic methods. <i>Nature Methods 21:1743</i>. <a href="https://doi.org/10.1038/s41592-024-02325-3">10.1038/s41592-024-02325-3</a><span class="how">Peer-reviewed. Abstract checked; design, downsampling and diffusion statements checked in the full text.</span></li>
+<li id="ref-vickovic2019">Vickovic S, Eraslan G, Salmén F, et al., Ståhl PL (2019). High-definition spatial transcriptomics for in situ tissue profiling. <i>Nature Methods 16:987</i>. <a href="https://doi.org/10.1038/s41592-019-0548-y">10.1038/s41592-019-0548-y</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-oliveira2025">Oliveira MF, Romero JP, Chung M, et al., Taylor SEB (2025). High-definition spatial transcriptomic profiling of immune cell populations in colorectal cancer. <i>Nature Genetics 57:1512</i>. <a href="https://doi.org/10.1038/s41588-025-02193-3">10.1038/s41588-025-02193-3</a><span class="how">Peer-reviewed. Checked against the PubMed abstract. Authored by the company that sells the platform.</span></li>
+<li id="ref-ren2025">Ren P, Zhang R, Wang Y, et al., Zeng Z (2025). Systematic benchmarking of high-throughput subcellular spatial transcriptomics platforms across human tumors. <i>Nature Communications 16:9232</i>. <a href="https://doi.org/10.1038/s41467-025-64292-3">10.1038/s41467-025-64292-3</a><span class="how">Peer-reviewed. Abstract checked; sample preparation, negative control and diffusion statements checked in the full text.</span></li>
+<li id="ref-chen2015">Chen KH, Boettiger AN, Moffitt JR, Wang S, Zhuang X (2015). Spatially resolved, highly multiplexed RNA profiling in single cells. <i>Science 348:aaa6090</i>. <a href="https://doi.org/10.1126/science.aaa6090">10.1126/science.aaa6090</a><span class="how">Peer-reviewed. Numbers checked against the PubMed Central full text.</span></li>
+<li id="ref-wang2018">Wang G, Moffitt JR, Zhuang X (2018). Multiplexed imaging of high-density libraries of RNAs with MERFISH and expansion microscopy. <i>Scientific Reports 8:4847</i>. <a href="https://doi.org/10.1038/s41598-018-22297-7">10.1038/s41598-018-22297-7</a><span class="how">Peer-reviewed. Numbers checked against the full text.</span></li>
+<li id="ref-marcosalas2025">Marco Salas S, Kuemmerle LB, Mattsson-Langseth C, et al., Nilsson M (2025). Optimizing Xenium In Situ data utility by quality assessment and best-practice analysis workflows. <i>Nature Methods 22:813</i>. <a href="https://doi.org/10.1038/s41592-025-02617-2">10.1038/s41592-025-02617-2</a><span class="how">Peer-reviewed. Abstract checked; detection efficiency, specificity and competing interest statements checked in the full text.</span></li>
+<li id="ref-xia2019">Xia C, Fan J, Emanuel G, Hao J, Zhuang X (2019). Spatial transcriptome profiling by MERFISH reveals subcellular RNA compartmentalization and cell cycle-dependent gene expression. <i>PNAS 116:19490</i>. <a href="https://doi.org/10.1073/pnas.1912459116">10.1073/pnas.1912459116</a><span class="how">Peer-reviewed. Numbers checked against the main text.</span></li>
+<li id="ref-eng2019">Eng CHL, Lawson M, Zhu Q, et al., Cai L (2019). Transcriptome-scale super-resolved imaging in tissues by RNA seqFISH+. <i>Nature 568:235</i>. <a href="https://doi.org/10.1038/s41586-019-1049-y">10.1038/s41586-019-1049-y</a><span class="how">Peer-reviewed. Numbers checked against the full text.</span></li>
+<li id="ref-wang2025">Wang H, Huang R, Nelson J, et al., Farhi SL (2025). Systematic benchmarking of imaging spatial transcriptomics platforms in FFPE tissues. <i>Nature Communications 16:10215</i>. <a href="https://doi.org/10.1038/s41467-025-64990-y">10.1038/s41467-025-64990-y</a><span class="how">Peer-reviewed. Abstract and the quoted comparisons checked in the full text.</span></li>
+<li id="ref-rademacher2025">Rademacher A, Huseynov A, Bortolomeazzi M, et al., Mallm JP, Rippe K (2025). Comparison of spatial transcriptomics technologies using tumor cryosections. <i>Genome Biology 26:176</i>. <a href="https://doi.org/10.1186/s13059-025-03624-4">10.1186/s13059-025-03624-4</a><span class="how">Peer-reviewed. Abstract and the quoted comparisons checked in the full text.</span></li>
+</ol>
+
+<div class="pager"><a href="09-history.html">Previous: 9. History and family tree</a><a href="11-tissue-handling.html">Next: 11. Tissue handling</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

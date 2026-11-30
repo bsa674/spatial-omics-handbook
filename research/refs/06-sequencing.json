@@ -1,0 +1,90 @@
+{
+ "goodwin2016": {
+  "authors": "Goodwin S, McPherson JD, McCombie WR",
+  "year": 2016,
+  "title": "Coming of age: ten years of next-generation sequencing technologies",
+  "venue": "Nature Reviews Genetics 17:333",
+  "doi": "10.1038/nrg.2016.49",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract."
+ },
+ "bentley2008": {
+  "authors": "Bentley DR, Balasubramanian S, Swerdlow HP, et al., Smith AJ",
+  "year": 2008,
+  "title": "Accurate whole human genome sequencing using reversible terminator chemistry",
+  "venue": "Nature 456:53",
+  "doi": "10.1038/nature07517",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "ewing1998": {
+  "authors": "Ewing B, Green P",
+  "year": 1998,
+  "title": "Base-calling of automated sequencer traces using phred. II. Error probabilities",
+  "venue": "Genome Research 8:186",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9521922/",
+  "how": "Peer-reviewed. Checked against the PubMed abstract, accessed 25 November 2026."
+ },
+ "aird2011": {
+  "authors": "Aird D, Ross MG, Chen WS, et al., Gnirke A",
+  "year": 2011,
+  "title": "Analyzing and minimizing PCR amplification bias in Illumina sequencing libraries",
+  "venue": "Genome Biology 12:R18",
+  "doi": "10.1186/gb-2011-12-2-r18",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "kivioja2012": {
+  "authors": "Kivioja T, Vähärautio A, Karlsson K, Bonke M, Enge M, Linnarsson S, Taipale J",
+  "year": 2011,
+  "title": "Counting absolute numbers of molecules using unique molecular identifiers",
+  "venue": "Nature Methods 9:72",
+  "doi": "10.1038/nmeth.1778",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract. Published online 2011; journal volume 9, 2012."
+ },
+ "smith2017": {
+  "authors": "Smith T, Heger A, Sudbery I",
+  "year": 2017,
+  "title": "UMI-tools: modeling sequencing errors in Unique Molecular Identifiers to improve quantification accuracy",
+  "venue": "Genome Research 27:491",
+  "doi": "10.1101/gr.209601.116",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "stahl2016": {
+  "authors": "Ståhl PL, Salmén F, Vickovic S, et al., Frisén J",
+  "year": 2016,
+  "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+  "venue": "Science 353:78",
+  "doi": "10.1126/science.aaf2403",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "rodriques2019slideseq": {
+  "authors": "Rodriques SG, Stickels RR, Goeva A, et al., Chen F, Macosko EZ",
+  "year": 2019,
+  "title": "Slide-seq: a scalable technology for measuring genome-wide expression at high spatial resolution",
+  "venue": "Science 363:1463",
+  "doi": "10.1126/science.aaw1219",
+  "how": "Peer-reviewed. Numbers checked against the PubMed Central full text."
+ },
+ "macosko2015": {
+  "authors": "Macosko EZ, Basu A, Satija R, et al., McCarroll SA",
+  "year": 2015,
+  "title": "Highly parallel genome-wide expression profiling of individual cells using nanoliter droplets",
+  "venue": "Cell 161:1202",
+  "doi": "10.1016/j.cell.2015.05.002",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "cock2010": {
+  "authors": "Cock PJA, Fields CJ, Goto N, Heuer ML, Rice PM",
+  "year": 2010,
+  "title": "The Sanger FASTQ file format for sequences with quality scores, and the Solexa/Illumina FASTQ variants",
+  "venue": "Nucleic Acids Research 38:1767",
+  "doi": "10.1093/nar/gkp1137",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "dobin2013": {
+  "authors": "Dobin A, Davis CA, Schlesinger F, et al., Gingeras TR",
+  "year": 2013,
+  "title": "STAR: ultrafast universal RNA-seq aligner",
+  "venue": "Bioinformatics 29:15",
+  "doi": "10.1093/bioinformatics/bts635",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ }
+}

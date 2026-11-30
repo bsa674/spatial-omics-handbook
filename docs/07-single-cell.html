@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Single-cell omics · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li aria-current="page"><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Single-cell omics</h1>
+<p class="lede">A piece of tissue is a mixture of many kinds of cell, and measuring it all at once gives only an average. Single-cell methods measure each cell separately. Most of them first take the tissue apart, which is why they cannot say where any cell was.</p>
+<p class="meta">Chapter 7. Reading time about 12 minutes. Helpful first: <a href="04-molecules.html">the molecules</a> and <a href="06-sequencing.html">sequencing and barcodes</a>. <a href="08-maths.html">Chapter 8</a> explains the maths used here.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Describe how droplet single-cell RNA sequencing turns a tissue into a table of counts.</li>
+<li>Name the usual quality checks and say what each can and cannot tell you.</li>
+<li>Follow the analysis chain from normalisation to clusters and cell type names.</li>
+<li>Read a UMAP plot without taking its distances too seriously.</li>
+<li>Say what dissociation loses, and why spatial methods are needed.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to the reference list, which says how each source was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<div class="stagebox hero" data-scene="dissociation" data-label="Cells in a tissue are broken apart into a suspension, put into droplets and grouped by type, losing their positions">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">A tissue is taken apart, each cell is put in a droplet, and the cells are grouped by similarity. Their positions are lost.</p>
+</div>
+<h2 id="the-idea-one-profile-for-each-cell">The idea: one profile for each cell</h2>
+<p>Suppose a tissue sample is 90% one cell type and 10% another. A bulk measurement, which grinds everything up together, reports one mixed value for each gene. A gene switched on strongly in the rare cells looks the same as a gene switched on weakly in all of them. <span class="tag teach">teaching example</span></p>
+<p><button type="button" class="term" data-def="Measuring the RNA of many cells while keeping track of which cell each molecule came from; often written scRNA-seq.">Single-cell RNA sequencing</button> (scRNA-seq) avoids this by recording which cell each RNA molecule came from. The word <strong>omics</strong> here means that thousands of genes are measured at once instead of a chosen few <span class="tag general">general knowledge</span>.</p>
+<h2 id="droplet-sequencing-step-by-step">Droplet sequencing, step by step</h2>
+<figure class="diagram">
+<svg viewBox="0 0 900 380" role="img" aria-labelledby="sc-t">
+<title id="sc-t">Droplet single-cell RNA sequencing. A tissue is dissociated, cells are captured in droplets with barcoded beads, reads are turned into a gene by cell table, and the table is analysed. Position in the tissue is lost at the first step.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5">
+<rect x="20" y="40" width="180" height="130" rx="8"/>
+<rect x="250" y="40" width="180" height="130" rx="8"/>
+<rect x="480" y="40" width="180" height="130" rx="8"/>
+<rect x="710" y="40" width="170" height="130" rx="8"/>
+</g>
+<g fill="#47d7ff"><circle cx="65" cy="75" r="11"/><circle cx="90" cy="75" r="11"/><circle cx="115" cy="75" r="11"/></g>
+<g fill="#ffd84a"><rect x="130" y="65" width="19" height="19"/><rect x="153" y="65" width="19" height="19"/></g>
+<g fill="#ff6bd0"><path d="M70 98l12 20H58z"/><path d="M96 98l12 20H84z"/></g>
+<g fill="none" stroke="#93a0b3" stroke-width="1.5"><circle cx="295" cy="85" r="24"/><circle cx="370" cy="100" r="24"/></g>
+<g fill="#47d7ff"><circle cx="288" cy="82" r="9"/></g>
+<g fill="#ffd84a"><rect x="361" y="91" width="17" height="17"/></g>
+<g fill="#6ee7a0"><circle cx="305" cy="94" r="5"/><circle cx="385" cy="112" r="5"/></g>
+<g stroke="#93a0b3" stroke-width="1" fill="none"><path d="M505 60h130v75H505zM505 85h130M505 110h130M548 60v75M592 60v75"/></g>
+<g fill="#47d7ff"><circle cx="740" cy="80" r="7"/><circle cx="757" cy="72" r="7"/><circle cx="760" cy="91" r="7"/></g>
+<g fill="#ffd84a"><rect x="825" y="70" width="13" height="13"/><rect x="842" y="80" width="13" height="13"/></g>
+<g fill="#ff6bd0"><path d="M790 105l9 15h-18z"/><path d="M812 112l9 15h-18z"/></g>
+<g stroke="#47d7ff" stroke-width="2" fill="none"><path d="M205 105h38l-8-6m8 6l-8 6M435 105h38l-8-6m8 6l-8 6M665 105h38l-8-6m8 6l-8 6"/></g>
+<g text-anchor="middle" font-size="15">
+<text x="110" y="158">tissue</text>
+<text x="340" y="158">droplets + beads</text>
+<text x="570" y="158">gene x cell table</text>
+<text x="795" y="158">clusters</text>
+<text x="110" y="200">cells in place</text>
+<text x="340" y="200">one barcode per cell</text>
+<text x="570" y="200">counts of molecules</text>
+<text x="795" y="200">groups of cells</text>
+</g>
+<rect x="20" y="240" width="860" height="110" rx="8" fill="#0b0f15" stroke="#ff6bd0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<g text-anchor="middle" font-size="15">
+<text x="450" y="275">Lost when the tissue is taken apart: where each cell was and who its neighbours were.</text>
+<text x="450" y="305">The barcode records which droplet a molecule came from, not where in the tissue.</text>
+<text x="450" y="335">Spatial methods exist to keep or recover that information.</text>
+</g>
+</svg>
+<figcaption>From tissue to clusters in droplet single-cell RNA sequencing. Schematic, not to scale.</figcaption>
+</figure>
+<p><strong>1. Take the tissue apart.</strong> <button type="button" class="term" data-def="Breaking a tissue into a suspension of separate cells, usually with enzymes and mechanical force.">Dissociation</button> uses enzymes and mechanical force to produce a suspension of single cells <span class="tag general">general knowledge</span>. Some workflows isolate nuclei instead, which is called single-nucleus RNA sequencing.</p>
+<p><strong>2. Put one cell in one droplet.</strong> A microfluidic chip, a device with channels narrower than a hair, mixes the suspension with oil to make <button type="button" class="term" data-def="A tiny water drop in oil that acts as a separate reaction chamber for one cell.">droplets</button>. Many droplets receive a bead carrying DNA primers. Two methods published together in 2015, Drop-seq and inDrop, showed this idea at the scale of thousands of cells<sup class="cite"><a href="#ref-macosko2015" aria-label="Reference 1">1</a>,<a href="#ref-klein2015" aria-label="Reference 2">2</a></sup>. Drop-seq analysed 44,808 mouse retina cells and found 39 populations that differed in gene expression<sup class="cite"><a href="#ref-macosko2015" aria-label="Reference 1">1</a></sup>.</p>
+<p><strong>3. Label every molecule.</strong> All primers on one bead carry the same <button type="button" class="term" data-def="A short DNA sequence shared by all molecules captured in one droplet, used to group reads by cell.">cell barcode</button>, and different beads carry different ones. Each primer also carries a <button type="button" class="term" data-def="Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised.">UMI</button>, a random tag that is different from primer to primer. The cell's RNA binds the primers and is copied into DNA <span class="tag general">general knowledge</span>.</p>
+<p><strong>4. Pool, amplify, sequence.</strong> The droplets are broken, everything is pooled into one <button type="button" class="term" data-def="The collection of DNA molecules, with adapters, prepared for sequencing.">library</button>, copied many times and sequenced <span class="tag general">general knowledge</span>.</p>
+<p><strong>5. Count.</strong> Each read now says three things: which cell (barcode), which original molecule (UMI) and which gene (the RNA sequence). Reads with the same three values are copies and are counted once. <span class="tag general">general knowledge</span></p>
+<p>A later commercial system encapsulated up to eight samples in about six minutes and reported capturing about half of the cells loaded<sup class="cite"><a href="#ref-zheng2017" aria-label="Reference 3">3</a></sup>. Capturing a cell is not the same as capturing all its RNA: only a fraction of each cell's molecules ends up counted <span class="tag general">general knowledge</span>.</p>
+<p>Why not one cell per droplet every time? Cells arrive at random. To keep two cells from sharing a droplet, the suspension is run dilute, so most droplets contain no cell at all. Some <button type="button" class="term" data-def="Two cells that were captured together and are mistakenly recorded as one.">doublets</button> still happen, and loading more cells makes them more frequent<sup class="cite"><a href="#ref-luecken2019" aria-label="Reference 4">4</a></sup>.</p>
+<h2 id="the-count-matrix">The count matrix</h2>
+<p>The result is a <button type="button" class="term" data-def="A table of the number of molecules of each gene in each cell or location.">count matrix</button>. Here is a tiny invented one. <span class="tag teach">teaching example</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Cell</th>
+<th>Gene A</th>
+<th>Gene B</th>
+<th>Gene C</th>
+<th>Gene D</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cell 1</td>
+<td>12</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>13</td>
+</tr>
+<tr>
+<td>cell 2</td>
+<td>30</td>
+<td>0</td>
+<td>2</td>
+<td>1</td>
+<td>33</td>
+</tr>
+<tr>
+<td>cell 3</td>
+<td>0</td>
+<td>9</td>
+<td>0</td>
+<td>4</td>
+<td>13</td>
+</tr>
+<tr>
+<td>cell 4</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Real matrices have thousands to millions of cells and tens of thousands of genes, and most entries are zero. A zero means &quot;not detected&quot;, which is not the same as &quot;not expressed&quot;. <span class="tag general">general knowledge</span></p>
+<p>Already you can see the questions ahead. Cells 1 and 2 have similar proportions but different totals. Cell 4 has almost nothing and may not be a healthy cell.</p>
+<h2 id="quality-control">Quality control</h2>
+<p><button type="button" class="term" data-def="Checks that find and remove poor measurements before analysis.">Quality control</button> removes barcodes that probably do not represent one intact cell. Three numbers are commonly examined for each barcode<sup class="cite"><a href="#ref-luecken2019" aria-label="Reference 4">4</a></sup>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Number</th>
+<th>An unusual value may mean</th>
+<th>But it may also mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total counts</td>
+<td>Very low: empty or damaged. Very high: doublet</td>
+<td>A small quiet cell, or a large active one</td>
+</tr>
+<tr>
+<td>Number of genes detected</td>
+<td>The same as for total counts</td>
+<td>A specialised cell that makes few kinds of RNA</td>
+</tr>
+<tr>
+<td>Share of counts from mitochondrial genes</td>
+<td>High: a broken cell that lost its cytoplasmic RNA</td>
+<td>A cell that relies heavily on respiration</td>
+</tr>
+</tbody>
+</table></div>
+<p>The tutorial by Luecken and Theis advises judging these numbers together rather than one at a time, because each can have a biological explanation, and warns against adjusting thresholds to make a later statistical test come out better<sup class="cite"><a href="#ref-luecken2019" aria-label="Reference 4">4</a></sup>.</p>
+<p>Two further contaminants matter. <button type="button" class="term" data-def="RNA floating free in the cell suspension that gets captured along with real cells.">Ambient RNA</button> released by dead cells is carried into droplets and adds a faint background of other cells' genes. Doublets can look like a new intermediate cell type. Software exists to detect both <span class="tag general">general knowledge</span>.</p>
+<h2 id="normalisation">Normalisation</h2>
+<p>Cells differ in total counts partly for technical reasons. <button type="button" class="term" data-def="Adjusting counts so that cells measured with different total numbers of molecules can be compared.">Normalisation</button> tries to remove that. The simplest recipe divides each count by the cell's total, multiplies by a fixed number, adds one and takes a logarithm:</p>
+<p><code>y = log(1 + count / cell_total × 10,000)</code></p>
+<p>For gene A, cell 1 gives <code>12 / 13 × 10,000 = 9,231</code> and cell 2 gives <code>30 / 33 × 10,000 = 9,091</code>. The two cells now look alike, as their proportions suggested. For cell 4, one single molecule of gene D becomes 10,000, a good reason to have filtered it first. <span class="tag teach">teaching example</span></p>
+<p>This recipe assumes that all cells started with the same amount of RNA and that differences in totals come only from sampling<sup class="cite"><a href="#ref-luecken2019" aria-label="Reference 4">4</a></sup>. That assumption can be wrong. Other methods model the counts statistically, for example by using the residuals of a negative binomial regression, meaning how far each count sits from what sequencing depth alone predicts<sup class="cite"><a href="#ref-hafemeister2019" aria-label="Reference 5">5</a></sup>. A benchmark comparing four families of transformation found that the simple logarithm with an added pseudo-count, followed by principal component analysis, did as well as or better than the more elaborate alternatives in its tests<sup class="cite"><a href="#ref-ahlmanneltze2023" aria-label="Reference 6">6</a></sup>. <a href="08-maths.html">Chapter 8</a> explains these terms.</p>
+<h2 id="choosing-genes-and-compressing-them">Choosing genes and compressing them</h2>
+<p>Many genes carry little information about differences between cells. Analyses therefore usually keep only the <button type="button" class="term" data-def="Genes whose counts differ between cells more than expected for their average level.">highly variable genes</button> (HVGs), those that vary more than expected for their average level, typically between 1,000 and 5,000 of them<sup class="cite"><a href="#ref-luecken2019" aria-label="Reference 4">4</a></sup>. Genes outside that set are not gone: they can still be examined later.</p>
+<p>Next comes <button type="button" class="term" data-def="A method that replaces many correlated measurements with a few new axes that keep as much of the variation as possible.">principal component analysis</button> (PCA). It builds new axes, each a weighted mix of genes, ordered so that the first captures the most variation, the second the next most, and so on. Keeping perhaps 10 to 50 of them shrinks the data and removes some noise <span class="tag general">general knowledge</span>.</p>
+<h2 id="neighbour-graph-and-clusters">Neighbour graph and clusters</h2>
+<p>Using the principal components, each cell is linked to its most similar cells, giving a <button type="button" class="term" data-def="A network in which each cell is linked to the k cells most similar to it.">k-nearest-neighbour graph</button>. &quot;Near&quot; here means similar in gene expression. It has nothing to do with distance in the tissue. <span class="tag general">general knowledge</span></p>
+<p><button type="button" class="term" data-def="Grouping cells so that members of a group are more alike than cells in different groups.">Clustering</button> then looks for groups that are densely linked inside and sparsely linked to the rest. A widely used family of methods does this by community detection. The Louvain algorithm can return communities that are badly connected or even disconnected; the Leiden algorithm was introduced to guarantee connected communities<sup class="cite"><a href="#ref-traag2019" aria-label="Reference 7">7</a></sup>. That study tested general networks, not specifically cells.</p>
+<p>Clustering has a <strong>resolution</strong> setting. Turn it up and you get more, smaller clusters. No setting is the true one: the number of clusters is partly your choice. <span class="tag general">general knowledge</span></p>
+<h2 id="umap-and-its-limits">UMAP and its limits</h2>
+<p><button type="button" class="term" data-def="Uniform manifold approximation and projection: a method that draws high-dimensional data as a two-dimensional map.">UMAP</button> squeezes the neighbour structure into two dimensions so that people can look at it. A comparison on mass cytometry and single-cell RNA data found it fast, reproducible and good at organising cell clusters relative to five other tools<sup class="cite"><a href="#ref-becht2019" aria-label="Reference 8">8</a></sup>.</p>
+<p>The picture is still a heavy distortion. Chari and Pachter showed that reducing hundreds or thousands of dimensions to two necessarily distorts the data considerably, and argued that such plots mislead when used for exploratory conclusions<sup class="cite"><a href="#ref-chari2023" aria-label="Reference 9">9</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>It is reasonable to</th>
+<th>It is risky to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Use the plot to look for batch effects or obvious problems</td>
+<td>Read the distance between two islands as how different they are</td>
+</tr>
+<tr>
+<td>Colour it by a gene or a label to get oriented</td>
+<td>Read island size or density as cell number or variability</td>
+</tr>
+<tr>
+<td>Check a claim made from the full data</td>
+<td>Infer a developmental path from the shape alone</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cluster on the neighbour graph, not on the two-dimensional coordinates. Note also that a UMAP is not a map of the tissue, although it is often mistaken for one by newcomers. <span class="tag general">general knowledge</span></p>
+<h2 id="annotation-giving-clusters-names">Annotation: giving clusters names</h2>
+<p><button type="button" class="term" data-def="Giving each cluster or cell a biological name, such as a cell type.">Annotation</button> attaches biology to clusters. Two common routes <span class="tag general">general knowledge</span>:</p>
+<ol>
+<li><strong>By <button type="button" class="term" data-def="A gene whose activity is characteristic of a particular cell type or state.">marker genes</button>.</strong> Find genes that are high in a cluster compared with the rest, and match them to what is known. A cluster rich in <code>CD3E</code> is a candidate for T cells.</li>
+<li><strong>By reference.</strong> Compare each cell with a labelled dataset and transfer the labels.</li>
+</ol>
+<p>Both can fail quietly. A reference that lacks a cell type will force those cells into the nearest available label. Markers learned in healthy tissue may not hold in disease. Treat names as hypotheses and, where it matters, check them with an independent measurement such as staining. <span class="tag general">general knowledge</span></p>
+<h2 id="what-dissociation-costs">What dissociation costs</h2>
+<p>Taking tissue apart is not neutral.</p>
+<ul>
+<li><strong>Cells react.</strong> Dissociation can itself switch on genes in some cell subpopulations<sup class="cite"><a href="#ref-vandenbrink2017" aria-label="Reference 10">10</a></sup>. In mouse kidney, digestion on ice avoided the stress response seen with digestion at 37 °C<sup class="cite"><a href="#ref-denisenko2020" aria-label="Reference 11">11</a></sup>.</li>
+<li><strong>Some cells go missing.</strong> In the same kidney study, some cell types were more abundant after cold digestion and others after warm. Freezing the dissociated cells caused a major loss of epithelial cell types, and single-nucleus libraries under-represented T, B and NK lymphocytes<sup class="cite"><a href="#ref-denisenko2020" aria-label="Reference 11">11</a></sup>. These findings belong to that tissue and those protocols.</li>
+<li><strong>Position is lost.</strong> The suspension keeps no record of neighbours, layers, vessels or the edge of a tumour. The cell barcode identifies a droplet, not a place. <span class="tag general">general knowledge</span></li>
+</ul>
+<p>So the proportions of cell types in a single-cell dataset need not match those in the tissue. Spatial methods keep position, usually at the price of fewer genes, fewer molecules per cell or less clean assignment of molecules to cells <span class="tag general">general knowledge</span>. The two are often combined: single-cell data supplies detailed cell type definitions, which are then located in tissue (chapters <a href="33-clustering-typing.html">33</a> and <a href="34-deconvolution.html">34</a>).</p>
+<h2 id="two-relatives-briefly">Two relatives, briefly</h2>
+<p><strong>Single-cell ATAC-seq</strong> measures <button type="button" class="term" data-def="How open a stretch of DNA is to proteins, which hints at whether it is being used.">chromatin accessibility</button> instead of RNA. An enzyme called a transposase inserts sequencing adapters into open DNA. An early version used a microfluidic platform to profile single cells, and the summed profiles of hundreds of cells closely resembled those from bulk samples<sup class="cite"><a href="#ref-buenrostro2015" aria-label="Reference 12">12</a></sup>. Per cell the data are very sparse, because there are only two copies of most DNA positions to sample <span class="tag general">general knowledge</span>.</p>
+<p><strong>CITE-seq</strong> measures surface proteins and RNA in the same cell. Each <button type="button" class="term" data-def="An immune protein that binds a particular target, used in the laboratory to mark proteins.">antibody</button> carries a short DNA tag that says which protein it recognises, so the sequencer counts the tags alongside the RNA<sup class="cite"><a href="#ref-stoeckius2017" aria-label="Reference 13">13</a></sup>. Only proteins for which you chose antibodies are seen.</p>
+<details class="deeper"><summary>Go deeper: how likely is a doublet?</summary>
+<p>If cells enter droplets independently and at random, the number per droplet follows a Poisson distribution (<a href="08-maths.html">chapter 8</a>). Suppose the average is 0.1 cells per droplet. <span class="tag teach">teaching example</span></p>
+<ul>
+<li>No cell: <code>exp(-0.1) = 0.905</code></li>
+<li>Exactly one: <code>0.1 × 0.905 = 0.0905</code></li>
+<li>Two or more: <code>1 - 0.905 - 0.0905 = 0.0047</code></li>
+</ul>
+<p>Among droplets that contain any cell, the share with two or more is <code>0.0047 / 0.095 = about 5%</code>. Halving the loading to 0.05 roughly halves that share, but also halves the number of cells obtained per run. Real instruments need their own measured doublet rates, since cells can stick together.</p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>A UMAP is not a tissue image.</strong> Its axes are not directions in space.</li>
+<li><strong>A zero is not proof of absence.</strong> The molecule may simply not have been captured.</li>
+<li><strong>A cluster is not automatically a cell type.</strong> It may reflect stress, cell cycle, batch or doublets.</li>
+<li><strong>Many cells are not many replicates.</strong> Replicates are individual animals or patients (<a href="08-maths.html">chapter 8</a>).</li>
+<li><strong>&quot;Single cell&quot; does not mean complete.</strong> Only part of each cell's RNA is counted, and not all cells survive.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Why does each primer carry both a cell barcode and a UMI?</summary>
+<p>The barcode says which cell the molecule came from. The UMI says which original molecule it was, so that the many copies made during amplification are counted once.</p>
+</details>
+<details class="answer"><summary>2. A barcode has few counts and mostly mitochondrial genes. What is the likely explanation, and what is another?</summary>
+<p>Likely a damaged cell whose cytoplasmic RNA leaked out. But some cell types depend heavily on respiration, so check several measures and the tissue's biology before removing them.</p>
+</details>
+<details class="answer"><summary>3. Two clusters sit far apart on a UMAP. Are they very different?</summary>
+<p>You cannot tell from the plot. Compare them in the gene or principal component space, and look at which genes differ.</p>
+</details>
+<details class="answer"><summary>4. A tumour sample yields few fibroblasts. Does the tumour contain few?</summary>
+<p>Not necessarily. Some cells are hard to release or fragile. Compare with staining or a spatial method on the same tissue.</p>
+</details>
+<details class="answer"><summary>5. Which method would you use to find where a rare cell type sits?</summary>
+<p>A spatial method. Single-cell sequencing can define the cell type and its markers, but not its location.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Plate-based methods, in which cells are sorted into wells, are left out.</li>
+<li>The dissociation-induced gene expression report has no abstract in PubMed; only its title and record were checked.</li>
+<li>Most other sources were checked at abstract level. The reference list says so for each.</li>
+<li>Statements on doublet software, ambient RNA tools, annotation and the number of principal components are general background.</li>
+<li>Specific software settings and current vendor specifications are deliberately omitted.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-macosko2015">Macosko EZ, Basu A, Satija R, et al., McCarroll SA (2015). Highly parallel genome-wide expression profiling of individual cells using nanoliter droplets. <i>Cell 161:1202</i>. <a href="https://doi.org/10.1016/j.cell.2015.05.002">10.1016/j.cell.2015.05.002</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-klein2015">Klein AM, Mazutis L, Akartuna I, et al., Kirschner MW (2015). Droplet barcoding for single-cell transcriptomics applied to embryonic stem cells. <i>Cell 161:1187</i>. <a href="https://doi.org/10.1016/j.cell.2015.04.044">10.1016/j.cell.2015.04.044</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-zheng2017">Zheng GXY, Terry JM, Belgrader P, et al., Bielas JH (2017). Massively parallel digital transcriptional profiling of single cells. <i>Nature Communications 8:14049</i>. <a href="https://doi.org/10.1038/ncomms14049">10.1038/ncomms14049</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract. Most authors were affiliated with 10x Genomics, which sells the system.</span></li>
+<li id="ref-luecken2019">Luecken MD, Theis FJ (2019). Current best practices in single-cell RNA-seq analysis: a tutorial. <i>Molecular Systems Biology 15:e8746</i>. <a href="https://doi.org/10.15252/msb.20188746">10.15252/msb.20188746</a><span class="how">Peer-reviewed review. Abstract checked; the quality control, normalisation and gene selection statements were checked in the PubMed Central full text.</span></li>
+<li id="ref-hafemeister2019">Hafemeister C, Satija R (2019). Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. <i>Genome Biology 20:296</i>. <a href="https://doi.org/10.1186/s13059-019-1874-1">10.1186/s13059-019-1874-1</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-ahlmanneltze2023">Ahlmann-Eltze C, Huber W (2023). Comparison of transformations for single-cell RNA-seq data. <i>Nature Methods 20:665</i>. <a href="https://doi.org/10.1038/s41592-023-01814-1">10.1038/s41592-023-01814-1</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-traag2019">Traag VA, Waltman L, van Eck NJ (2019). From Louvain to Leiden: guaranteeing well-connected communities. <i>Scientific Reports 9:5233</i>. <a href="https://doi.org/10.1038/s41598-019-41695-z">10.1038/s41598-019-41695-z</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-becht2019">Becht E, McInnes L, Healy J, et al., Newell EW (2018). Dimensionality reduction for visualizing single-cell data using UMAP. <i>Nature Biotechnology (online 3 December 2018)</i>. <a href="https://doi.org/10.1038/nbt.4314">10.1038/nbt.4314</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-chari2023">Chari T, Pachter L (2023). The specious art of single-cell genomics. <i>PLoS Computational Biology 19:e1011288</i>. <a href="https://doi.org/10.1371/journal.pcbi.1011288">10.1371/journal.pcbi.1011288</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-vandenbrink2017">van den Brink SC, Sage F, Vértesy Á, et al., van Oudenaarden A (2017). Single-cell sequencing reveals dissociation-induced gene expression in tissue subpopulations. <i>Nature Methods 14:935</i>. <a href="https://doi.org/10.1038/nmeth.4437">10.1038/nmeth.4437</a><span class="how">Peer-reviewed. Title and record checked in PubMed; no abstract available.</span></li>
+<li id="ref-denisenko2020">Denisenko E, Guo BB, Jones M, et al., Forrest ARR (2020). Systematic assessment of tissue dissociation and storage biases in single-cell and single-nucleus RNA-seq workflows. <i>Genome Biology 21:130</i>. <a href="https://doi.org/10.1186/s13059-020-02048-6">10.1186/s13059-020-02048-6</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-buenrostro2015">Buenrostro JD, Wu B, Litzenburger UM, et al., Greenleaf WJ (2015). Single-cell chromatin accessibility reveals principles of regulatory variation. <i>Nature 523:486</i>. <a href="https://doi.org/10.1038/nature14590">10.1038/nature14590</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-stoeckius2017">Stoeckius M, Hafemeister C, Stephenson W, et al., Smibert P (2017). Simultaneous epitope and transcriptome measurement in single cells. <i>Nature Methods 14:865</i>. <a href="https://doi.org/10.1038/nmeth.4380">10.1038/nmeth.4380</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="06-sequencing.html">Previous: 6. Sequencing and barcodes</a><a href="08-maths.html">Next: 8. The maths you need</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+ "in situ hybridization": "Detecting a nucleic acid where it sits in a cell or tissue by pairing it with a labelled complementary strand.",
+ "autofluorescence": "Light that a sample emits on its own, without any added dye.",
+ "pseudocolour": "In seqFISH+, one of many separate hybridization and imaging steps that act like extra colours within one barcode digit.",
+ "hybridization chain reaction": "A way of amplifying signal in which an initiator strand triggers DNA hairpins to join into a long chain."
+}

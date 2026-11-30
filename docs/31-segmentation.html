@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Segmentation · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li aria-current="page"><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Segmentation and assignment</h1>
+<p class="lede">A molecule list says where each RNA or protein was seen, not which cell it belongs to. Segmentation draws the cells, and assignment hands each molecule to one of them. Mistakes here move genes from one cell into its neighbour.</p>
+<p class="meta">Chapter 31. Reading time about 12 minutes. Helpful first: <a href="03-cells-tissues.html">cells, tissues, histology</a>, <a href="05-microscopy.html">microscopy</a> and <a href="30-decoding.html">registration and decoding</a>.</p>
+<div class="stagebox hero" data-scene="segmentation" data-label="Touching cells in a thin slice, with molecules assigned to cells by three different rules">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Invented cells and molecules. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">The same molecules, given to cells by different rules.</p>
+</div>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Say what a segmentation mask is and how molecules are assigned with it.</li>
+<li>Compare thresholding, watershed and learned methods.</li>
+<li>Explain what is gained and lost by growing nuclei into cells.</li>
+<li>Measure segmentation quality against an annotated reference.</li>
+<li>Recognise when errors in assignment could explain a biological result.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="what-segmentation-produces">What segmentation produces</h2>
+<p><button type="button" class="term" data-def="Deciding which pixels or molecules belong to which cell.">Segmentation</button> divides an image into objects. For cells, the usual output is a <button type="button" class="term" data-def="An image in which each pixel holds the number of the object it belongs to, or zero for none.">mask</button>: an image the same size as the original in which each pixel holds the number of the object it belongs to, or zero. Marking <em>which pixels are nucleus</em> is not enough; each nucleus needs its own number, which is called <strong>instance</strong> segmentation. <span class="tag general">general knowledge</span></p>
+<p>Assignment then looks up each molecule's position in the mask. The result, counted by gene and by object, is the cell-by-gene table that <a href="33-clustering-typing.html">later chapters</a> analyse. <span class="tag general">general knowledge</span></p>
+<h2 id="why-it-is-hard">Why it is hard</h2>
+<ul>
+<li>A tissue section is a slab. Cells overlap in depth, and a flat picture mixes them. <span class="tag general">general knowledge</span></li>
+<li>Sectioning cuts through cells, so some have cytoplasm in the slice and no nucleus. <span class="tag general">general knowledge</span></li>
+<li>Many cells are not round: neurons, muscle and fibroblasts have long extensions. <span class="tag general">general knowledge</span></li>
+<li>Nuclei pack tightly and touch, especially in tumours and lymphoid tissue. <span class="tag general">general knowledge</span></li>
+<li>Stains are uneven, and focus varies across a section. <span class="tag general">general knowledge</span></li>
+</ul>
+<figure class="diagram">
+<svg viewBox="0 0 900 230" role="img" aria-labelledby="se-t">
+<title id="se-t">Four errors. Merge: two cells outlined as one. Split: one cell outlined as two. Missed: a cell with no outline. Wrong border: an outline that takes in a neighbour's molecules.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><circle cx="85" cy="100" r="40"/><circle cx="160" cy="100" r="40"/><ellipse cx="340" cy="100" rx="72" ry="42"/><circle cx="520" cy="100" r="42"/><circle cx="715" cy="100" r="42"/><circle cx="800" cy="100" r="42"/></g>
+<g fill="none" stroke="#ffd84a" stroke-width="3" stroke-dasharray="8 5"><ellipse cx="122" cy="100" rx="90" ry="52"/><ellipse cx="305" cy="100" rx="35" ry="50"/><ellipse cx="377" cy="100" rx="35" ry="50"/><ellipse cx="740" cy="100" rx="75" ry="52"/></g>
+<g fill="#ff6bd0"><circle cx="792" cy="85" r="6"/><circle cx="806" cy="112" r="6"/><circle cx="785" cy="106" r="6"/></g>
+<g fill="#47d7ff"><circle cx="705" cy="90" r="6"/><circle cx="720" cy="115" r="6"/><circle cx="695" cy="110" r="6"/></g>
+<g font-size="15" text-anchor="middle"><text x="122" y="190">merge</text><text x="340" y="190">split</text><text x="520" y="190">missed</text><text x="757" y="190">wrong border</text><text x="122" y="215">two counted as one</text><text x="340" y="215">one counted as two</text><text x="520" y="215">no outline</text><text x="757" y="215">neighbour's molecules</text></g>
+</svg>
+<figcaption>Grey shapes are real cells; dashed yellow lines are what the software drew.</figcaption>
+</figure>
+<h2 id="what-to-segment-from">What to segment from</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>Shows</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DNA stain (DAPI and similar)</td>
+<td>Nuclei</td>
+<td>Says nothing about where the cell ends</td>
+</tr>
+<tr>
+<td>Membrane or boundary antibodies</td>
+<td>Cell borders</td>
+<td>Not every cell type stains; borders in depth blur</td>
+</tr>
+<tr>
+<td>Cytoplasm or total RNA stain</td>
+<td>Cell bodies</td>
+<td>Neighbours merge</td>
+</tr>
+<tr>
+<td>Haematoxylin and eosin</td>
+<td>Nuclei and tissue structure</td>
+<td>Borders often unclear</td>
+</tr>
+<tr>
+<td>The molecules themselves</td>
+<td>Where each gene sits</td>
+<td>Uses the data that will later be analysed</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="tag general">general knowledge</span></p>
+<h2 id="methods-from-simple-to-learned">Methods, from simple to learned</h2>
+<p><strong>Threshold.</strong> Call everything brighter than a cut-off &quot;nucleus&quot; and number the connected blobs. It is quick and transparent. Touching nuclei become one object. <span class="tag general">general knowledge</span></p>
+<p><strong>Watershed.</strong> Treat the image, or the distance to the nearest background pixel, as a landscape and flood it from the peaks; where two floods meet, draw a border. It can split touching round nuclei, and it can also cut one irregular nucleus into pieces. <span class="tag general">general knowledge</span></p>
+<p><strong>Learned models</strong> are neural networks trained on images that people have outlined:</p>
+<ul>
+<li><strong>Cellpose</strong> is a general method trained on a varied collection containing more than 70,000 outlined objects<sup class="cite"><a href="#ref-stringer2021" aria-label="Reference 1">1</a></sup>.</li>
+<li><strong>Mesmer</strong> was trained on TissueNet, more than a million manually labelled cells from tissue images, and segments both nuclei and whole cells; its authors report human-level performance<sup class="cite"><a href="#ref-greenwald2022" aria-label="Reference 2">2</a></sup>.</li>
+<li>A 2018 public competition showed that deep learning models could find stained nuclei across many image types without manual tuning<sup class="cite"><a href="#ref-caicedo2019" aria-label="Reference 3">3</a></sup>.</li>
+</ul>
+<p>&quot;Generalist&quot; does not mean &quot;works on anything&quot;. Pretrained models can do poorly on images very different from their training set. The authors of Cellpose 2.0 showed that a pretrained model fine-tuned on 500 to 1,000 outlined objects performed nearly as well as models trained on entire datasets<sup class="cite"><a href="#ref-pachitariu2022" aria-label="Reference 4">4</a></sup>.</p>
+<h2 id="from-nuclei-to-cells">From nuclei to cells</h2>
+<p>With only a DNA stain, a common shortcut is <strong>nuclear expansion</strong>: grow each mask outwards by a fixed distance, stopping where it meets a neighbour. <span class="tag general">general knowledge</span> The distance is a guess about cell size, applied alike to a small lymphocyte and a large tumour cell. Too little discards cytoplasmic molecules; too much takes molecules from neighbours and from cells whose nuclei are missing. The scene at the top shows both. Report the distance and rerun the main result with others. <span class="tag general">general knowledge</span></p>
+<h2 id="using-the-molecules">Using the molecules</h2>
+<p>Genes themselves carry information about borders: a sharp change in which transcripts appear suggests a different cell.</p>
+<ul>
+<li><strong>Baysor</strong> weighs which genes are present together with cell shape, in two or three dimensions, with or without a stain as a starting point<sup class="cite"><a href="#ref-petukhov2022" aria-label="Reference 5">5</a></sup>.</li>
+<li><strong>Proseg</strong> borrows a physical model used to simulate cells, growing shapes that explain where the transcripts are; its authors report better results than the methods they compared on data from three commercial platforms<sup class="cite"><a href="#ref-jones2025" aria-label="Reference 6">6</a></sup>.</li>
+</ul>
+<p>One caution: if borders were drawn so that each cell has a consistent set of genes, finding that cells have consistent sets of genes is not independent evidence. <span class="tag general">general knowledge</span></p>
+<h2 id="doing-without-cells">Doing without cells</h2>
+<p>Some analyses skip segmentation. <strong>SSAM</strong> builds a map of mRNA density and reads cell types and tissue domains from it<sup class="cite"><a href="#ref-park2021" aria-label="Reference 7">7</a></sup>. <strong>FICTURE</strong> assigns small pixels to expression patterns directly, aimed at very high-resolution data<sup class="cite"><a href="#ref-si2024" aria-label="Reference 8">8</a></sup>. <a href="19-high-resolution.html">Binning</a> into squares is the simplest version. These avoid wrong borders, but they cannot say how many cells there are or what one particular cell contains. <span class="tag general">general knowledge</span></p>
+<h2 id="how-much-errors-matter">How much errors matter</h2>
+<p>A 2026 re-analysis of data from several tissues and platforms concluded that segmentation errors confound most downstream analysis of cell state, including differential expression, effects of neighbours and ligand-receptor interactions, in some cases dominating the results<sup class="cite"><a href="#ref-mitchel2026" aria-label="Reference 9">9</a></sup>. The authors show that grouping molecules by their local neighbourhood can isolate such mixtures<sup class="cite"><a href="#ref-mitchel2026" aria-label="Reference 9">9</a></sup>.</p>
+<p>The pattern to watch for: a cell type &quot;expresses&quot; the marker genes of whatever it sits next to. A T cell beside a tumour cell appears to make tumour genes. Before believing it, check whether the effect remains using only molecules near the centre of cells, or with another segmentation. <span class="tag general">general knowledge</span></p>
+<h2 id="measuring-quality">Measuring quality</h2>
+<p>Against hand-drawn outlines, a common measure is <button type="button" class="term" data-def="The area shared by two shapes divided by the area covered by either of them.">intersection over union</button>: the area shared by a predicted and a true object divided by the area covered by either. Call them matched if it passes a threshold, often 0.5. Then count <span class="tag general">general knowledge</span>:</p>
+<ul>
+<li><strong>Precision:</strong> the share of predicted objects that match a true one.</li>
+<li><strong>Recall:</strong> the share of true objects that were found.</li>
+<li><strong>F1:</strong> a single number combining the two.</li>
+</ul>
+<p>Which measure to use depends on the question; the Metrics Reloaded framework was written to help choose<sup class="cite"><a href="#ref-maierhein2024" aria-label="Reference 10">10</a></sup>.</p>
+<p>People disagree too. In the annotated set used below, two further experts outlining sampled nuclei agreed with the reference with mean overlap (Dice) scores of 0.89 and 0.91<sup class="cite"><a href="#ref-kromp2020" aria-label="Reference 11">11</a></sup>. A reference is a careful opinion, not the truth.</p>
+<h2 id="worked-example-three-ways-to-find-nuclei">Worked example: three ways to find nuclei</h2>
+<p><strong>Part 1: find nuclei.</strong> The data are DNA-stained images with every nucleus outlined by experts<sup class="cite"><a href="#ref-kromp2020" aria-label="Reference 11">11</a></sup>. The authors set aside 37 of the 79 images for testing; those 37, holding 5,086 nuclei, are used here. The script is <code>examples/10_segment_and_assign.py</code>. Settings were fixed in advance and nothing was tuned.</p>
+<p>Why not the better known 2018 competition images? Cellpose's nucleus model was trained on them<sup class="cite"><a href="#ref-stringer2021" aria-label="Reference 1">1</a></sup>, so scoring it there would partly test its memory. The set used here is not among the sources that paper's methods name for the model. Its reference outlines were started with a machine-learning annotation tool and then corrected by experts<sup class="cite"><a href="#ref-kromp2020" aria-label="Reference 11">11</a></sup>.</p>
+<p>Three methods: a brightness threshold; the same followed by watershed to split touching objects; and the pretrained Cellpose <code>nuclei</code> model (version 3.1.1.3, size estimated automatically).</p>
+<p>A predicted nucleus counts as found if its intersection over union with a true one exceeds 0.5.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Objects predicted</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1</th>
+<th>F1 at overlap 0.8</th>
+<th>Median F1 per image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Threshold</td>
+<td>3,338</td>
+<td>0.76</td>
+<td>0.50</td>
+<td>0.60</td>
+<td>0.35</td>
+<td>0.71</td>
+</tr>
+<tr>
+<td>Threshold and watershed</td>
+<td>4,651</td>
+<td>0.82</td>
+<td>0.75</td>
+<td>0.79</td>
+<td>0.47</td>
+<td>0.84</td>
+</tr>
+<tr>
+<td>Cellpose <code>nuclei</code> model</td>
+<td>5,101</td>
+<td>0.90</td>
+<td>0.90</td>
+<td>0.90</td>
+<td>0.60</td>
+<td>0.95</td>
+</tr>
+</tbody>
+</table></div>
+<p>There are 5,086 true nuclei. By kind of sample (F1 at 0.5):</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Samples</th>
+<th>Images</th>
+<th>Nuclei</th>
+<th>Threshold</th>
+<th>Threshold and watershed</th>
+<th>Cellpose <code>nuclei</code> model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tissue sections</td>
+<td>8</td>
+<td>1,585</td>
+<td>0.47</td>
+<td>0.69</td>
+<td>0.83</td>
+</tr>
+<tr>
+<td>Tumour touch imprints and marrow</td>
+<td>6</td>
+<td>246</td>
+<td>0.50</td>
+<td>0.69</td>
+<td>0.89</td>
+</tr>
+<tr>
+<td>Cells (lines and normal)</td>
+<td>23</td>
+<td>3,255</td>
+<td>0.67</td>
+<td>0.84</td>
+<td>0.93</td>
+</tr>
+</tbody>
+</table></div>
+<figure><img src="assets/img/segmentation-methods.png" alt="The same crop of a tissue section four times, with yellow outlines from experts and from three methods" loading="lazy"><figcaption>One tissue section test image (the first in the list, not chosen for its result). Computed from the data of Kromp and colleagues.</figcaption></figure>
+<p>Average run time per image on this laptop's processor: Threshold 0.1 s, Threshold and watershed 0.5 s, Cellpose nuclei model 29.5 s. Your times will differ.</p>
+<p><strong>Part 2: assign molecules.</strong> The nuclei of the <a href="30-decoding.html">chapter 30</a> image were segmented with the same Cellpose model (4 objects), and its 57 gene-labelled spots were assigned while growing the masks.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Masks grown by</th>
+<th>Spots assigned</th>
+<th>Nuclei that received any</th>
+<th>Share of the picture inside a mask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nucleus only</td>
+<td>27 of 57</td>
+<td>2</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>5 pixels</td>
+<td>36 of 57</td>
+<td>2</td>
+<td>29%</td>
+</tr>
+<tr>
+<td>10 pixels</td>
+<td>38 of 57</td>
+<td>2</td>
+<td>39%</td>
+</tr>
+<tr>
+<td>20 pixels</td>
+<td>47 of 57</td>
+<td>3</td>
+<td>59%</td>
+</tr>
+<tr>
+<td>40 pixels</td>
+<td>55 of 57</td>
+<td>3</td>
+<td>91%</td>
+</tr>
+</tbody>
+</table></div>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<p>The number of molecules per cell is set largely by a distance that someone chose. Nothing in these images says which choice is right.</p>
+<p><strong>What this does not show.</strong></p>
+<ul>
+<li>These are scores for one set of images from one laboratory group, mostly of cells spread or grown on slides; they are not a ranking of methods.</li>
+<li>Threshold and watershed could be tuned for each kind of image and might then do better.</li>
+<li>Newer and larger models, including later Cellpose versions, were not tried.</li>
+<li>Only nuclei were scored, not whole cells.</li>
+<li>Part 2 has no reference at all, and assumes the nuclear image lines up with the spot images.</li>
+</ul>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-seg python examples/10_segment_and_assign.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Running the script replaces the results shown above with yours after the rebuild. The results as first published are saved in <code>examples/output_original/</code>. Some sentences in the results and elsewhere in the chapter quote the original numbers or settings and will not change by themselves.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MIN_SIZE</code> (34)</td>
+<td>50 pixels</td>
+<td>dropping more or fewer small objects</td>
+</tr>
+<tr>
+<td>smoothing <code>1</code> in <code>foreground</code> (56)</td>
+<td>1</td>
+<td>the effect of blur on the threshold</td>
+</tr>
+<tr>
+<td>seed spacing factor <code>0.35</code> (67)</td>
+<td>0.35</td>
+<td>watershed splitting too much or too little</td>
+</tr>
+<tr>
+<td><code>diameter</code> for Cellpose (79)</td>
+<td>None (estimated)</td>
+<td>what a wrong nucleus size does</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Edit <code>examples/10_segment_and_assign.py</code>.</li>
+<li>It took about 20 minutes on this computer's processor.</li>
+<li>If you tune settings on these test images, the scores are no longer a fair test.</li>
+</ul>
+<h2 id="checking-without-a-reference">Checking without a reference</h2>
+<p>Most experiments have no hand-drawn answer. <span class="tag general">general knowledge</span></p>
+<ul>
+<li>Overlay masks on the images and look at several regions, including the worst.</li>
+<li>Plot the distribution of areas; very large objects are often merges, very small ones fragments.</li>
+<li>Report the share of molecules assigned to any cell.</li>
+<li>Count cells expressing pairs of genes that should never share a cell. A rise suggests bleeding between neighbours.</li>
+<li>Run a second method and see which conclusions survive.</li>
+</ul>
+<p>Save the mask, the software and model versions and every parameter. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: overlap scores, and the third dimension</summary>
+<p>Overlap scores are harsher on small objects. Shift a 10 by 10 pixel square one pixel sideways and the intersection over union is <code>90 / 110 = 0.82</code>; shift a 100 by 100 square one pixel and it is <code>9900 / 10100 = 0.98</code>. <span class="tag teach">teaching example</span></p>
+<p>Dice and intersection over union carry the same information: <code>Dice = 2 × IoU / (1 + IoU)</code>. A Dice score of 0.90 is an IoU of about 0.82, so do not compare the two directly. <span class="tag general">general knowledge</span></p>
+<p>A single focal plane assigns a molecule by its position on the flat image, although it may lie above or below the cell drawn there. Thicker sections make this worse. Three-dimensional images allow three-dimensional masks, at the price of coarser resolution in depth and much more annotation to check them. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Nucleus segmentation is not cell segmentation.</strong> Borders drawn by expansion are assumptions.</li>
+<li><strong>A cell in the table need not be a cell.</strong> It can be two, half of one, or debris.</li>
+<li><strong>More molecules per cell is not better</strong> if the extra ones came from next door.</li>
+<li><strong>A high score on a benchmark does not transfer by itself</strong> to your tissue and stain.</li>
+<li><strong>Pretrained does not mean untested on that benchmark.</strong> Check what a model was trained on before trusting its score.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>A mask finds every pixel of nuclear material but gives touching nuclei one number. What is wrong?</summary>
+<p>It is not instance segmentation. Counts for several cells are pooled into one, and the cell number is too low.</p>
+</details>
+<details class="answer"><summary>You grow nuclei further and the molecules per cell rise. Is the analysis better?</summary>
+<p>Not necessarily. Some extra molecules belong to the cell and some to neighbours. Check with genes that should not occur together.</p>
+</details>
+<details class="answer"><summary>A predicted object covers two true nuclei. What happens to precision and recall at an overlap threshold of 0.5?</summary>
+<p>It can match at most one of them, and perhaps neither if each is under half of it. At least one true nucleus is missed, lowering recall.</p>
+</details>
+<details class="answer"><summary>Why can testing a pretrained model on a public set be misleading?</summary>
+<p>The set may have been part of its training data, so the score reflects memory as well as ability.</p>
+</details>
+<details class="answer"><summary>Macrophages next to tumour cells appear to express tumour genes. Name one alternative to "they changed".</summary>
+<p>Tumour transcripts were assigned to them because borders overlap or are wrong.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Annotated nuclei images (S-BSST265)</td><td>data</td><td><a href="https://www.ebi.ac.uk/biostudies/studies/S-BSST265">ebi.ac.uk/biostudies/studies/S-BSST265</a></td></tr>
+<tr><td>Cellpose</td><td>package</td><td><a href="https://github.com/MouseLand/cellpose">github.com/MouseLand/cellpose</a></td></tr>
+<tr><td>scikit-image</td><td>package</td><td><a href="https://github.com/scikit-image/scikit-image">github.com/scikit-image/scikit-image</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Descriptions of thresholding, watershed, expansion, metrics and most practical advice are standard knowledge not checked against a source.</li>
+<li>The Cellpose, Mesmer, Data Science Bowl, Cellpose 2.0, Baysor, Proseg, SSAM, FICTURE, Metrics Reloaded and segmentation-error papers were checked by abstract only, apart from the training-data passage of the Cellpose paper.</li>
+<li>StarDist, QuPath, ilastik and whole-cell tools beyond those named are not discussed.</li>
+<li>No independent comparison of the transcript-based methods was found or run here.</li>
+<li>The worked example covers nuclei only, in DNA-stained images; it says nothing about whole cells, tissue sections stained with haematoxylin, or three dimensions.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-stringer2021">Stringer C, Wang T, Michaelos M, Pachitariu M (2021). Cellpose: a generalist algorithm for cellular segmentation. <i>Nature Methods 18:100</i>. <a href="https://doi.org/10.1038/s41592-020-01018-x">10.1038/s41592-020-01018-x</a><span class="how">Peer-reviewed. Abstract checked; the passage listing the nucleus model's training data was read in a copy of the article found on a university course site.</span></li>
+<li id="ref-greenwald2022">Greenwald NF, Miller G, Moen E, et al., Van Valen D (2022). Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning. <i>Nature Biotechnology 40:555</i>. <a href="https://doi.org/10.1038/s41587-021-01094-0">10.1038/s41587-021-01094-0</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-caicedo2019">Caicedo JC, Goodman A, Karhohs KW, et al., Carpenter AE (2019). Nucleus segmentation across imaging experiments: the 2018 Data Science Bowl. <i>Nature Methods 16:1247</i>. <a href="https://doi.org/10.1038/s41592-019-0612-7">10.1038/s41592-019-0612-7</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-pachitariu2022">Pachitariu M, Stringer C (2022). Cellpose 2.0: how to train your own model. <i>Nature Methods 19:1634</i>. <a href="https://doi.org/10.1038/s41592-022-01663-4">10.1038/s41592-022-01663-4</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-petukhov2022">Petukhov V, Xu RJ, Soldatov RA, Cadinu P, Khodosevich K, Moffitt JR, Kharchenko PV (2022). Cell segmentation in imaging-based spatial transcriptomics. <i>Nature Biotechnology 40:345</i>. <a href="https://doi.org/10.1038/s41587-021-01044-w">10.1038/s41587-021-01044-w</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-jones2025">Jones DC, Elz AE, Hadadianpour A, Ryu H, Glass DR, Newell EW (2025). Cell simulation as cell segmentation. <i>Nature Methods 22:1331</i>. <a href="https://doi.org/10.1038/s41592-025-02697-0">10.1038/s41592-025-02697-0</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-park2021">Park J, Choi W, Tiesmeyer S, et al., Ishaque N (2021). Cell segmentation-free inference of cell types from in situ transcriptomics data. <i>Nature Communications 12:3545</i>. <a href="https://doi.org/10.1038/s41467-021-23807-4">10.1038/s41467-021-23807-4</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-si2024">Si Y, Lee C, Hwang Y, et al., Kang HM (2024). FICTURE: scalable segmentation-free analysis of submicron-resolution spatial transcriptomics. <i>Nature Methods 21:1843</i>. <a href="https://doi.org/10.1038/s41592-024-02415-2">10.1038/s41592-024-02415-2</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-mitchel2026">Mitchel J, Gao T, Petukhov V, Cole E, Kharchenko PV (2026). Impact and correction of segmentation errors in spatial transcriptomics. <i>Nature Genetics 58:434</i>. <a href="https://doi.org/10.1038/s41588-025-02497-4">10.1038/s41588-025-02497-4</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-maierhein2024">Maier-Hein L, Reinke A, Godau P, et al., Jäger PF (2024). Metrics reloaded: recommendations for image analysis validation. <i>Nature Methods 21:195</i>. <a href="https://doi.org/10.1038/s41592-023-02151-z">10.1038/s41592-023-02151-z</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-kromp2020">Kromp F, Bozsaky E, Rifatbegovic F, et al., Taschner-Mandl S (2020). An annotated fluorescence image dataset for training nuclear segmentation methods. <i>Scientific Data 7:262</i>. <a href="https://doi.org/10.1038/s41597-020-00608-w">10.1038/s41597-020-00608-w</a><span class="how">Peer-reviewed. Full text read on PubMed Central; data from BioStudies S-BSST265 (CC0).</span></li>
+<li id="ref-ke2013">Ke R, Mignardi M, Pacureanu A, et al., Nilsson M (2013). In situ sequencing for RNA analysis in preserved tissue and cells. <i>Nature Methods 10:857</i>. <a href="https://doi.org/10.1038/nmeth.2563">10.1038/nmeth.2563</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="30-decoding.html">Previous: 30. Registration and decoding</a><a href="32-qc-normalisation.html">Next: 32. QC and normalisation</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

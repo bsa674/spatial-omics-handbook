@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Registration and decoding · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li aria-current="page"><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Registration and decoding</h1>
+<p class="lede">An imaging experiment ends with thousands of pictures, not a list of genes. To get the list, software has to line the pictures up, find the bright spots and read which gene each spot's pattern stands for. Each step can quietly lose or invent molecules.</p>
+<p class="meta">Chapter 30. Reading time about 15 minutes. Helpful first: <a href="05-microscopy.html">microscopy</a>, <a href="14-merfish.html">MERFISH and error-correcting codes</a> and <a href="15-in-situ-sequencing.html">in situ sequencing</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>List the steps from raw images to a table of molecules.</li>
+<li>Explain why images must be registered and tiles stitched, and how to check both.</li>
+<li>Describe how spots are found and located more finely than one pixel.</li>
+<li>Compare spot-first and pixel-first decoding.</li>
+<li>Judge a decoding result with unused barcodes, quality scores and controls.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag vendor">preprint</span> marks work not peer reviewed. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="from-pictures-to-a-list">From pictures to a list</h2>
+<p>Methods in <a href="13-smfish.html">part III</a> image the same tissue many times. In each round and colour, a given RNA molecule is bright or dark, and the pattern across rounds is its <button type="button" class="term" data-def="A designed pattern, here of on and off signals across imaging rounds, that identifies a gene.">barcode</button>. Recovering the pattern needs the same molecule to be found in every picture. The output is a table with one row per molecule: position, gene and some measure of confidence. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 190" role="img" aria-labelledby="dp-t">
+<title id="dp-t">Five steps in a row: raw images, cleaning, registration and stitching, spot finding, decoding. The result is a table of molecules with position, gene and quality.</title>
+<g fill="#121822" stroke="#47d7ff" stroke-width="2"><rect x="10" y="50" width="130" height="80" rx="8"/><rect x="195" y="50" width="130" height="80" rx="8"/><rect x="380" y="50" width="130" height="80" rx="8"/><rect x="565" y="50" width="130" height="80" rx="8"/><rect x="750" y="50" width="130" height="80" rx="8"/></g>
+<path d="M145 90H188M178 82L190 90L178 98M330 90H373M363 82L375 90L363 98M515 90H558M548 82L560 90L548 98M700 90H743M733 82L745 90L733 98" stroke="#93a0b3" stroke-width="2.5" fill="none"/>
+<g font-size="15" text-anchor="middle"><text x="75" y="86">raw images</text><text x="75" y="108">many rounds</text><text x="260" y="86">clean</text><text x="260" y="108">background</text><text x="445" y="86">register</text><text x="445" y="108">and stitch</text><text x="630" y="96">find spots</text><text x="815" y="96">decode</text></g>
+<g font-size="15" text-anchor="middle"><text x="445" y="35">same place in every image</text><text x="815" y="160">position, gene, quality</text></g>
+</svg>
+<figcaption>The order shown is common, not fixed: pixel-first decoding finds molecules after reading barcodes.</figcaption>
+</figure>
+<p>Commercial instruments usually run these steps themselves and hand over the molecule table. The same questions still apply to what they did. <span class="tag general">general knowledge</span></p>
+<h2 id="cleaning-the-images">Cleaning the images</h2>
+<p>Before anything is compared, images are often corrected <span class="tag general">general knowledge</span>:</p>
+<ul>
+<li><strong>Uneven illumination.</strong> The middle of a field is usually brighter than its corners.</li>
+<li><strong>Background.</strong> Tissue glows by itself, and unbound probe adds a haze. A <button type="button" class="term" data-def="An image filter that removes structures wider than a chosen size, keeping small bright spots.">top-hat filter</button> removes anything wider than a chosen size, leaving small spots.</li>
+<li><strong>Blur.</strong> Deconvolution uses a model of the microscope's <button type="button" class="term" data-def="The blurred shape a microscope records for a single point of light.">point spread function</button> to sharpen the image.</li>
+<li><strong>Brightness between channels.</strong> Dyes differ, so channels are put on a common scale before they are compared.</li>
+</ul>
+<h2 id="registration-and-stitching">Registration and stitching</h2>
+<p><button type="button" class="term" data-def="Moving or reshaping one image so that matching structures line up with another.">Registration</button> is finding the transformation that lays one image over another. It is needed twice. <span class="tag general">general knowledge</span></p>
+<ul>
+<li><strong>Between rounds.</strong> The slide or stage moves a little each time liquids are exchanged.</li>
+<li><strong>Between tiles.</strong> A large section is imaged as overlapping <button type="button" class="term" data-def="One camera field in a larger mosaic of overlapping images.">tiles</button>, which are then <button type="button" class="term" data-def="Placing overlapping image tiles in their correct relative positions to form one large image.">stitched</button>. Stage coordinates alone are not accurate to the pixel<sup class="cite"><a href="#ref-preibisch2009" aria-label="Reference 1">1</a></sup>.</li>
+</ul>
+<p>Colour channels can also be displaced from one another by <button type="button" class="term" data-def="A small displacement between colours caused by the optics bending them differently.">chromatic aberration</button>, measured with beads that show in all channels. <span class="tag general">general knowledge</span></p>
+<h3 id="finding-a-shift">Finding a shift</h3>
+<p>If two images differ only by a shift, <button type="button" class="term" data-def="A way of finding the shift between two images using their Fourier transforms.">phase correlation</button> or cross-correlation finds it: every possible shift is scored at once using Fourier transforms, and the highest peak wins. A widely used stitching method computes such shifts between overlapping tiles and then solves for all tile positions together, so that errors do not accumulate from one tile to the next<sup class="cite"><a href="#ref-preibisch2009" aria-label="Reference 1">1</a></sup>. Shifts can be estimated to a fraction of a pixel<sup class="cite"><a href="#ref-guizar2008" aria-label="Reference 2">2</a></sup>.</p>
+<p><strong>ASHLAR</strong>, built for cyclic immunofluorescence, shows how much care a &quot;simple shift&quot; takes<sup class="cite"><a href="#ref-muhlich2022" aria-label="Reference 3">3</a></sup>:</p>
+<ul>
+<li>It sharpens edges with a filter before correlating, because smooth structure gives misleading peaks.</li>
+<li>It tests whether each pairwise alignment is better than chance, using non-adjacent tiles as the comparison, and falls back on stage positions where an overlap holds no useful signal.</li>
+<li>It handles translation only. Its authors judged that adequate for stitching on the microscopes they tested; it cannot correct rotation or stretching.</li>
+</ul>
+<p>Tissue that swells, shrinks or tears between rounds needs <button type="button" class="term" data-def="A mapping that may shift, rotate, scale and shear an image while keeping straight lines straight.">affine</button> or non-rigid registration. <span class="tag general">general knowledge</span> BigStitcher aligns very large three-dimensional tiled data and reports alignment quality from place to place<sup class="cite"><a href="#ref-horl2019" aria-label="Reference 4">4</a></sup>.</p>
+<h3 id="fiducials-and-checks">Fiducials and checks</h3>
+<p>Small bright <button type="button" class="term" data-def="A stable reference object, such as a fluorescent bead, used to align images taken at different times.">beads</button> stuck to the surface, or a stain imaged in every round such as DNA, give registration something stable to hold. <span class="tag general">general knowledge</span> Check the result: overlay rounds in two colours, and report the leftover offset in pixels across the whole sample, not just one corner. A mismatch of a few pixels can be larger than a spot. <span class="tag general">general knowledge</span></p>
+<h2 id="finding-spots">Finding spots</h2>
+<p>A single molecule or <button type="button" class="term" data-def="The DNA product of an amplification reaction; here the ball of repeats made from one circle.">amplicon</button> smaller than the microscope can resolve appears as a small blurred dot. A common recipe is to filter with a <button type="button" class="term" data-def="A filter that smooths an image and then picks out blob-like spots of a chosen size.">Laplacian of Gaussian</button> or a difference of Gaussians, which responds to blobs of a chosen size, then keep local peaks above a threshold. <span class="tag general">general knowledge</span> FISH-quant is an established tool for counting transcripts this way and by fitting<sup class="cite"><a href="#ref-mueller2013" aria-label="Reference 5">5</a></sup>.</p>
+<p><strong>Finer than a pixel.</strong> The centre of a blur can be estimated far more precisely than its width. A classic analysis found that precision about ten times better than the microscope's resolution is possible, improving as more photons are collected, and suggested that pixels about the size of the blur's standard deviation are usually best<sup class="cite"><a href="#ref-thompson2002" aria-label="Reference 6">6</a></sup>. Precision of position is not resolution: two overlapping dots are still hard to separate. <span class="tag general">general knowledge</span></p>
+<p><strong>RS-FISH</strong> locates each centre from the directions of the intensity gradients around it<sup class="cite"><a href="#ref-bahry2022" aria-label="Reference 7">7</a></sup>. On simulated images it detected spots about as well as the best tools it was compared with, and ran several times faster on real worm images; its authors note that very dense spots remain difficult for every method<sup class="cite"><a href="#ref-bahry2022" aria-label="Reference 7">7</a></sup>.</p>
+<p><strong>Learned detectors.</strong> deepBlink<sup class="cite"><a href="#ref-eichenberger2021" aria-label="Reference 8">8</a></sup>, Spotiflow<sup class="cite"><a href="#ref-dominguez2025" aria-label="Reference 9">9</a></sup> and the Polaris pipeline<sup class="cite"><a href="#ref-laubscher2024" aria-label="Reference 10">10</a></sup> use neural networks, aiming to replace hand-tuned thresholds. Their authors report gains on their own benchmarks. A learned detector can still fail on images unlike those it was trained on. <span class="tag general">general knowledge</span></p>
+<p>How much the choice matters depends on image quality. In a 2010 comparison of nine detectors, not including today's neural networks, machine-learning methods did best at very low signal-to-noise, and differences became negligible when the signal was strong<sup class="cite"><a href="#ref-smal2010" aria-label="Reference 11">11</a></sup>.</p>
+<h2 id="decoding">Decoding</h2>
+<p>Decoding turns the brightness of a location, across rounds and channels, into a gene. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 260" role="img" aria-labelledby="da-t">
+<title id="da-t">Two routes. Spot first: detect a dot, read its brightness in each round, look up the word. Pixel first: read the brightness of every pixel in each round, match each to a barcode, then merge neighbouring pixels with the same gene.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="2"><rect x="170" y="40" width="190" height="60" rx="8"/><rect x="420" y="40" width="190" height="60" rx="8"/><rect x="670" y="40" width="190" height="60" rx="8"/><rect x="170" y="160" width="190" height="60" rx="8"/><rect x="420" y="160" width="190" height="60" rx="8"/><rect x="670" y="160" width="190" height="60" rx="8"/></g>
+<path d="M366 70H412M402 62L414 70L402 78M616 70H662M652 62L664 70L652 78M366 190H412M402 182L414 190L402 198M616 190H662M652 182L664 190L652 198" stroke="#93a0b3" stroke-width="2.5" fill="none"/>
+<g font-size="15"><text x="20" y="75">spot first</text><text x="20" y="195">pixel first</text></g>
+<g font-size="15" text-anchor="middle"><text x="265" y="75">detect a dot</text><text x="515" y="75">read each round</text><text x="765" y="75">look up the word</text><text x="265" y="195">read every pixel</text><text x="515" y="195">match a barcode</text><text x="765" y="195">merge neighbours</text></g>
+<g font-size="14" text-anchor="middle"><text x="515" y="135">a missed dot is lost at the first step</text><text x="515" y="248">misalignment mixes different places</text></g>
+</svg>
+<figcaption>Both routes end in a list of molecules. Their weak points differ.</figcaption>
+</figure>
+<p><strong>Spot first.</strong> Detect spots, link each across rounds, then read the pattern. The first MERFISH paper worked this way<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 12">12</a></sup>.</p>
+<p><strong>Pixel first.</strong> Treat every pixel as a vector of brightness values, compare it with every barcode, and merge neighbouring pixels that agree. Later MERFISH work did this<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 13">13</a></sup>. It does not depend on finding a spot first, but it is sensitive to misalignment, since one pixel must mean one place in every image. <span class="tag general">general knowledge</span></p>
+<p>Within either, there are rules of increasing sophistication:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Idea</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brightest channel per round</td>
+<td>Read a word, look it up</td>
+<td>Simple; used in the example below <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Nearest barcode</td>
+<td>Choose the closest listed word, if close enough</td>
+<td>Can correct errors only if the <button type="button" class="term" data-def="The list that says which barcode stands for which gene.">code</button> allows (<a href="14-merfish.html">chapter 14</a>) <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Probabilistic</td>
+<td>Model the noise and give each call a probability</td>
+<td>PoSTcode <span class="tag vendor">preprint</span><sup class="cite"><a href="#ref-gataric2021" aria-label="Reference 14">14</a></sup>, Polaris<sup class="cite"><a href="#ref-laubscher2024" aria-label="Reference 10">10</a></sup></td>
+</tr>
+<tr>
+<td>Demixing</td>
+<td>Model the image as a sum of overlapping spots</td>
+<td>BarDensr, aimed at crowded data<sup class="cite"><a href="#ref-chen2021bardensr" aria-label="Reference 15">15</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>The PoSTcode preprint reports up to 50% more confidently decoded molecules with less mislabelling than the methods it compared<sup class="cite"><a href="#ref-gataric2021" aria-label="Reference 14">14</a></sup>. That is its authors' result, on in situ sequencing data.</p>
+<p><strong>Quality scores.</strong> One score used for in situ sequencing divides the brightest channel by the sum of all channels<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 16">16</a></sup>. A later pipeline from the same laboratory preferred to filter on the worst cycle, normally at 0.5<sup class="cite"><a href="#ref-lee2024iss" aria-label="Reference 17">17</a></sup>.</p>
+<p><strong>Tools.</strong> starfish is a library of steps for building such pipelines<sup class="cite"><a href="#ref-axelrod2021" aria-label="Reference 18">18</a></sup>, and PIPEFISH is a pipeline built on it for MERFISH, seqFISH and in situ sequencing<sup class="cite"><a href="#ref-cisar2023" aria-label="Reference 19">19</a></sup>. See <a href="40-software-atlas.html">chapter 40</a> for more.</p>
+<h2 id="worked-example-real-images-to-gene-names">Worked example: real images to gene names</h2>
+<p>This runs on real images: a small crop, 140 by 200 pixels, of human breast cancer tissue from an <a href="15-in-situ-sequencing.html">in situ sequencing</a> study<sup class="cite"><a href="#ref-ke2013" aria-label="Reference 20">20</a></sup>, as distributed for testing the starfish package<sup class="cite"><a href="#ref-axelrod2021" aria-label="Reference 18">18</a></sup>. There are 4 rounds of 4 colours, one reference image showing all spots, and a list of 31 gene barcodes. The script is <code>examples/09_register_detect_decode.py</code>; it is written for teaching and does not reproduce the study's or the package's analysis.</p>
+<p><strong>1. Register.</strong> Each round is compared with the reference image, and the shift that best matches them is found from their cross-correlation.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Shift down (pixels)</th>
+<th>Shift right (pixels)</th>
+<th>Correlation with reference before</th>
+<th>After</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>-5.7</td>
+<td>+23.0</td>
+<td>0.03</td>
+<td>0.79</td>
+</tr>
+<tr>
+<td>2</td>
+<td>-1.7</td>
+<td>+22.3</td>
+<td>0.02</td>
+<td>0.77</td>
+</tr>
+<tr>
+<td>3</td>
+<td>+3.4</td>
+<td>+22.2</td>
+<td>0.02</td>
+<td>0.61</td>
+</tr>
+<tr>
+<td>4</td>
+<td>+4.5</td>
+<td>+15.0</td>
+<td>-0.01</td>
+<td>0.69</td>
+</tr>
+</tbody>
+</table></div>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<p>The offsets are far larger than a spot. After shifting, 18% of the crop is not covered by every round, and spots there are set aside (23 of them).</p>
+<p><strong>2. Remove background and find spots.</strong> A <button type="button" class="term" data-def="An image filter that removes structures wider than a chosen size, keeping small bright spots.">top-hat filter</button> removes anything wider than a spot, such as the glow of the nuclei. Each image is then divided by its own bright end so the 16 are comparable. Spots are local peaks in a <button type="button" class="term" data-def="A filter that smooths an image and then picks out blob-like spots of a chosen size.">Laplacian of Gaussian</button> filtered copy of the reference image: 64 spots.</p>
+<p><strong>3. Decode.</strong> For each spot, the brightest colour in each round gives a four-letter word. Here is one spot of middling quality:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Colour 1</th>
+<th>Colour 2</th>
+<th>Colour 3</th>
+<th>Colour 4</th>
+<th>Brightest</th>
+<th>Brightest / sum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0.06</td>
+<td>0.08</td>
+<td>0.21</td>
+<td>0.59</td>
+<td>4</td>
+<td>0.63</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0.04</td>
+<td>0.06</td>
+<td>0.03</td>
+<td>0.41</td>
+<td>4</td>
+<td>0.76</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0.03</td>
+<td>0.11</td>
+<td>1.03</td>
+<td>0.04</td>
+<td>3</td>
+<td>0.85</td>
+</tr>
+<tr>
+<td>4</td>
+<td>0.04</td>
+<td>0.48</td>
+<td>0.08</td>
+<td>0.10</td>
+<td>2</td>
+<td>0.69</td>
+</tr>
+</tbody>
+</table></div>
+<p>Its word is <code>4-4-3-2</code>, which the code book gives to <strong>TP53</strong>. Its quality, the worst of the last column, is 0.63.</p>
+<p><strong>4. Count.</strong> Of 64 spots, 57 give a word that belongs to a gene and 7 do not. There are 256 possible words and 31 are used.</p>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Quality cut-off</th>
+<th>Spots kept</th>
+<th>Of which a listed gene</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>none</td>
+<td>64</td>
+<td>57</td>
+<td>89%</td>
+</tr>
+<tr>
+<td>0.4</td>
+<td>56</td>
+<td>51</td>
+<td>91%</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>40</td>
+<td>40</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>0.6</td>
+<td>23</td>
+<td>23</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>0.7</td>
+<td>12</td>
+<td>12</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Most frequent genes among spots kept at 0.5: ACTB 14, GAPDH 9, CTSL2 6, EPCAM 3, HER2 2, VEGF 1.</p>
+<p><strong>5. Is this better than chance?</strong> Decoding 2,000 random positions the same way gives a listed gene 18% of the time, and 8% of them pass the 0.5 cut-off. A word chosen blindly would be listed <code>31 / 256</code> = 12% of the time. Real spots do far better, so the decoding is reading something.</p>
+<p><strong>6. What each step was worth.</strong> Same 64 positions, one thing changed at a time:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Listed gene</th>
+<th>Spots with quality 0.5 or more</th>
+<th>Of those, listed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>As described</td>
+<td>57 of 64</td>
+<td>40</td>
+<td>40</td>
+</tr>
+<tr>
+<td>No registration</td>
+<td>4 of 64</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr>
+<td>No background removal</td>
+<td>48 of 64</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Read one pixel, not 3 x 3</td>
+<td>57 of 64</td>
+<td>47</td>
+<td>47</td>
+</tr>
+<tr>
+<td>Read 5 x 5</td>
+<td>53 of 64</td>
+<td>31</td>
+<td>30</td>
+</tr>
+</tbody>
+</table></div>
+<p>Without registration almost nothing decodes. Without background removal most words still match a gene, but the glow raises every colour and no spot reaches 0.5. Reading a single pixel did better here than the 3 by 3 window, so a wider window is not automatically safer.</p>
+<p><strong>7. The spot threshold is a choice too.</strong></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Peak threshold</th>
+<th>Spots found</th>
+<th>Listed gene</th>
+<th>Listed with quality 0.5 or more</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.02</td>
+<td>80</td>
+<td>62</td>
+<td>42</td>
+</tr>
+<tr>
+<td>0.05</td>
+<td>64</td>
+<td>57</td>
+<td>40</td>
+</tr>
+<tr>
+<td>0.1</td>
+<td>52</td>
+<td>48</td>
+<td>35</td>
+</tr>
+<tr>
+<td>0.2</td>
+<td>28</td>
+<td>27</td>
+<td>21</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What this does not show.</strong></p>
+<ul>
+<li>There is no answer key. A listed word is not proof of a correct call.</li>
+<li>If junk spots landed evenly on all words, 7 unused words would imply about 1 junk spots hiding among the 57 gene calls. Real errors are not even, so treat this as a rough guide.</li>
+<li>No unused word among the spots kept at 0.5 does not mean an error rate of zero: the numbers are small.</li>
+<li>This code book is not error correcting. 22 pairs of barcodes differ in only one round, so one misread there turns one gene into another without any warning.</li>
+<li>It is one tiny crop with shifts only: no rotation, stretching or tile stitching was needed or tried.</li>
+</ul>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/09_register_detect_decode.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Running the script replaces the results shown above with yours after the rebuild. The results as first published are saved in <code>examples/output_original/</code>. Some sentences in the results and elsewhere in the chapter quote the original numbers or settings and will not change by themselves.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>disk radius <code>r</code> in <code>tophat</code> (70)</td>
+<td>5</td>
+<td>how background removal treats larger spots</td>
+</tr>
+<tr>
+<td>filter width <code>1.5</code> (108)</td>
+<td>1.5</td>
+<td>which spot sizes are detected</td>
+</tr>
+<tr>
+<td><code>window</code> in <code>decode</code> (125)</td>
+<td>3</td>
+<td>reading one pixel or a neighbourhood</td>
+</tr>
+<tr>
+<td><code>THRESHOLD</code> (135)</td>
+<td>0.05</td>
+<td>more spots against more junk</td>
+</tr>
+<tr>
+<td>quality <code>0.5</code> (148 and 172)</td>
+<td>0.5</td>
+<td>how strict to be before accepting a call</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Edit <code>examples/09_register_detect_decode.py</code>.</li>
+<li>This script also writes <code>data/iss/decoded.csv</code>, which the segmentation example in <a href="31-segmentation.html">chapter 31</a> reads.</li>
+</ul>
+<h2 id="judging-the-result">Judging the result</h2>
+<ul>
+<li><strong>Unused barcodes.</strong> Words or <button type="button" class="term" data-def="A barcode assigned to no probe, so that any detection of it is a mistake.">blanks</button> that no probe should produce show how often junk passes. <a href="14-merfish.html">Chapter 14</a> explains why the blank fraction is not the error rate.</li>
+<li><strong>Share decoded.</strong> A very low share of spots matching any barcode points to a problem upstream, often registration. <span class="tag general">general knowledge</span></li>
+<li><strong>Per round and channel.</strong> One weak round or dim channel shows up as one position in the word going wrong more than the others. <span class="tag general">general knowledge</span></li>
+<li><strong>Spatial pattern.</strong> Plot quality and counts over the whole section; tile edges and out-of-focus regions stand out. <span class="tag general">general knowledge</span></li>
+<li><strong>Outside evidence.</strong> Compare with bulk or single-cell RNA data, or with <a href="13-smfish.html">single-molecule FISH</a> for a few genes. <span class="tag general">general knowledge</span></li>
+<li><strong>Look at the pictures.</strong> Open some calls in the raw images, including rejected ones. <span class="tag general">general knowledge</span></li>
+</ul>
+<p>Report the software and version, thresholds, code book and how the error rate was estimated. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: why phase correlation works, and tuning without fooling yourself</summary>
+<p>Shifting an image leaves the strength of every spatial frequency unchanged and alters only its phase, by an amount proportional to the shift. Multiplying one image's Fourier transform by the conjugate of the other's therefore isolates the phase difference, and transforming back gives a peak at the shift. Phase correlation also divides out the strengths, which sharpens the peak; plain cross-correlation keeps them. <span class="tag general">general knowledge</span> The worked example uses cross-correlation after background removal.</p>
+<p>Images wrap around in this arithmetic, so a shift near half the image width is ambiguous. Search ranges should be limited to what the hardware could plausibly do. <span class="tag general">general knowledge</span></p>
+<p>Choosing thresholds to maximise decoded molecules also admits more junk. Choosing them to minimise unused words uses up the unused words as an independent test. One answer is to keep some blanks aside: tune on one set and report the error rate on the other. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;Registered&quot; means exact.</strong> There is always leftover error; the question is how large compared with a spot.</li>
+<li><strong>A decoded spot is a correct spot.</strong> With many of the possible words in use, junk often matches a gene.</li>
+<li><strong>More decoded molecules is better.</strong> Only if the error rate does not rise with them.</li>
+<li><strong>A quality score is a probability.</strong> The brightest-over-sum score is not the chance that a call is right.</li>
+<li><strong>Sub-pixel precision separates close molecules.</strong> Locating one dot well is a different problem from splitting two.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>One round is shifted by 20 pixels and not corrected. What happens to decoding?</summary>
+<p>Spots are read at the wrong place in that round, so most words are wrong or random and few match a gene. In the example above, skipping registration left 4 of 64 spots matching.</p>
+</details>
+<details class="answer"><summary>A code uses 200 of 256 possible words. Why is that risky?</summary>
+<p>A random word matches a gene <code>200 / 256</code>, about 78%, of the time, so junk mostly passes and few unused words remain to reveal it.</p>
+</details>
+<details class="answer"><summary>Why remove background before reading channel brightness?</summary>
+<p>A glow adds to every channel, so the brightest channel stands out less and quality scores fall.</p>
+</details>
+<details class="answer"><summary>When might pixel-based decoding be preferred, and what does it demand?</summary>
+<p>When spots are hard to detect one by one, for example because they are dim or close together. It demands very good registration and comparable brightness across images.</p>
+</details>
+<details class="answer"><summary>Why does a translation-only method fail on tissue that swelled between rounds?</summary>
+<p>Swelling moves different parts by different amounts. No single shift fits all of them, so an affine or non-rigid transformation is needed.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>starfish</td><td>package and test data</td><td><a href="https://github.com/spacetx/starfish">github.com/spacetx/starfish</a><br><a href="https://spacetx-starfish.readthedocs.io/">spacetx-starfish.readthedocs.io</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Image correction, filtering, fiducial practice, the quality checklist and much of the explanation are standard knowledge not checked against a source.</li>
+<li>The papers on subpixel registration, BigStitcher, localisation precision, the 2010 detector comparison, deepBlink, Spotiflow, Polaris, BarDensr and MERFISH decoding in later work were checked by abstract only; FISH-quant by title and record only; the starfish paper by its record only.</li>
+<li>PoSTcode was read as a preprint abstract; no journal version was found by a PubMed search.</li>
+<li>No independent benchmark comparing current decoders on the same data was found or run here, so none is ranked.</li>
+<li>Deconvolution, three-dimensional detection, tile stitching and non-rigid registration were not demonstrated.</li>
+<li>The worked example is a very small crop with no known answer.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-preibisch2009">Preibisch S, Saalfeld S, Tomancak P (2009). Globally optimal stitching of tiled 3D microscopic image acquisitions. <i>Bioinformatics 25:1463</i>. <a href="https://doi.org/10.1093/bioinformatics/btp184">10.1093/bioinformatics/btp184</a><span class="how">Peer-reviewed. Full text read on PubMed Central.</span></li>
+<li id="ref-guizar2008">Guizar-Sicairos M, Thurman ST, Fienup JR (2008). Efficient subpixel image registration algorithms. <i>Optics Letters 33:156</i>. <a href="https://doi.org/10.1364/ol.33.000156">10.1364/ol.33.000156</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-muhlich2022">Muhlich JL, Chen YA, Yapp C, Russell D, Santagata S, Sorger PK (2022). Stitching and registering highly multiplexed whole-slide images of tissues and tumors using ASHLAR. <i>Bioinformatics 38:4613</i>. <a href="https://doi.org/10.1093/bioinformatics/btac544">10.1093/bioinformatics/btac544</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-horl2019">Hörl D, Rojas Rusak F, Preusser F, et al., Preibisch S (2019). BigStitcher: reconstructing high-resolution image datasets of cleared and expanded samples. <i>Nature Methods 16:870</i>. <a href="https://doi.org/10.1038/s41592-019-0501-0">10.1038/s41592-019-0501-0</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-mueller2013">Mueller F, Senecal A, Tantale K, et al., Zimmer C (2013). FISH-quant: automatic counting of transcripts in 3D FISH images. <i>Nature Methods 10:277</i>. <a href="https://doi.org/10.1038/nmeth.2406">10.1038/nmeth.2406</a><span class="how">Peer-reviewed letter. Title and record checked; no abstract available.</span></li>
+<li id="ref-thompson2002">Thompson RE, Larson DR, Webb WW (2002). Precise nanometer localization analysis for individual fluorescent probes. <i>Biophysical Journal 82:2775</i>. <a href="https://doi.org/10.1016/S0006-3495(02)75618-X">10.1016/S0006-3495(02)75618-X</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-bahry2022">Bahry E, Breimann L, Zouinkhi M, et al., Preibisch S (2022). RS-FISH: precise, interactive, fast, and scalable FISH spot detection. <i>Nature Methods 19:1563</i>. <a href="https://doi.org/10.1038/s41592-022-01669-y">10.1038/s41592-022-01669-y</a><span class="how">Peer-reviewed. Full text read on PubMed Central; supplement not retrieved.</span></li>
+<li id="ref-eichenberger2021">Eichenberger BT, Zhan Y, Rempfler M, Giorgetti L, Chao JA (2021). deepBlink: threshold-independent detection and localization of diffraction-limited spots. <i>Nucleic Acids Research 49:7292</i>. <a href="https://doi.org/10.1093/nar/gkab546">10.1093/nar/gkab546</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-dominguez2025">Dominguez Mantes A, Herrera A, Khven I, et al., Weigert M (2025). Spotiflow: accurate and efficient spot detection for fluorescence microscopy with deep stereographic flow regression. <i>Nature Methods 22:1495</i>. <a href="https://doi.org/10.1038/s41592-025-02662-x">10.1038/s41592-025-02662-x</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-laubscher2024">Laubscher E, Wang X, Razin N, et al., Van Valen D (2024). Accurate single-molecule spot detection for image-based spatial transcriptomics with weakly supervised deep learning. <i>Cell Systems 15:475</i>. <a href="https://doi.org/10.1016/j.cels.2024.04.006">10.1016/j.cels.2024.04.006</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-smal2010">Smal I, Loog M, Niessen W, Meijering E (2010). Quantitative comparison of spot detection methods in fluorescence microscopy. <i>IEEE Transactions on Medical Imaging 29:282</i>. <a href="https://doi.org/10.1109/TMI.2009.2025127">10.1109/TMI.2009.2025127</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-chen2015">Chen KH, Boettiger AN, Moffitt JR, Wang S, Zhuang X (2015). Spatially resolved, highly multiplexed RNA profiling in single cells. <i>Science 348:aaa6090</i>. <a href="https://doi.org/10.1126/science.aaa6090">10.1126/science.aaa6090</a><span class="how">Peer-reviewed. Numbers checked against the PubMed Central full text.</span></li>
+<li id="ref-xia2019">Xia C, Fan J, Emanuel G, Hao J, Zhuang X (2019). Spatial transcriptome profiling by MERFISH reveals subcellular RNA compartmentalization and cell cycle-dependent gene expression. <i>PNAS 116:19490</i>. <a href="https://doi.org/10.1073/pnas.1912459116">10.1073/pnas.1912459116</a><span class="how">Peer-reviewed. Numbers checked against the main text.</span></li>
+<li id="ref-gataric2021">Gataric M, Park JS, Li T, et al., Gerstung M (2021). PoSTcode: Probabilistic image-based spatial transcriptomics decoder. <i>bioRxiv</i>. <a href="https://doi.org/10.1101/2021.10.12.464086">10.1101/2021.10.12.464086</a><span class="how">Preprint, version 1. Abstract only checked, from the bioRxiv record.</span></li>
+<li id="ref-chen2021bardensr">Chen S, Loper J, Chen X, Vaughan A, Zador AM, Paninski L (2021). BARcode DEmixing through Non-negative Spatial Regression (BarDensr). <i>PLoS Computational Biology 17:e1008256</i>. <a href="https://doi.org/10.1371/journal.pcbi.1008256">10.1371/journal.pcbi.1008256</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-gyllborg2020">Gyllborg D, Langseth CM, Qian X, Choi E, Marco Salas S, Hilscher MM, Lein ES, Nilsson M (2020). Hybridization-based in situ sequencing (HybISS) for spatially resolved transcriptomics in human and mouse brain tissue. <i>Nucleic Acids Research 48:e112</i>. <a href="https://doi.org/10.1093/nar/gkaa792">10.1093/nar/gkaa792</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text.</span></li>
+<li id="ref-lee2024iss">Lee H, Langseth CM, Marco Salas S, Sariyar S, Metousis A, Rueda-Alana E, et al., Nilsson M (2024). Open-source, high-throughput targeted in situ transcriptomics for developmental and tissue biology. <i>Development 151:dev202448</i>. <a href="https://doi.org/10.1242/dev.202448">10.1242/dev.202448</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text.</span></li>
+<li id="ref-axelrod2021">Axelrod S, Cai M, Carr AJ, Freeman J, Ganguli D, Kiggins JT, Long B, Tung T, Yamauchi KA (2021). starfish: scalable pipelines for image-based transcriptomics. <i>Journal of Open Source Software 6:2440</i>. <a href="https://doi.org/10.21105/joss.02440">10.21105/joss.02440</a><span class="how">Peer-reviewed software paper. Record checked on Crossref; the data loader and example pipeline were read in the project repository, accessed 2026-11-26.</span></li>
+<li id="ref-cisar2023">Cisar C, Keener N, Ruffalo M, Paten B (2023). A unified pipeline for FISH spatial transcriptomics. <i>Cell Genomics 3:100384</i>. <a href="https://doi.org/10.1016/j.xgen.2023.100384">10.1016/j.xgen.2023.100384</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-ke2013">Ke R, Mignardi M, Pacureanu A, et al., Nilsson M (2013). In situ sequencing for RNA analysis in preserved tissue and cells. <i>Nature Methods 10:857</i>. <a href="https://doi.org/10.1038/nmeth.2563">10.1038/nmeth.2563</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="29-computing.html">Previous: 29. Computing and file formats</a><a href="31-segmentation.html">Next: 31. Segmentation</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

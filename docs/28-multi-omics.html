@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Multi-omics · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li aria-current="page"><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Multi-omics</h1>
+<p class="lede">One kind of molecule tells part of the story. Spatial multi-omics measures two or more kinds in the same tissue, so that they can be compared place by place. The difficulty is making sure &quot;the same place&quot; is true.</p>
+<p class="meta">Chapter 28. Reading time about 10 minutes. Helpful first: <a href="18-spot-arrays.html">capture arrays</a>, <a href="24-mass-spec-imaging.html">mass spectrometry imaging</a> and <a href="26-epigenomics.html">spatial epigenomics</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Tell apart measuring on the same pixel, on the same section in turn, and on neighbouring sections.</li>
+<li>Name working combinations of RNA with proteins, chromatin and metabolites.</li>
+<li>Say what each combination costs in each layer.</li>
+<li>Explain registration and resampling to a common set of positions.</li>
+<li>Judge whether a claimed agreement or disagreement between layers means something.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="why-measure-more-than-one-layer">Why measure more than one layer</h2>
+<p>DNA is copied into RNA and RNA is translated into protein, while enzymes (themselves proteins) turn one small molecule into another. <span class="tag general">general knowledge</span> The layers are linked but do not simply mirror each other: a protein can persist after its RNA has gone, and a metabolite level depends on many enzymes and on transport. <span class="tag general">general knowledge</span> <button type="button" class="term" data-def="Measuring two or more kinds of molecule, such as RNA and protein, in the same study, ideally in the same cells or places.">Multi-omics</button> methods measure several layers so these links can be examined<sup class="cite"><a href="#ref-vandereyken2023" aria-label="Reference 1">1</a></sup>.</p>
+<h2 id="three-ways-to-pair-layers">Three ways to pair layers</h2>
+<figure class="diagram">
+<svg viewBox="0 0 900 330" role="img" aria-labelledby="mo-t">
+<title id="mo-t">Three designs. One section where each pixel yields two layers. One section measured by two assays in turn on different grids. Two neighbouring sections, one assay each, aligned afterwards.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><rect x="30" y="70" width="240" height="150" rx="6"/><rect x="330" y="70" width="240" height="150" rx="6"/><rect x="630" y="55" width="220" height="65" rx="6"/><rect x="650" y="150" width="220" height="65" rx="6"/></g>
+<g fill="#47d7ff"><rect x="62" y="100" width="34" height="34"/><rect x="122" y="140" width="34" height="34"/><rect x="190" y="110" width="34" height="34"/></g>
+<g fill="none" stroke="#ff6bd0" stroke-width="3"><rect x="58" y="96" width="42" height="42"/><rect x="118" y="136" width="42" height="42"/><rect x="186" y="106" width="42" height="42"/></g>
+<g fill="#47d7ff"><circle cx="375" cy="115" r="13"/><circle cx="435" cy="115" r="13"/><circle cx="495" cy="115" r="13"/><circle cx="405" cy="175" r="13"/><circle cx="465" cy="175" r="13"/><circle cx="525" cy="175" r="13"/></g>
+<g fill="none" stroke="#ff6bd0" stroke-width="2"><path d="M355 90h160v120H355zM395 90v120M435 90v120M475 90v120M355 130h160M355 170h160"/></g>
+<g fill="#47d7ff"><circle cx="680" cy="88" r="11"/><circle cx="740" cy="88" r="11"/><circle cx="800" cy="88" r="11"/></g>
+<g fill="none" stroke="#ff6bd0" stroke-width="3"><rect x="688" y="170" width="24" height="24"/><rect x="748" y="170" width="24" height="24"/><rect x="808" y="170" width="24" height="24"/></g>
+<path d="M755 122v24m-7-8l7 8 7-8" stroke="#ffd84a" stroke-width="2" fill="none"/>
+<g font-size="16" text-anchor="middle"><text x="150" y="40">co-measurement</text><text x="450" y="40">sequential</text><text x="750" y="30">neighbouring sections</text></g>
+<g font-size="15" text-anchor="middle"><text x="150" y="255">one pixel, two layers</text><text x="450" y="255">same cells, two grids</text><text x="750" y="255">different cells,</text><text x="750" y="278">aligned by computer</text><text x="450" y="315">filled shapes: layer 1. outlines: layer 2</text></g>
+</svg>
+<figcaption>How closely two layers can be compared depends on what they physically share.</figcaption>
+</figure>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Design</th>
+<th>What is shared</th>
+<th>Main risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Co-measurement</strong>: both layers barcoded in one run</td>
+<td>The same pixel and the same barcode</td>
+<td>Chemistry that suits one layer can harm the other</td>
+</tr>
+<tr>
+<td><strong>Sequential</strong>: one section, one assay after another</td>
+<td>The same cells</td>
+<td>The first step damages or removes what the second needs</td>
+</tr>
+<tr>
+<td><strong>Neighbouring sections</strong>: one assay each</td>
+<td>Roughly the same structures</td>
+<td>Different cells; the sections must be aligned</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="tag general">general knowledge</span></p>
+<p>A fourth case is purely computational: data from different samples, or from dissociated cells, are linked by shared features or a reference. It can suggest what goes together, but nothing was measured jointly. <span class="tag general">general knowledge</span></p>
+<h2 id="rna-with-proteins">RNA with proteins</h2>
+<p>Antibodies can be tagged with DNA barcodes, which turns a protein measurement into a sequence that can be read alongside the RNA (see <a href="22-cyclic-if.html">cyclic immunofluorescence</a> for antibody basics). <span class="tag general">general knowledge</span></p>
+<ul>
+<li><strong><button type="button" class="term" data-def="Deterministic barcoding in tissue: two sets of crossing microfluidic channels give each tissue pixel its own pair of DNA barcodes.">DBiT-seq</button></strong> measured whole-transcriptome RNA with a panel of 22 proteins on formaldehyde-fixed mouse embryo sections, using crossing channels. In one 10 µm experiment it detected on average about 2,000 genes per pixel<sup class="cite"><a href="#ref-liu2020dbit" aria-label="Reference 2">2</a></sup>.</li>
+<li><strong>Spatial CITE-seq</strong> extended the protein panel, reporting 189 proteins in mouse tissues and 273 in human tissues together with the transcriptome<sup class="cite"><a href="#ref-liu2023citeseq" aria-label="Reference 3">3</a></sup>.</li>
+<li><strong>SPOTS</strong> adds antibody tags to the commercial Visium array, whose capture strands catch the tags together with the RNA. It used 21 antibodies on mouse spleen and 32 on mouse breast tumours<sup class="cite"><a href="#ref-benchetrit2023" aria-label="Reference 4">4</a></sup>.</li>
+<li><strong>SM-Omics</strong> is an automated platform combining spatial transcriptomics with barcoded antibodies, immunofluorescence or both<sup class="cite"><a href="#ref-vickovic2022" aria-label="Reference 5">5</a></sup>.</li>
+</ul>
+<p>The SPOTS paper reports a useful warning. Antibody tags were sticking to the array where there was <strong>no tissue</strong>, because the tags could bind the capture strands directly; adding blocking strands to the staining solution removed that signal<sup class="cite"><a href="#ref-benchetrit2023" aria-label="Reference 4">4</a></sup>. Always look at what a new layer reports outside the tissue.</p>
+<p>It also shows how far RNA and protein agree. In spleen regions rich in B cells, the correlation between a surface protein and its RNA was 0.53; in regions rich in macrophages, where the marker RNAs were rarely detected, it was 0.23<sup class="cite"><a href="#ref-benchetrit2023" aria-label="Reference 4">4</a></sup>.</p>
+<h2 id="rna-with-chromatin">RNA with chromatin</h2>
+<p>Spatial ATAC-RNA-seq and spatial CUT&amp;Tag-RNA-seq barcode both the tagged DNA and the copied RNA on one section with the same crossing channels, so each pixel has an epigenome profile and a transcriptome<sup class="cite"><a href="#ref-zhang2023atacrna" aria-label="Reference 6">6</a></sup>. The authors report that the two layers largely agree on tissue structure but also show distinct patterns<sup class="cite"><a href="#ref-zhang2023atacrna" aria-label="Reference 6">6</a></sup>. A protocol describes library generation in 3 to 5 days<sup class="cite"><a href="#ref-li2025protocol" aria-label="Reference 7">7</a></sup>. The methylation method in <a href="26-epigenomics.html">chapter 26</a> likewise reads RNA from the same section<sup class="cite"><a href="#ref-lee2025dmt" aria-label="Reference 8">8</a></sup>.</p>
+<p>A difference between layers can be biology, for example a gene whose DNA has opened before its RNA appears. It can also arise because one layer is much sparser than the other. Check detection before interpreting. <span class="tag general">general knowledge</span></p>
+<h2 id="rna-with-metabolites">RNA with metabolites</h2>
+<p><button type="button" class="term" data-def="Recording the masses of molecules released from many positions across a surface to map where each mass occurs.">Mass spectrometry imaging</button> and capture arrays normally want different slides: conductive glass for one, barcoded glass for the other. <strong>Spatial multimodal analysis</strong> (SMA) places one fresh-frozen section on a standard Visium array, runs MALDI imaging first, washes off the matrix with cold methanol, then stains and photographs the section and captures its RNA<sup class="cite"><a href="#ref-vicari2024" aria-label="Reference 9">9</a></sup>.</p>
+<p>The authors found that RNA survived the imaging step, and compared results with each method run alone on matching sections (correlations above 0.74). Applied to a mouse model of Parkinson's disease, they mapped dopamine together with gene expression, and also applied it to one human post-mortem sample<sup class="cite"><a href="#ref-vicari2024" aria-label="Reference 9">9</a></sup>. Here the imaging pixels were 100 µm and the Visium spots 55 µm, so the two grids still had to be matched<sup class="cite"><a href="#ref-vicari2024" aria-label="Reference 9">9</a></sup>.</p>
+<h3 id="what-matching-two-grids-means">What matching two grids means</h3>
+<p>A round spot of 55 µm has an area of about <code>3.14 × 27.5² = 2,400 µm²</code>. A 100 µm square pixel covers <code>10,000 µm²</code>. So a spot &quot;paired&quot; with one imaging pixel has about a quarter of that pixel's area, and the rest of the pixel's metabolites came from elsewhere. <span class="tag teach">teaching example</span></p>
+<h2 id="aligning-the-layers">Aligning the layers</h2>
+<p><button type="button" class="term" data-def="Moving or reshaping one image so that matching structures line up with another.">Registration</button> moves one image so that matching structures coincide. Two common kinds of movement: <span class="tag general">general knowledge</span></p>
+<ul>
+<li><strong>Affine:</strong> shift, rotate, scale and shear the whole image. It cannot repair local distortion.</li>
+<li><strong><button type="button" class="term" data-def="A way of bending an image smoothly so that chosen landmark points move to their target positions.">thin-plate spline</button>:</strong> bend the image smoothly so chosen landmark points meet. It follows distortion, but a badly placed landmark drags its surroundings with it.</li>
+</ul>
+<p><strong>MAGPIE</strong> is a pipeline for pairing Visium with mass spectrometry imaging, from the same or neighbouring sections. The user marks matching landmarks; an affine or thin-plate spline transform is applied; imaging pixels falling within each (by default enlarged) spot are then combined<sup class="cite"><a href="#ref-williams2026" aria-label="Reference 10">10</a></sup>. In the authors' tests on mouse lung, accuracy levelled off at about 10 landmarks, an H&amp;E image of the section used for imaging made alignment more robust, and severely damaged sections could not be registered at all<sup class="cite"><a href="#ref-williams2026" aria-label="Reference 10">10</a></sup>. See <a href="51-magpie.html">chapter 51</a> and the general methods in <a href="38-alignment-3d.html">alignment and 3D</a>.</p>
+<p>Two rules follow. <span class="tag general">general knowledge</span> Resample the finer data onto the coarser grid, not the reverse, unless there is a good reason; and report the alignment error, because any agreement between layers at scales below that error is meaningless. MAGPIE's authors likewise advise aggregating to the coarser resolution and taking the resolution gap into account<sup class="cite"><a href="#ref-williams2026" aria-label="Reference 10">10</a></sup>.</p>
+<h2 id="analysing-layers-together">Analysing layers together</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Strategy</th>
+<th>Idea</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Side by side</td>
+<td>Analyse each layer alone, then compare maps and labels</td>
+<td>Any two layers</td>
+</tr>
+<tr>
+<td>Weighted joint clustering</td>
+<td>Weigh each layer per spot by how informative it is</td>
+<td>SPOTS used weighted nearest neighbours<sup class="cite"><a href="#ref-benchetrit2023" aria-label="Reference 4">4</a></sup></td>
+</tr>
+<tr>
+<td>Learned joint representation</td>
+<td>A model combines layers and positions</td>
+<td>SpatialGlue<sup class="cite"><a href="#ref-long2024" aria-label="Reference 11">11</a></sup>, MISO<sup class="cite"><a href="#ref-coleman2025" aria-label="Reference 12">12</a></sup></td>
+</tr>
+<tr>
+<td>Via a reference</td>
+<td>A dataset measuring both links datasets measuring one</td>
+<td>Bridge integration, for dissociated cells<sup class="cite"><a href="#ref-hao2024" aria-label="Reference 13">13</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>In SPOTS breast tumours, the joint clustering gave the protein layer more weight than RNA (0.63 against 0.37)<sup class="cite"><a href="#ref-benchetrit2023" aria-label="Reference 4">4</a></sup>. That is a statement about that data set and method, not that proteins matter more in general.</p>
+<p>The authors of SpatialGlue and of MISO each report that their method outperforms others<sup class="cite"><a href="#ref-long2024" aria-label="Reference 11">11</a>,<a href="#ref-coleman2025" aria-label="Reference 12">12</a></sup>. These are the developers' own comparisons; this handbook cites no independent benchmark of them.</p>
+<p>For storing images, tables, shapes and their coordinate transforms together, <strong>SpatialData</strong> provides a common file format and tools<sup class="cite"><a href="#ref-marconato2025" aria-label="Reference 14">14</a></sup> (see <a href="29-computing.html">computing and file formats</a>).</p>
+<details class="deeper"><summary>Go deeper: when joint analysis hides things</summary>
+<p>A joint model can let the layer with more features or stronger signal dominate. Before trusting a combined result, cluster each layer alone, see which structures only one of them shows, and check whether the joint result keeps them. <span class="tag general">general knowledge</span></p>
+<p>Methods that use positions smooth the data. Smoothing can create an apparent agreement between layers: two noisy maps, each averaged over neighbours, correlate better than the raw ones even if nothing links them point by point. Compare with a shuffled or shifted control that keeps the smoothness of each map. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="what-each-layer-pays">What each layer pays</h2>
+<p>Adding a layer is rarely free. <span class="tag general">general knowledge</span></p>
+<ul>
+<li>Sequencing reads are shared between libraries.</li>
+<li>Fixation and permeabilisation are a compromise. The SPOTS authors changed fixation to suit antibodies and then had to strengthen permeabilisation to recover RNA and tags<sup class="cite"><a href="#ref-benchetrit2023" aria-label="Reference 4">4</a></sup>.</li>
+<li>Earlier steps can degrade later targets, especially RNA.</li>
+<li>The number of samples that can be afforded usually falls, which weakens <a href="12-study-design.html">study design</a>.</li>
+</ul>
+<p>Ask whether two sound single-layer experiments on more patients would answer the question better. <span class="tag general">general knowledge</span></p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;Same section means same cells.&quot;</strong> It does for the section, but the two assays may use different pixel grids.</li>
+<li><strong>&quot;Neighbouring sections are the same tissue.&quot;</strong> They are different cells a few micrometres apart or more.</li>
+<li><strong>&quot;RNA and protein disagree, so one is wrong.&quot;</strong> Both can be right; they differ in timing, stability and detection.</li>
+<li><strong>&quot;Integrated&quot; means measured together.</strong> Often it means combined by computer.</li>
+<li><strong>&quot;More layers, more insight.&quot;</strong> Only if each layer is good enough and the samples are enough.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>What is the difference between co-measurement and neighbouring sections?</summary>
+<p>In co-measurement both layers share the pixel and barcode. Neighbouring sections contain different cells and must be aligned.</p>
+</details>
+<details class="answer"><summary>How does a protein become readable by sequencing?</summary>
+<p>An antibody carries a DNA barcode, which is sequenced and counted as a stand-in for the protein.</p>
+</details>
+<details class="answer"><summary>What did the SPOTS authors see outside the tissue, and why does it matter?</summary>
+<p>Antibody tags bound directly to the array. Signal that appears without tissue is background and can pass for real protein.</p>
+</details>
+<details class="answer"><summary>Your registration error is about 80 µm. Can you claim a metabolite and a gene coincide in 20 µm structures?</summary>
+<p>No. The alignment cannot place them that precisely.</p>
+</details>
+<details class="answer"><summary>Why compare each layer alone before a joint analysis?</summary>
+<p>To see what each shows, and to notice if one layer dominates or a structure disappears in the combined result.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The three designs, registration background, analysis cautions and costs are standard knowledge not checked against a source.</li>
+<li>Spatial CITE-seq, SM-Omics, the 3 to 5 day protocol, SpatialGlue, MISO, bridge integration, SpatialData and the review were checked by abstract only.</li>
+<li>No worked example was run for this chapter, and the 3D viewers planned for protein and metabolite data are not built; chapters <a href="22-cyclic-if.html">22</a> and <a href="24-mass-spec-imaging.html">24</a> have flat 2D maps of protein and peptide data.</li>
+<li>Combinations with genomics, with imaging proteomics on neighbouring sections, and with lipid imaging are only touched on or not covered.</li>
+<li>Commercial multi-omics products are not covered here; see the <a href="c1-visium.html">commercial platforms</a> chapters.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-vandereyken2023">Vandereyken K, Sifrim A, Thienpont B, Voet T (2023). Methods and applications for single-cell and spatial multi-omics. <i>Nature Reviews Genetics 24:494</i>. <a href="https://doi.org/10.1038/s41576-023-00580-2">10.1038/s41576-023-00580-2</a><span class="how">Peer-reviewed review. Abstract only checked.</span></li>
+<li id="ref-liu2020dbit">Liu Y, Yang M, Deng Y, Su G, Enninful A, Guo CC, et al. (2020). High-spatial-resolution multi-omics sequencing via deterministic barcoding in tissue. <i>Cell 183:1665</i>. <a href="https://doi.org/10.1016/j.cell.2020.10.026">10.1016/j.cell.2020.10.026</a><span class="how">Peer-reviewed. Abstract read; channel and protein panel details found in the PubMed Central full text.</span></li>
+<li id="ref-liu2023citeseq">Liu Y, DiStasio M, Su G, Asashima H, Enninful A, Qin X, et al. (2023). High-plex protein and whole transcriptome co-mapping at cellular resolution with spatial CITE-seq. <i>Nature Biotechnology 41:1405</i>. <a href="https://doi.org/10.1038/s41587-023-01676-0">10.1038/s41587-023-01676-0</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-benchetrit2023">Ben-Chetrit N, Niu X, Swett AD, Sotelo J, Jiao MS, Stewart CM, et al. (2023). Integration of whole transcriptome spatial profiling with protein markers. <i>Nature Biotechnology 41:788</i>. <a href="https://doi.org/10.1038/s41587-022-01536-3">10.1038/s41587-022-01536-3</a><span class="how">Peer-reviewed. Full text read on PubMed Central. Several authors were at 10x Genomics.</span></li>
+<li id="ref-vickovic2022">Vickovic S, Lötstedt B, Klughammer J, Mages S, Segerstolpe Å, Rozenblatt-Rosen O, Regev A (2022). SM-Omics is an automated platform for high-throughput spatial multi-omics. <i>Nature Communications 13:795</i>. <a href="https://doi.org/10.1038/s41467-022-28445-y">10.1038/s41467-022-28445-y</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-zhang2023atacrna">Zhang D, Deng Y, Kukanja P, Agirre E, Bartosovic M, Dong M, et al. (2023). Spatial epigenome-transcriptome co-profiling of mammalian tissues. <i>Nature 616:113</i>. <a href="https://doi.org/10.1038/s41586-023-05795-1">10.1038/s41586-023-05795-1</a><span class="how">Peer-reviewed. Abstract read; channel layout and fragment counts found in the PubMed Central full text.</span></li>
+<li id="ref-li2025protocol">Li H, Bao S, Farzad N, Qin X, Fung AA, Zhang D, Bai Z, Tao B, Fan R (2025). Spatially resolved genome-wide joint profiling of epigenome and transcriptome with spatial-ATAC-RNA-seq and spatial-CUT&amp;Tag-RNA-seq. <i>Nature Protocols 20:2383</i>. <a href="https://doi.org/10.1038/s41596-025-01145-9">10.1038/s41596-025-01145-9</a><span class="how">Peer-reviewed protocol. Abstract only checked.</span></li>
+<li id="ref-lee2025dmt">Lee CN, Fu H, Cardilla A, Zhou W, Deng Y (2025). Spatial joint profiling of DNA methylome and transcriptome in tissues. <i>Nature 646:1261</i>. <a href="https://doi.org/10.1038/s41586-025-09478-x">10.1038/s41586-025-09478-x</a><span class="how">Peer-reviewed. Abstract read; chemistry, pixel sizes and limitation found in the PubMed Central full text.</span></li>
+<li id="ref-vicari2024">Vicari M, Mirzazadeh R, Nilsson A, Shariatgorji R, Bjärterot P, Larsson L, et al. (2024). Spatial multimodal analysis of transcriptomes and metabolomes in tissues. <i>Nature Biotechnology 42:1046</i>. <a href="https://doi.org/10.1038/s41587-023-01937-y">10.1038/s41587-023-01937-y</a><span class="how">Peer-reviewed. Full text read on PubMed Central.</span></li>
+<li id="ref-williams2026">Williams EC, Franzén L, Olsson Lindvall M, Hamm G, Oag S, Majumder MM, et al. (2026). Spatially resolved integrative analysis of transcriptomic and metabolomic changes in tissue injury studies. <i>Nature Communications 17:205</i>. <a href="https://doi.org/10.1038/s41467-025-68003-w">10.1038/s41467-025-68003-w</a><span class="how">Peer-reviewed. Abstract read; method and alignment tests searched in the PubMed Central full text.</span></li>
+<li id="ref-long2024">Long Y, Ang KS, Sethi R, Liao S, Heng Y, van Olst L, et al. (2024). Deciphering spatial domains from spatial multi-omics with SpatialGlue. <i>Nature Methods 21:1658</i>. <a href="https://doi.org/10.1038/s41592-024-02316-4">10.1038/s41592-024-02316-4</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-coleman2025">Coleman K, Schroeder A, Loth M, Zhang D, Park JH, Sung JY, et al. (2025). Resolving tissue complexity by multimodal spatial omics modeling with MISO. <i>Nature Methods 22:530</i>. <a href="https://doi.org/10.1038/s41592-024-02574-2">10.1038/s41592-024-02574-2</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-hao2024">Hao Y, Stuart T, Kowalski MH, Choudhary S, Hoffman P, Hartman A, et al. (2024). Dictionary learning for integrative, multimodal and scalable single-cell analysis. <i>Nature Biotechnology 42:293</i>. <a href="https://doi.org/10.1038/s41587-023-01767-y">10.1038/s41587-023-01767-y</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-marconato2025">Marconato L, Palla G, Yamauchi KA, Virshup I, Heidari E, Treis T, et al. (2025). SpatialData: an open and universal data framework for spatial omics. <i>Nature Methods 22:58</i>. <a href="https://doi.org/10.1038/s41592-024-02212-x">10.1038/s41592-024-02212-x</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+</ol>
+
+<div class="pager"><a href="27-genomics.html">Previous: 27. Spatial genomics</a><a href="29-computing.html">Next: 29. Computing and file formats</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

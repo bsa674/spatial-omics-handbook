@@ -1,0 +1,7 @@
+{
+ "proteome": "The set of proteins present in a cell, tissue or organism at a given time.",
+ "peptide": "A short chain of amino acids, for example a piece of a digested protein.",
+ "liquid chromatography": "Separating molecules in a liquid by how long they take to pass through a packed column.",
+ "laser capture microdissection": "Removing chosen parts of a tissue section under a microscope with the help of a laser.",
+ "protein group": "Proteins reported together because the detected peptides cannot tell them apart."
+}

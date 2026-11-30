@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Comparing conditions · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li aria-current="page"><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Comparing conditions</h1>
+<p class="lede">Most studies end with a comparison: diseased against healthy, treated against untreated, responders against the rest. The data hold thousands of cells but only a handful of people, and the analysis has to respect that.</p>
+<p class="meta">Chapter 55. Reading time about 10 minutes. Helpful first: study design (<a href="12-study-design.html">chapter 12</a>), clustering and cell typing (<a href="33-clustering-typing.html">chapter 33</a>) and domains and niches (<a href="36-domains-niches.html">chapter 36</a>).</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Name which of three different comparisons you are making.</li>
+<li>Build pseudobulk values and test them with the donor as the unit.</li>
+<li>Explain why cell type shares cannot be tested one at a time without care.</li>
+<li>Set up a paired comparison.</li>
+<li>Turn a gene list into a cautious interpretation.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background or advice not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="three-different-questions">Three different questions</h2>
+<figure class="diagram">
+<svg viewBox="0 0 900 230" role="img" aria-labelledby="cc55-t">
+<title id="cc55-t">Comparing conditions in four steps: many cells in each section; reduce to one value or profile per donor; compare the donors between groups; interpret with the number of donors in view.</title>
+<g fill="#121822" stroke="#93a0b3"><rect x="20" y="50" width="190" height="130" rx="8"/><rect x="250" y="50" width="190" height="130" rx="8"/><rect x="480" y="50" width="180" height="130" rx="8"/><rect x="700" y="50" width="180" height="130" rx="8"/></g>
+<g font-size="15" text-anchor="middle"><text x="115" y="32">cells in sections</text><text x="345" y="32">one per donor</text><text x="570" y="32">compare donors</text><text x="790" y="32">interpret</text></g>
+<g fill="#47d7ff"><circle cx="55" cy="80" r="5"/><circle cx="80" cy="98" r="5"/><circle cx="62" cy="122" r="5"/><circle cx="98" cy="80" r="5"/><circle cx="90" cy="130" r="5"/><circle cx="48" cy="150" r="5"/><circle cx="76" cy="160" r="5"/></g>
+<g fill="#ffd84a"><rect x="140" y="76" width="9" height="9"/><rect x="170" y="94" width="9" height="9"/><rect x="148" y="116" width="9" height="9"/><rect x="180" y="132" width="9" height="9"/><rect x="144" y="150" width="9" height="9"/><rect x="168" y="162" width="9" height="9"/></g>
+<g fill="#47d7ff"><rect x="285" y="80" width="46" height="18"/><rect x="285" y="108" width="62" height="18"/><rect x="285" y="136" width="52" height="18"/></g>
+<g fill="none" stroke="#ffd84a" stroke-width="2.5"><rect x="365" y="80" width="46" height="18"/><rect x="365" y="108" width="30" height="18"/><rect x="365" y="136" width="58" height="18"/></g>
+<path d="M505 165H635" stroke="#93a0b3"/><g fill="#47d7ff"><circle cx="540" cy="140" r="7"/><circle cx="540" cy="122" r="7"/><circle cx="540" cy="131" r="7"/></g><g fill="none" stroke="#ffd84a" stroke-width="2.5"><circle cx="600" cy="100" r="7"/><circle cx="600" cy="116" r="7"/><circle cx="600" cy="78" r="7"/></g>
+<g font-size="14" text-anchor="middle"><text x="790" y="100">3 against 3</text><text x="790" y="122">size of effect,</text><text x="790" y="144">spread and doubt</text></g>
+<path d="M214 115H244M444 115H474M664 115H694" stroke="#6ee7a0" stroke-width="2"/>
+<path d="M236 109L244 115L236 121M466 109L474 115L466 121M686 109L694 115L686 121" fill="none" stroke="#6ee7a0" stroke-width="2"/>
+<text x="450" y="212" font-size="15" text-anchor="middle">filled shapes: one group. Outlines or squares: the other</text>
+</svg>
+<figcaption>The step that matters is the second: after it, each donor counts once.</figcaption>
+</figure>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Example</th>
+<th>What is compared</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expression</td>
+<td>Do macrophages in the tumour edge express a gene more in one group?</td>
+<td>Gene levels within one cell type or region</td>
+</tr>
+<tr>
+<td>Abundance</td>
+<td>Are there more T cells in one group?</td>
+<td>Cell type shares or densities</td>
+</tr>
+<tr>
+<td>Arrangement</td>
+<td>Do T cells sit closer to tumour cells in one group?</td>
+<td>A spatial summary per section</td>
+</tr>
+</tbody>
+</table></div>
+<p>In all three, compute <strong>one number (or one profile) per biological replicate</strong>, then compare the replicates. <span class="tag general">general knowledge</span></p>
+<h2 id="why-not-test-the-cells">Why not test the cells</h2>
+<p>Cells from one person resemble each other. Treating each as independent is <button type="button" class="term" data-def="Treating measurements from the same individual as if they were independent individuals.">pseudoreplication</button><sup class="cite"><a href="#ref-lazic2010" aria-label="Reference 1">1</a></sup>. For single-cell expression data, methods that ignore variation between biological replicates were shown to be prone to false discoveries<sup class="cite"><a href="#ref-squair2021" aria-label="Reference 2">2</a></sup>, and methods that account for individuals have been proposed<sup class="cite"><a href="#ref-zimmerman2021" aria-label="Reference 3">3</a></sup>. Spatial data add a second layer of dependence, because neighbours resemble each other too. <span class="tag general">general knowledge</span></p>
+<h2 id="expression-pseudobulk">Expression: pseudobulk</h2>
+<p><button type="button" class="term" data-def="Adding up counts from many cells of one individual, so that each individual gives one profile.">Pseudobulk</button> means adding up the raw counts of all cells of one type, in one region, from one donor. Each donor then gives one profile, and the problem looks like ordinary bulk RNA sequencing. <span class="tag general">general knowledge</span></p>
+<p>Invented example. <span class="tag teach">teaching example</span> Gene X has these summed counts per million in macrophages:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Donor 1</th>
+<th>Donor 2</th>
+<th>Donor 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Control</td>
+<td>40</td>
+<td>55</td>
+<td>47</td>
+</tr>
+<tr>
+<td>Disease</td>
+<td>90</td>
+<td>62</td>
+<td>120</td>
+</tr>
+</tbody>
+</table></div>
+<p>The comparison is three numbers against three numbers, however many macrophages stood behind each.</p>
+<p>Established tools for such tables include DESeq2<sup class="cite"><a href="#ref-love2014" aria-label="Reference 4">4</a></sup>, edgeR<sup class="cite"><a href="#ref-robinson2010" aria-label="Reference 5">5</a></sup> and limma<sup class="cite"><a href="#ref-ritchie2015" aria-label="Reference 6">6</a></sup>. They were built for bulk expression data and share information across genes to cope with few replicates. A study of single-cell data from several samples and conditions compared pseudobulk approaches with cell-level mixed models using simulations, and its software, muscat, offers both<sup class="cite"><a href="#ref-crowell2020" aria-label="Reference 7">7</a></sup>.</p>
+<p>Choices to make before looking <span class="tag general">general knowledge</span>:</p>
+<ul>
+<li>which cell types or regions to test, and the smallest number of cells a donor needs to be included</li>
+<li>which genes are expressed enough to test</li>
+<li>which other variables go into the model: batch, slide, sex, age</li>
+<li>how <button type="button" class="term" data-def="Carrying out many tests at once, which makes some small p-values appear by chance alone.">multiple testing</button> is corrected</li>
+</ul>
+<p><strong>Spots that mix cells</strong> need extra care: a change in a spot can mean a change in expression or a change in which cells are there. One method, C-SIDE, was designed to estimate differential expression within cell types while accounting for the mixture<sup class="cite"><a href="#ref-cable2022cside" aria-label="Reference 8">8</a></sup>.</p>
+<h2 id="abundance-shares-are-tied-together">Abundance: shares are tied together</h2>
+<p>If one cell type's share rises, the others' shares must fall, because all shares add to 100%. This is <button type="button" class="term" data-def="Values that are parts of a whole, so that one rising forces others to fall.">compositional data</button>.</p>
+<div class="widget" data-widget="composition">
+<h4>Try it: change one count and watch every share</h4>
+<div class="sliders">
+<label>Tumour cells in sample B <input type="range" min="0" max="2000" step="50" value="600"><span class="num"></span></label>
+<label>T cells in sample B <input type="range" min="0" max="800" step="20" value="200"><span class="num"></span></label>
+<label>Other cells in sample B <input type="range" min="0" max="1200" step="50" value="600"><span class="num"></span></label>
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>Cell type</th><th>Count, A</th><th>Share, A</th><th>Count, B</th><th>Share, B</th></tr></thead>
+<tbody></tbody>
+</table></div>
+<p data-note aria-live="polite"></p>
+<p class="bitlabel">Teaching example with invented counts.</p>
+</div>
+<p>Methods made for this include scCODA, a Bayesian model for compositional single-cell data<sup class="cite"><a href="#ref-buttner2021" aria-label="Reference 9">9</a></sup>; propeller, which tests differences in proportions between conditions in experiments with replicates<sup class="cite"><a href="#ref-phipson2022" aria-label="Reference 10">10</a></sup>; and Milo, which tests small overlapping neighbourhoods of similar cells instead of fixed clusters<sup class="cite"><a href="#ref-dann2022" aria-label="Reference 11">11</a></sup>. All three were presented for dissociated single-cell data. <span class="tag general">general knowledge</span></p>
+<p>Two further points for tissue <span class="tag general">general knowledge</span>:</p>
+<ul>
+<li>A <strong>density</strong> (cells per mm²) is not tied in the same way as a share, but it depends on which region was imaged.</li>
+<li>A section chosen to contain tumour will differ from one chosen at random. Record how regions were picked.</li>
+</ul>
+<h2 id="arrangement">Arrangement</h2>
+<p>Compute one summary per section, such as the median distance from each T cell to the nearest tumour cell, or the share of neighbours of a given type. Then compare donors. If a donor has several sections, combine them first. <span class="tag general">general knowledge</span></p>
+<p>A summary like this changes with cell abundance: more tumour cells give shorter distances by chance. Compare with a shuffled arrangement within each section, and test the difference from chance (<a href="35-spatial-statistics.html">chapter 35</a>). <span class="tag general">general knowledge</span></p>
+<h2 id="designs-that-help">Designs that help</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Design</th>
+<th>What it buys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paired (before and after, lesion and normal, from the same person)</td>
+<td>Differences between people cancel</td>
+</tr>
+<tr>
+<td>Conditions spread across slides and runs</td>
+<td>Batch cannot masquerade as the effect</td>
+</tr>
+<tr>
+<td>More donors rather than more cells</td>
+<td>The only way to learn how people vary</td>
+</tr>
+<tr>
+<td>A planned list of comparisons</td>
+<td>Fewer tests, less temptation</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="tag general">general knowledge</span></p>
+<p>With very few donors there is a hard floor. For an exact two-sided rank test with three against three, no result can give p below 0.1 (<a href="54-projects-glossary.html">chapter 54</a>, exercise 7). Model-based methods can report smaller values, but only by relying on assumptions. <span class="tag general">general knowledge</span></p>
+<div class="widget" data-widget="minp">
+<h4>Try it: how small can p be?</h4>
+<div class="sliders">
+<label>Donors per group <input type="range" min="2" max="12" step="1" value="3"><span class="num"></span></label>
+</div>
+<p data-out aria-live="polite"></p>
+<p class="bitlabel">Exact two-sided rank test, one value per donor, no ties. Arithmetic, not a power calculation.</p>
+</div>
+<h2 id="from-a-gene-list-to-a-meaning">From a gene list to a meaning</h2>
+<p>A list of genes is rarely the answer you want. <span class="tag general">general knowledge</span></p>
+<ul>
+<li><strong>Gene set enrichment</strong> asks whether genes of a known group sit together at the top or bottom of a ranked list. GSEA is a widely cited method for it<sup class="cite"><a href="#ref-subramanian2005" aria-label="Reference 12">12</a></sup>.</li>
+<li><strong>Activity inference</strong> scores pathways or regulators from prior knowledge; decoupleR collects several such methods<sup class="cite"><a href="#ref-badia2022" aria-label="Reference 13">13</a></sup>.</li>
+<li><strong>Regulatory networks</strong> link transcription factors to likely targets; SCENIC infers them from single-cell RNA data<sup class="cite"><a href="#ref-aibar2017" aria-label="Reference 14">14</a></sup>.</li>
+</ul>
+<p>Cautions <span class="tag general">general knowledge</span>: a targeted panel was chosen by someone, so the background for enrichment must be the panel, not the genome. Gene sets overlap and carry the biases of what has been studied. An inferred activity or network is a hypothesis.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>The script has three parts. Parts 1 and 2 simulate data where the truth is known, so you can count false calls. Part 3 compares two cortex layers in three people's sections<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 15">15</a></sup>, first treating spots as replicates and then using one value per person and layer. Layers are not &quot;conditions&quot;, but the arithmetic of a paired comparison is the same.</p>
+<p><em>Run it yourself to see the results: follow the steps under &quot;Run it yourself&quot; below.</em></p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Parts 1 and 2 need no data. Part 3 uses files downloaded for <a href="32-qc-normalisation.html">chapter 32</a> and is skipped if they are absent. Environments: see <a href="00-setup.html">Set up and download</a>. In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/19_comparing_conditions.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DONORS</code> (32)</td>
+<td>4</td>
+<td>how replicates change what is found</td>
+</tr>
+<tr>
+<td><code>CELLS</code> (33)</td>
+<td>300</td>
+<td>whether more cells rescue the cell-level test or worsen it</td>
+</tr>
+<tr>
+<td><code>CHANGED</code> (35)</td>
+<td>50</td>
+<td>rare against common true effects</td>
+</tr>
+<tr>
+<td><code>FOLD</code> (36)</td>
+<td>2.0</td>
+<td>smaller effects</td>
+</tr>
+<tr>
+<td><code>DONOR_SD</code> (37)</td>
+<td>0.3</td>
+<td>donors that are more or less alike (try 0)</td>
+</tr>
+<tr>
+<td><code>DONOR_SWEEP</code> (39)</td>
+<td>3, 4, 6, 10</td>
+<td>your own study sizes</td>
+</tr>
+<tr>
+<td><code>BOOST</code> (42)</td>
+<td>2.0</td>
+<td>a stronger or weaker abundance change</td>
+</tr>
+<tr>
+<td><code>LAYER_A, LAYER_B</code> (44)</td>
+<td>L4, L5</td>
+<td>another pair of layers</td>
+</tr>
+<tr>
+<td><code>SEED</code> (45)</td>
+<td>0</td>
+<td>how much one simulated study differs from the next</td>
+</tr>
+</tbody>
+</table></div>
+<p>The script has been run only to check that it completes, with made-up files for part 3. Its t-test on log values is a teaching stand-in for DESeq2, edgeR or limma.</p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>More cells do not make more replicates.</strong></li>
+<li><strong>A falling share does not mean cells were lost.</strong></li>
+<li><strong>A paired design analysed as unpaired throws information away.</strong></li>
+<li><strong>An enriched gene set is not proof that a pathway is active.</strong></li>
+<li><strong>Not significant with three donors does not mean no difference.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. You have 4 patients per group and 50,000 cells each. What goes into the test of one gene in one cell type?</summary>
+<p>Eight values, one per patient.</p>
+</details>
+<details class="answer"><summary>2. Tumour cells go from 20% to 60% of cells. T cells go from 20% to 10%. Did the number of T cells fall?</summary>
+<p>You cannot tell from shares. With the same number of other cells, doubling or tripling tumour cells alone lowers the T cell share.</p>
+</details>
+<details class="answer"><summary>3. All cases were run on slide 1 and all controls on slide 2. What can the analysis do?</summary>
+<p>It cannot separate the condition from the slide. The design has to change.</p>
+</details>
+<details class="answer"><summary>4. Why is the gene panel the correct background for enrichment on targeted data?</summary>
+<p>Genes outside the panel could never appear in the list, so including them makes panel themes look enriched.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Cortex Visium sections (DLPFC)</td><td>data</td><td><a href="https://github.com/LieberInstitute/HumanPilot">github.com/LieberInstitute/HumanPilot</a><br><a href="https://bioconductor.org/packages/spatialLIBD">bioconductor.org/packages/spatialLIBD</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Sources were checked by record and abstract. Their full recommendations and benchmarks are not reproduced.</li>
+<li>The three abundance methods and the gene list tools were not run here.</li>
+<li>Mixed models are mentioned but not explained.</li>
+<li>Power calculation for spatial studies is not covered; see <a href="12-study-design.html">chapter 12</a> for design.</li>
+<li>The worked example's results are not reported in this text. Run it to see them.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-lazic2010">Lazic SE (2010). The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?. <i>BMC Neuroscience 11:5</i>. <a href="https://doi.org/10.1186/1471-2202-11-5">10.1186/1471-2202-11-5</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-squair2021">Squair JW, Gautier M, Kathe C, et al., Courtine G (2021). Confronting false discoveries in single-cell differential expression. <i>Nature Communications 12:5692</i>. <a href="https://doi.org/10.1038/s41467-021-25960-2">10.1038/s41467-021-25960-2</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-zimmerman2021">Zimmerman KD, Espeland MA, Langefeld CD (2021). A practical solution to pseudoreplication bias in single-cell studies. <i>Nature Communications 12:738</i>. <a href="https://doi.org/10.1038/s41467-021-21038-1">10.1038/s41467-021-21038-1</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-love2014">Love MI, Huber W, Anders S (2014). Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. <i>Genome Biol 15:550</i>. <a href="https://doi.org/10.1186/s13059-014-0550-8">10.1186/s13059-014-0550-8</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-robinson2010">Robinson MD, McCarthy DJ, Smyth GK (2010). edgeR: a Bioconductor package for differential expression analysis of digital gene expression data. <i>Bioinformatics 26:139</i>. <a href="https://doi.org/10.1093/bioinformatics/btp616">10.1093/bioinformatics/btp616</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-ritchie2015">Ritchie ME, Phipson B, Wu D, et al., Smyth GK (2015). limma powers differential expression analyses for RNA-sequencing and microarray studies. <i>Nucleic Acids Res 43:e47</i>. <a href="https://doi.org/10.1093/nar/gkv007">10.1093/nar/gkv007</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-crowell2020">Crowell HL, Soneson C, Germain PL, et al., Robinson MD (2020). muscat detects subpopulation-specific state transitions from multi-sample multi-condition single-cell transcriptomics data. <i>Nat Commun 11:6077</i>. <a href="https://doi.org/10.1038/s41467-020-19894-4">10.1038/s41467-020-19894-4</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-cable2022cside">Cable DM, Murray E, Shanmugam V, et al., Chen F (2022). Cell type-specific inference of differential expression in spatial transcriptomics. <i>Nat Methods 19:1076</i>. <a href="https://doi.org/10.1038/s41592-022-01575-3">10.1038/s41592-022-01575-3</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-buttner2021">Büttner M, Ostner J, Müller CL, Theis FJ, Schubert B (2021). scCODA is a Bayesian model for compositional single-cell data analysis. <i>Nat Commun 12:6876</i>. <a href="https://doi.org/10.1038/s41467-021-27150-6">10.1038/s41467-021-27150-6</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-phipson2022">Phipson B, Sim CB, Porrello ER, Hewitt AW, Powell J, Oshlack A (2022). propeller: testing for differences in cell type proportions in single cell data. <i>Bioinformatics 38:4720</i>. <a href="https://doi.org/10.1093/bioinformatics/btac582">10.1093/bioinformatics/btac582</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-dann2022">Dann E, Henderson NC, Teichmann SA, Morgan MD, Marioni JC (2022). Differential abundance testing on single-cell data using k-nearest neighbor graphs. <i>Nat Biotechnol 40:245</i>. <a href="https://doi.org/10.1038/s41587-021-01033-z">10.1038/s41587-021-01033-z</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-subramanian2005">Subramanian A, Tamayo P, Mootha VK, et al., Mesirov JP (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. <i>Proc Natl Acad Sci U S A 102:15545</i>. <a href="https://doi.org/10.1073/pnas.0506580102">10.1073/pnas.0506580102</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-badia2022">Badia-I-Mompel P, Vélez Santiago J, Braunger J, et al., Saez-Rodriguez J (2022). decoupleR: ensemble of computational methods to infer biological activities from omics data. <i>Bioinform Adv 2:vbac016</i>. <a href="https://doi.org/10.1093/bioadv/vbac016">10.1093/bioadv/vbac016</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-aibar2017">Aibar S, González-Blas CB, Moerman T, et al., Aerts S (2017). SCENIC: single-cell regulatory network inference and clustering. <i>Nat Methods 14:1083</i>. <a href="https://doi.org/10.1038/nmeth.4463">10.1038/nmeth.4463</a><span class="how">Peer-reviewed. Record and abstract checked on 2026-11-30.</span></li>
+<li id="ref-maynard2021">Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE (2021). Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. <i>Nature Neuroscience 24:425</i>. <a href="https://doi.org/10.1038/s41593-020-00787-0">10.1038/s41593-020-00787-0</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+</ol>
+
+<div class="pager"><a href="54-projects-glossary.html">Previous: 54. Projects and glossary</a><a href="56-newer-areas.html">Next: 56. Newer and specialist areas</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

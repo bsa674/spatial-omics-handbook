@@ -1,0 +1,12 @@
+<div class="widget" id="rates">
+<h4>Try it: how error rates decide what you keep</h4>
+<div class="sliders">
+<label>A 1 read as 0 <input type="range" min="0" max="30" value="10"><span class="num" data-p10></span></label>
+<label>A 0 read as 1 <input type="range" min="0" max="30" value="4"><span class="num" data-p01></span></label>
+</div>
+<div class="meter" data-k="exact"><span>Read exactly</span><i><b style="background:var(--cyan)"></b></i><span class="num"></span></div>
+<div class="meter" data-k="corrected"><span>Rescued by correction</span><i><b style="background:var(--yellow)"></b></i><span class="num"></span></div>
+<div class="meter" data-k="rejected"><span>Thrown away</span><i><b style="background:var(--ink-lo)"></b></i><span class="num"></span></div>
+<div class="meter" data-k="wrong"><span>Wrong gene (of all)</span><i><b style="background:var(--magenta)"></b></i><span class="num"></span></div>
+<p class="bitlabel">Computed exactly over all 65,536 possible readouts, assuming each bit fails independently and all 140 barcodes are in use.</p>
+</div>

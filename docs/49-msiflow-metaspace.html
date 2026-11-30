@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>msiFlow and METASPACE · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li aria-current="page"><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>msiFlow and METASPACE: mass spectrometry images to molecules</h1>
+<p class="lede">A mass spectrometry image is a spectrum at every pixel. Turning it into biology takes cleaning, alignment with microscopy, finding regions, and naming the peaks. msiFlow automates much of this; METASPACE is used here for the naming.</p>
+<p class="meta">Chapter 49. Reading time about 6 minutes. Helpful first: <a href="24-mass-spec-imaging.html">mass spectrometry imaging</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Name msiFlow's seven workflows and how they connect.</li>
+<li>Say what annotation does and does not establish.</li>
+<li>Run the small demo and know which examples need a large machine.</li>
+<li>Submit data to METASPACE and read its false discovery rate.</li>
+<li>Separate a paper's version from a newer preprint's features.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag vendor">preprint</span> marks work not yet peer reviewed. <span class="tag general">general knowledge</span> marks standard background or advice not checked against a source here. <strong>Nothing in this chapter was installed or run.</strong></p>
+<h2 id="the-problem">The problem</h2>
+<p>The authors of msiFlow write that existing tools for MALDI imaging were incomplete, needed programming and had slow manual steps. They present open-source, vendor-neutral workflows from raw data import to figures, joined with immunofluorescence microscopy<sup class="cite"><a href="#ref-spangenberg2025" aria-label="Reference 1">1</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goes in</td>
+<td>Raw MALDI imaging files or imzML, immunofluorescence images, a configuration file<sup class="cite"><a href="#ref-spangenberg2025" aria-label="Reference 1">1</a>,<a href="#ref-msiflowrepo" aria-label="Reference 2">2</a></sup></td>
+</tr>
+<tr>
+<td>Comes out</td>
+<td>A peak list, aligned images, segmented regions and cell populations, statistics and molecular signatures<sup class="cite"><a href="#ref-spangenberg2025" aria-label="Reference 1">1</a></sup></td>
+</tr>
+<tr>
+<td>Not included in version 1</td>
+<td>Naming molecules; the authors searched LipidMaps by mass for tentative names<sup class="cite"><a href="#ref-spangenberg2025" aria-label="Reference 1">1</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram">
+<svg viewBox="0 0 900 212" role="img" aria-labelledby="fl49-t">
+<title id="fl49-t">Flow of msiFlow with METASPACE. Steps in order: raw MALDI data (vendor files); pre-process (peak list, imzML); annotate (METASPACE); register to stain (MSI to IF); segment (MSI and IF); compare regions (statistics); signatures (machine learning).</title>
+<rect x="16" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#93a0b3" stroke-width="2.5" stroke-dasharray="2 5"/><rect x="242" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="468" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#93a0b3" stroke-width="2.5" stroke-dasharray="2 5"/><rect x="694" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="694" y="124" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="468" y="124" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="242" y="124" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/>
+<path class="flow" d="M206 50H242M432 50H468M658 50H694M789 88V124M694 162H658M468 162H432" stroke="#6ee7a0" stroke-width="3" fill="none"/>
+<path d="M233 43L242 50L233 57M459 43L468 50L459 57M685 43L694 50L685 57M782 115L789 124L796 115M667 155L658 162L667 169M441 155L432 162L441 169" stroke="#6ee7a0" stroke-width="3" fill="none"/>
+<g font-size="15" text-anchor="middle"><text x="111" y="45">raw MALDI data</text><text x="111" y="69" font-size="14">vendor files</text><text x="337" y="45">pre-process</text><text x="337" y="69" font-size="14">peak list, imzML</text><text x="563" y="45">annotate</text><text x="563" y="69" font-size="14">METASPACE</text><text x="789" y="45">register to stain</text><text x="789" y="69" font-size="14">MSI to IF</text><text x="789" y="157">segment</text><text x="789" y="181" font-size="14">MSI and IF</text><text x="563" y="157">compare regions</text><text x="563" y="181" font-size="14">statistics</text><text x="337" y="157">signatures</text><text x="337" y="181" font-size="14">machine learning</text></g>
+</svg>
+<figcaption>Follow the moving line from the first box. Solid box: run by software in this pipeline. Long dashes: done by a person. Dots: input, output or an outside tool.</figcaption>
+</figure>
+<h2 id="the-seven-workflows">The seven workflows</h2>
+<p>Each is a separate Snakemake workflow, run on its own or in sequence<sup class="cite"><a href="#ref-msiflowrepo" aria-label="Reference 2">2</a></sup>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Workflow</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>msi_preprocessing_flow</code></td>
+<td>Raw data to peak list</td>
+</tr>
+<tr>
+<td><code>msi_if_registration_flow</code></td>
+<td>Aligns the mass image with the microscope image</td>
+</tr>
+<tr>
+<td><code>msi_segmentation_flow</code></td>
+<td>Reduces dimensions and clusters pixels into regions</td>
+</tr>
+<tr>
+<td><code>if_segmentation_flow</code></td>
+<td>Picks out stained structures by thresholding</td>
+</tr>
+<tr>
+<td><code>region_group_analysis_flow</code></td>
+<td>Compares regions between two groups</td>
+</tr>
+<tr>
+<td><code>molecular_signatures_flow</code></td>
+<td>Finds which peaks mark a region or cell population</td>
+</tr>
+<tr>
+<td><code>molecular_heterogeneity_flow</code></td>
+<td>Looks for subgroups within a region</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pre-processing includes smoothing, peak picking and alignment, removal of matrix and off-tissue pixels, filtering of peaks without spatial structure, normalisation, outlier removal and removal of isotope peaks<sup class="cite"><a href="#ref-spangenberg2025" aria-label="Reference 1">1</a></sup>.</p>
+<p>With these, the authors report spatially regulated ether-linked phospholipids containing arachidonic acid in leukocytes of infected mouse bladder<sup class="cite"><a href="#ref-spangenberg2025" aria-label="Reference 1">1</a></sup>.</p>
+<h3 id="version-2">Version 2</h3>
+<p>Release 2.0.0 (November 2026) adds mass recalibration, lipid annotation, batch correction and quality plots<sup class="cite"><a href="#ref-msiflowrepo" aria-label="Reference 2">2</a></sup>. These are described in a preprint posted on 13 November 2026<sup class="cite"><a href="#ref-spangenberg2026" aria-label="Reference 3">3</a></sup>. <span class="tag vendor">preprint</span> The Nature Communications paper describes the earlier version.</p>
+<h2 id="annotation-with-metaspace">Annotation with METASPACE</h2>
+<p><button type="button" class="term" data-def="Giving each cluster or cell a biological name, such as a cell type.">Annotation</button> gives a peak a molecular formula. METASPACE is a web platform that does this with control of the false discovery rate: it compares real formulas with impossible decoy ones to estimate how many accepted annotations are wrong<sup class="cite"><a href="#ref-palmer2017" aria-label="Reference 4">4</a></sup>. A later machine-learning version, METASPACE-ML, reported higher precision and throughput than the earlier rules on 1,710 datasets from 47 laboratories<sup class="cite"><a href="#ref-wadie2024" aria-label="Reference 5">5</a></sup>.</p>
+<p>A formula is not a molecule. Isomers share a formula and a mass, so identity needs further evidence such as fragmentation (<a href="24-mass-spec-imaging.html">chapter 24</a>). <span class="tag general">general knowledge</span></p>
+<h2 id="run-it-yourself">Run it yourself</h2>
+<p>The Docker version needs no package installation. On Windows, use Docker Desktop with WSL2 and run from WSL, with no spaces in paths<sup class="cite"><a href="#ref-msiflowrepo" aria-label="Reference 2">2</a></sup>. Setup is on <a href="00-setup.html">Set up and download</a>. Commands from the README<sup class="cite"><a href="#ref-msiflowrepo" aria-label="Reference 2">2</a></sup>, <strong>not tried</strong>:</p>
+<pre><code class="language-bash">docker pull phispa1812/msiflow_cli:v2.0.0
+git clone https://github.com/Immunodynamics-Engel-Lab/msiflow.git
+
+# demo step 1: registration
+docker run -v &quot;$PWD/msiflow/demo/data/msi_if_registration:/home/user/msiflow/data&quot; \
+    -e WORKFLOW=msi_if_registration_flow -e CORES=4 phispa1812/msiflow_cli:v2.0.0
+</code></pre>
+<p>The demo has three steps: registration; segmentation of the stain (copy the registered image <code>UPEC_12.tif</code> into the <code>if_segmentation</code> folder first); and signatures (copy the segmented image into <code>Ly6G_signatures/bin_imgs</code>). Change the folder and <code>WORKFLOW</code> for each. The README gives about five minutes on a normal desktop<sup class="cite"><a href="#ref-msiflowrepo" aria-label="Reference 2">2</a></sup>.</p>
+<p>For a graphical version:</p>
+<pre><code class="language-bash">docker run -v &lt;path-to-data&gt;:/home/user/msiflow/data -p 8501:8501 phispa1812/msiflow_gui:v2.0.0
+# then open localhost:8501 in a browser
+</code></pre>
+<p><strong>Memory.</strong> Most example workflows need 8 GB, but the examples for pre-processing and segmentation need <strong>at least 120 GB</strong><sup class="cite"><a href="#ref-msiflowrepo" aria-label="Reference 2">2</a></sup>. The full example data are about 200 GB; single parts range from 2 MB to tens of gigabytes<sup class="cite"><a href="#ref-msiflowdata" aria-label="Reference 6">6</a></sup>.</p>
+<p>Settings to play with, in each folder's <code>config.yaml</code><sup class="cite"><a href="#ref-msiflowrepo" aria-label="Reference 2">2</a></sup>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Workflow</th>
+<th>Setting (value shipped)</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stain segmentation (demo)</td>
+<td><code>threshold_algorithm: otsu</code></td>
+<td>How the cut-off is chosen</td>
+</tr>
+<tr>
+<td>stain segmentation (demo)</td>
+<td><code>gauss_sigma: 1</code>, <code>min_size: 10</code></td>
+<td>Smoothing, and smallest object kept</td>
+</tr>
+<tr>
+<td>MSI segmentation</td>
+<td><code>method: umap</code>, <code>n_components: 2</code></td>
+<td>Dimension reduction</td>
+</tr>
+<tr>
+<td>MSI segmentation</td>
+<td><code>n_neighbors: 15</code>, <code>min_dist: 0.0</code></td>
+<td>Local against broad structure</td>
+</tr>
+<tr>
+<td>MSI segmentation</td>
+<td><code>method: k-means</code>, <code>n_clusters: 3</code></td>
+<td>Clustering and number of regions</td>
+</tr>
+</tbody>
+</table></div>
+<p>Change one setting at a time and look at the region map each time. <span class="tag general">general knowledge</span></p>
+<p><strong>METASPACE.</strong> In a browser, upload an imzML file with its companion <code>.ibd</code> file, describe the instrument, polarity and sample, choose a database, and wait for results; then filter by false discovery rate. <span class="tag general">general knowledge</span> The academic service takes public submissions; private use is a paid service according to its operators, which was not rechecked. Do not upload data you are not allowed to make public. <span class="tag general">general knowledge</span></p>
+<h2 id="maintenance-and-limits">Maintenance and limits</h2>
+<p>msiFlow: Apache-2.0, release 2.0.0 on 3 November 2026, tested on Ubuntu 20.04<sup class="cite"><a href="#ref-msiflowrepo" aria-label="Reference 2">2</a></sup>. METASPACE: Apache-2.0, release 2.5.0 on 24 November 2026<sup class="cite"><a href="#ref-metaspacerepo" aria-label="Reference 7">7</a></sup>. As a web service it can change under you, so record the date, database version and settings of each submission. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: clustering pixels and then testing them</summary>
+<p>If regions are found from the spectra and then compared by their spectra, differences are guaranteed in part by construction. Comparisons between groups of animals should use one value per animal and region, not one per pixel, for the reasons in <a href="12-study-design.html">chapter 12</a>. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>msiFlow and METASPACE are separate</strong>: one processes, the other names.</li>
+<li><strong>An annotation at 10% false discovery rate still includes errors</strong>, and applies to the set, not to one peak.</li>
+<li><strong>A UMAP region is not an anatomical region</strong> until checked against histology.</li>
+<li><strong>Pixels are not replicates.</strong></li>
+<li><strong>A feature in release 2.0.0 is not covered by the 2025 paper.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>Why register to immunofluorescence at all?</summary>
+<p>The mass image does not say which cells are where. The stain does, so molecules can be assigned to populations.</p>
+</details>
+<details class="answer"><summary>Two lipids have the same formula. What can annotation say?</summary>
+<p>The formula, with a false discovery estimate; not which of the two is present.</p>
+</details>
+<details class="answer"><summary>You have 16 GB of memory. What can you try?</summary>
+<p>The demo and the smaller example parts, not the pre-processing or segmentation examples that need 120 GB.</p>
+</details>
+<details class="answer"><summary>What would you note about a METASPACE result a year from now?</summary>
+<p>Submission date, database and version, mass tolerance and other settings, and the threshold used.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>msiFlow</td><td>pipeline</td><td><a href="https://github.com/Immunodynamics-Engel-Lab/msiflow">github.com/Immunodynamics-Engel-Lab/msiflow</a></td></tr>
+<tr><td>METASPACE</td><td>annotation platform</td><td><a href="https://github.com/metaspace2020/metaspace">github.com/metaspace2020/metaspace</a><br><a href="https://metaspace2020.org/">metaspace2020.org</a></td></tr>
+<tr><td>msiFlow record on Zenodo</td><td>data</td><td><a href="https://zenodo.org/records/11913042">zenodo.org/records/11913042</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Nothing was installed, run or uploaded.</li>
+<li>The 2.0.0 preprint was checked by title, authors and abstract only.</li>
+<li>The msiFlow paper was searched for particular points, not read from start to finish. Its accuracy comparisons are not reproduced.</li>
+<li>METASPACE's submission terms and limits were not read on its site.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-spangenberg2025">Spangenberg P, Bessler S, Widera L, et al., Engel DR (2025). msiFlow: automated workflows for reproducible and scalable multimodal mass spectrometry imaging and microscopy data analysis. <i>Nature Communications 16:1065</i>. <a href="https://doi.org/10.1038/s41467-024-55306-7">10.1038/s41467-024-55306-7</a><span class="how">Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.</span></li>
+<li id="ref-msiflowrepo">Immunodynamics-Engel-Lab (2026). msiFlow: README and demo configuration files. <i>Software repository</i>. <a href="https://github.com/Immunodynamics-Engel-Lab/msiflow">https://github.com/Immunodynamics-Engel-Lab/msiflow</a><span class="how">Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.</span></li>
+<li id="ref-spangenberg2026">Spangenberg P, Bessler S, Hanschmann EM, et al., Engel DR (2026). msiFlow 2.0: extending mass spectrometry imaging workflows with mass recalibration, annotation, batch correction, and visual quality control. <i>bioRxiv (preprint)</i>. <a href="https://doi.org/10.64898/2026.11.11.765722">10.64898/2026.11.11.765722</a><span class="how">Preprint, not peer reviewed. Title, authors and abstract checked.</span></li>
+<li id="ref-palmer2017">Palmer A, Phapale P, Chernyavsky I, Lavigne R, Fay D, Tarasov A, et al. (2017). FDR-controlled metabolite annotation for high-resolution imaging mass spectrometry. <i>Nature Methods 14:57</i>. <a href="https://doi.org/10.1038/nmeth.4072">10.1038/nmeth.4072</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-wadie2024">Wadie B, Stuart L, Rath CM, et al., Alexandrov T (2024). METASPACE-ML: context-specific metabolite annotation for imaging mass spectrometry using machine learning. <i>Nature Communications 15:9110</i>. <a href="https://doi.org/10.1038/s41467-024-52213-9">10.1038/s41467-024-52213-9</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-msiflowdata">msiFlow authors (2026). msiFlow example data. <i>Zenodo record</i>. <a href="https://zenodo.org/records/11913042">https://zenodo.org/records/11913042</a><span class="how">File list, sizes and licence read from the record, accessed 2026-11-26.</span></li>
+<li id="ref-metaspacerepo">metaspace2020 (2026). METASPACE. <i>Software repository</i>. <a href="https://github.com/metaspace2020/metaspace">https://github.com/metaspace2020/metaspace</a><span class="how">Release feed read, accessed 2026-11-26. Nothing was installed or run.</span></li>
+</ol>
+
+<div class="pager"><a href="48-opendvp.html">Previous: 48. openDVP</a><a href="50-spatial-atac-code.html">Next: 50. Spatial ATAC code</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

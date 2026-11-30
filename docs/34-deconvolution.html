@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Deconvolution · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li aria-current="page"><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Deconvolution</h1>
+<p class="lede">A spot on a capture array often holds several cells, and their RNA is measured together. Deconvolution estimates which cell types contributed, and how much, by comparing the mixture with profiles from single cells.</p>
+<p class="meta">Chapter 34. Reading time about 7 minutes. Helpful first: <a href="18-spot-arrays.html">spot arrays</a>, <a href="07-single-cell.html">single-cell omics</a> and <a href="33-clustering-typing.html">clustering and cell typing</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain what a deconvolution method assumes and what it returns.</li>
+<li>Tell a share of RNA from a share of cells.</li>
+<li>Test a method on mixtures whose make-up you know.</li>
+<li>Say what happens when the reference is missing a type.</li>
+<li>Report results without reading more into them than they hold.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented or simulated numbers.</p>
+<h2 id="the-problem">The problem</h2>
+<p>On a <button type="button" class="term" data-def="On a capture array, one small patch of slide whose capture strands all carry the same spatial barcode.">spot</button> array such as standard Visium, one measurement can add together the RNA of several cells. Calling such a spot &quot;an astrocyte&quot; throws away the rest. <button type="button" class="term" data-def="Estimating the shares of cell types that make up a mixed measurement.">deconvolution</button> instead asks for proportions: perhaps half of one type, a third of another and the remainder of a third. <span class="tag general">general knowledge</span></p>
+<p>It needs two things: the spatial counts, and a <strong>reference</strong>, which is usually single-cell or <button type="button" class="term" data-def="Measuring the RNA of one nucleus at a time, usable on frozen tissue.">single-nucleus RNA sequencing</button> of similar tissue with the cells already named. The reference supplies one average expression profile per type. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 300" role="img" aria-labelledby="dm-t">
+<title id="dm-t">A spot holds several cells. A reference from single cells gives one expression profile for each cell type. Deconvolution finds the weights that, applied to the profiles and added up, come closest to the spot. The weights are reported as proportions.</title>
+<circle cx="90" cy="150" r="70" fill="#0b0f15" stroke="#93a0b3" stroke-width="2"/>
+<g fill="#121822" stroke-width="2.5"><circle cx="68" cy="128" r="20" stroke="#47d7ff"/><circle cx="114" cy="140" r="20" stroke="#47d7ff"/><rect x="62" y="162" width="28" height="28" stroke="#ffd84a"/><path d="M118 170l18 30h-36z" stroke="#ff6bd0"/></g>
+<g fill="#121822" stroke="#93a0b3" stroke-width="2"><rect x="300" y="45" width="230" height="52" rx="8"/><rect x="300" y="124" width="230" height="52" rx="8"/><rect x="300" y="203" width="230" height="52" rx="8"/><rect x="670" y="105" width="210" height="90" rx="8"/></g>
+<g fill="none" stroke-width="2.5"><circle cx="326" cy="71" r="12" stroke="#47d7ff"/><rect x="315" y="139" width="22" height="22" stroke="#ffd84a"/><path d="M326 216l13 24h-26z" stroke="#ff6bd0"/></g>
+<path d="M166 150H292M536 71L662 130M536 150H662M536 229L662 170" stroke="#93a0b3" stroke-width="2.5" fill="none"/>
+<g font-size="15" text-anchor="middle"><text x="90" y="55">one spot</text><text x="90" y="250">counts, all cells</text><text x="90" y="270">added together</text><text x="230" y="135">explained by</text><text x="430" y="76">profile of type A</text><text x="430" y="155">profile of type B</text><text x="430" y="234">profile of type C</text><text x="415" y="22">from a single-cell reference</text><text x="598" y="82">weight</text><text x="598" y="142">weight</text><text x="598" y="222">weight</text><text x="775" y="140">estimated share</text><text x="775" y="165">of each type</text></g>
+</svg>
+<figcaption>The weights share out the spot's RNA among the types offered. They say nothing about which cell sits where inside the spot.</figcaption>
+</figure>
+<h2 id="how-the-estimate-is-made">How the estimate is made</h2>
+<p>The simplest version is <button type="button" class="term" data-def="Fitting a measurement as a sum of known profiles with weights that cannot be negative, keeping the squared error small.">non-negative least squares</button>: find the weights, none below zero, whose weighted sum of profiles lies closest to the spot. Rescale the weights to add to 100%. <span class="tag general">general knowledge</span></p>
+<p>Dedicated methods add a model of how counts vary. They also try to handle the <button type="button" class="term" data-def="A difference between two technologies in how readily each gene is captured, which shifts expression values for reasons unrelated to biology.">platform effect</button>: the reference and the spatial assay capture some genes more readily than others.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Idea</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RCTD</td>
+<td>A statistical model of counts per spot that estimates gene-by-gene platform effects<sup class="cite"><a href="#ref-cable2022" aria-label="Reference 1">1</a></sup></td>
+</tr>
+<tr>
+<td>cell2location</td>
+<td>A Bayesian model that also shares information across locations<sup class="cite"><a href="#ref-kleshchevnikov2022" aria-label="Reference 2">2</a></sup></td>
+</tr>
+<tr>
+<td>SPOTlight</td>
+<td>Non-negative matrix factorisation started from marker genes, then non-negative least squares<sup class="cite"><a href="#ref-elosuabayes2021" aria-label="Reference 3">3</a></sup></td>
+</tr>
+<tr>
+<td>CARD</td>
+<td>Uses the tendency of nearby locations to have similar make-up<sup class="cite"><a href="#ref-ma2022card" aria-label="Reference 4">4</a></sup></td>
+</tr>
+<tr>
+<td>Tangram</td>
+<td>Maps individual reference cells onto the spatial data<sup class="cite"><a href="#ref-biancalani2021" aria-label="Reference 5">5</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>Some methods can also run without a reference, finding recurring expression patterns that then have to be named by hand. <span class="tag general">general knowledge</span></p>
+<h2 id="what-the-benchmarks-say">What the benchmarks say</h2>
+<p>Three independent comparisons do not agree on a single winner.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Compared</th>
+<th>Reported as best</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2022<sup class="cite"><a href="#ref-li2022" aria-label="Reference 6">6</a></sup></td>
+<td>16 integration methods, on paired and simulated data</td>
+<td>cell2location, SpatialDWLS and RCTD for deconvolution</td>
+</tr>
+<tr>
+<td>2023<sup class="cite"><a href="#ref-li2023deconv" aria-label="Reference 7">7</a></sup></td>
+<td>18 methods, 50 real and simulated data sets</td>
+<td>CARD, cell2location and Tangram</td>
+</tr>
+<tr>
+<td>2024<sup class="cite"><a href="#ref-sangaram2024" aria-label="Reference 8">8</a></sup></td>
+<td>11 methods, mostly simulated mixtures from mouse and human data</td>
+<td>cell2location and RCTD</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 2024 study also found that plain non-negative least squares did better than almost half of the dedicated spatial methods, and that all methods did markedly worse where some cell type was very abundant or very rare<sup class="cite"><a href="#ref-sangaram2024" aria-label="Reference 8">8</a></sup>. Each ranking holds for its data, metrics and software versions. A simple baseline is worth running beside whatever else you use. <span class="tag general">general knowledge</span></p>
+<h2 id="share-of-rna-is-not-share-of-cells">Share of RNA is not share of cells</h2>
+<p>Cell types differ in how much RNA they hold. A method that explains counts is estimating who contributed the <strong>counts</strong>. The RCTD paper, for example, defines its proportions as each type's contribution to the counts<sup class="cite"><a href="#ref-cable2022" aria-label="Reference 1">1</a></sup>. A large, active neuron can then outweigh several small glial cells. Turning RNA shares into cell numbers needs extra information, such as RNA content per cell or nuclei counted on the stained image. A 2023 review describes this problem for brain and blood in particular<sup class="cite"><a href="#ref-maden2023" aria-label="Reference 9">9</a></sup>.</p>
+<h2 id="worked-example-cortex-spots">Worked example: cortex spots</h2>
+<p>The reference is single-nucleus data from the human dorsolateral prefrontal cortex of 34 men, with and without major depression<sup class="cite"><a href="#ref-nagy2020" aria-label="Reference 10">10</a></sup>. I grouped the authors' clusters into nine broad types. The spatial data are one Visium section of the same brain region from a different study, with hand-drawn layers<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 11">11</a></sup>.</p>
+<p>Real spots have no known answer. So the first test uses <strong>artificial spots</strong>: nuclei from people kept out of the reference are added together, so the true make-up is known. <span class="tag teach">teaching example</span> This is an easier problem than real tissue, because the mixtures come from the same experiment as the reference.</p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>Run these from the project folder, in PowerShell, in this order.</p>
+<pre><code class="language-powershell"># 1. Build the reference, the artificial spots and the inputs for R (downloads about 413 MB the first time)
+conda run --no-capture-output -n spatial-py python examples/13_deconvolution.py prepare
+
+# 2. Run RCTD on five sets of spots
+conda run --no-capture-output -n spatial-r Rscript examples/13_deconvolution_rctd.R
+
+# 3. Run least squares, score both methods, draw the figures, write the results
+conda run --no-capture-output -n spatial-py python examples/13_deconvolution.py report
+
+# 4. Rebuild the book so the results appear below
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Needs: <code>spatial-py</code> with scanpy and SciPy; <code>spatial-r</code> with the Bioconductor package spacexr. Step 1 reads a very large file and took more than ten minutes here. Step 2 is the slowest.</p>
+<p><strong>Settings you can change</strong> (constants near the top of <code>examples/13_deconvolution.py</code>)</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TYPES</code></td>
+<td>nine broad types</td>
+<td>finer or coarser types</td>
+</tr>
+<tr>
+<td><code>N_REF_DONORS</code></td>
+<td>22</td>
+<td>a reference built from fewer people</td>
+</tr>
+<tr>
+<td><code>N_REF_PER_TYPE</code></td>
+<td>1000</td>
+<td>a smaller reference, and a faster RCTD run</td>
+</tr>
+<tr>
+<td><code>N_SPOTS</code></td>
+<td>1000</td>
+<td>fewer artificial spots, and a faster run</td>
+</tr>
+<tr>
+<td><code>N_MARKERS</code></td>
+<td>100</td>
+<td>the genes used by least squares (rerun only step 3)</td>
+</tr>
+<tr>
+<td><code>DROPPED</code></td>
+<td>Oligodendrocyte</td>
+<td>removing another type from the reference</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>After changing any of the first four, rerun all three analysis steps.</li>
+<li>To change <code>DROPPED</code>, change the same name in <code>examples/13_deconvolution_rctd.R</code> (the line starting <code>without &lt;-</code>), then rerun steps 2 and 3.</li>
+<li>This chapter has no saved first results to compare with, since the example has not yet been run to the end.</li>
+</ul>
+<h3 id="results-2">Results</h3>
+<p><em>Run it yourself to see the results: follow steps 1 to 4 above.</em></p>
+<h2 id="reading-a-deconvolution-result">Reading a deconvolution result</h2>
+<ul>
+<li>Compare maps with the tissue image and with single marker genes. <span class="tag general">general knowledge</span></li>
+<li>Treat small proportions as uncertain; check how often the method gives a type that cannot be there. <span class="tag general">general knowledge</span></li>
+<li>Rerun with a second reference or method, and report where they differ. <span class="tag general">general knowledge</span></li>
+<li>Do not test for differences between samples with spots as replicates (<a href="12-study-design.html">chapter 12</a>).</li>
+<li>Remember that proportions add to 100%: if one type rises, others must fall, even if their cell numbers did not change. <span class="tag general">general knowledge</span></li>
+</ul>
+<p>Report the method and version, the reference and how it was filtered, the list of types offered, the genes used, and whether numbers are shares of RNA or of cells. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: why similar types are hard to separate</summary>
+<p>Least squares finds weights by matching profiles. If two profiles are nearly the same, very different pairs of weights give nearly the same sum, so small amounts of noise can move weight from one to the other. The total for the pair may be estimated well while the split between them is not. Grouping close types, or reporting them together, is often more honest than a fine split. <span class="tag general">general knowledge</span></p>
+<p>In symbols, a spot is modelled as <code>y ≈ P w</code>, where <code>y</code> holds the spot's gene fractions, <code>P</code> has one column per type and <code>w</code> holds the weights, all zero or above. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Deconvolution does not separate cells.</strong> It returns proportions, not single-cell profiles or positions.</li>
+<li><strong>A proportion of RNA is not a proportion of cells.</strong></li>
+<li><strong>Estimates always add to 100%</strong>, even when the reference is incomplete.</li>
+<li><strong>A smooth, plausible map is not proof of accuracy.</strong></li>
+<li><strong>A benchmark winner on one tissue may not win on yours.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>A spot has one large neuron and three small glial cells. Why might the estimate be mostly neuron?</summary>
+<p>The method shares out counts. If the neuron supplies most of the RNA, it gets most of the weight, although it is one cell in four.</p>
+</details>
+<details class="answer"><summary>Your reference lacks a type that is common in the tissue. Will the method tell you?</summary>
+<p>Usually not by itself. The weights still add to 100%, so that RNA is given to whichever offered types fit it least badly.</p>
+</details>
+<details class="answer"><summary>Why build the test spots from people who are not in the reference?</summary>
+<p>Otherwise the reference contains the very cells being tested, and the score would be too good.</p>
+</details>
+<details class="answer"><summary>Two methods agree closely on a real section. Does that show they are right?</summary>
+<p>No. They use the same reference and similar assumptions, so they can share the same error.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Cortex Visium sections (DLPFC)</td><td>data</td><td><a href="https://github.com/LieberInstitute/HumanPilot">github.com/LieberInstitute/HumanPilot</a><br><a href="https://bioconductor.org/packages/spatialLIBD">bioconductor.org/packages/spatialLIBD</a></td></tr>
+<tr><td>Cortex single nuclei (GSE144136)</td><td>data</td><td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144136">ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144136</a></td></tr>
+<tr><td>spacexr (RCTD)</td><td>R package</td><td><a href="https://github.com/dmcable/spacexr">github.com/dmcable/spacexr</a><br><a href="https://bioconductor.org/packages/spacexr">bioconductor.org/packages/spacexr</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The explanation of least squares, the advice on reading results and reporting, and the deeper note are standard knowledge not checked against a source.</li>
+<li>The SPOTlight, CARD, Tangram, cell2location, 2022 and 2023 benchmark and review papers were checked by abstract only.</li>
+<li>The example's results are not reported in this text: the scripts are given for you to run. The scoring step has not yet been run or tested.</li>
+<li>The example uses two methods, a simple least-squares baseline written for this book and RCTD, with one reference and one section. It is not a benchmark.</li>
+<li>cell2location, CARD, SPOTlight and Tangram were not run.</li>
+<li>No conversion from RNA shares to cell numbers was attempted, and no image-based nucleus counts were used.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-cable2022">Cable DM, Murray E, Zou LS, et al., Irizarry RA (2022). Robust decomposition of cell type mixtures in spatial transcriptomics. <i>Nature Biotechnology 40:517</i>. <a href="https://doi.org/10.1038/s41587-021-00830-w">10.1038/s41587-021-00830-w</a><span class="how">Peer-reviewed. Abstract and relevant passages of the PubMed Central full text checked.</span></li>
+<li id="ref-kleshchevnikov2022">Kleshchevnikov V, Shmatko A, Dann E, et al., Bayraktar OA (2022). Cell2location maps fine-grained cell types in spatial transcriptomics. <i>Nature Biotechnology 40:661</i>. <a href="https://doi.org/10.1038/s41587-021-01139-4">10.1038/s41587-021-01139-4</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-elosuabayes2021">Elosua-Bayes M, Nieto P, Mereu E, Gut I, Heyn H (2021). SPOTlight: seeded NMF regression to deconvolute spatial transcriptomics spots with single-cell transcriptomes. <i>Nucleic Acids Research 49:e50</i>. <a href="https://doi.org/10.1093/nar/gkab043">10.1093/nar/gkab043</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-ma2022card">Ma Y, Zhou X (2022). Spatially informed cell-type deconvolution for spatial transcriptomics. <i>Nature Biotechnology 40:1349</i>. <a href="https://doi.org/10.1038/s41587-022-01273-7">10.1038/s41587-022-01273-7</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-biancalani2021">Biancalani T, Scalia G, Buffoni L, et al., Regev A (2021). Deep learning and alignment of spatially resolved single-cell transcriptomes with Tangram. <i>Nature Methods 18:1352</i>. <a href="https://doi.org/10.1038/s41592-021-01264-7">10.1038/s41592-021-01264-7</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-li2022">Li B, Zhang W, Guo C, et al., Qu K (2022). Benchmarking spatial and single-cell transcriptomics integration methods for transcript distribution prediction and cell type deconvolution. <i>Nature Methods 19:662</i>. <a href="https://doi.org/10.1038/s41592-022-01480-9">10.1038/s41592-022-01480-9</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-li2023deconv">Li H, Zhou J, Li Z, et al., Gao X (2023). A comprehensive benchmarking with practical guidelines for cellular deconvolution of spatial transcriptomics. <i>Nature Communications 14:1548</i>. <a href="https://doi.org/10.1038/s41467-023-37168-7">10.1038/s41467-023-37168-7</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-sangaram2024">Sang-Aram C, Browaeys R, Seurinck R, Saeys Y (2024). Spotless, a reproducible pipeline for benchmarking cell type deconvolution in spatial transcriptomics. <i>eLife 12:RP88431</i>. <a href="https://doi.org/10.7554/eLife.88431">10.7554/eLife.88431</a><span class="how">Peer-reviewed. Abstract and relevant passages of the PubMed Central full text checked.</span></li>
+<li id="ref-maden2023">Maden SK, Kwon SH, Huuki-Myers LA, Collado-Torres L, Hicks SC, Maynard KR (2023). Challenges and opportunities to computationally deconvolve heterogeneous tissue with varying cell sizes using single-cell RNA-sequencing datasets. <i>Genome Biology 24:288</i>. <a href="https://doi.org/10.1186/s13059-023-03123-4">10.1186/s13059-023-03123-4</a><span class="how">Peer-reviewed review. Abstract only checked.</span></li>
+<li id="ref-nagy2020">Nagy C, Maitra M, Tanti A, et al., Turecki G (2020). Single-nucleus transcriptomics of the prefrontal cortex in major depressive disorder implicates oligodendrocyte precursor cells and excitatory neurons. <i>Nature Neuroscience 23:771</i>. <a href="https://doi.org/10.1038/s41593-020-0621-y">10.1038/s41593-020-0621-y</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-maynard2021">Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE (2021). Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. <i>Nature Neuroscience 24:425</i>. <a href="https://doi.org/10.1038/s41593-020-00787-0">10.1038/s41593-020-00787-0</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+</ol>
+
+<div class="pager"><a href="33-clustering-typing.html">Previous: 33. Clustering and cell typing</a><a href="35-spatial-statistics.html">Next: 35. Spatial statistics</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

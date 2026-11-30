@@ -1,0 +1,42 @@
+{
+ "spacemakedoc": {
+  "authors": "Rajewsky laboratory",
+  "year": 2026,
+  "title": "spacemake documentation: installation, initialisation, quick start and running",
+  "venue": "Documentation",
+  "how": "Documentation page read, accessed 2026-11-26.",
+  "url": "https://spacemake.readthedocs.io/"
+ },
+ "spacemakerepo": {
+  "authors": "rajewsky-lab",
+  "year": 2026,
+  "title": "spacemake",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/rajewsky-lab/spacemake"
+ },
+ "spatialvi": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/spatialvi, development branch: README and usage",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/nf-core/spatialvi/tree/dev"
+ },
+ "spatialvitest": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/spatialvi: test profile configuration",
+  "venue": "Configuration file",
+  "how": "File read, accessed 2026-11-26.",
+  "url": "https://github.com/nf-core/spatialvi/blob/dev/conf/test.config"
+ },
+ "sztanka2022": {
+  "authors": "Sztanka-Toth TR, Jens M, Karaiskos N, Rajewsky N",
+  "year": 2022,
+  "title": "Spacemake: processing and analysis of large-scale spatial transcriptomics data",
+  "venue": "GigaScience 11:giac064",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1093/gigascience/giac064"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "transcript": "One RNA copy made from a gene. A cell can hold many transcripts of the same gene.",
+ "probe": "A short synthetic DNA strand designed to bind one chosen sequence.",
+ "hybridization": "Two complementary nucleic acid strands pairing with each other.",
+ "fluorophore": "A molecule that absorbs light of one colour and emits light of another.",
+ "diffraction limit": "The smallest separation a light microscope can resolve, a few hundred nanometres for visible light.",
+ "barcode": "A designed pattern, here of on and off signals across imaging rounds, that identifies a gene.",
+ "hamming distance": "The number of positions at which two equal-length bit strings differ.",
+ "hamming weight": "The number of 1s in a bit string.",
+ "fiducial": "A stable reference object, such as a fluorescent bead, used to align images taken at different times.",
+ "clearing": "Removing proteins and lipids so tissue becomes transparent and less autofluorescent.",
+ "expansion microscopy": "Embedding a sample in a gel that swells, which physically moves molecules apart.",
+ "segmentation": "Deciding which pixels or molecules belong to which cell.",
+ "ffpe": "Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.",
+ "ccf": "Common coordinate framework: a shared 3D reference for an organ, here the Allen mouse brain.",
+ "niche": "A recurring local mix of cell types around a cell."
+}

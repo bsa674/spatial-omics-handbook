@@ -1,0 +1,122 @@
+{
+ "moran1950": {
+  "authors": "Moran PAP",
+  "year": 1950,
+  "title": "Notes on continuous stochastic phenomena",
+  "venue": "Biometrika 37:17",
+  "doi": "10.1093/biomet/37.1-2.17",
+  "how": "Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as the origin of the statistic."
+ },
+ "svensson2018": {
+  "authors": "Svensson V, Teichmann SA, Stegle O",
+  "year": 2018,
+  "title": "SpatialDE: identification of spatially variable genes",
+  "venue": "Nature Methods 15:343",
+  "doi": "10.1038/nmeth.4636",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "maynard2021": {
+  "authors": "Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE",
+  "year": 2021,
+  "title": "Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex",
+  "venue": "Nature Neuroscience 24:425",
+  "doi": "10.1038/s41593-020-00787-0",
+  "how": "Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text."
+ },
+ "palla2022squidpy": {
+  "authors": "Palla G, Spitzer H, Klein M, Fischer D, Schaar AC, Kuemmerle LB, et al.",
+  "year": 2022,
+  "title": "Squidpy: a scalable framework for spatial omics analysis",
+  "venue": "Nature Methods 19:171",
+  "doi": "10.1038/s41592-021-01358-2",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "geary1954": {
+  "authors": "Geary RC",
+  "year": 1954,
+  "title": "The contiguity ratio and statistical mapping",
+  "venue": "The Incorporated Statistician 5:115",
+  "doi": "10.2307/2986645",
+  "how": "Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as an origin."
+ },
+ "anselin1995": {
+  "authors": "Anselin L",
+  "year": 1995,
+  "title": "Local indicators of spatial association: LISA",
+  "venue": "Geographical Analysis 27:93",
+  "doi": "10.1111/j.1538-4632.1995.tb00338.x",
+  "how": "Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as an origin."
+ },
+ "getis1992": {
+  "authors": "Getis A, Ord JK",
+  "year": 1992,
+  "title": "The analysis of spatial association by use of distance statistics",
+  "venue": "Geographical Analysis 24:189",
+  "doi": "10.1111/j.1538-4632.1992.tb00261.x",
+  "how": "Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as an origin."
+ },
+ "ripley1977": {
+  "authors": "Ripley BD",
+  "year": 1977,
+  "title": "Modelling spatial patterns",
+  "venue": "Journal of the Royal Statistical Society B 39:172",
+  "doi": "10.1111/j.2517-6161.1977.tb01615.x",
+  "how": "Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as an origin."
+ },
+ "sun2020": {
+  "authors": "Sun S, Zhu J, Zhou X",
+  "year": 2020,
+  "title": "Statistical analysis of spatial expression patterns for spatially resolved transcriptomic studies",
+  "venue": "Nature Methods 17:193",
+  "doi": "10.1038/s41592-019-0701-7",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "zhu2021": {
+  "authors": "Zhu J, Sun S, Zhou X",
+  "year": 2021,
+  "title": "SPARK-X: non-parametric modeling enables scalable and robust detection of spatial expression patterns for large spatial transcriptomic studies",
+  "venue": "Genome Biology 22:184",
+  "doi": "10.1186/s13059-021-02404-0",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "weber2023": {
+  "authors": "Weber LM, Saha A, Datta A, Hansen KD, Hicks SC",
+  "year": 2023,
+  "title": "nnSVG for the scalable identification of spatially variable genes using nearest-neighbor Gaussian processes",
+  "venue": "Nature Communications 14:4059",
+  "doi": "10.1038/s41467-023-39748-z",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "li2025svg": {
+  "authors": "Li Z, Patel ZM, Song D, et al., Pinello L",
+  "year": 2025,
+  "title": "Systematic benchmarking of computational methods to identify spatially variable genes",
+  "venue": "Genome Biology 26:285",
+  "doi": "10.1186/s13059-025-03731-2",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "li2023svg": {
+  "authors": "Li Z, Patel ZM, Song D, Yan G, Li JJ, Pinello L",
+  "year": 2023,
+  "title": "Benchmarking computational methods to identify spatially variable genes and peaks",
+  "venue": "bioRxiv",
+  "doi": "10.1101/2023.12.02.569717",
+  "how": "Preprint, not peer-reviewed. Abstract only checked."
+ },
+ "schapiro2017": {
+  "authors": "Schapiro D, Jackson HW, Raghuraman S, et al., Bodenmiller B",
+  "year": 2017,
+  "title": "histoCAT: analysis of cell phenotypes and interactions in multiplex image cytometry data",
+  "venue": "Nature Methods 14:873",
+  "doi": "10.1038/nmeth.4391",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "clifford1989": {
+  "authors": "Clifford P, Richardson S, Hémon D",
+  "year": 1989,
+  "title": "Assessing the significance of the correlation between two spatial processes",
+  "venue": "Biometrics 45:123",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2720048/",
+  "how": "Peer-reviewed. Abstract only checked."
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "caprioli1997": {
+  "authors": "Caprioli RM, Farmer TB, Gile J",
+  "year": 1997,
+  "title": "Molecular imaging of biological samples: localization of peptides and proteins using MALDI-TOF MS",
+  "venue": "Analytical Chemistry 69:4751",
+  "doi": "10.1021/ac970888i",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "takats2004": {
+  "authors": "Takáts Z, Wiseman JM, Gologan B, Cooks RG",
+  "year": 2004,
+  "title": "Mass spectrometry sampling under ambient conditions with desorption electrospray ionization",
+  "venue": "Science 306:471",
+  "doi": "10.1126/science.1104404",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "soltwisch2015": {
+  "authors": "Soltwisch J, Kettling H, Vens-Cappell S, Wiegelmann M, Müthing J, Dreisewerd K",
+  "year": 2015,
+  "title": "Mass spectrometry imaging with laser-induced postionization",
+  "venue": "Science 348:211",
+  "doi": "10.1126/science.aaa1051",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "niehaus2019": {
+  "authors": "Niehaus M, Soltwisch J, Belov ME, Dreisewerd K",
+  "year": 2019,
+  "title": "Transmission-mode MALDI-2 mass spectrometry imaging of cells and tissues at subcellular resolution",
+  "venue": "Nature Methods 16:925",
+  "doi": "10.1038/s41592-019-0536-2",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "palmer2017": {
+  "authors": "Palmer A, Phapale P, Chernyavsky I, Lavigne R, Fay D, Tarasov A, et al.",
+  "year": 2017,
+  "title": "FDR-controlled metabolite annotation for high-resolution imaging mass spectrometry",
+  "venue": "Nature Methods 14:57",
+  "doi": "10.1038/nmeth.4072",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "alexandrov2020": {
+  "authors": "Alexandrov T",
+  "year": 2020,
+  "title": "Spatial metabolomics and imaging mass spectrometry in the age of artificial intelligence",
+  "venue": "Annual Review of Biomedical Data Science 3:61",
+  "doi": "10.1146/annurev-biodatasci-011420-031537",
+  "how": "Peer-reviewed review. Abstract read; PubMed Central full text searched for the passages on isomers and ion mobility."
+ },
+ "paine2018": {
+  "authors": "Paine MRL, Poad BLJ, Eijkel GB, Marshall DL, Blanksby SJ, Heeren RMA, Ellis SR",
+  "year": 2018,
+  "title": "Mass spectrometry imaging with isomeric resolution enabled by ozone-induced dissociation",
+  "venue": "Angewandte Chemie International Edition 57:10530",
+  "doi": "10.1002/anie.201802937",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "rappez2021": {
+  "authors": "Rappez L, Stadler M, Triana S, Gathungu RM, Ovchinnikova K, Phapale P, Heikenwalder M, Alexandrov T",
+  "year": 2021,
+  "title": "SpaceM reveals metabolic states of single cells",
+  "venue": "Nature Methods 18:799",
+  "doi": "10.1038/s41592-021-01198-0",
+  "how": "Peer-reviewed. Abstract read; throughput, accuracy and ablation-mark steps found in the PubMed Central full text."
+ },
+ "moritz2018msi": {
+  "authors": "Moritz L, Föll M, Schilling O",
+  "year": 2018,
+  "title": "MALDI imaging of mouse kidney peptides - test dataset",
+  "venue": "Zenodo (dataset, MIT licence)",
+  "doi": "10.5281/zenodo.1560646",
+  "how": "Dataset record read, and the files downloaded and analysed, 25 November 2026. Not a peer-reviewed paper."
+ }
+}

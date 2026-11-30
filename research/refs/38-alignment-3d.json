@@ -1,0 +1,82 @@
+{
+ "bergen2021": {
+  "authors": "Bergen V, Soldatov RA, Kharchenko PV, Theis FJ",
+  "year": 2021,
+  "title": "RNA velocity: current challenges and future perspectives",
+  "venue": "Molecular Systems Biology 17:e10282",
+  "doi": "10.15252/msb.202110282",
+  "how": "Peer-reviewed review. Abstract only checked."
+ },
+ "clifton2023": {
+  "authors": "Clifton K, Anant M, Aihara G, et al., Fan J",
+  "year": 2023,
+  "title": "STalign: alignment of spatial transcriptomics data using diffeomorphic metric mapping",
+  "venue": "Nature Communications 14:8123",
+  "doi": "10.1038/s41467-023-43915-7",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "jones2023": {
+  "authors": "Jones A, Townes FW, Li D, Engelhardt BE",
+  "year": 2023,
+  "title": "Alignment of spatial genomics data using deep Gaussian processes",
+  "venue": "Nature Methods 20:1379",
+  "doi": "10.1038/s41592-023-01972-2",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "kuett2022": {
+  "authors": "Kuett L, Catena R, Özcan A, et al., Bodenmiller B",
+  "year": 2022,
+  "title": "Three-dimensional imaging mass cytometry for highly multiplexed molecular and cellular mapping of tissues and the tumor microenvironment",
+  "venue": "Nature Cancer 3:122",
+  "doi": "10.1038/s43018-021-00301-w",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "lamanno2018": {
+  "authors": "La Manno G, Soldatov R, Zeisel A, et al., Kharchenko PV",
+  "year": 2018,
+  "title": "RNA velocity of single cells",
+  "venue": "Nature 560:494",
+  "doi": "10.1038/s41586-018-0414-6",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "maynard2021": {
+  "authors": "Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE",
+  "year": 2021,
+  "title": "Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex",
+  "venue": "Nature Neuroscience 24:425",
+  "doi": "10.1038/s41593-020-00787-0",
+  "how": "Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text."
+ },
+ "saelens2019": {
+  "authors": "Saelens W, Cannoodt R, Todorov H, Saeys Y",
+  "year": 2019,
+  "title": "A comparison of single-cell trajectory inference methods",
+  "venue": "Nature Biotechnology 37:547",
+  "doi": "10.1038/s41587-019-0071-9",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "trapnell2014": {
+  "authors": "Trapnell C, Cacchiarelli D, Grimsby J, et al., Rinn JL",
+  "year": 2014,
+  "title": "The dynamics and regulators of cell fate decisions are revealed by pseudotemporal ordering of single cells",
+  "venue": "Nature Biotechnology 32:381",
+  "doi": "10.1038/nbt.2859",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "xu2023spacel": {
+  "authors": "Xu H, Wang S, Fang M, et al., Qu K",
+  "year": 2023,
+  "title": "SPACEL: deep learning-based characterization of spatial transcriptome architectures",
+  "venue": "Nature Communications 14:7603",
+  "doi": "10.1038/s41467-023-43220-3",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "zeira2022": {
+  "authors": "Zeira R, Land M, Strzalkowski A, Raphael BJ",
+  "year": 2022,
+  "title": "Alignment and integration of spatial transcriptomics data",
+  "venue": "Nature Methods 19:567",
+  "doi": "10.1038/s41592-022-01459-6",
+  "how": "Peer-reviewed. Abstract only checked."
+ }
+}

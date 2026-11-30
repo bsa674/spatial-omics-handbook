@@ -1,0 +1,114 @@
+{
+ "bray2010": {
+  "authors": "Bray SE, Paulin FEM, Fong SC, et al., Kernohan NM",
+  "year": 2010,
+  "title": "Gene expression in colorectal neoplasia: modifications induced by tissue ischaemic time and tissue handling protocol",
+  "venue": "Histopathology 56:240",
+  "doi": "10.1111/j.1365-2559.2009.03470.x",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "taqi2018": {
+  "authors": "Taqi SA, Sami SA, Sami LB, Zaki SA",
+  "year": 2018,
+  "title": "A review of artifacts in histopathology",
+  "venue": "Journal of Oral and Maxillofacial Pathology 22:279",
+  "doi": "10.4103/jomfp.JOMFP_125_15",
+  "how": "Peer-reviewed review. Checked against the PubMed Central full text."
+ },
+ "gracia2021": {
+  "authors": "Gracia Villacampa E, Larsson L, Mirzazadeh R, et al., Lundeberg J",
+  "year": 2021,
+  "title": "Genome-wide spatial expression profiling in formalin-fixed tissues",
+  "venue": "Cell Genomics 1:100065",
+  "doi": "10.1016/j.xgen.2021.100065",
+  "how": "Peer-reviewed. Statements on RNA quality metrics and permeabilisation checked in the full text."
+ },
+ "masuda1999": {
+  "authors": "Masuda N, Ohnishi T, Kawamoto S, Monden M, Okubo K",
+  "year": 1999,
+  "title": "Analysis of chemical modification of RNA from formalin-fixed samples and optimization of molecular biology applications for such samples",
+  "venue": "Nucleic Acids Research 27:4436",
+  "doi": "10.1093/nar/27.22.4436",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "vonahlfen2007": {
+  "authors": "von Ahlfen S, Missel A, Bendrat K, Schlumpberger M",
+  "year": 2007,
+  "title": "Determinants of RNA quality from FFPE samples",
+  "venue": "PLoS ONE 2:e1261",
+  "doi": "10.1371/journal.pone.0001261",
+  "how": "Peer-reviewed. Numbers checked against the full text. Authors are at a company that sells RNA kits."
+ },
+ "vizgen2022": {
+  "authors": "Vizgen",
+  "year": 2022,
+  "title": "Preserving and determining tissue quality for MERFISH measurements performed with MERSCOPE (application note 91700107 Rev A)",
+  "venue": "Vizgen application note",
+  "url": "https://vizgen.com/wp-content/uploads/2022/10/91700107_Application-Note_Preserving-and-Determining-Tissue-Quality-for-MERFISH-Measurements-Performed-with-MERSCOPE_Rev-A.pdf",
+  "how": "Vendor document. Full text read, accessed 25 November 2026. Year taken from the web address."
+ },
+ "tenx408": {
+  "authors": "10x Genomics",
+  "year": 2023,
+  "title": "Visium Spatial Gene Expression for FFPE: tissue preparation guide (CG000408 Rev E)",
+  "venue": "10x Genomics demonstrated protocol",
+  "url": "https://cdn.10xgenomics.com/image/upload/v1695417742/support-documents/CG000408_Demonstrated_Protocol_VisiumSpatialProtocolsFFPE_TissuePreparationGuide_RevE.pdf",
+  "how": "Vendor document. Relevant sections read, accessed 25 November 2026. Revision dated September 2023."
+ },
+ "schroeder2006": {
+  "authors": "Schroeder A, Mueller O, Stocker S, et al., Ragg T",
+  "year": 2006,
+  "title": "The RIN: an RNA integrity number for assigning integrity values to RNA measurements",
+  "venue": "BMC Molecular Biology 7:3",
+  "doi": "10.1186/1471-2199-7-3",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "matsubara2020": {
+  "authors": "Matsubara T, Soh J, Morita M, et al., Hirasawa A",
+  "year": 2020,
+  "title": "DV200 index for assessing RNA integrity in next-generation sequencing",
+  "venue": "BioMed Research International 2020:9349132",
+  "doi": "10.1155/2020/9349132",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "singh2013": {
+  "authors": "Singh VM, Salunga RC, Huang VJ, et al., Peterson MR",
+  "year": 2013,
+  "title": "Analysis of the effect of various decalcification agents on the quantity and quality of nucleic acid (DNA and RNA) recovered from bone biopsies",
+  "venue": "Annals of Diagnostic Pathology 17:322",
+  "doi": "10.1016/j.anndiagpath.2013.02.001",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "kononen1998": {
+  "authors": "Kononen J, Bubendorf L, Kallioniemi A, et al., Kallioniemi OP",
+  "year": 1998,
+  "title": "Tissue microarrays for high-throughput molecular profiling of tumor specimens",
+  "venue": "Nature Medicine 4:844",
+  "doi": "10.1038/nm0798-844",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "schurch2020": {
+  "authors": "Schürch CM, Bhate SS, Barlow GL, et al., Nolan GP",
+  "year": 2020,
+  "title": "Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front",
+  "venue": "Cell 182:1341",
+  "doi": "10.1016/j.cell.2020.07.005",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "merritt2020": {
+  "authors": "Merritt CR, Ong GT, Church SE, et al., Beechem JM",
+  "year": 2020,
+  "title": "Multiplex digital spatial profiling of proteins and RNA in fixed tissue",
+  "venue": "Nature Biotechnology 38:586",
+  "doi": "10.1038/s41587-020-0472-9",
+  "how": "Peer-reviewed. Checked against the PubMed abstract. Most authors are at the company selling the method."
+ },
+ "ferreira2018": {
+  "authors": "Ferreira PG, Muñoz-Aguirre M, Reverter F, et al., Guigó R",
+  "year": 2018,
+  "title": "The effects of death and post-mortem cold ischemia on human tissue transcriptomes",
+  "venue": "Nature Communications 9:490",
+  "doi": "10.1038/s41467-017-02772-x",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ }
+}

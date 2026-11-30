@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Spatial epigenomics · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li aria-current="page"><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Spatial epigenomics</h1>
+<p class="lede">Cells in one body carry almost the same DNA but use different parts of it. Spatial epigenomics asks, place by place in a tissue, which stretches of DNA are open, which carry particular chemical marks and which are methylated.</p>
+<p class="meta">Chapter 26. Reading time about 16 minutes. Helpful first: <a href="04-molecules.html">the molecules</a>, <a href="06-sequencing.html">sequencing and barcodes</a> and <a href="18-spot-arrays.html">capture arrays</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Say what open chromatin, a histone mark and DNA methylation are, and which assay reads each.</li>
+<li>Explain how two sets of crossing channels give every tissue pixel its own barcode.</li>
+<li>Compare the main routes to spatial epigenomic data.</li>
+<li>Read the quality numbers reported for these assays.</li>
+<li>Describe why the data are so sparse and what that does to analysis.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="what-is-being-measured">What is being measured</h2>
+<p>DNA in a cell is wound around proteins called histones. The combination of DNA and its proteins is <button type="button" class="term" data-def="DNA together with the histones and other proteins that package it.">chromatin</button>. Some stretches are packed tightly; others are <strong>open</strong>, so that the proteins which switch genes on can reach them. <span class="tag general">general knowledge</span></p>
+<p>Three layers of information sit on top of the DNA sequence: <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Plain meaning</th>
+<th>Typical assay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><button type="button" class="term" data-def="How open a stretch of DNA is to proteins, which hints at whether it is being used.">chromatin accessibility</button></td>
+<td>Is this stretch of DNA open?</td>
+<td>ATAC-seq</td>
+</tr>
+<tr>
+<td><button type="button" class="term" data-def="A chemical tag added to a histone, one of the proteins that DNA is wound around.">histone modification</button></td>
+<td>Which chemical tag does the packing protein carry here?</td>
+<td>CUT&amp;Tag, ChIP-seq</td>
+</tr>
+<tr>
+<td><button type="button" class="term" data-def="A methyl group added to DNA, most often to the letter C, which can affect how genes are used.">dna methylation</button></td>
+<td>Does this DNA letter C carry a methyl group?</td>
+<td>Conversion sequencing</td>
+</tr>
+</tbody>
+</table></div>
+<p>These belong to the <strong>epigenome</strong>: information that affects how DNA is used without changing its sequence. <span class="tag general">general knowledge</span></p>
+<p>One difference from RNA matters throughout this chapter. A cell can hold many copies of one messenger RNA, but a diploid cell has about two copies of any stretch of DNA. At one position in one cell, there is very little to detect. <span class="tag general">general knowledge</span></p>
+<h2 id="the-two-enzyme-tricks">The two enzyme tricks</h2>
+<p>Both of the most used spatial assays rest on <strong>Tn5 transposase</strong>, an enzyme that cuts DNA and at the same moment joins a short DNA handle to the cut ends. The combined step is called <button type="button" class="term" data-def="Cutting DNA and attaching a short DNA handle to the cut ends in one step, done by a transposase enzyme.">tagmentation</button>. <span class="tag general">general knowledge</span></p>
+<p><strong>ATAC-seq</strong> lets Tn5 loose on chromatin that has not been stripped of its proteins. The enzyme gets in where the DNA is open, so the places it tags are a map of accessibility<sup class="cite"><a href="#ref-buenrostro2013" aria-label="Reference 1">1</a></sup>.</p>
+<p><strong>CUT&amp;Tag</strong> aims the enzyme. An antibody binds a chosen chromatin protein or mark inside the cell, and the antibody holds a protein A and Tn5 fusion there. When the enzyme is switched on, it tags the DNA next to the target<sup class="cite"><a href="#ref-kayaokur2019" aria-label="Reference 2">2</a></sup>.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 380" role="img" aria-labelledby="epi-t">
+<title id="epi-t">Two strands of DNA wound on histones. In ATAC-seq the enzyme Tn5 tags the open gap between packed regions. In CUT&amp;Tag an antibody on a marked histone holds Tn5 beside it.</title>
+<text x="20" y="28" font-size="16">ATAC-seq: the enzyme goes where DNA is open</text>
+<path d="M30 110H870" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><circle cx="80" cy="110" r="26"/><circle cx="140" cy="110" r="26"/><circle cx="200" cy="110" r="26"/><circle cx="640" cy="110" r="26"/><circle cx="700" cy="110" r="26"/><circle cx="760" cy="110" r="26"/></g>
+<g fill="#47d7ff"><path d="M340 88l18 22-18 22-18-22z"/><path d="M450 88l18 22-18 22-18-22z"/></g>
+<g stroke="#ffd84a" stroke-width="6" fill="none"><path d="M358 110h26"/><path d="M406 110h26"/></g>
+<g font-size="15" text-anchor="middle"><text x="140" y="170">packed: hard to reach</text><text x="395" y="70">Tn5 (diamonds)</text><text x="395" y="170">open: tagged (yellow handles)</text><text x="700" y="170">packed: hard to reach</text></g>
+<text x="20" y="225" font-size="16">CUT&amp;Tag: an antibody brings the enzyme to one mark</text>
+<path d="M30 310H870" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><circle cx="140" cy="310" r="26"/><circle cx="300" cy="310" r="26"/><circle cx="700" cy="310" r="26"/></g>
+<path d="M300 284V264" stroke="#ff6bd0" stroke-width="3" fill="none"/>
+<circle cx="300" cy="258" r="7" fill="#ff6bd0"/>
+<path d="M310 252l40-14m0 0l22-14m-22 14l22 12" stroke="#6ee7a0" stroke-width="3" fill="none"/>
+<path d="M380 262l18 22-18 22-18-22z" fill="#47d7ff"/>
+<path d="M382 310h36" stroke="#ffd84a" stroke-width="6" fill="none"/>
+<g font-size="15"><text x="190" y="262">mark (dot)</text><text x="382" y="252">antibody</text><text x="410" y="288">tethered Tn5</text></g>
+<g font-size="15" text-anchor="middle"><text x="400" y="358">only DNA next to the mark is tagged</text><text x="700" y="358">unmarked histone: left alone</text></g>
+</svg>
+<figcaption>Both assays record places where an enzyme left a handle. What differs is what decided the place.</figcaption>
+</figure>
+<h2 id="writing-position-into-dna-crossing-channels">Writing position into DNA: crossing channels</h2>
+<p>The approach behind several of these assays comes from <button type="button" class="term" data-def="Deterministic barcoding in tissue: two sets of crossing microfluidic channels give each tissue pixel its own pair of DNA barcodes.">DBiT-seq</button>, first used for RNA and proteins<sup class="cite"><a href="#ref-liu2020dbit" aria-label="Reference 3">3</a></sup> (see <a href="28-multi-omics.html">multi-omics</a>). A soft chip with 50 parallel microscopic channels is clamped onto the tissue, and each channel delivers a different DNA barcode. The chip is removed, a second one is clamped on with its channels at right angles, and a second set of barcodes flows through. Barcodes are joined to the molecules in place (ligated), so each crossing ends up with its own pair<sup class="cite"><a href="#ref-liu2020dbit" aria-label="Reference 3">3</a></sup>.</p>
+<div class="stagebox hero" data-scene="channels" data-label="A tissue section barcoded by two chips with parallel channels at right angles, giving every crossing its own pair of barcodes">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">Barcodes flow one way, then across, and each crossing gets its own pair.</p>
+</div>
+<p>With 50 channels each way there are <code>50 × 50 = 2,500</code> pixels. The pixel size is set by the channel width, and the mapped area by how many channels fit. A later design bent 100 channels in a serpentine path to reach 10,000 pixels of 20 µm<sup class="cite"><a href="#ref-zhang2023atacrna" aria-label="Reference 4">4</a></sup>.</p>
+<p>A pixel is a square of tissue, not a cell. It may hold parts of several cells, and tissue under the channel walls, between pixels, is not barcoded. <span class="tag general">general knowledge</span></p>
+<h2 id="spatial-atac-seq-and-spatial-cut-amp-tag">Spatial ATAC-seq and spatial CUT&amp;Tag</h2>
+<p><strong>Spatial-ATAC-seq</strong> runs the Tn5 step on the whole section first and then barcodes with crossing channels<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a></sup>. The authors went through several versions of the chemistry. One change was to lighten fixation, from 4% formaldehyde to 0.2% for 5 minutes. They mapped mouse embryos, mouse and human brain, and human tonsil<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a></sup>.</p>
+<p><strong>Spatial-CUT&amp;Tag</strong> does the same with antibodies guiding the enzyme. It was shown for three marks: H3K27me3, which goes with silenced genes, H3K4me3, which marks active promoters, and H3K27ac, which marks active enhancers and promoters<sup class="cite"><a href="#ref-deng2022cuttag" aria-label="Reference 6">6</a></sup>. A <button type="button" class="term" data-def="The stretch of DNA at the start of a gene where copying into RNA begins.">promoter</button> is the stretch where a gene is read from; an <button type="button" class="term" data-def="A stretch of DNA, often far from its gene, that increases how strongly the gene is copied into RNA.">enhancer</button> is a stretch, often far away, that raises how strongly a gene is read. <span class="tag general">general knowledge</span></p>
+<p>A published protocol covers both assays, down to 10 µm pixels, with four samples processed in 2 to 3 days. It states that a high-performance computing environment is needed for the analysis, and that designing the barcodes and making the channel chips is an advantage to know how to do<sup class="cite"><a href="#ref-farzad2024" aria-label="Reference 7">7</a></sup>.</p>
+<h3 id="how-much-comes-out-of-one-pixel">How much comes out of one pixel</h3>
+<p>The usual yield measure is the number of <strong>unique fragments</strong> per pixel: distinct pieces of DNA after copies made by amplification are removed. <span class="tag general">general knowledge</span> Two quality measures go with it. <button type="button" class="term" data-def="How much more often fragments fall at gene start sites than in the surrounding DNA; a quality measure for accessibility data.">Enrichment at transcription start sites</button> (TSS) asks whether cuts pile up at gene starts, where chromatin is often open; the fraction of reads in peaks (<strong>FRiP</strong>) asks how much of the data falls in regions that stand out from the background. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Study and sample</th>
+<th>Pixel</th>
+<th>Median unique fragments per pixel</th>
+<th>Other reported quality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ATAC, mouse embryo E11 / E13<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a></sup></td>
+<td>50 µm</td>
+<td>36,303 / 100,786</td>
+<td>15% / 14% of fragments at TSS regions; 10% / 8% in peaks</td>
+</tr>
+<tr>
+<td>ATAC, mouse brain / human tonsil<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a></sup></td>
+<td>20 µm</td>
+<td>7,647 / 14,939</td>
+<td>18% at TSS regions; 24% / 14% in peaks</td>
+</tr>
+<tr>
+<td>CUT&amp;Tag, embryo, H3K27me3 / H3K4me3 / H3K27ac<sup class="cite"><a href="#ref-deng2022cuttag" aria-label="Reference 6">6</a></sup></td>
+<td>50 µm</td>
+<td>9,788 / 16,777 / 19,721</td>
+<td>16% / 67% / 16% in peaks</td>
+</tr>
+<tr>
+<td>CUT&amp;Tag, same three marks<sup class="cite"><a href="#ref-deng2022cuttag" aria-label="Reference 6">6</a></sup></td>
+<td>20 µm</td>
+<td>10,064 / 7,310 / 13,171</td>
+<td>20% / 37% / 12% in peaks</td>
+</tr>
+</tbody>
+</table></div>
+<p>Do not rank assays from this table: samples, marks and sequencing effort differ. FRiP depends strongly on the mark, because a mark confined to narrow sites concentrates its reads. <span class="tag general">general knowledge</span></p>
+<p>The ATAC authors compared with a commercial single-cell ATAC data set, which had a median of 17,321 unique fragments per cell, 23% at TSS regions and 0.4% mitochondrial reads, against 13% mitochondrial reads in their brain sample<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a></sup>. Mitochondrial DNA is not wrapped in histones, so Tn5 cuts it readily; those reads say little about gene control. <span class="tag general">general knowledge</span></p>
+<p>Both papers also used imaging to pick out pixels containing a single nucleus, whose data can then be treated like single-cell profiles<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a>,<a href="#ref-deng2022cuttag" aria-label="Reference 6">6</a></sup>. For CUT&amp;Tag, such pixels had a lower fraction of reads in peaks than dissociated single-cell CUT&amp;Tag; the authors suggest frozen sections as a likely reason<sup class="cite"><a href="#ref-deng2022cuttag" aria-label="Reference 6">6</a></sup>.</p>
+<h2 id="other-routes">Other routes</h2>
+<p><strong>On barcoded capture slides.</strong> A method also called spatial ATAC tags open DNA in a section sitting on a commercial spot array, then guides the fragments onto the barcoded oligos with a connecting &quot;splint&quot; oligo<sup class="cite"><a href="#ref-llorens2023" aria-label="Reference 8">8</a></sup>. No microfluidic chip is needed, and the same section is immunostained and imaged first. With 55 µm spots, the authors report medians of 6,100, 3,100 and 7,100 unique fragments per spot in three embryo stages, and applied it to a human breast cancer<sup class="cite"><a href="#ref-llorens2023" aria-label="Reference 8">8</a></sup>.</p>
+<p><strong>By punching and indexing.</strong> <strong>sciMAP-ATAC</strong> takes small punches from a section and profiles their cells one by one by combinatorial indexing (see <a href="07-single-cell.html">single-cell omics</a>). Each cell is single, but its position is known only to within a 214 µm cube<sup class="cite"><a href="#ref-thornton2021" aria-label="Reference 9">9</a></sup>.</p>
+<p><strong>By imaging.</strong> <strong>Epigenomic MERFISH</strong> uses CUT&amp;Tag chemistry to place a promoter for an RNA polymerase next to the marked DNA, transcribes many RNA copies in place, and reads them with <a href="14-merfish.html">MERFISH</a><sup class="cite"><a href="#ref-lu2022" aria-label="Reference 10">10</a></sup>. It gives single cells and positions inside the nucleus, but only for chosen sites. The authors note that its detection efficiency is lower than that of RNA or DNA MERFISH<sup class="cite"><a href="#ref-lu2022" aria-label="Reference 10">10</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Route</th>
+<th>What a measurement is</th>
+<th>Which sites</th>
+<th>Needs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crossing channels</td>
+<td>A square pixel</td>
+<td>Genome-wide</td>
+<td>Custom chips</td>
+</tr>
+<tr>
+<td>Capture slide</td>
+<td>A spot</td>
+<td>Genome-wide</td>
+<td>Barcoded array</td>
+</tr>
+<tr>
+<td>Punches with indexing</td>
+<td>A single cell, coarse position</td>
+<td>Genome-wide</td>
+<td>Combinatorial indexing</td>
+</tr>
+<tr>
+<td>Epigenomic MERFISH</td>
+<td>A single cell, precise position</td>
+<td>A designed panel</td>
+<td>Imaging system</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="dna-methylation">DNA methylation</h2>
+<p>Methylation of cytosine cannot be seen by ordinary sequencing; the usual trick is to convert unmethylated C so that it reads differently. <span class="tag general">general knowledge</span> A spatial method published in 2025, <strong>spatial-DMT</strong>, joins crossing-channel barcoding with an enzyme-based conversion (instead of the harsher chemical, bisulfite) and measures RNA from the same section<sup class="cite"><a href="#ref-lee2025dmt" aria-label="Reference 11">11</a></sup>. It was shown on mouse embryos and postnatal brain, with pixels of 50, 20 and 10 µm. The authors state that the conversion does not tell 5-methylcytosine from 5-hydroxymethylcytosine, a related modification<sup class="cite"><a href="#ref-lee2025dmt" aria-label="Reference 11">11</a></sup>.</p>
+<p>The folding of chromatin in three dimensions is a further layer. Co-profiling it with accessibility on sections was reported in 2026<sup class="cite"><a href="#ref-wang2026hic" aria-label="Reference 12">12</a></sup>, and imaging approaches to genome folding appear in <a href="27-genomics.html">spatial genomics</a>.</p>
+<h2 id="analysing-the-data">Analysing the data</h2>
+<p>The raw output is paired sequence reads. A common chain is: pull the two barcodes out of each read, align the genomic part, remove duplicates, and write a <strong>fragment file</strong> listing each unique fragment with its pixel<sup class="cite"><a href="#ref-farzad2024" aria-label="Reference 7">7</a>,<a href="#ref-deng2022atacdata" aria-label="Reference 13">13</a></sup>. From there: <span class="tag general">general knowledge</span></p>
+<ol>
+<li><strong>Quality control</strong> per pixel: unique fragments, enrichment at gene starts, mitochondrial share, and the pattern of fragment lengths.</li>
+<li><strong>Build a table</strong> of pixels by genomic windows (&quot;tiles&quot;) or by <button type="button" class="term" data-def="Finding stretches of the genome where reads pile up more than expected from the background.">peaks</button>.</li>
+<li><strong>Reduce and cluster</strong>, after weighting that suits mostly empty tables.</li>
+<li><strong>Summarise per gene.</strong> A &quot;gene activity score&quot; adds up accessibility in and near a gene. It is a stand-in, not an expression measurement. For a silencing mark, a high score means the opposite.</li>
+<li><strong>Interpret</strong> with marker genes, DNA-sequence motifs of transcription factors, or a matched single-cell reference.</li>
+</ol>
+<p>The data are very sparse. If a pixel holds 20 cells, there are about 40 copies of a given site in it, and only some are cut, ligated and sequenced. A zero usually means &quot;not seen&quot;, not &quot;closed&quot;. <span class="tag teach">teaching example</span></p>
+<details class="deeper"><summary>Go deeper: why clustering needs care</summary>
+<p>In a table of pixels by tiles, most entries are zero and the rest are close to 0 or 1 in meaning. The total number of fragments per pixel varies widely and can become the strongest pattern in the data. A common remedy is <strong>TF-IDF</strong> weighting, borrowed from text search, which down-weights tiles open everywhere and pixels with many fragments. A reduction step then follows, and any component that mostly tracks sequencing depth is dropped. The spatial-ATAC-seq authors used an iterative version of this idea<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a></sup>. <span class="tag general">general knowledge</span></p>
+<p>Peaks called from all pixels together favour common cell types. A rare cell type may have its sites missed, so peaks are often called again within clusters. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="worked-example-one-mouse-brain-section">Worked example: one mouse brain section</h2>
+<p>This was run on one real section from the spatial ATAC-seq study<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a></sup>: a 21-day-old mouse brain, 20 µm pixels, GEO sample GSM6043256<sup class="cite"><a href="#ref-deng2022atacdata" aria-label="Reference 13">13</a></sup>. The script is <code>examples/07_spatial_atac.R</code> (R, using only the Matrix and irlba packages). It starts from the authors' fragment file, so alignment is already done. The data carry no explicit licence that was found, so they stay on your machine.</p>
+<p><strong>1. Read the fragments.</strong> Each line of the file is one unique DNA fragment: chromosome, start, end and pixel barcode. The file has 23,893,605 lines, and the pixel table lists 2,500 pixels under tissue.</p>
+<p><strong>2. Quality control.</strong> The median pixel has 7,646 unique fragments on chromosomes 1 to 19 and X, and 64% of those fragments are shorter than 147 bp, about the length of DNA wrapped around one nucleosome. Short fragments suggest cuts in open DNA between nucleosomes. The study reports a median of 7,647 fragments per pixel for this sample<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a></sup>; matching it shows the file was read as intended, not that the result is independently confirmed.</p>
+<p>The mitochondrial share <strong>cannot</strong> be computed from this file: it has 0 lines for mitochondrial DNA, although the study reports 13% mitochondrial read pairs for this brain sample<sup class="cite"><a href="#ref-deng2022atac" aria-label="Reference 5">5</a></sup>. They seem to have been removed before the file was shared. Check what a processed file has already lost before drawing conclusions from it.</p>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<p>The fragment map shows bright and dim <strong>lines</strong> running straight across the square. The row with the most fragments has a median 3.8 times the section median, and the weakest 0.2 times; for columns the range is 0.6 to 1.5. Pixels in one line shared one barcode channel, and tissue does not usually change along perfectly straight one-pixel lines, so uneven flow or barcode efficiency is the likely cause.</p>
+<p>A standard further check is <strong>TSS enrichment</strong>: how much more often cuts fall at the starts of genes than nearby. It needs a gene annotation, which this script does not load, so it was <strong>not computed</strong> here. Do not accept a real data set without it.</p>
+<p><strong>3. Build a table.</strong> The genome is cut into 5,000 bp tiles. For each pixel and tile, the entry is 1 if any cut fell there and 0 otherwise. That gives 503,543 tiles by 2,500 pixels, of which 1.8% of entries are 1. The 25,000 most often cut tiles are kept.</p>
+<p><strong>4. Weight, reduce and group.</strong> Tiles that are open in few pixels are given more weight (a method called TF-IDF), the table is reduced to 30 components, and pixels are grouped into six by k-means. The number six was chosen by hand. Component 1 tracked sequencing depth (correlation above 0.75) and was removed.</p>
+<pre><code class="language-r">w   &lt;- Diagonal(x = n_pixels / rowSums(m)) %*% (m %*% Diagonal(x = 1 / colSums(m)))
+w@x &lt;- log1p(w@x * 1e4)
+emb &lt;- with(irlba(w, nv = 30), v %*% diag(d))
+grp &lt;- kmeans(emb / sqrt(rowSums(emb^2)), centers = 6, nstart = 50)$cluster
+</code></pre>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<p><strong>5. Check the result.</strong> The positions were never given to the method, so spatial order in the map is a test of sorts. Of all side-by-side pixel pairs, 46% fall in the same group; with the same group labels shuffled at random the figure is 17%. Order alone does not prove the groups are cell types: a technical gradient across the section would also look orderly. So compare the groups with depth:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Pixels</th>
+<th>Median unique fragments</th>
+<th>Median short fragments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>579</td>
+<td>3,148</td>
+<td>65%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>445</td>
+<td>9,398</td>
+<td>65%</td>
+</tr>
+<tr>
+<td>3</td>
+<td>416</td>
+<td>10,349</td>
+<td>63%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>402</td>
+<td>11,976</td>
+<td>63%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>353</td>
+<td>7,558</td>
+<td>66%</td>
+</tr>
+<tr>
+<td>6</td>
+<td>305</td>
+<td>7,234</td>
+<td>64%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cutting the pixels into six classes by fragment count alone gives an adjusted Rand index of 0.09 against these groups (1 means identical, about 0 means chance).</p>
+<p>That overall figure hides one group. Group 1 has a median of 3,148 fragments, against 7,646 in the whole section, and 19% of neighbour pairs touching it stay within it (13% when shuffled). A shallow, scattered group like this is most safely read as <strong>low-quality pixels</strong>, not as a cell type or region. A fuller analysis would filter such pixels first and cluster again.</p>
+<p><strong>6. Change the analysis and see what moves.</strong></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Neighbour pairs in the same group</th>
+<th>Adjusted Rand index against the map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5 kb tiles, 6 groups (the map above)</td>
+<td>46%</td>
+<td>1.00</td>
+</tr>
+<tr>
+<td>5 kb tiles, top 100,000</td>
+<td>50%</td>
+<td>0.69</td>
+</tr>
+<tr>
+<td>20 kb tiles</td>
+<td>48%</td>
+<td>0.68</td>
+</tr>
+<tr>
+<td>5 kb tiles, 4 groups</td>
+<td>63%</td>
+<td>0.53</td>
+</tr>
+<tr>
+<td>5 kb tiles, 8 groups</td>
+<td>35%</td>
+<td>0.70</td>
+</tr>
+</tbody>
+</table></div>
+<p>The groups are <strong>not named</strong> here. Naming them would need gene annotation, marker genes or a matched reference, and a check against histology.</p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-r Rscript examples/07_spatial_atac.R
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Running the script replaces the results shown above with yours after the rebuild. The results as first published are saved in <code>examples/output_original/</code>. Some sentences in the results and elsewhere in the chapter quote the original numbers or settings and will not change by themselves.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sizes</code> (30)</td>
+<td>5,000 and 20,000</td>
+<td>the effect of tile width</td>
+</tr>
+<tr>
+<td><code>top</code> (86)</td>
+<td>25,000</td>
+<td>keeping more or fewer tiles</td>
+</tr>
+<tr>
+<td><code>nv</code> (92)</td>
+<td>30</td>
+<td>more or fewer components</td>
+</tr>
+<tr>
+<td><code>0.75</code> depth cut (96)</td>
+<td>0.75</td>
+<td>what happens when components that follow depth are kept or dropped</td>
+</tr>
+<tr>
+<td><code>K</code> (118)</td>
+<td>6</td>
+<td>fewer groups in the map</td>
+</tr>
+<tr>
+<td><code>variants</code> (124)</td>
+<td>five settings</td>
+<td>your own comparisons</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Edit <code>examples/07_spatial_atac.R</code>.</li>
+<li>The fragments are read once and saved in <code>data/atac/counts.rds</code>. Delete that file after changing <code>sizes</code>.</li>
+<li>The map has six colours (line 152). Add more before setting <code>K</code> above 6.</li>
+</ul>
+<h2 id="pitfalls">Pitfalls</h2>
+<ul>
+<li><strong>Diffusion and leaks.</strong> Barcode liquid can seep between channels, giving stripes; look for patterns that follow the channel directions. <span class="tag general">general knowledge</span></li>
+<li><strong>Channel stripes and blank lanes.</strong> A blocked channel removes a whole row or column. <span class="tag general">general knowledge</span></li>
+<li><strong>Clamping damages tissue</strong> or squeezes it, which can shift cells relative to the image. <span class="tag general">general knowledge</span></li>
+<li><strong>Antibody quality</strong> limits CUT&amp;Tag. A weak antibody gives a map of background, which for Tn5 means open chromatin. The CUT&amp;Tag authors checked how much signal could come from untethered enzyme<sup class="cite"><a href="#ref-deng2022cuttag" aria-label="Reference 6">6</a></sup>.</li>
+<li><strong>Validation by the same data.</strong> Marker sites chosen from clusters will of course differ between those clusters. Check against an independent source, such as histology or a separate reference. <span class="tag general">general knowledge</span></li>
+<li><strong>Software maturity.</strong> For the crossing-channel assays this handbook found protocol code rather than a maintained pipeline; see <a href="50-spatial-atac-code.html">chapter 50</a>.</li>
+</ul>
+<h2 id="explore-the-data">Explore the data</h2>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;Open chromatin means the gene is on.&quot;</strong> Openness is one condition; it can precede or outlast expression.</li>
+<li><strong>&quot;A histone mark map is an expression map.&quot;</strong> Some marks go with silencing.</li>
+<li><strong>&quot;20 µm pixels are single cells.&quot;</strong> Only some pixels hold one nucleus.</li>
+<li><strong>&quot;No reads, so the region is closed.&quot;</strong> At this depth most open sites are missed in any one pixel.</li>
+<li><strong>&quot;Spatial ATAC is one method.&quot;</strong> The name covers both crossing-channel and capture-slide assays, with different pixel shapes.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>What is the difference between ATAC-seq and CUT&Tag?</summary>
+<p>ATAC-seq lets Tn5 tag wherever DNA is accessible. CUT&amp;Tag uses an antibody to hold Tn5 next to a chosen protein or mark.</p>
+</details>
+<details class="answer"><summary>A device has 50 channels in each direction. How many pixels, and how are they told apart?</summary>
+<p>2,500. Each pixel has a unique pair of one barcode from the first flow and one from the second.</p>
+</details>
+<details class="answer"><summary>Why is DNA-based data sparser per position than RNA data?</summary>
+<p>A diploid cell has about two copies of a site, whereas a gene can have many RNA copies, and each step loses some.</p>
+</details>
+<details class="answer"><summary>A cluster has high gene activity for a gene when measuring H3K27me3. What does that suggest?</summary>
+<p>The opposite of activity: this mark goes with silencing, so the gene is likely repressed there.</p>
+</details>
+<details class="answer"><summary>Your pixel map shows a bright horizontal band across the whole square. What would you suspect first?</summary>
+<p>A technical effect along one channel, such as uneven flow or leakage, before any biology.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Spatial ATAC, mouse brain (GSM6043256)</td><td>data</td><td><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6043256">ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6043256</a></td></tr>
+<tr><td>Matrix</td><td>R package</td><td><a href="https://cran.r-project.org/package=Matrix">cran.r-project.org/package=Matrix</a></td></tr>
+<tr><td>irlba</td><td>R package</td><td><a href="https://cran.r-project.org/package=irlba">cran.r-project.org/package=irlba</a></td></tr>
+<tr><td>png</td><td>R package</td><td><a href="https://cran.r-project.org/package=png">cran.r-project.org/package=png</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Chromatin background, the analysis steps and the practical pitfalls are standard knowledge not checked against a source.</li>
+<li>The ATAC-seq, CUT&amp;Tag, protocol and sciMAP-ATAC papers and the 2026 chromatin-folding method were checked by abstract only.</li>
+<li>The worked example does not compute TSS enrichment, does not name its groups and uses a single section.</li>
+<li>Commercial services and kits for spatial epigenomics were not surveyed.</li>
+<li>No head-to-head benchmark of these assays on matched tissue is cited.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-buenrostro2013">Buenrostro JD, Giresi PG, Zaba LC, Chang HY, Greenleaf WJ (2013). Transposition of native chromatin for fast and sensitive epigenomic profiling of open chromatin, DNA-binding proteins and nucleosome position. <i>Nature Methods 10:1213</i>. <a href="https://doi.org/10.1038/nmeth.2688">10.1038/nmeth.2688</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-kayaokur2019">Kaya-Okur HS, Wu SJ, Codomo CA, Pledger ES, Bryson TD, Henikoff JG, Ahmad K, Henikoff S (2019). CUT&amp;Tag for efficient epigenomic profiling of small samples and single cells. <i>Nature Communications 10:1930</i>. <a href="https://doi.org/10.1038/s41467-019-09982-5">10.1038/s41467-019-09982-5</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-liu2020dbit">Liu Y, Yang M, Deng Y, Su G, Enninful A, Guo CC, et al. (2020). High-spatial-resolution multi-omics sequencing via deterministic barcoding in tissue. <i>Cell 183:1665</i>. <a href="https://doi.org/10.1016/j.cell.2020.10.026">10.1016/j.cell.2020.10.026</a><span class="how">Peer-reviewed. Abstract read; channel and protein panel details found in the PubMed Central full text.</span></li>
+<li id="ref-zhang2023atacrna">Zhang D, Deng Y, Kukanja P, Agirre E, Bartosovic M, Dong M, et al. (2023). Spatial epigenome-transcriptome co-profiling of mammalian tissues. <i>Nature 616:113</i>. <a href="https://doi.org/10.1038/s41586-023-05795-1">10.1038/s41586-023-05795-1</a><span class="how">Peer-reviewed. Abstract read; channel layout and fragment counts found in the PubMed Central full text.</span></li>
+<li id="ref-deng2022atac">Deng Y, Bartosovic M, Ma S, et al., Fan R (2022). Spatial profiling of chromatin accessibility in mouse and human tissues. <i>Nature 609:375</i>. <a href="https://doi.org/10.1038/s41586-022-05094-1">10.1038/s41586-022-05094-1</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-deng2022cuttag">Deng Y, Bartosovic M, Kukanja P, et al., Fan R (2022). Spatial-CUT&amp;Tag: spatially resolved chromatin modification profiling at the cellular level. <i>Science 375:681</i>. <a href="https://doi.org/10.1126/science.abg7216">10.1126/science.abg7216</a><span class="how">Peer-reviewed. Method steps checked against the PubMed Central full text.</span></li>
+<li id="ref-farzad2024">Farzad N, Enninful A, Bao S, Zhang D, Deng Y, Fan R (2024). Spatially resolved epigenome sequencing via Tn5 transposition and deterministic DNA barcoding in tissue. <i>Nature Protocols 19:3389</i>. <a href="https://doi.org/10.1038/s41596-024-01013-y">10.1038/s41596-024-01013-y</a><span class="how">Peer-reviewed protocol. Abstract only checked.</span></li>
+<li id="ref-llorens2023">Llorens-Bobadilla E, Zamboni M, Marklund M, Bhalla N, Chen X, Hartman J, Frisén J, Ståhl PL (2023). Solid-phase capture and profiling of open chromatin by spatial ATAC. <i>Nature Biotechnology 41:1085</i>. <a href="https://doi.org/10.1038/s41587-022-01603-9">10.1038/s41587-022-01603-9</a><span class="how">Peer-reviewed. Full text read on PubMed Central.</span></li>
+<li id="ref-thornton2021">Thornton CA, Mulqueen RM, Torkenczy KA, Nishida A, Lowenstein EG, Fields AJ, et al. (2021). Spatially mapped single-cell chromatin accessibility. <i>Nature Communications 12:1274</i>. <a href="https://doi.org/10.1038/s41467-021-21515-7">10.1038/s41467-021-21515-7</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-lu2022">Lu T, Ang CE, Zhuang X (2022). Spatially resolved epigenomic profiling of single cells in complex tissues. <i>Cell 185:4448</i>. <a href="https://doi.org/10.1016/j.cell.2022.09.035">10.1016/j.cell.2022.09.035</a><span class="how">Peer-reviewed. Abstract read; method steps and limitations found in the PubMed Central full text.</span></li>
+<li id="ref-lee2025dmt">Lee CN, Fu H, Cardilla A, Zhou W, Deng Y (2025). Spatial joint profiling of DNA methylome and transcriptome in tissues. <i>Nature 646:1261</i>. <a href="https://doi.org/10.1038/s41586-025-09478-x">10.1038/s41586-025-09478-x</a><span class="how">Peer-reviewed. Abstract read; chemistry, pixel sizes and limitation found in the PubMed Central full text.</span></li>
+<li id="ref-wang2026hic">Wang P, Wang J, Wang Q, Youngblood MW, Cheng Y, Tao B, et al. (2026). Spatial chromatin architecture and accessibility co-profiling of mammalian tissues. <i>Nature Methods 23:2015</i>. <a href="https://doi.org/10.1038/s41592-026-03217-4">10.1038/s41592-026-03217-4</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-deng2022atacdata">Deng Y, Fan R, et al. (2022). Spatial profiling of chromatin accessibility in mouse and human tissues: data set GSE171943, sample GSM6043256. <i>NCBI Gene Expression Omnibus</i>. <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6043256">https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6043256</a><span class="how">Public data record, accessed 26 November 2026. Series description and file list read; no data licence statement was seen.</span></li>
+</ol>
+
+<div class="pager"><a href="25-ms-proteomics.html">Previous: 25. Proteomics by mass spectrometry</a><a href="27-genomics.html">Next: 27. Spatial genomics</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

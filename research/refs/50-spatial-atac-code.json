@@ -1,0 +1,42 @@
+{
+ "atacrepo": {
+  "authors": "dyxmvp",
+  "year": 2026,
+  "title": "Spatial_ATAC-seq: README and Snakefile",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/dyxmvp/Spatial_ATAC-seq"
+ },
+ "cuttagrepo": {
+  "authors": "dyxmvp",
+  "year": 2026,
+  "title": "spatial-CUT-Tag: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/dyxmvp/spatial-CUT-Tag"
+ },
+ "deng2022atac": {
+  "authors": "Deng Y, Bartosovic M, Ma S, et al., Fan R",
+  "year": 2022,
+  "title": "Spatial profiling of chromatin accessibility in mouse and human tissues",
+  "venue": "Nature 609:375",
+  "doi": "10.1038/s41586-022-05094-1",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "deng2022cuttag": {
+  "authors": "Deng Y, Bartosovic M, Kukanja P, et al., Fan R",
+  "year": 2022,
+  "title": "Spatial-CUT&Tag: spatially resolved chromatin modification profiling at the cellular level",
+  "venue": "Science 375:681",
+  "doi": "10.1126/science.abg7216",
+  "how": "Peer-reviewed. Method steps checked against the PubMed Central full text."
+ },
+ "farzad2024pipe": {
+  "authors": "Farzad N, Enninful A, Bao S, et al., Fan R",
+  "year": 2024,
+  "title": "Spatially resolved epigenome sequencing via Tn5 transposition and deterministic DNA barcoding in tissue",
+  "venue": "Nature Protocols 19:3389",
+  "how": "Peer-reviewed protocol. Abstract read; computational and quality guidance searched in the PubMed Central full text.",
+  "doi": "10.1038/s41596-024-01013-y"
+ }
+}

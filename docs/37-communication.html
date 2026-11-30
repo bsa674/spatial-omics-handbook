@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Cell-cell communication · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li aria-current="page"><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Cell-cell communication</h1>
+<p class="lede">Cells signal to one another, often through a ligand made by one and a receptor on another. Software can search expression data for such pairs. What it finds are candidates, several steps removed from a signal.</p>
+<p class="meta">Chapter 37. Reading time about 6 minutes. Helpful first: <a href="04-molecules.html">DNA, RNA, proteins</a> and <a href="35-spatial-statistics.html">spatial statistics</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>List what must be true for a ligand-receptor prediction to be a real signal.</li>
+<li>Describe how expression-based and spatial methods score pairs.</li>
+<li>Say how the choice of database and method changes the answer.</li>
+<li>Choose a null that matches the question.</li>
+<li>Plan what would support or refute a prediction.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented or simulated numbers.</p>
+<h2 id="what-the-data-can-and-cannot-show">What the data can and cannot show</h2>
+<p>A <button type="button" class="term" data-def="A molecule that binds to a receptor and can change what the receiving cell does.">ligand</button> is a molecule that binds a <button type="button" class="term" data-def="A molecule, usually a protein, that a ligand binds to, passing a signal into or within a cell.">receptor</button> and can change what the receiving cell does. Transcriptomic data show the RNA for both. They do not show that the proteins were made, where they went, whether they met, or what followed. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 230" role="img" aria-labelledby="cc-t">
+<title id="cc-t">A chain of five events: genes for a ligand and a receptor are transcribed; the proteins are made and placed; the ligand is released and travels; it binds the receptor; the receiving cell responds. Transcriptomic data measure only the first.</title>
+<rect x="15" y="60" width="150" height="70" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2"/><rect x="195" y="60" width="150" height="70" rx="8" fill="#121822" stroke="#93a0b3" stroke-width="2" stroke-dasharray="6 5"/><rect x="375" y="60" width="150" height="70" rx="8" fill="#121822" stroke="#93a0b3" stroke-width="2" stroke-dasharray="6 5"/><rect x="555" y="60" width="150" height="70" rx="8" fill="#121822" stroke="#93a0b3" stroke-width="2" stroke-dasharray="6 5"/><rect x="735" y="60" width="150" height="70" rx="8" fill="#121822" stroke="#93a0b3" stroke-width="2" stroke-dasharray="6 5"/><path d="M167 95H192M347 95H372M527 95H552M707 95H732" stroke="#93a0b3" stroke-width="2.5" fill="none"/><g font-size="15" text-anchor="middle"><text x="90" y="90">RNA of ligand</text><text x="90" y="112">and receptor</text><text x="270" y="90">protein made</text><text x="270" y="112">and placed</text><text x="450" y="90">ligand released</text><text x="450" y="112">and travels</text><text x="630" y="90">binds the</text><text x="630" y="112">receptor</text><text x="810" y="90">receiving cell</text><text x="810" y="112">responds</text><text x="90" y="40">measured</text><text x="540" y="40">not measured by RNA: each step is assumed</text><text x="450" y="180">solid box: observed. dashed boxes: needed for signalling, but inferred</text></g>
+</svg>
+<figcaption>Ligand-receptor analysis starts from the first box and assumes the rest.</figcaption>
+</figure>
+<h2 id="the-basic-method">The basic method</h2>
+<p>Take a list of known ligand-receptor pairs. For each pair and each pair of cell types, ask whether the sender expresses the ligand and the receiver the receptor more than expected when labels are shuffled. A 2021 review describes this family of analyses, which infer communication from coordinated expression<sup class="cite"><a href="#ref-armingol2021" aria-label="Reference 1">1</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it adds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CellPhoneDB</td>
+<td>Treats receptors and ligands made of several subunits, with a statistical test between cell types<sup class="cite"><a href="#ref-efremova2020" aria-label="Reference 2">2</a></sup></td>
+</tr>
+<tr>
+<td>CellChat</td>
+<td>Its own interaction database including cofactors, and analysis of signalling networks<sup class="cite"><a href="#ref-jin2021" aria-label="Reference 3">3</a></sup></td>
+</tr>
+<tr>
+<td>NicheNet</td>
+<td>Links ligands to target genes in the receiving cell, using prior knowledge of signalling and gene regulation<sup class="cite"><a href="#ref-browaeys2020" aria-label="Reference 4">4</a></sup></td>
+</tr>
+<tr>
+<td>COMMOT</td>
+<td>Uses distances between locations and competition between ligands and receptors<sup class="cite"><a href="#ref-cang2023" aria-label="Reference 5">5</a></sup></td>
+</tr>
+<tr>
+<td>SpatialDM</td>
+<td>A bivariate Moran's statistic to find pairs co-expressed in space<sup class="cite"><a href="#ref-li2023dm" aria-label="Reference 6">6</a></sup></td>
+</tr>
+<tr>
+<td>LIANA+</td>
+<td>A framework gathering several methods and knowledge sources for single-cell and spatial data<sup class="cite"><a href="#ref-dimitrov2024" aria-label="Reference 7">7</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-list-matters-as-much-as-the-method">The list matters as much as the method</h2>
+<p>Databases of pairs are compiled from many sources; OmniPath, for instance, combines over a hundred resources on signalling<sup class="cite"><a href="#ref-turei2021" aria-label="Reference 8">8</a></sup>. A 2022 comparison of 16 resources and 7 methods on single-cell data found that both the resource and the method strongly changed which interactions were predicted<sup class="cite"><a href="#ref-dimitrov2022" aria-label="Reference 9">9</a></sup>. The same study reported that predictions were generally coherent with spatial co-localisation, cytokine activity and receptor protein levels<sup class="cite"><a href="#ref-dimitrov2022" aria-label="Reference 9">9</a></sup>.</p>
+<p>So state both, and check whether a finding survives a change of either. <span class="tag general">general knowledge</span></p>
+<h2 id="what-position-adds-and-what-it-does-not">What position adds, and what it does not</h2>
+<p>Distance can rule things out: a signal that acts only on contact cannot pass between cells that never touch. Secreted molecules travel various distances that expression data do not reveal. And a spot on a capture array may hold both sender and receiver, or neither in full. <span class="tag general">general knowledge</span></p>
+<p>Position also creates a trap. In layered or compartmented tissue, any two genes enriched in the same region look co-localised. A test that shuffles values over the whole section will pass them, whether or not they have anything to do with each other. Shuffling within regions asks the narrower question: are they together more than sharing a region explains? Matched random gene pairs show how often unrelated genes pass. <span class="tag general">general knowledge</span></p>
+<h2 id="what-would-support-a-prediction">What would support a prediction</h2>
+<p>In rough order of strength <span class="tag general">general knowledge</span>:</p>
+<ol>
+<li>The same pair appears in other sections and individuals.</li>
+<li>Both proteins are present where predicted, by antibody or mass spectrometry.</li>
+<li>Genes known to respond to the signal change in the receiving cells.</li>
+<li>Blocking or adding the ligand changes the response in an experiment.</li>
+</ol>
+<h2 id="worked-example-one-cortex-section">Worked example: one cortex section</h2>
+<p>Pairs from the consensus list distributed with LIANA<sup class="cite"><a href="#ref-dimitrov2022" aria-label="Reference 9">9</a></sup> are scored on a section of human cortex<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 10">10</a></sup> by how strongly a ligand in one spot goes with its receptor in the same and neighbouring spots. Each is tested twice, shuffling across the section and within layers, and the same is done for random gene pairs detected equally often. The score is written for this book and is not LIANA's or any other package's.</p>
+<p><em>Run it yourself to see the results: follow the steps under &quot;Run it yourself&quot; above.</em></p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/17_communication.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SAMPLE</code> (34)</td>
+<td>151673</td>
+<td>another section</td>
+</tr>
+<tr>
+<td><code>MIN_FRACTION</code> (35)</td>
+<td>0.10</td>
+<td>rarer ligands and receptors, and more pairs</td>
+</tr>
+<tr>
+<td><code>NEIGHBOURS</code> (36)</td>
+<td>6</td>
+<td>how far &quot;nearby&quot; reaches</td>
+</tr>
+<tr>
+<td><code>N_PERM</code> (37)</td>
+<td>1000</td>
+<td>finer p-values</td>
+</tr>
+<tr>
+<td><code>ALPHA</code> (38)</td>
+<td>0.01</td>
+<td>a stricter or looser cut</td>
+</tr>
+<tr>
+<td><code>N_TOP</code> (39)</td>
+<td>10</td>
+<td>a longer list</td>
+</tr>
+</tbody>
+</table></div>
+<p>The script has been tested on made-up data only. The plan for this book also asked for an R version using a published package. It is not written: CellChat has no ready-made Windows package here.</p>
+<details class="deeper"><summary>Go deeper: complexes and averages</summary>
+<p>Many receptors are assemblies of several proteins, and all parts are needed. A common rule takes the least expressed subunit as the level of the complex, so that a missing part counts against it. Averaging over a cell type can also hide that only a few cells express the ligand, or that ligand and receptor are in different subsets. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>A significant pair is not a demonstrated interaction.</strong></li>
+<li><strong>Co-localised is not communicating.</strong></li>
+<li><strong>No result does not mean no signalling</strong>: genes may be missed, or the signal may not be a protein pair.</li>
+<li><strong>Databases are incomplete and contain uncertain entries.</strong></li>
+<li><strong>A circle plot of interactions shows scores, not molecules moving.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>Name three things that must happen after transcription for a predicted signal to be real.</summary>
+<p>For example: the proteins are made, the ligand reaches the receptor, they bind, and the receiving cell responds.</p>
+</details>
+<details class="answer"><summary>Random gene pairs pass your spatial test as often as listed pairs. What does that suggest?</summary>
+<p>The test is picking up shared regional patterns. Use a null that keeps regions, and treat the listed hits with caution.</p>
+</details>
+<details class="answer"><summary>Two tools give different top interactions. Is one broken?</summary>
+<p>Not necessarily. They may use different pair lists, scores and nulls. Report both choices and see what agrees.</p>
+</details>
+<details class="answer"><summary>What kind of evidence could refute a prediction?</summary>
+<p>For example, finding that the receptor protein is absent from the receiving cells, or that blocking the ligand changes nothing.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Cortex Visium sections (DLPFC)</td><td>data</td><td><a href="https://github.com/LieberInstitute/HumanPilot">github.com/LieberInstitute/HumanPilot</a><br><a href="https://bioconductor.org/packages/spatialLIBD">bioconductor.org/packages/spatialLIBD</a></td></tr>
+<tr><td>LIANA</td><td>package and ligand-receptor table</td><td><a href="https://github.com/scverse/liana">github.com/scverse/liana</a><br><a href="https://liana-py.readthedocs.io/">liana-py.readthedocs.io</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The chain of events, the advice on nulls, the order of supporting evidence and the deeper note are standard knowledge not checked against a source.</li>
+<li>All tool, review, resource and comparison papers were checked by abstract only.</li>
+<li>None of the listed tools was run. Signalling through metabolites, lipids or direct junctions is not covered.</li>
+<li>The example's results are not reported in this text: the script is given for you to run.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-armingol2021">Armingol E, Officer A, Harismendy O, Lewis NE (2021). Deciphering cell-cell interactions and communication from gene expression. <i>Nature Reviews Genetics 22:71</i>. <a href="https://doi.org/10.1038/s41576-020-00292-x">10.1038/s41576-020-00292-x</a><span class="how">Peer-reviewed review. Abstract only checked.</span></li>
+<li id="ref-efremova2020">Efremova M, Vento-Tormo M, Teichmann SA, Vento-Tormo R (2020). CellPhoneDB: inferring cell-cell communication from combined expression of multi-subunit ligand-receptor complexes. <i>Nature Protocols 15:1484</i>. <a href="https://doi.org/10.1038/s41596-020-0292-x">10.1038/s41596-020-0292-x</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-jin2021">Jin S, Guerrero-Juarez CF, Zhang L, et al., Nie Q (2021). Inference and analysis of cell-cell communication using CellChat. <i>Nature Communications 12:1088</i>. <a href="https://doi.org/10.1038/s41467-021-21246-9">10.1038/s41467-021-21246-9</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-browaeys2020">Browaeys R, Saelens W, Saeys Y (2020). NicheNet: modeling intercellular communication by linking ligands to target genes. <i>Nature Methods 17:159</i>. <a href="https://doi.org/10.1038/s41592-019-0667-5">10.1038/s41592-019-0667-5</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-cang2023">Cang Z, Zhao Y, Almet AA, et al., Nie Q (2023). Screening cell-cell communication in spatial transcriptomics via collective optimal transport. <i>Nature Methods 20:218</i>. <a href="https://doi.org/10.1038/s41592-022-01728-4">10.1038/s41592-022-01728-4</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-li2023dm">Li Z, Wang T, Liu P, Huang Y (2023). SpatialDM for rapid identification of spatially co-expressed ligand-receptor and revealing cell-cell communication patterns. <i>Nature Communications 14:3995</i>. <a href="https://doi.org/10.1038/s41467-023-39608-w">10.1038/s41467-023-39608-w</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-dimitrov2024">Dimitrov D, Schäfer PSL, Farr E, et al., Saez-Rodriguez J (2024). LIANA+ provides an all-in-one framework for cell-cell communication inference. <i>Nature Cell Biology 26:1613</i>. <a href="https://doi.org/10.1038/s41556-024-01469-w">10.1038/s41556-024-01469-w</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-turei2021">Türei D, Valdeolivas A, Gul L, et al., Saez-Rodriguez J (2021). Integrated intra- and intercellular signaling knowledge for multicellular omics analysis. <i>Molecular Systems Biology 17:e9923</i>. <a href="https://doi.org/10.15252/msb.20209923">10.15252/msb.20209923</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-dimitrov2022">Dimitrov D, Türei D, Garrido-Rodriguez M, et al., Saez-Rodriguez J (2022). Comparison of methods and resources for cell-cell communication inference from single-cell RNA-seq data. <i>Nature Communications 13:3224</i>. <a href="https://doi.org/10.1038/s41467-022-30755-0">10.1038/s41467-022-30755-0</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-maynard2021">Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE (2021). Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. <i>Nature Neuroscience 24:425</i>. <a href="https://doi.org/10.1038/s41593-020-00787-0">10.1038/s41593-020-00787-0</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+</ol>
+
+<div class="pager"><a href="36-domains-niches.html">Previous: 36. Domains and niches</a><a href="38-alignment-3d.html">Next: 38. Alignment, 3D, trajectories</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

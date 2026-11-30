@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>High-resolution arrays · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li aria-current="page"><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>High-resolution arrays</h1>
+<p class="lede">Capture arrays now have features far smaller than a cell. That removes one problem, the large mixed spot, and creates another: each tiny feature holds very few molecules. This chapter describes the main designs and how to work with data that are mostly zeros.</p>
+<p class="meta">Chapter 19. Reading time about 12 minutes. Helpful first: <a href="18-spot-arrays.html">spot and bead arrays</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Describe how several high-resolution arrays are made and how position is recorded.</li>
+<li>Separate feature size, feature spacing and effective resolution.</li>
+<li>Work out roughly how many counts a bin of a given size will hold.</li>
+<li>Choose between square bins, cell-based aggregation and segmentation-free analysis.</li>
+<li>Ask the right questions of a claim of &quot;subcellular resolution&quot;.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented or illustrative numbers.</p>
+<h2 id="three-numbers-that-are-not-the-same">Three numbers that are not the same</h2>
+<ul>
+<li><strong>Feature size</strong> is how wide one barcoded patch is.</li>
+<li><strong>Pitch</strong> is the distance from the centre of one feature to the centre of the next. <span class="tag general">general knowledge</span></li>
+<li><strong>Effective resolution</strong> is the smallest detail you can actually tell apart in the finished data.</li>
+</ul>
+<p>The first two come from how the slide is built. The third also depends on how far RNA moves before capture and how many molecules are caught. A comparison of 11 methods found that sideways <button type="button" class="term" data-def="Spreading of molecules away from where they came from before they are captured.">diffusion</button> differed between methods and tissues and changed effective resolution, and concluded that methods with sub-micrometre features need not deliver that resolution in practice<sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup>.</p>
+<h2 id="the-designs">The designs</h2>
+<p>All of these keep the principle of <a href="18-spot-arrays.html">chapter 18</a>: capture RNA on a surface where each position has a known <button type="button" class="term" data-def="A known DNA sequence that stands for a position in the sample.">spatial barcode</button>. They differ mainly in how that surface is made.</p>
+<div class="stagebox hero" data-scene="surfaces" data-label="Four capture surfaces under the same cell outline: beads, small squares, DNA nanoballs and flow cell clusters">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Four surfaces at one common scale; positions invented. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">The same cell over four kinds of capture surface.</p>
+</div>
+<h3 id="visium-hd">Visium HD</h3>
+<p>Visium HD replaces round spots with a continuous grid of 2 × 2 µm barcoded squares, about 11 million of them in a 6.5 × 6.5 mm area. The standard software also reports the data pooled into 8 µm and 16 µm squares. It uses the CytAssist instrument to move molecules from an ordinary slide to the array. The first paper, written at the company, profiled <button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button> human colorectal cancer. In normal colon, where certain genes should appear only in the glands, it found 98.3% to 99% of those transcripts in the expected structures<sup class="cite"><a href="#ref-oliveira2025" aria-label="Reference 2">2</a></sup>. That is a test of a few marker genes in a tissue with clear boundaries.</p>
+<p>The same paper compared it with Xenium, an imaging method, on nearby sections. For genes present in both, Xenium was on average 5.7 times more sensitive per gene at the sequencing depth used<sup class="cite"><a href="#ref-oliveira2025" aria-label="Reference 2">2</a></sup>. Visium HD offers breadth across many genes; it does not catch every molecule.</p>
+<h3 id="stereo-seq">Stereo-seq</h3>
+<p>Stereo-seq builds its array from DNA nanoballs, tiny balls of DNA made by copying a circle many times over, fixed in a regular pattern on a chip. It was used to build an atlas of mouse organ formation across large embryo sections<sup class="cite"><a href="#ref-chen2022stereo" aria-label="Reference 3">3</a></sup>. Its features are well below a micrometre, so counts are normally pooled into square bins before analysis<sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup>. In the 11-method comparison, how far Stereo-seq molecules spread depended strongly on the tissue: markedly in the brain examples, yet in the embryonic eye it had the best control of diffusion among the methods compared<sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup>. Both results reflect the protocol and chip versions of that study.</p>
+<h3 id="seq-scope">Seq-Scope</h3>
+<p>Seq-Scope reuses an Illumina sequencing <button type="button" class="term" data-def="The glass chip inside a sequencer, on whose surface DNA clusters are made and read.">flow cell</button>. Random barcodes are amplified on its surface into small clusters, and a first sequencing run records each cluster's barcode and coordinates. The clusters are then converted into capture surfaces, tissue is laid on them, and a second run reads the captured RNA. Cluster centres are about 0.5 to 0.8 µm apart. In liver and colon the authors reported up to 23 to 27 <button type="button" class="term" data-def="Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised.">UMI</button>s per µm² on average<sup class="cite"><a href="#ref-cho2021" aria-label="Reference 4">4</a></sup>.</p>
+<h3 id="pixel-seq">PIXEL-seq</h3>
+<p>PIXEL-seq makes polony gels: gels carrying clusters (&quot;polonies&quot;) of identical DNA, about 1 µm across, each with its own barcode. A gel can be copied by stamping, so the barcodes do not have to be worked out from scratch for every array. The authors report that this cut cost at least 35-fold and fabrication time to about 7 hours, compared with sequencing-dependent fabrication<sup class="cite"><a href="#ref-fu2022" aria-label="Reference 5">5</a></sup>. They reported a mean of about 1,000 UMIs per 10 × 10 µm in mouse tissue and applied it to a brain region involved in chronic pain<sup class="cite"><a href="#ref-fu2022" aria-label="Reference 5">5</a></sup>.</p>
+<h3 id="open-st-and-nova-st">Open-ST and Nova-ST</h3>
+<p>Both are open protocols that turn commercial sequencing flow cells into capture arrays, so that a laboratory with sequencing access can make its own.</p>
+<p><strong>Open-ST</strong> was published as an open experimental and computational resource. It captured transcripts at subcellular resolution in mouse brain, was applied to head and neck tumours and lymph nodes, and was used to reconstruct a metastatic lymph node in 3D from serial sections<sup class="cite"><a href="#ref-schott2024" aria-label="Reference 6">6</a></sup>.</p>
+<p><strong>Nova-ST</strong> cuts chips from Illumina NovaSeq flow cells, whose surface has wells about 300 nm across spaced about 625 nm apart, roughly 350 wells per 100 µm². On mouse brain the authors reported more genes and UMIs than their in-house Stereo-seq sample at equal numbers of reads. They also list limits: it needs access to a NovaSeq, equipment to cut the chips, and the published analysis relies on binning<sup class="cite"><a href="#ref-poovathingal2024" aria-label="Reference 7">7</a></sup>.</p>
+<h3 id="earlier-steps">Earlier steps</h3>
+<p><button type="button" class="term" data-def="High-definition spatial transcriptomics: a capture array of 2 µm barcoded bead wells.">HDST</button> used 2 µm bead wells as early as 2019, with an average of about 7 UMIs per barcode in mouse olfactory bulb<sup class="cite"><a href="#ref-vickovic2019" aria-label="Reference 8">8</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Surface</th>
+<th>Spacing or feature size</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Visium HD<sup class="cite"><a href="#ref-oliveira2025" aria-label="Reference 2">2</a></sup></td>
+<td>Printed grid</td>
+<td>2 µm squares, adjacent</td>
+<td>Commercial; probe-based <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Stereo-seq<sup class="cite"><a href="#ref-chen2022stereo" aria-label="Reference 3">3</a></sup></td>
+<td>DNA nanoballs</td>
+<td>Sub-micrometre<sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup></td>
+<td>Large chips used for embryos</td>
+</tr>
+<tr>
+<td>Seq-Scope<sup class="cite"><a href="#ref-cho2021" aria-label="Reference 4">4</a></sup></td>
+<td>Sequencing clusters</td>
+<td>0.5 to 0.8 µm apart</td>
+<td>Two sequencing runs</td>
+</tr>
+<tr>
+<td>PIXEL-seq<sup class="cite"><a href="#ref-fu2022" aria-label="Reference 5">5</a></sup></td>
+<td>Stamped polony gel</td>
+<td>About 1 µm</td>
+<td>Arrays copied, not each decoded afresh</td>
+</tr>
+<tr>
+<td>Open-ST<sup class="cite"><a href="#ref-schott2024" aria-label="Reference 6">6</a></sup></td>
+<td>Sequencing flow cell</td>
+<td>Subcellular</td>
+<td>Open protocol, shown in 3D</td>
+</tr>
+<tr>
+<td>Nova-ST<sup class="cite"><a href="#ref-poovathingal2024" aria-label="Reference 7">7</a></sup></td>
+<td>NovaSeq flow cell</td>
+<td>About 625 nm apart</td>
+<td>Open protocol</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table describes designs. It is not a ranking: the papers used different tissues, read depths and ways of counting.</p>
+<h2 id="sparsity-with-numbers">Sparsity, with numbers</h2>
+<p>Data are <button type="button" class="term" data-def="The condition of a table in which most entries are zero.">sparse</button> when most entries in the count table are zero. The reason is simple: counts scale with area.</p>
+<p>Take a round figure of 3 captured molecules per µm² <span class="tag teach">teaching example</span>. This is of the same order as the median Nova-ST reported, 294 UMIs per 100 µm² in deeply sequenced mouse brain<sup class="cite"><a href="#ref-poovathingal2024" aria-label="Reference 7">7</a></sup>, and several times lower than the Seq-Scope figure above. Real densities vary widely with tissue, method and depth.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Square bin side</th>
+<th>Area</th>
+<th>Expected UMIs</th>
+<th>Bins in 6.5 × 6.5 mm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5 µm</td>
+<td>0.25 µm²</td>
+<td>0.75</td>
+<td>about 169 million</td>
+</tr>
+<tr>
+<td>2 µm</td>
+<td>4 µm²</td>
+<td>12</td>
+<td>about 10.6 million</td>
+</tr>
+<tr>
+<td>8 µm</td>
+<td>64 µm²</td>
+<td>192</td>
+<td>about 660,000</td>
+</tr>
+<tr>
+<td>16 µm</td>
+<td>256 µm²</td>
+<td>768</td>
+<td>about 165,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>All rows are arithmetic on the assumed density <span class="tag teach">teaching example</span>. Doubling the side gives four times the counts and a quarter as many bins. Real data follow this closely: Nova-ST's deeply sequenced samples had median UMIs per bin of 2,131, 8,268 and 32,317 for squares of 25, 50 and 100 µm<sup class="cite"><a href="#ref-poovathingal2024" aria-label="Reference 7">7</a></sup>.</p>
+<p>Now consider one gene that makes up 1 in 10,000 of captured molecules everywhere <span class="tag teach">teaching example</span>. If captures are independent, the chance a bin shows no copy is roughly <code>exp(-N × 1/10000)</code>, where <code>N</code> is the bin's UMI count (the <button type="button" class="term" data-def="The pattern of counts when independent events happen at a steady average rate; its variance equals its mean.">Poisson distribution</button>). <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Bin side</th>
+<th>N</th>
+<th>Share of bins with zero copies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 µm</td>
+<td>12</td>
+<td>about 99.9%</td>
+</tr>
+<tr>
+<td>8 µm</td>
+<td>192</td>
+<td>about 98%</td>
+</tr>
+<tr>
+<td>16 µm</td>
+<td>768</td>
+<td>about 93%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gene is present everywhere, yet nearly every bin says it is absent. A zero in a small bin is close to no information. Comparing single genes between single small bins is therefore meaningless; you must pool, either over space or over genes that behave together. <span class="tag general">general knowledge</span></p>
+<h2 id="choosing-how-to-group-the-features">Choosing how to group the features</h2>
+<figure class="diagram">
+<svg viewBox="0 0 900 340" role="img" aria-labelledby="hb-t">
+<title id="hb-t">The same two cells under three grids. A fine grid follows the outlines but each square holds very little. A medium grid has some squares covering both cells. A coarse grid has one square holding both cells and background.</title>
+<g fill="#121822" stroke="#47d7ff" stroke-width="2"><circle cx="115" cy="150" r="62"/><circle cx="405" cy="150" r="62"/><circle cx="695" cy="150" r="62"/></g>
+<g fill="#121822" stroke="#ff6bd0" stroke-width="2" stroke-dasharray="7 4"><circle cx="205" cy="190" r="45"/><circle cx="495" cy="190" r="45"/><circle cx="785" cy="190" r="45"/></g>
+<path d="M45 80H265M45 100H265M45 120H265M45 140H265M45 160H265M45 180H265M45 200H265M45 220H265M45 240H265M45 80V240M65 80V240M85 80V240M105 80V240M125 80V240M145 80V240M165 80V240M185 80V240M205 80V240M225 80V240M245 80V240M265 80V240" stroke="#93a0b3" stroke-width="0.7" fill="none"/>
+<path d="M335 80H575M335 160H575M335 240H575M335 80V240M415 80V240M495 80V240M575 80V240" stroke="#93a0b3" stroke-width="1.5" fill="none"/>
+<rect x="625" y="80" width="220" height="160" fill="none" stroke="#ffd84a" stroke-width="3"/>
+<g font-size="15" text-anchor="middle"><text x="155" y="40">fine bins</text><text x="445" y="40">medium bins</text><text x="735" y="40">one coarse bin</text><text x="155" y="275">follow the outlines</text><text x="445" y="275">some bins mix cells</text><text x="735" y="275">cells merged</text><text x="155" y="300">very few counts each</text><text x="445" y="300">more counts each</text><text x="735" y="300">most counts</text><text x="450" y="330">solid outline: cell A. Dashed outline: cell B.</text></g>
+</svg>
+<figcaption>Binning trades position for counts. No square grid follows cell boundaries. Schematic, not to scale.</figcaption>
+</figure>
+<h3 id="square-bins">Square bins</h3>
+<p>Pool every block of features into a square. It is fast, needs no image and treats all regions alike. The costs are that bins cut across cells, that a bin on a boundary mixes two types, and that results can change with bin size and with where the grid happens to start. <span class="tag general">general knowledge</span></p>
+<p>The Visium HD authors used 8 µm bins by default, judging this single-cell scale for most cell types. Yet when they looked for T cells around tumours, most were in bins that their decomposition method called mixtures of two cell types or could not call at all. T cells are small. The authors went back to the 2 µm data and summed the squares lying inside each nucleus found in the stained image<sup class="cite"><a href="#ref-oliveira2025" aria-label="Reference 2">2</a></sup>.</p>
+<h3 id="cell-based-aggregation">Cell-based aggregation</h3>
+<p><button type="button" class="term" data-def="Deciding which pixels or molecules belong to which cell.">Segmentation</button> finds nuclei or cells in an image; features inside each outline are summed. Bin2cell does this for Visium HD from 2 µm data, using the tissue image together with gene expression, and its authors report better downstream results than with 8 µm bins on mouse brain and human colorectal cancer data<sup class="cite"><a href="#ref-polanski2024" aria-label="Reference 9">9</a></sup>.</p>
+<p>It inherits every error of the image analysis. Nuclear outlines miss cytoplasmic RNA, widened outlines take in neighbours, and the section contains parts of cells above and below one another. Registration between image and array must also be accurate to a few micrometres. <span class="tag general">general knowledge</span></p>
+<h3 id="segmentation-free-analysis">Segmentation-free analysis</h3>
+<p>A third route skips cells. FICTURE infers recurring expression patterns (&quot;factors&quot;) directly at pixel level and was designed for tissues where cell outlining struggles, such as vascular, fibrotic, muscular and lipid-rich areas<sup class="cite"><a href="#ref-si2024" aria-label="Reference 10">10</a></sup>. The output is a map of patterns, not a table of cells, so questions that need cell counts need something else. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>Needs an image</th>
+<th>Unit you get</th>
+<th>Main risk <span class="tag general">general knowledge</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Square bins</td>
+<td>No</td>
+<td>Square</td>
+<td>Mixing and cutting cells</td>
+</tr>
+<tr>
+<td>Cell-based</td>
+<td>Yes</td>
+<td>Cell or nucleus</td>
+<td>Outline and registration errors</td>
+</tr>
+<tr>
+<td>Segmentation-free</td>
+<td>No</td>
+<td>Pixel-level pattern</td>
+<td>No cells to count</td>
+</tr>
+</tbody>
+</table></div>
+<details class="deeper"><summary>Go deeper: diffusion sets a floor that smaller features cannot lower</summary>
+<p>Suppose captured positions are scattered around their true origin by a few micrometres <span class="tag teach">teaching example</span>. Making features smaller records where each molecule landed more precisely, not where it came from. Two features 1 µm apart then receive largely the same mixture of sources. Bins much smaller than the scatter add storage and zeros without adding detail. To estimate the scatter in your own data, plot a gene with a sharp expected boundary and see how far its signal tails off outside. The 11-method comparison used this kind of intensity profile, and found permeabilisation time had a large influence<sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup>.</p>
+</details>
+<h2 id="practical-costs">Practical costs</h2>
+<ul>
+<li><strong>File size.</strong> Millions of positions make large tables and images. Sparse matrix formats, which store only non-zero values, and tiled processing are normal. <span class="tag general">general knowledge</span></li>
+<li><strong>Sequencing.</strong> More area and more capture surface ask for more reads. In the 11-method comparison none of the runs, from 300 million to 4 billion reads, had reached <button type="button" class="term" data-def="The share of reads that repeat molecules already seen.">saturation</button><sup class="cite"><a href="#ref-you2024" aria-label="Reference 1">1</a></sup>.</li>
+<li><strong>Statistics.</strong> Millions of bins from one section are still one sample. <span class="tag general">general knowledge</span></li>
+</ul>
+<h2 id="try-it-on-your-own-data">Try it on your own data</h2>
+<p>Run one dataset through several bin sizes and look at counts per bin, the share of zeros, and whether clusters or boundaries change. A finding that appears at only one setting deserves suspicion. <span class="tag general">general knowledge</span></p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;2 µm features mean 2 µm resolution.&quot;</strong> Diffusion, low counts and section thickness all widen it.</li>
+<li><strong>&quot;Subcellular means single-cell data come for free.&quot;</strong> Features must still be assigned to cells.</li>
+<li><strong>&quot;A bin is a cell.&quot;</strong> An 8 µm square can hold parts of several cells, or none.</li>
+<li><strong>&quot;More bins mean more statistical power.&quot;</strong> Splitting the same molecules into more units adds no molecules.</li>
+<li><strong>&quot;High resolution replaces deconvolution.&quot;</strong> Mixed bins remain, so methods that model mixtures are still used.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. At 3 UMIs per µm², how many UMIs do you expect in a 4 µm square?</summary>
+<p>The area is 16 µm², so about 48. (The density is an illustration.)</p>
+</details>
+<details class="answer"><summary>2. Why might a small immune cell vanish in 8 µm bins?</summary>
+<p>Its bin also takes in RNA from neighbours, so the profile looks mixed, and the larger neighbour may dominate.</p>
+</details>
+<details class="answer"><summary>3. A paper reports nuclear enrichment of a gene from sub-micrometre data. What would you check?</summary>
+<p>How much diffusion there was, how nuclei were outlined and aligned to the array, how many molecules support the claim, and whether it holds across biological replicates.</p>
+</details>
+<details class="answer"><summary>4. Two platforms report UMIs per feature. Why can you not compare them directly?</summary>
+<p>Features differ in area, and the studies differ in tissue and sequencing depth. Compare per unit area, on matched tissue, at matched depth.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Stereo-seq and Open-ST were checked at abstract level for their own papers, so their exact feature spacing, chip sizes and sensitivity are not quoted.</li>
+<li>Current commercial specifications, prices and software defaults were not checked against vendor documentation.</li>
+<li>Descriptions of Visium HD as probe-based are background knowledge here.</li>
+<li>The worked numbers are illustrations, not predictions for any platform.</li>
+<li>No high-resolution dataset is analysed here. The planned binning example used data from a company site that refuses automated downloads, and has not been run.</li>
+<li>In the 3D scene, feature sizes follow the text but their positions are invented.</li>
+<li>Methods that use microfluidic barcoding or that expand tissue before capture are not covered.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-you2024">You Y, Fu Y, Li L, et al., Tian L (2024). Systematic comparison of sequencing-based spatial transcriptomic methods. <i>Nature Methods 21:1743</i>. <a href="https://doi.org/10.1038/s41592-024-02325-3">10.1038/s41592-024-02325-3</a><span class="how">Peer-reviewed. Abstract checked; design, downsampling and diffusion statements checked in the full text.</span></li>
+<li id="ref-oliveira2025">Oliveira MF, Romero JP, Chung M, et al., Taylor SEB (2025). High-definition spatial transcriptomic profiling of immune cell populations in colorectal cancer. <i>Nature Genetics 57:1512</i>. <a href="https://doi.org/10.1038/s41588-025-02193-3">10.1038/s41588-025-02193-3</a><span class="how">Peer-reviewed. Checked against the PubMed abstract. Authored by the company that sells the platform.</span></li>
+<li id="ref-chen2022stereo">Chen A, Liao S, Cheng M, et al., Wang J (2022). Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays. <i>Cell 185:1777</i>. <a href="https://doi.org/10.1016/j.cell.2022.04.003">10.1016/j.cell.2022.04.003</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-cho2021">Cho CS, Xi J, Si Y, et al., Lee JH (2021). Microscopic examination of spatial transcriptome using Seq-Scope. <i>Cell 184:3559</i>. <a href="https://doi.org/10.1016/j.cell.2021.05.010">10.1016/j.cell.2021.05.010</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+<li id="ref-fu2022">Fu X, Sun L, Dong R, et al., Gu L (2022). Polony gels enable amplifiable DNA stamping and spatial transcriptomics of chronic pain. <i>Cell 185:4621</i>. <a href="https://doi.org/10.1016/j.cell.2022.10.021">10.1016/j.cell.2022.10.021</a><span class="how">Peer-reviewed. Abstract and relevant passages of the PubMed Central full text checked.</span></li>
+<li id="ref-schott2024">Schott M, León-Periñán D, Splendiani E, et al., Rajewsky N (2024). Open-ST: high-resolution spatial transcriptomics in 3D. <i>Cell 187:3953</i>. <a href="https://doi.org/10.1016/j.cell.2024.05.055">10.1016/j.cell.2024.05.055</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-poovathingal2024">Poovathingal S, Davie K, Borm LE, et al., Aerts S (2024). Nova-ST: nano-patterned ultra-dense platform for spatial transcriptomics. <i>Cell Reports Methods 4:100831</i>. <a href="https://doi.org/10.1016/j.crmeth.2024.100831">10.1016/j.crmeth.2024.100831</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the full text.</span></li>
+<li id="ref-vickovic2019">Vickovic S, Eraslan G, Salmén F, et al., Ståhl PL (2019). High-definition spatial transcriptomics for in situ tissue profiling. <i>Nature Methods 16:987</i>. <a href="https://doi.org/10.1038/s41592-019-0548-y">10.1038/s41592-019-0548-y</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-polanski2024">Polański K, Bartolomé-Casado R, Sarropoulos I, et al., Yayon N (2024). Bin2cell reconstructs cells from high resolution Visium HD data. <i>Bioinformatics 40:btae546</i>. <a href="https://doi.org/10.1093/bioinformatics/btae546">10.1093/bioinformatics/btae546</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-si2024">Si Y, Lee C, Hwang Y, et al., Kang HM (2024). FICTURE: scalable segmentation-free analysis of submicron-resolution spatial transcriptomics. <i>Nature Methods 21:1843</i>. <a href="https://doi.org/10.1038/s41592-024-02415-2">10.1038/s41592-024-02415-2</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="18-spot-arrays.html">Previous: 18. Spot and bead arrays</a><a href="20-roi-methods.html">Next: 20. Region-of-interest methods</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

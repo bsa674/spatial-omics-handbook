@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Sopa · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li aria-current="page"><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Sopa: from platform output to cells</h1>
+<p class="lede">Commercial imaging instruments deliver images and, often, transcripts that are already decoded. What remains is to find cells, count what is in them and package the result, on files too large for ordinary tools. Sopa does this for many platforms.</p>
+<p class="meta">Chapter 45. Reading time about 6 minutes. Helpful first: <a href="17-commercial-imaging.html">commercial in situ platforms</a>, <a href="29-computing.html">computing</a> and <a href="31-segmentation.html">segmentation</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Say where Sopa starts and what it does not do.</li>
+<li>Explain why large images are processed in overlapping patches.</li>
+<li>Choose between the Python package and the Nextflow pipeline.</li>
+<li>Pick a technology profile and write a samplesheet.</li>
+<li>Run the built-in toy test.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background or advice not checked against a source here. <strong>Nothing in this chapter was installed or run.</strong></p>
+<h2 id="the-problem">The problem</h2>
+<p>Each platform writes its own files, and most existing methods were not designed for images holding millions of cells. Sopa converts each into a common <button type="button" class="term" data-def="A common format and Python library for holding images, shapes, points and tables of spatial data together.">SpatialData</button> object<sup class="cite"><a href="#ref-marconato2025" aria-label="Reference 1">1</a></sup> and applies the same steps to all<sup class="cite"><a href="#ref-blampey2024" aria-label="Reference 2">2</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goes in</td>
+<td>A platform's output folder: Xenium, MERSCOPE, CosMx, Visium HD, PhenoCycler, MACSima, Molecular Cartography and others<sup class="cite"><a href="#ref-sopanf" aria-label="Reference 3">3</a></sup></td>
+</tr>
+<tr>
+<td>Comes out</td>
+<td>A SpatialData <code>.zarr</code> folder, files for the Xenium Explorer viewer and an HTML report<sup class="cite"><a href="#ref-sopanf" aria-label="Reference 3">3</a>,<a href="#ref-blampey2024" aria-label="Reference 2">2</a></sup></td>
+</tr>
+<tr>
+<td>Not included</td>
+<td>Decoding raw imaging rounds. For Visium HD it runs Space Ranger first to process reads<sup class="cite"><a href="#ref-sopanf" aria-label="Reference 3">3</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram">
+<svg viewBox="0 0 900 212" role="img" aria-labelledby="fl45-t">
+<title id="fl45-t">Flow of sopa. Steps in order: platform output (images, transcripts); make patches (overlapping); segment cells (Cellpose, Proseg..); merge patches (resolve overlaps); count and measure (per cell); annotate (option) (cell types); SpatialData, report (zarr, explorer).</title>
+<rect x="16" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#93a0b3" stroke-width="2.5" stroke-dasharray="2 5"/><rect x="242" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="468" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="694" y="12" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="694" y="124" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="468" y="124" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/><rect x="242" y="124" width="190" height="76" rx="8" fill="#121822" stroke="#47d7ff" stroke-width="2.5"/>
+<path class="flow" d="M206 50H242M432 50H468M658 50H694M789 88V124M694 162H658M468 162H432" stroke="#6ee7a0" stroke-width="3" fill="none"/>
+<path d="M233 43L242 50L233 57M459 43L468 50L459 57M685 43L694 50L685 57M782 115L789 124L796 115M667 155L658 162L667 169M441 155L432 162L441 169" stroke="#6ee7a0" stroke-width="3" fill="none"/>
+<g font-size="15" text-anchor="middle"><text x="111" y="45">platform output</text><text x="111" y="69" font-size="14">images, transcripts</text><text x="337" y="45">make patches</text><text x="337" y="69" font-size="14">overlapping</text><text x="563" y="45">segment cells</text><text x="563" y="69" font-size="14">Cellpose, Proseg..</text><text x="789" y="45">merge patches</text><text x="789" y="69" font-size="14">resolve overlaps</text><text x="789" y="157">count and measure</text><text x="789" y="181" font-size="14">per cell</text><text x="563" y="157">annotate (option)</text><text x="563" y="181" font-size="14">cell types</text><text x="337" y="157">SpatialData, report</text><text x="337" y="181" font-size="14">zarr, explorer</text></g>
+</svg>
+<figcaption>Follow the moving line from the first box. Solid box: run by software in this pipeline. Long dashes: done by a person. Dots: input, output or an outside tool.</figcaption>
+</figure>
+<h2 id="patches">Patches</h2>
+<p>Segmenting a whole slide at once needs more memory than most computers have. Sopa cuts images and transcripts into <strong>overlapping</strong> <button type="button" class="term" data-def="A piece of a large image processed on its own, usually overlapping its neighbours.">patches</button>, segments each, then merges: two outlines that overlap strongly are treated as one cell, two that barely touch are kept apart<sup class="cite"><a href="#ref-blampey2024" aria-label="Reference 2">2</a></sup>.</p>
+<p>The overlap exists so that a cell cut by one patch edge is whole in a neighbour. <span class="tag general">general knowledge</span> The authors report that patching did not harm segmentation quality in their tests, and that depending on the task Sopa needed 10 to 100 times less memory and ran up to 100 times faster than standard approaches, with the largest image processed on a laptop with 16 GB<sup class="cite"><a href="#ref-blampey2024" aria-label="Reference 2">2</a></sup>. These are the authors' tests of the 2024 version.</p>
+<h2 id="step-by-step">Step by step</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Notes<sup class="cite"><a href="#ref-sopanf" aria-label="Reference 3">3</a></sup></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Process reads</td>
+<td>Visium HD only, with Space Ranger</td>
+</tr>
+<tr>
+<td>Find tissue</td>
+<td>Optional</td>
+</tr>
+<tr>
+<td>Segment cells</td>
+<td>Cellpose, Baysor, Proseg, ComSeg, StarDist and others</td>
+</tr>
+<tr>
+<td>Aggregate</td>
+<td>Count transcripts in each cell, or average channel brightness</td>
+</tr>
+<tr>
+<td>Annotate</td>
+<td>Optional cell typing</td>
+</tr>
+<tr>
+<td>Export</td>
+<td>SpatialData, viewer files and report</td>
+</tr>
+</tbody>
+</table></div>
+<p>The choice of segmentation is the decision that most affects the counts. <a href="31-segmentation.html">Chapter 31</a> shows how errors there move transcripts between cells. An independent benchmark of Xenium analysis compared segmentation among other steps<sup class="cite"><a href="#ref-marcosalas2025" aria-label="Reference 4">4</a></sup>; read it before choosing for Xenium. <span class="tag general">general knowledge</span></p>
+<h2 id="two-ways-to-use-it">Two ways to use it</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Python package</th>
+<th>nf-core/sopa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>For</td>
+<td>Trying steps one at a time</td>
+<td>Running many samples the same way</td>
+</tr>
+<tr>
+<td>Needs</td>
+<td>Python 3.12 or later; installable on all operating systems<sup class="cite"><a href="#ref-sopalib" aria-label="Reference 5">5</a></sup></td>
+<td>Nextflow and Docker or Singularity; on Windows through WSL<sup class="cite"><a href="#ref-sopanf" aria-label="Reference 3">3</a>,<a href="#ref-nextflowdoc" aria-label="Reference 6">6</a></sup></td>
+</tr>
+<tr>
+<td>Control</td>
+<td>Full, in code</td>
+<td>Parameters and profiles</td>
+</tr>
+</tbody>
+</table></div>
+<p>The older Snakemake version is deprecated in favour of the nf-core pipeline<sup class="cite"><a href="#ref-sopalib" aria-label="Reference 5">5</a></sup>.</p>
+<h2 id="run-it-yourself">Run it yourself</h2>
+<p>Environments are on <a href="00-setup.html">Set up and download</a>. Commands are from the documentation<sup class="cite"><a href="#ref-sopanf" aria-label="Reference 3">3</a>,<a href="#ref-sopausage" aria-label="Reference 7">7</a>,<a href="#ref-sopalib" aria-label="Reference 5">5</a></sup> and <strong>have not been tried</strong>.</p>
+<p>First, the built-in test, which generates its own toy data and is limited to 4 processors, 15 GB and one hour<sup class="cite"><a href="#ref-sopanf" aria-label="Reference 3">3</a></sup>:</p>
+<pre><code class="language-bash">nextflow run nf-core/sopa -r 1.0.2 -profile test,docker --outdir results_test
+</code></pre>
+<p>Then your own data. Write <code>samplesheet.csv</code>:</p>
+<pre><code class="language-text">sample,data_path
+SAMPLE1,/path/to/one/xenium_directory
+</code></pre>
+<pre><code class="language-bash">nextflow run nf-core/sopa -r 1.0.2 -profile docker,xenium_proseg \
+    --input samplesheet.csv --outdir results
+</code></pre>
+<p>Or in Python, in a new environment (this is the documented minimal example)<sup class="cite"><a href="#ref-sopalib" aria-label="Reference 5">5</a></sup>:</p>
+<pre><code class="language-python">import sopa
+
+sdata = sopa.io.xenium(&quot;path/to/data&quot;)
+sopa.make_image_patches(sdata)
+sopa.segmentation.cellpose(sdata, &quot;DAPI&quot;, diameter=30)
+sopa.aggregate(sdata)
+</code></pre>
+<p>What the data folder must contain<sup class="cite"><a href="#ref-sopausage" aria-label="Reference 7">7</a></sup>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Xenium</td>
+<td><code>transcripts.parquet</code>, <code>experiment.xenium</code> and the focused morphology image or folder</td>
+</tr>
+<tr>
+<td>MERSCOPE</td>
+<td><code>detected_transcripts.csv</code>, the <code>images</code> folder and the micron-to-pixel transform file</td>
+</tr>
+<tr>
+<td>CosMx</td>
+<td>Field-of-view positions, the morphology image folder and the transcript table</td>
+</tr>
+</tbody>
+</table></div>
+<p>Settings to play with<sup class="cite"><a href="#ref-sopausage" aria-label="Reference 7">7</a>,<a href="#ref-sopatest" aria-label="Reference 8">8</a></sup>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Example</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>profile</td>
+<td><code>xenium_proseg</code>, <code>xenium_cellpose</code>, <code>xenium_baysor</code>, <code>cosmx_cellpose</code>, <code>merscope_proseg</code> and more</td>
+<td>Platform and segmentation method together</td>
+</tr>
+<tr>
+<td><code>--use_scanpy_preprocessing</code></td>
+<td><code>true</code></td>
+<td>Adds clustering and a UMAP</td>
+</tr>
+<tr>
+<td><code>--min_transcripts</code></td>
+<td><code>5</code> (in the test profile)</td>
+<td>Cells with fewer are dropped</td>
+</tr>
+<tr>
+<td><code>diameter</code> (Python Cellpose)</td>
+<td><code>30</code></td>
+<td>Expected cell size in pixels</td>
+</tr>
+<tr>
+<td><code>-r</code></td>
+<td><code>1.0.2</code></td>
+<td>Pins the pipeline version</td>
+</tr>
+<tr>
+<td><code>-params-file</code></td>
+<td><code>params.yaml</code></td>
+<td>Keeps all settings in one file</td>
+</tr>
+</tbody>
+</table></div>
+<p>Run one sample with two profiles and compare cell numbers, transcripts per cell and the share of transcripts left outside cells. <span class="tag general">general knowledge</span></p>
+<p>For data to try it on, the documentation points to a public 10x Visium HD lung cancer sample; its size was not recorded<sup class="cite"><a href="#ref-sopausage" aria-label="Reference 7">7</a></sup>.</p>
+<h2 id="maintenance-and-limits">Maintenance and limits</h2>
+<p>On 26 November 2026 the Python package was at 2.3.1 (20 November 2026) and the nf-core pipeline at 1.0.2 (3 November 2026), with licences BSD-3-Clause and MIT<sup class="cite"><a href="#ref-sopanf" aria-label="Reference 3">3</a>,<a href="#ref-sopalib" aria-label="Reference 5">5</a></sup>. The repository has moved to a new organisation since the paper, which still gives the old address<sup class="cite"><a href="#ref-blampey2024" aria-label="Reference 2">2</a>,<a href="#ref-sopalib" aria-label="Reference 5">5</a></sup>.</p>
+<p>Fast change cuts both ways: bugs get fixed, and results can shift between versions. Pin the version. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: counts that depend on the method</summary>
+<p>A transcript near a boundary can be given to either neighbour, or to none. Methods that use transcript positions to draw boundaries may produce cleaner profiles partly because they use the very molecules being counted. Comparing such counts with the same data's markers is therefore not an independent check. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Sopa does not decode raw images</strong> from these instruments.</li>
+<li><strong>A patch overlap is not a duplicate count</strong>: overlapping outlines are merged.</li>
+<li><strong>Passing the toy test shows that installation works</strong>, not that your data will fit in memory.</li>
+<li><strong>A laptop result for one task does not mean every method runs there.</strong></li>
+<li><strong>The package and the pipeline have separate version numbers.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>Why must the patch overlap be wider than a cell?</summary>
+<p>So every cell lies entirely inside at least one patch; otherwise some cells would only ever be seen cut.</p>
+</details>
+<details class="answer"><summary>You have decoded Xenium output. Which earlier chapters' steps are already done?</summary>
+<p>Registration of rounds and decoding. Segmentation, counting and quality checks remain.</p>
+</details>
+<details class="answer"><summary>Two profiles give different cell counts. Which is right?</summary>
+<p>Neither can be assumed. Check outlines against the stain and ask what each method uses as evidence.</p>
+</details>
+<details class="answer"><summary>Why add `-r` to the command?</summary>
+<p>Without it you get whatever version is cached, and a rerun later may not match.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Sopa</td><td>pipeline</td><td><a href="https://github.com/prism-oncology/sopa">github.com/prism-oncology/sopa</a><br><a href="https://prism-oncology.github.io/sopa/">prism-oncology.github.io/sopa</a></td></tr>
+<tr><td>nf-core/sopa</td><td>pipeline</td><td><a href="https://github.com/nf-core/sopa">github.com/nf-core/sopa</a><br><a href="https://nf-co.re/sopa">nf-co.re/sopa</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Nothing was installed or run, including the toy test.</li>
+<li>The memory and speed figures are the authors' and were not reproduced. The paper was searched for them, not read from start to finish.</li>
+<li>Several segmentation tools named were not examined, and their own licences differ.</li>
+<li>Space Ranger, needed for Visium HD, has its own requirements (<a href="46-spacemake.html">chapter 46</a>).</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-marconato2025">Marconato L, Palla G, Yamauchi KA, Virshup I, Heidari E, Treis T, et al. (2025). SpatialData: an open and universal data framework for spatial omics. <i>Nature Methods 22:58</i>. <a href="https://doi.org/10.1038/s41592-024-02212-x">10.1038/s41592-024-02212-x</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-blampey2024">Blampey Q, Mulder K, Gardet M, et al., Cournède PH (2024). Sopa: a technology-invariant pipeline for analyses of image-based spatial omics. <i>Nature Communications 15:4981</i>. <a href="https://doi.org/10.1038/s41467-024-48981-z">10.1038/s41467-024-48981-z</a><span class="how">Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.</span></li>
+<li id="ref-sopanf">nf-core (2026). nf-core/sopa: README. <i>Software repository</i>. <a href="https://github.com/nf-core/sopa">https://github.com/nf-core/sopa</a><span class="how">Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.</span></li>
+<li id="ref-marcosalas2025">Marco Salas S, Kuemmerle LB, Mattsson-Langseth C, et al., Nilsson M (2025). Optimizing Xenium In Situ data utility by quality assessment and best-practice analysis workflows. <i>Nature Methods 22:813</i>. <a href="https://doi.org/10.1038/s41592-025-02617-2">10.1038/s41592-025-02617-2</a><span class="how">Peer-reviewed. Abstract checked; detection efficiency, specificity and competing interest statements checked in the full text.</span></li>
+<li id="ref-sopalib">prism-oncology (2026). Sopa Python package: README. <i>Software repository</i>. <a href="https://github.com/prism-oncology/sopa">https://github.com/prism-oncology/sopa</a><span class="how">Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.</span></li>
+<li id="ref-nextflowdoc">Nextflow (2026). Installation. <i>Documentation</i>. <a href="https://www.nextflow.io/docs/latest/install.html">https://www.nextflow.io/docs/latest/install.html</a><span class="how">Documentation page read, accessed 2026-11-26.</span></li>
+<li id="ref-sopausage">nf-core (2026). nf-core/sopa: usage. <i>Documentation</i>. <a href="https://github.com/nf-core/sopa/blob/master/docs/usage.md">https://github.com/nf-core/sopa/blob/master/docs/usage.md</a><span class="how">Documentation page read, accessed 2026-11-26.</span></li>
+<li id="ref-sopatest">nf-core (2026). nf-core/sopa: test profile configuration. <i>Configuration file</i>. <a href="https://github.com/nf-core/sopa/blob/master/conf/test.config">https://github.com/nf-core/sopa/blob/master/conf/test.config</a><span class="how">File read, accessed 2026-11-26.</span></li>
+</ol>
+
+<div class="pager"><a href="44-pipefish.html">Previous: 44. PIPEFISH</a><a href="46-spacemake.html">Next: 46. spacemake</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

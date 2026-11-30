@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>MERFISH and error-correcting codes · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li aria-current="page"><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>MERFISH and error-correcting codes</h1>
+<p class="lede">A cell holds thousands of different RNAs. A microscope can tell apart only a handful of colours. MERFISH gets round this by giving every gene a barcode that is read over many rounds of imaging, and by designing the barcodes so that mistakes can be spotted and fixed.</p>
+<p class="meta">Chapter 14. Reading time about 20 minutes. Helpful first: what DNA hybridization is, and how a fluorescence microscope works (chapters <a href="04-molecules.html">4</a> and <a href="05-microscopy.html">5</a>).</p>
+<div class="stagebox hero" data-scene="rounds" data-label="A cell whose RNA molecules light up in different imaging rounds">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale; gene names are invented. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">A cell with RNA molecules that light up round by round. The on and off history of each molecule is its barcode.</p>
+</div>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain how a few colours can identify hundreds or thousands of genes.</li>
+<li>Work out whether a measured barcode should be accepted, corrected or thrown away.</li>
+<li>Describe the experiment from tissue section to count table.</li>
+<li>Read the quality numbers in a MERFISH paper and know what they leave out.</li>
+<li>Run two small analyses, one on simulated molecules and one on real mouse brain cells.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented or simulated numbers.</p>
+<h2 id="the-problem-counting-rnas-where-they-sit">The problem: counting RNAs where they sit</h2>
+<p>A gene that is switched on produces <button type="button" class="term" data-def="One RNA copy made from a gene. A cell can hold many transcripts of the same gene.">transcripts</button>. Counting them tells you what a cell is doing. Counting them <em>in place</em> also tells you where that cell is, who its neighbours are, and where inside the cell each molecule sits.</p>
+<p>Imaging a single RNA molecule became possible with <strong>single-molecule fluorescence in situ hybridization</strong>, or smFISH. You make DNA <button type="button" class="term" data-def="A short synthetic DNA strand designed to bind one chosen sequence.">probes</button> that carry a <button type="button" class="term" data-def="A molecule that absorbs light of one colour and emits light of another.">fluorophore</button> and pair with one RNA by <button type="button" class="term" data-def="Two complementary nucleic acid strands pairing with each other.">hybridization</button>. Early work used a few heavily labelled probes per RNA<sup class="cite"><a href="#ref-femino1998" aria-label="Reference 1">1</a></sup>. A widely used later design tiles each RNA with 48 or more short probes carrying one dye each, so that every molecule shows up as a bright spot that software can pick out<sup class="cite"><a href="#ref-raj2008" aria-label="Reference 2">2</a></sup>.</p>
+<p>smFISH is accurate and simple to reason about: one spot, one molecule. Its weakness is the number of genes. If each gene needs its own colour, you stop after a few, because dye spectra overlap <span class="tag general">general knowledge</span>.</p>
+<h3 id="the-first-way-out-image-in-rounds">The first way out: image in rounds</h3>
+<p>Colour is not the only thing you can vary. You can also image the same sample again and again. After each round you remove the signal and add a new set of probes. Sequential hybridization used this idea to give each RNA a sequence of colours<sup class="cite"><a href="#ref-lubeck2014" aria-label="Reference 3">3</a></sup>. A related approach, osmFISH, runs repeated rounds of smFISH to map cell types in mouse somatosensory cortex<sup class="cite"><a href="#ref-codeluppi2018" aria-label="Reference 4">4</a></sup>.</p>
+<p>The second way is much more powerful: treat the rounds as the digits of a number.</p>
+<h2 id="barcodes-the-arithmetic">Barcodes: the arithmetic</h2>
+<p>Suppose you image 16 times, and in each round a given gene either lights up (1) or stays dark (0). The gene's identity is now a 16-bit word, its <button type="button" class="term" data-def="A designed pattern, here of on and off signals across imaging rounds, that identifies a gene.">barcode</button>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Rounds (bits)</th>
+<th>Possible words, 2 to the power of bits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>16</td>
+</tr>
+<tr>
+<td>8</td>
+<td>256</td>
+</tr>
+<tr>
+<td>16</td>
+<td>65,536</td>
+</tr>
+<tr>
+<td>32</td>
+<td>about 4.3 billion</td>
+</tr>
+</tbody>
+</table></div>
+<p>Capacity grows exponentially while experiment time grows in a straight line. Sixteen rounds could in principle label every human gene several times over.</p>
+<p>In practice you cannot use all those words, because the measurement is imperfect.</p>
+<h2 id="why-errors-are-the-real-problem">Why errors are the real problem</h2>
+<p>Two things go wrong at each bit. A spot that should light stays dark (a <strong>1 to 0</strong> error), or something lights that should not (a <strong>0 to 1</strong> error). The first MERFISH paper measured averages of about 10% for 1 to 0 and 4% for 0 to 1 in cultured human fibroblasts<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>. These values belong to that experiment and should not be carried over to other tissues or instruments.</p>
+<p>Those sound small. Now take a barcode with four 1s and twelve 0s. The chance of reading all 16 bits correctly, if bits fail independently, is</p>
+<p><code>0.90^4 × 0.96^12 = 0.66 × 0.61 = 0.40</code></p>
+<p>So <strong>six molecules in ten are misread somewhere</strong>. Worse, if every 16-bit word meant some gene, each of those errors would silently turn one gene into another. <span class="tag general">general knowledge</span></p>
+<p>The answer comes from information theory: do not use all the words. Use only words that are far apart.</p>
+<h3 id="distance-between-barcodes">Distance between barcodes</h3>
+<p>The <button type="button" class="term" data-def="The number of positions at which two equal-length bit strings differ.">Hamming distance</button> between two words is the number of positions where they differ. <code>1100</code> and <code>1010</code> are at distance 2.</p>
+<p>If every pair of barcodes in your code book is at least distance 4 apart, then:</p>
+<ul>
+<li>A reading with <strong>one</strong> wrong bit is still closer to the true barcode than to any other. You can <strong>correct</strong> it.</li>
+<li>A reading with <strong>two</strong> wrong bits can sit exactly halfway between two barcodes. You cannot tell which, but you know something is wrong. You can <strong>detect</strong> it and discard the molecule.</li>
+</ul>
+<figure class="diagram">
+<svg viewBox="0 0 900 230" role="img" aria-labelledby="hd-t">
+<title id="hd-t">Two barcodes four bit-flips apart. One flip from a barcode is correctable; two flips lands halfway and is rejected.</title>
+<path d="M90 100H810" stroke="#93a0b3" stroke-width="1.5"/>
+<ellipse cx="180" cy="100" rx="135" ry="56" fill="none" stroke="#47d7ff" stroke-dasharray="4 5"/>
+<ellipse cx="720" cy="100" rx="135" ry="56" fill="none" stroke="#47d7ff" stroke-dasharray="4 5"/>
+<g fill="#47d7ff"><circle cx="90" cy="100" r="13"/><circle cx="810" cy="100" r="13"/></g>
+<g fill="#ffd84a"><rect x="261" y="91" width="18" height="18"/><rect x="621" y="91" width="18" height="18"/></g>
+<path d="M450 86l14 14-14 14-14-14z" fill="#ff6bd0"/>
+<g text-anchor="middle" font-size="15"><text x="90" y="135">barcode A</text><text x="810" y="135">barcode B</text><text x="270" y="135">1 flip</text><text x="450" y="135">2 flips</text><text x="630" y="135">1 flip</text><text x="180" y="188">correct to A</text><text x="450" y="188" style="fill:#ff6bd0">equally far: reject</text><text x="720" y="188">correct to B</text><text x="450" y="35">Hamming distance 4: four flips turn A into B</text></g>
+</svg>
+<figcaption>Why distance 4 corrects one error and detects two.</figcaption>
+</figure>
+<p>This is the &quot;error-robust&quot; in MERFISH, which stands for multiplexed error-robust FISH<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>.</p>
+<h3 id="why-constant-weight-and-why-only-four-1s">Why constant weight, and why only four 1s</h3>
+<p>The <button type="button" class="term" data-def="The number of 1s in a bit string.">Hamming weight</button> of a word is the number of 1s in it. MERFISH code books usually give every barcode the same low weight, commonly four. There are two reasons<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup><sup class="cite"><a href="#ref-wang2018" aria-label="Reference 6">6</a></sup>:</p>
+<ol>
+<li>Missing a signal (1 to 0) is more likely than inventing one, so fewer 1s means fewer chances to fail.</li>
+<li>If all barcodes have the same number of 1s, no barcode has more signals to lose than another. This removes one source of bias between genes. Others remain, such as RNA length and probe number.</li>
+</ol>
+<p>A third benefit follows from simple counting: with four 1s in 16 rounds, only about a quarter of the molecules are lit in any one round, which keeps the image less crowded. <span class="tag general">general knowledge</span></p>
+<h3 id="how-many-barcodes-survive-these-rules">How many barcodes survive these rules</h3>
+<p>There are 1,820 ways to place four 1s in 16 positions. Demanding distance 4 between every pair cuts this to <strong>140</strong>. That is the 16-bit &quot;modified Hamming distance 4&quot; (MHD4) code of the first paper, which used 130 words for RNAs and kept 10 as controls<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>.</p>
+<details class="deeper"><summary>Go deeper: where the number 140 comes from</summary>
+<p>Take all positions 0 to 15. Choose four of them, and keep the choice only if the exclusive-or (XOR) of the four position numbers equals zero. Once three positions are chosen, the fourth is forced, so every set of three positions belongs to exactly one barcode. There are 560 sets of three, and each barcode contains four of them, giving 560 / 4 = 140. Mathematicians call this a Steiner quadruple system. It also shows why the distance is 4: two barcodes can never share three positions, so they share at most two and differ in at least four bits.</p>
+<p>The script in worked example 1 builds this code and checks both properties. It is one valid construction; it is not claimed to be the word-for-word code book of any published experiment.</p>
+</details>
+<h3 id="try-it">Try it</h3>
+<p>Flip bits and watch the verdict. One flipped bit is repaired. Two are rejected.</p>
+<div class="widget" id="decoder">
+<h4>Try it: decode a spot</h4>
+<p class="bitlabel">Measured word. Press a bit to flip it. Outlined bits disagree with the matched barcode.</p>
+<div class="bits"></div>
+<p class="bitlabel">Barcode it was matched to</p>
+<div class="bits" data-match></div>
+<button type="button" class="ctl" data-random>New molecule</button>
+<button type="button" class="ctl" data-lose>Lose one signal</button>
+<p class="verdict" aria-live="polite"></p>
+</div>
+<h3 id="how-much-does-correction-buy">How much does correction buy?</h3>
+<p>With the error averages above, the chance of exactly one wrong bit is the sum of two cases: one of the four 1s is lost (about 0.18), or one of the twelve 0s switches on (about 0.20). Add the 0.40 read exactly and you get about <strong>0.78</strong> of molecules recovered (worked example 1 reproduces this by simulation). The first MERFISH paper quotes a calling rate of about 80%, but it estimated that from the same two error rates, so the agreement is built in and is not independent confirmation. The same paper reports about four times as many molecules detected with the correcting code<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>, a larger gain than the roughly twofold this simple average-rate model predicts. Treat the model as an illustration. A more direct check of detection is the comparison with smFISH further down.</p>
+<p>Move the sliders to see how quickly things get worse when error rates rise.</p>
+<div class="widget" id="rates">
+<h4>Try it: how error rates decide what you keep</h4>
+<div class="sliders">
+<label>A 1 read as 0 <input type="range" min="0" max="30" value="10"><span class="num" data-p10></span></label>
+<label>A 0 read as 1 <input type="range" min="0" max="30" value="4"><span class="num" data-p01></span></label>
+</div>
+<div class="meter" data-k="exact"><span>Read exactly</span><i><b style="background:var(--cyan)"></b></i><span class="num"></span></div>
+<div class="meter" data-k="corrected"><span>Rescued by correction</span><i><b style="background:var(--yellow)"></b></i><span class="num"></span></div>
+<div class="meter" data-k="rejected"><span>Thrown away</span><i><b style="background:var(--ink-lo)"></b></i><span class="num"></span></div>
+<div class="meter" data-k="wrong"><span>Wrong gene (of all)</span><i><b style="background:var(--magenta)"></b></i><span class="num"></span></div>
+<p class="bitlabel">Computed exactly over all 65,536 possible readouts, assuming each bit fails independently and all 140 barcodes are in use.</p>
+</div>
+<h3 id="codes-in-published-experiments">Codes in published experiments</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Bits</th>
+<th>Code</th>
+<th>What it encoded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chen 2015<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup></td>
+<td>16</td>
+<td>Distance 4, weight 4</td>
+<td>130 RNAs plus 10 control words</td>
+</tr>
+<tr>
+<td>Chen 2015<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup></td>
+<td>14</td>
+<td>Distance 2, weight 4</td>
+<td>985 RNAs plus 16 control words</td>
+</tr>
+<tr>
+<td>Xia 2019<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 7">7</a></sup></td>
+<td>69 (3 colours, 23 rounds)</td>
+<td>Distance 4, weight 4</td>
+<td>10,050 genes plus 2,853 blanks</td>
+</tr>
+<tr>
+<td>Zhang 2023<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup></td>
+<td>32 (16 rounds)</td>
+<td>Distance 4, weight 4</td>
+<td>about 1,100 genes plus blanks</td>
+</tr>
+</tbody>
+</table></div>
+<p>The second row is instructive. A distance-2 code fits all 1,001 words of weight 4 into 14 bits, but it can only detect a single error, not repair it. In the same study its calling rate was about a third of the distance-4 code's, and its agreement with bulk RNA sequencing was weaker<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>. More genes were bought with worse data.</p>
+<h2 id="building-the-barcode-physically">Building the barcode physically</h2>
+<p>How do you make one particular RNA light up in rounds 2, 7, 9 and 15, and no others? Doing it directly would need a different dye-labelled probe set for each round. MERFISH splits the job in two.</p>
+<ol>
+<li><strong>Encoding probes</strong> go on once. Each has a target region, 30 nucleotides in the designs cited here, that pairs with the RNA, plus overhanging <strong>readout sequences</strong> that pair with nothing in the cell<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup><sup class="cite"><a href="#ref-wang2018" aria-label="Reference 6">6</a></sup>. The set of readout sequences attached to an RNA <em>is</em> its barcode.</li>
+<li><strong>Readout probes</strong> go on in each round. One readout probe corresponds to one bit. It carries a dye and binds only its own readout sequence.</li>
+</ol>
+<div class="stagebox" data-scene="probes" data-label="An RNA molecule with encoding probes and dye-labelled readout probes">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">Encoding probes bind an RNA; readout probes then light them up one kind at a time.</p>
+</div>
+<p>The split pays off in time. Readout probes bound in about 15 minutes, whereas probes that must find the RNA directly needed more than 10 hours<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>. A likely reason is that readout sequences are designed for easy pairing and stick out from the RNA <span class="tag general">general knowledge</span>. The slow step happens once.</p>
+<p>Many encoding probes sit on each RNA, which brings many dyes together into one spot. Numbers vary by design: about 192 per RNA in the first 140-gene experiment<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>, 92 in a later 130-gene library<sup class="cite"><a href="#ref-wang2018" aria-label="Reference 6">6</a></sup>, up to 48 for the 10,050-gene design<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 7">7</a></sup> and 64 in the whole mouse brain atlas<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup>. Not all of them bind: one study estimated that typically fewer than a third of 92 probes are on the RNA at once<sup class="cite"><a href="#ref-wang2018" aria-label="Reference 6">6</a></sup>.</p>
+<p>One consequence matters for study design. An RNA must be long enough to take enough probes. The atlas study left out genes that could not fit 40 probes, roughly those shorter than 500 nucleotides, and also very highly expressed genes<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup>.</p>
+<h2 id="the-experiment-step-by-step">The experiment, step by step</h2>
+<figure class="diagram">
+<svg viewBox="0 0 900 190" role="img" aria-labelledby="wf-t">
+<title id="wf-t">MERFISH workflow: fix and section tissue, bind encoding probes, anchor and clear, repeat imaging rounds, decode spots, assign molecules to cells.</title>
+<g fill="none" stroke="#93a0b3" stroke-width="1.5"><path d="M130 70h30M280 70h30M430 70h30M580 70h30M730 70h30"/><path d="M154 65l6 5-6 5M304 65l6 5-6 5M454 65l6 5-6 5M604 65l6 5-6 5M754 65l6 5-6 5"/><path d="M535 120c-5 34-75 34-80 0" stroke="#ffd84a"/><path d="M449 130l6-12 9 9" stroke="#ffd84a"/></g>
+<g fill="#121822" stroke="#222b38"><rect x="10" y="30" width="120" height="80" rx="8"/><rect x="160" y="30" width="120" height="80" rx="8"/><rect x="310" y="30" width="120" height="80" rx="8"/><rect x="460" y="30" width="120" height="80" rx="8" stroke="#ffd84a"/><rect x="610" y="30" width="120" height="80" rx="8"/><rect x="760" y="30" width="130" height="80" rx="8"/></g>
+<g text-anchor="middle" font-size="15"><text x="70" y="66">Fix and</text><text x="70" y="86">section</text><text x="220" y="66">Bind encoding</text><text x="220" y="86">probes</text><text x="370" y="66">Anchor RNA,</text><text x="370" y="86">clear tissue</text><text x="520" y="66">Readout, image,</text><text x="520" y="86">remove dye</text><text x="670" y="66">Decode spots</text><text x="670" y="86">into genes</text><text x="825" y="66">Assign to cells,</text><text x="825" y="86">count</text><text x="497" y="170" style="fill:#ffd84a">repeat until all bits are read</text></g>
+</svg>
+<figcaption>The order of steps. Details such as when clearing happens differ between protocols.</figcaption>
+</figure>
+<p><strong>1. Fix and section.</strong> Tissue is preserved and cut into thin slices, about 10 µm in much MERFISH work<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup><sup class="cite"><a href="#ref-fang2024" aria-label="Reference 9">9</a></sup>. Poor RNA quality at this stage cannot be repaired later <span class="tag general">general knowledge</span>.</p>
+<p><strong>2. Bind encoding probes.</strong> A long incubation, for example 24 to 48 hours in a thick-tissue protocol<sup class="cite"><a href="#ref-fang2024" aria-label="Reference 9">9</a></sup>.</p>
+<p><strong>3. Anchor and clear.</strong> Tissue glows on its own and probes stick to things that are not RNA. A <button type="button" class="term" data-def="Removing proteins and lipids so tissue becomes transparent and less autofluorescent.">clearing</button> step helps: the sample is embedded in a polyacrylamide gel, RNAs are anchored to the gel, and proteins and lipids are removed. This lowered background without detectable loss of RNA<sup class="cite"><a href="#ref-moffitt2016c" aria-label="Reference 10">10</a></sup>. Recipes digest with detergents and proteinase K for many hours, often a day or more,<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup><sup class="cite"><a href="#ref-wang2018" aria-label="Reference 6">6</a></sup>.</p>
+<p><strong>4. Repeat the rounds.</strong> Add readout probes, wash, image every field of view, remove the signal, repeat. The first paper removed signal by photobleaching and took about 20 hours per experiment<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>. Switching to chemical cleavage of the dye, together with larger fields of view and several colours, raised throughput by two orders of magnitude, to as many as 40,000 cells in 18 hours<sup class="cite"><a href="#ref-moffitt2016t" aria-label="Reference 11">11</a></sup>. Later protocols cleave the dye with the reducing agent TCEP in about 15 minutes<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup><sup class="cite"><a href="#ref-fang2024" aria-label="Reference 9">9</a></sup>.</p>
+<p><strong>5. Decode, segment, count.</strong> All computing, described next.</p>
+<h2 id="from-images-to-molecules">From images to molecules</h2>
+<p>The microscope produces a large stack of images: every field of view, every round, every colour. Turning them into a list of molecules takes several steps.</p>
+<ol>
+<li><strong>Register.</strong> The stage and sample move slightly between rounds. Images are aligned using <button type="button" class="term" data-def="A stable reference object, such as a fluorescent bead, used to align images taken at different times.">fiducial</button> markers, often fluorescent beads. <span class="tag general">general knowledge</span></li>
+<li><strong>Filter.</strong> Remove uneven background and sharpen spots. <span class="tag general">general knowledge</span></li>
+<li><strong>Build pixel traces.</strong> For each pixel, list its brightness in every bit. Many pipelines work this way<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 7">7</a></sup><sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup>; the first paper instead fitted spots and linked them across rounds<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>.</li>
+<li><strong>Match.</strong> Compare each trace with the barcodes and keep pixels close enough to one. Neighbouring pixels with the same call are merged into one molecule<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 7">7</a></sup>.</li>
+<li><strong>Filter calls.</strong> Drop molecules that are dim, tiny or otherwise suspect, tuned to reach a target error rate<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup>.</li>
+<li><strong>Assign to cells.</strong> <button type="button" class="term" data-def="Deciding which pixels or molecules belong to which cell.">Segmentation</button> decides which molecules belong to which cell. <a href="31-segmentation.html">Chapter 31</a> covers it.</li>
+</ol>
+<figure class="diagram">
+<svg viewBox="0 0 900 250" role="img" aria-labelledby="dc-t">
+<title id="dc-t">Decoding: aligned images from all rounds are stacked; each pixel gives a vector of brightness across rounds, which is compared with the barcodes.</title>
+<g fill="#0b0f15" stroke="#93a0b3"><path d="M84 30h130v130H84z"/><path d="M62 45h130v130H62z"/><path d="M40 60h130v130H40z"/></g>
+<g fill="#ffd84a"><circle cx="105" cy="125" r="8"/><circle cx="70" cy="90" r="4"/><circle cx="140" cy="165" r="5"/></g>
+<rect x="93" y="113" width="24" height="24" fill="none" stroke="#47d7ff" stroke-width="2"/>
+<path d="M230 120h60m-8-6 8 6-8 6" stroke="#93a0b3" fill="none" stroke-width="1.5"/>
+<g fill="#ffd84a"><rect x="310" y="70" width="18" height="100"/><rect x="334" y="158" width="18" height="12"/><rect x="358" y="163" width="18" height="7"/><rect x="382" y="82" width="18" height="88"/><rect x="406" y="160" width="18" height="10"/><rect x="430" y="76" width="18" height="94"/><rect x="454" y="164" width="18" height="6"/><rect x="478" y="157" width="18" height="13"/></g>
+<path d="M305 170h196" stroke="#93a0b3"/>
+<path d="M525 120h60m-8-6 8 6-8 6" stroke="#93a0b3" fill="none" stroke-width="1.5"/>
+<g font-size="15"><text x="610" y="80" style="font-family:var(--mono);font-size:13px">measured 10010100</text><text x="610" y="115" style="font-family:var(--mono);font-size:13px;fill:#47d7ff">gene X   10010101</text><text x="610" y="150" style="font-family:var(--mono);font-size:13px">gene Y   01010011</text></g>
+<g text-anchor="middle" font-size="15"><text x="125" y="225">Aligned images, one per bit</text><text x="403" y="225">One pixel across rounds</text><text x="710" y="225">Nearest, if close enough</text></g>
+</svg>
+<figcaption>Eight bits are drawn to keep the picture small. The last signal was missed and gene X is still the nearest.</figcaption>
+</figure>
+<h3 id="blank-barcodes-how-you-know-your-error-rate">Blank barcodes: how you know your error rate</h3>
+<p>You cannot inspect millions of molecules by hand. Instead, some valid barcodes are deliberately <strong>left unassigned</strong>. No probe in the sample carries them, so every time one is &quot;detected&quot;, it is a mistake. These <strong>blanks</strong> act as a built-in alarm.</p>
+<p>Be careful with one distinction. The <em>fraction of calls that are blanks</em> is not the <em>misidentification rate</em>, because errors also land on real genes, where you cannot see them. In the 10,000-gene experiment only 1.1% of detected barcodes were blanks, while the estimated misidentification rate was about 4%<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 7">7</a></sup>.</p>
+<p>A second check is the <strong>confidence ratio</strong>: for each barcode, the number of exact reads divided by the number that needed a one-bit correction. This ratio is typically higher for real barcodes than for control words<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>.</p>
+<p>Software for these steps includes MERlin, which the whole-brain atlas used for decoding<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup>, the starfish library, and PIPEFISH, a pipeline built on starfish that was demonstrated on MERFISH, seqFISH and in situ sequencing data<sup class="cite"><a href="#ref-cisar2023" aria-label="Reference 12">12</a></sup>. <a href="44-pipefish.html">Chapter 44</a> walks through PIPEFISH.</p>
+<h2 id="worked-example-1-decoding-simulated-molecules">Worked example 1: decoding simulated molecules</h2>
+<p>This script builds the 140-word code, uses 120 words for imaginary genes and 20 as blanks, and passes 200,000 molecules through the error rates above. <span class="tag teach">teaching example</span></p>
+<pre><code class="language-python"># the heart of examples/01_barcode_decoding.py
+sent = used[true_gene]                        # each molecule's true barcode
+flip = rng.random(sent.shape) &lt; np.where(sent == 1, 0.10, 0.04)
+read = sent ^ flip                            # noisy reading
+
+d = (read[:, None, :] != used[None, :, :]).sum(-1)   # distance to every barcode
+best = d.argmin(1)
+call = np.where(d[np.arange(len(read)), best] &lt;= 1, best, -1)   # allow 1 bit
+</code></pre>
+<p>Output from running it on this machine:</p>
+<pre><code>barcodes: 140   minimum Hamming distance: 4
+3-bit subsets covered: 560 of 560, each once: True
+
+exact match only
+  molecules called:               40.2%
+  molecules called correctly:     40.2%
+  wrong among all calls (truth):  0.08%
+  blank-to-gene calls per code:   0.07%   &lt;- what an experiment can see
+
+with 1-bit correction
+  molecules called:               80.5%
+  molecules called correctly:     78.3%
+  wrong among all calls (truth):  2.65%
+  blank-to-gene calls per code:   2.20%   &lt;- what an experiment can see
+</code></pre>
+<figure><img src="assets/img/decoding.png" alt="Two charts from the simulation: correction roughly doubles the share of molecules called, and blank barcodes sit at the bottom of the ranked counts." loading="lazy"><figcaption>Left: correction rescues many molecules. Right: the 20 blanks collect far fewer calls than almost every gene. Simulated data.</figcaption></figure>
+<p>Three things to notice:</p>
+<ul>
+<li>Correction roughly doubles the number of molecules you keep here.</li>
+<li>It also raises the error among accepted calls, because some molecules with three wrong bits now fall within one bit of a wrong barcode. Sensitivity is traded for accuracy.</li>
+<li>The blank-based number, which is all a real experiment can see, is not the same as the true error rate. Treat it as an indicator.</li>
+</ul>
+<p><strong>Try next:</strong> set <code>P10</code> to 0.2 and rerun. Predict the result with the slider widget first. Note that the widget counts wrong calls as a share of all molecules, while the script counts them as a share of accepted calls.</p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/01_barcode_decoding.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Your numbers appear in the terminal. The figure in the chapter updates after the rebuild; the tables and text were typed in and do not. The original figure is saved in <code>examples/output_original/</code>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>P10, P01</code> (19)</td>
+<td>0.10 and 0.04</td>
+<td>how reading errors change what correction can rescue</td>
+</tr>
+<tr>
+<td><code>N_GENES, N_BLANK</code> (20)</td>
+<td>120 and 20</td>
+<td>how the number of blanks affects the error estimate (together at most 140)</td>
+</tr>
+<tr>
+<td><code>N_MOL</code> (20)</td>
+<td>200,000</td>
+<td>how steady the estimates are with fewer molecules</td>
+</tr>
+<tr>
+<td><code>default_rng(0)</code> (21)</td>
+<td>seed 0</td>
+<td>how much changes by chance alone</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Edit <code>examples/01_barcode_decoding.py</code>.</li>
+</ul>
+<h2 id="what-limits-merfish">What limits MERFISH</h2>
+<h3 id="optical-crowding">Optical crowding</h3>
+<p>Two molecules closer together than the <button type="button" class="term" data-def="The smallest separation a light microscope can resolve, a few hundred nanometres for visible light.">diffraction limit</button> merge into one spot. The first paper estimated that about 2 to 3 molecules per cubic micrometre could be resolved per round, while the total RNA density in a cell was estimated at about 200 per cubic micrometre<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup>. Barcodes spread the load across rounds, but they cannot remove this ceiling.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 260" role="img" aria-labelledby="cr-t">
+<title id="cr-t">Three situations: well separated spots can be counted; crowded spots merge; physical expansion of the sample separates them again.</title>
+<defs><radialGradient id="spot"><stop offset="0" stop-color="#ffd84a"/><stop offset=".45" stop-color="#ffd84a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></radialGradient></defs>
+<g fill="#05070a" stroke="#222b38"><rect x="20" y="20" width="260" height="190" rx="10"/><rect x="320" y="20" width="260" height="190" rx="10"/><rect x="620" y="20" width="260" height="190" rx="10"/></g>
+<g fill="url(#spot)"><circle cx="75" cy="70" r="22"/><circle cx="190" cy="55" r="22"/><circle cx="240" cy="140" r="22"/><circle cx="110" cy="160" r="22"/><circle cx="160" cy="105" r="22"/><circle cx="85" cy="115" r="22"/><circle cx="200" cy="175" r="22"/>
+<circle cx="425" cy="95" r="26"/><circle cx="443" cy="104" r="26"/><circle cx="432" cy="118" r="26"/><circle cx="458" cy="92" r="26"/><circle cx="462" cy="122" r="26"/><circle cx="450" cy="110" r="26"/><circle cx="478" cy="108" r="26"/>
+<circle cx="670" cy="62" r="22"/><circle cx="770" cy="50" r="22"/><circle cx="840" cy="105" r="22"/><circle cx="680" cy="140" r="22"/><circle cx="752" cy="112" r="22"/><circle cx="765" cy="175" r="22"/><circle cx="845" cy="170" r="22"/></g>
+<g text-anchor="middle" font-size="15"><text x="150" y="240">Sparse: countable</text><text x="450" y="240">Crowded: spots merge</text><text x="750" y="240">Expanded: countable again</text></g>
+</svg>
+<figcaption>Light cannot separate sources much closer than a few hundred nanometres (general knowledge). Seven molecules are drawn in every panel.</figcaption>
+</figure>
+<p><button type="button" class="term" data-def="Embedding a sample in a gel that swells, which physically moves molecules apart.">Expansion microscopy</button> swells the sample so that molecules physically move apart. With a 2.3-fold expansion in each direction, a library of about 130 high-abundance RNAs went from detecting on average 21% of the molecules seen by smFISH to about 100%<sup class="cite"><a href="#ref-wang2018" aria-label="Reference 6">6</a></sup>. The 10,000-gene experiment also used about 2-fold expansion<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 7">7</a></sup>.</p>
+<h3 id="sensitivity-depends-on-the-design">Sensitivity depends on the design</h3>
+<p>&quot;MERFISH detects X% of molecules&quot; has no single answer.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Detection relative to smFISH</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15 genes checked, first paper<sup class="cite"><a href="#ref-chen2015" aria-label="Reference 5">5</a></sup></td>
+<td>ratio 0.82</td>
+</tr>
+<tr>
+<td>10,050 genes, long RNAs<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 7">7</a></sup></td>
+<td>about 79%, inferred indirectly through a 130-gene MERFISH run</td>
+</tr>
+<tr>
+<td>High-abundance library, not expanded<sup class="cite"><a href="#ref-wang2018" aria-label="Reference 6">6</a></sup></td>
+<td>about 21% (mean)</td>
+</tr>
+<tr>
+<td>Same library, expanded<sup class="cite"><a href="#ref-wang2018" aria-label="Reference 6">6</a></sup></td>
+<td>about 105% (mean)</td>
+</tr>
+</tbody>
+</table></div>
+<p>For scale, one of these papers cites 5 to 40% as typical detection efficiency for single-cell RNA sequencing<sup class="cite"><a href="#ref-xia2019" aria-label="Reference 7">7</a></sup>.</p>
+<h3 id="other-limits">Other limits</h3>
+<ul>
+<li><strong>Targeted, not whole transcriptome.</strong> You choose the genes in advance. A gene left off the panel is invisible.</li>
+<li><strong>Short and very abundant genes</strong> are hard, as above.</li>
+<li><strong>Area and time.</strong> Every added field of view must be imaged in every round. <span class="tag general">general knowledge</span></li>
+<li><strong>Thickness.</strong> Most work uses thin sections. Confocal optics, deep-learning image enhancement and adapted preparation have extended MERFISH to mouse brain slices up to 200 µm thick<sup class="cite"><a href="#ref-fang2024" aria-label="Reference 9">9</a></sup>.</li>
+<li><strong>Segmentation.</strong> Molecules are measured precisely, but cell boundaries are inferred, so counts can leak between neighbours. <span class="tag general">general knowledge</span></li>
+</ul>
+<h2 id="relatives-of-merfish">Relatives of MERFISH</h2>
+<p><strong>seqFISH+</strong> also images in rounds, but instead of on/off bits it uses 60 &quot;pseudocolours&quot; (20 in each of three channels) and a four-letter word per gene. It profiled 10,000 genes with 80 rounds of hybridization, strips probes with formamide, and reported a detection efficiency of 49%<sup class="cite"><a href="#ref-eng2019" aria-label="Reference 13">13</a></sup>. The pseudocolour trick spreads molecules over more images, which eases crowding at the price of more rounds.</p>
+<p><strong>osmFISH</strong> skips combinatorial barcodes altogether<sup class="cite"><a href="#ref-codeluppi2018" aria-label="Reference 4">4</a></sup>, which keeps decoding trivial but gains genes only in a straight line with rounds.</p>
+<p><strong>In situ sequencing</strong> reads barcodes by sequencing amplified copies <span class="tag general">general knowledge</span>; it is the subject of <a href="15-in-situ-sequencing.html">chapter 15</a>.</p>
+<h2 id="what-merfish-has-been-used-for">What MERFISH has been used for</h2>
+<ul>
+<li><strong>A brain region.</strong> In the mouse hypothalamic preoptic area, a 155-gene panel (135 barcoded, 20 imaged one by one) profiled about a million cells, identified about 70 neuron populations and inferred which were active during social behaviours from a marker of recent activity, cFos<sup class="cite"><a href="#ref-moffitt2018" aria-label="Reference 14">14</a></sup>.</li>
+<li><strong>A cortical area.</strong> About 300,000 cells of the mouse primary motor cortex and adjacent areas resolved into 95 clusters, many arranged in layers<sup class="cite"><a href="#ref-zhang2021" aria-label="Reference 15">15</a></sup>.</li>
+<li><strong>A whole brain.</strong> Panels of about 1,100 genes were imaged in about 10 million cells. More than 5,000 cell clusters, defined from single-cell RNA sequencing, were transferred onto those cells and placed in a common 3D reference<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup>.</li>
+</ul>
+<h2 id="see-it-in-real-data">See it in real data</h2>
+<p>Below are cells from one hemisphere of one mouse in that whole-brain atlas, redistributed under CC BY 4.0<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup>. Each point is a cell, placed in the Allen <button type="button" class="term" data-def="Common coordinate framework: a shared 3D reference for an organ, here the Allen mouse brain.">common coordinate framework</button> and coloured by the class the authors assigned. For speed the page shows a random 150,000 cells, which fall in 129 sections.</p>
+<div class="stagebox" data-scene="atlas" data-js="atlas-data.js" data-label="Three-dimensional point cloud of cells from a mouse brain MERFISH atlas, coloured by cell class">
+<div class="view"><div class="fallback">Loading cells…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-spin aria-pressed="false">Spin</button>
+<button type="button" class="ctl" data-view="angle">Angle</button>
+<button type="button" class="ctl" data-view="front">Front</button>
+<button type="button" class="ctl" data-view="side">Side</button>
+<button type="button" class="ctl" data-view="top">Top</button>
+<span class="grow"></span>
+<label>One section <input type="range" data-section min="0" value="0" step="1"></label>
+<button type="button" class="ctl" data-allsec>All sections</button>
+<button type="button" class="ctl" data-all>All classes</button>
+<button type="button" class="ctl" data-none>Clear classes</button>
+</div>
+<div class="legend"></div>
+</div>
+<p class="meta">What this is and is not: a stack of thin sections registered into one 3D space, not a volume imaged intact. Positions along the front-to-back axis come from registration. Class labels were transferred computationally from single-cell RNA sequencing. Dark class colours have been lightened.</p>
+<p>Things to try:</p>
+<ol>
+<li>Press <strong>Clear classes</strong>, then tick one class at a time. Some are confined to one region; support cells such as vascular cells appear across the whole brain (you can check this in the viewer).</li>
+<li>Drag the <strong>one section</strong> slider from front to back, then press <strong>Front</strong>.</li>
+<li>Look from the <strong>Top</strong>: the gaps between sections show where the sampling is.</li>
+</ol>
+<h2 id="worked-example-2-neighbourhoods-in-one-section">Worked example 2: neighbourhoods in one section</h2>
+<p>A common first spatial question is &quot;who sits next to whom?&quot; For each cell, take its 20 nearest neighbours and record what fraction belongs to each class. Grouping cells with similar neighbourhoods gives <button type="button" class="term" data-def="A recurring local mix of cell types around a cell.">niches</button>. As a check, shuffle the class labels across positions and see what you would get by chance.</p>
+<pre><code class="language-python"># the heart of examples/02_atlas_export_and_neighbourhoods.py
+_, nb = cKDTree(pos).query(pos, k=21)
+nb = nb[:, 1:]                                             # drop the cell itself
+composition = np.stack([(codes[nb] == c).mean(1) for c in range(n_classes)], 1)
+niche = KMeans(8, n_init=10, random_state=0).fit_predict(composition)
+</code></pre>
+<pre><code>cells in metadata: 2,846,908   with atlas (CCF) coordinates: 2,616,328
+sections: 147   cell classes: 34
+viewer: 150,000 cells, 129 sections, 1.6 MB
+
+section Zhuang-ABCA-1.080: 37,068 cells; median distance to 20th neighbour 62 um
+
+share of a cell's 20 neighbours that belong to its own class
+class                              cells  observed  shuffled  ratio
+31 OPC-Oligo                        7975     47.6%     21.5%    2.2
+30 Astro-Epen                       6677     31.8%     18.0%    1.8
+01 IT-ET Glut                       6069     59.0%     16.4%    3.6
+33 Vascular                         5612     28.5%     15.1%    1.9
+34 Immune                           1688      5.7%      4.5%    1.3
+09 CNU-LGE GABA                     1215     54.7%      3.3%   16.6
+18 TH Glut                          1131     32.6%      3.1%   10.7
+14 HY Glut                          1049     43.3%      2.8%   15.4
+
+niches (k-means on neighbourhood composition)
+  niche 1:  2,294 cells; 30 Astro-Epen 69%, 33 Vascular 9%
+  niche 2:  7,626 cells; 01 IT-ET Glut 65%, 33 Vascular 11%
+  niche 3:  6,063 cells; 31 OPC-Oligo 70%, 30 Astro-Epen 12%
+  niche 4:  7,235 cells; 01 IT-ET Glut 16%, 31 OPC-Oligo 14%
+  niche 5:  1,018 cells; 04 DG-IMN Glut 91%, 30 Astro-Epen 3%
+  niche 6:  1,849 cells; 09 CNU-LGE GABA 57%, 31 OPC-Oligo 15%
+  niche 7:  8,095 cells; 33 Vascular 34%, 30 Astro-Epen 22%
+  niche 8:  2,888 cells; 14 HY Glut 33%, 12 HY GABA 24%
+</code></pre>
+<figure><img src="assets/img/niches.png" alt="One mouse brain section shown twice: coloured by cell class, and coloured by numbered niche, where niches form contiguous anatomical regions." loading="lazy"><figcaption>Real data from one section<sup class="cite"><a href="#ref-zhang2023" aria-label="Reference 8">8</a></sup>. The clustering saw only each cell's neighbour mix, not its coordinates. Several niches still come out as clear layers or regions (2, 3, 5, 6, 8). Niche 7 is a broad mixed area and niche 1 forms thin strands. Colours on the left follow the atlas; the viewer above has its legend.</figcaption></figure>
+<p>How to read this, and how not to:</p>
+<ul>
+<li>A ratio well above 1 means a class clusters with itself more than chance would give. Here some region-specific neuron classes reach 10 to 17, while immune cells (1.3) are spread almost evenly.</li>
+<li>Rare classes get large ratios easily, because their shuffled value is tiny. Read the observed share as well.</li>
+<li>Shuffling over the whole section is a weak null. Anatomy alone makes almost everything look non-random. Stricter tests shuffle within regions. <span class="tag general">general knowledge</span></li>
+<li>The niche count of 8 was chosen by hand. Change it and the map changes.</li>
+<li>One section from one animal supports no statement about mice in general.</li>
+</ul>
+<h3 id="run-it-yourself-2">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/02_atlas_export_and_neighbourhoods.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Your numbers appear in the terminal. The figure in the chapter updates after the rebuild; the tables and text were typed in and do not. The original figure is saved in <code>examples/output_original/</code>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>K</code> (26)</td>
+<td>20 neighbours</td>
+<td>smaller or larger neighbourhoods</td>
+</tr>
+<tr>
+<td><code>N_NICHES</code> (26)</td>
+<td>8</td>
+<td>fewer niches</td>
+</tr>
+<tr>
+<td><code>N_VIEW</code> (26)</td>
+<td>150,000</td>
+<td>fewer cells in the 3D viewer, for a slower computer</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Edit <code>examples/02_atlas_export_and_neighbourhoods.py</code>.</li>
+<li>It needs the two files in <code>data/zhuang/</code> (about 1.1 GB together).</li>
+<li>The figure has eight colours (line 112). Add more before setting <code>N_NICHES</code> above 8.</li>
+<li>The printed header says 20 neighbours whatever <code>K</code> is.</li>
+</ul>
+<h2 id="commercial-merfish-and-independent-comparisons">Commercial MERFISH and independent comparisons</h2>
+<p>Vizgen sells MERFISH as the MERSCOPE platform. <span class="tag general">general knowledge</span> Vendor specifications change often, so look for independent tests on your kind of tissue:</p>
+<ul>
+<li>On formalin-fixed, paraffin-embedded (<button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button>) tumour and normal tissues, a benchmark of Xenium, MERSCOPE and CosMx found that Xenium gave more transcript counts per matched gene without losing specificity. All three supported cell typing, with Xenium and CosMx finding slightly more clusters than MERSCOPE, and with different false discovery and segmentation error rates. The samples were not screened for RNA integrity first, although the MERSCOPE instructions recommend it, so its results in particular may reflect sample quality<sup class="cite"><a href="#ref-wang2025" aria-label="Reference 16">16</a></sup>.</li>
+<li>A study on frozen medulloblastoma sections compared four imaging methods, including MERSCOPE, with Visium. Reimaging slides after the run noticeably improved cell segmentation on Molecular Cartography and Xenium. This could not be done on MERSCOPE, because its clearing step removes most of the tissue<sup class="cite"><a href="#ref-rademacher2025" aria-label="Reference 17">17</a></sup>.</li>
+</ul>
+<p>Results depend on tissue, preservation, panel and software version, so one benchmark does not settle which platform is better for you.</p>
+<h2 id="reading-a-merfish-paper">Reading a MERFISH paper</h2>
+<p>Ask these before believing the biology:</p>
+<ol>
+<li>What code was used, and can it correct errors or only detect them?</li>
+<li>How many blanks, and what do they show? Is a misidentification rate stated separately?</li>
+<li>Was detection checked against smFISH, and agreement against bulk RNA sequencing and between replicates?</li>
+<li>How were cells segmented, and how were molecules outside cells handled?</li>
+<li>How were genes chosen? Could the panel have created the result by what it left out?</li>
+<li>How many animals or patients, as distinct from how many cells?</li>
+</ol>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;A million cells&quot; is not a million replicates.</strong> Biological replicates are individuals.</li>
+<li><strong>Single-molecule resolution is not single-cell accuracy.</strong> Segmentation sits between them.</li>
+<li><strong>Error-robust is not error-free.</strong> Distance 4 corrects one wrong bit, no more.</li>
+<li><strong>More genes is not automatically better.</strong> Crowding and code choice can lower quality for each gene.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Why can a distance-2 code not correct errors?</summary>
+<p>A single wrong bit can leave the reading exactly one step from two different barcodes. You know it is wrong but not which was meant.</p>
+</details>
+<details class="answer"><summary>2. In a distance-4, weight-4 code, reading X has five 1s and is one bit from barcode Y. What happens?</summary>
+<p>The simplest explanation is one 0 to 1 error, and the decoder assigns X to Y. It can still be wrong if several bits flipped.</p>
+</details>
+<details class="answer"><summary>3. Your blank fraction is 1%. Is your error rate 1%?</summary>
+<p>No. Errors that land on real genes are hidden. Estimate the misidentification rate from the per-code blank rate and report how you did it.</p>
+</details>
+<details class="answer"><summary>4. A very highly expressed gene is added to the panel. Why might other genes suffer?</summary>
+<p>Its molecules crowd the rounds in which it lights up, overlapping other spots. Options include imaging it separately in a non-barcoded round, leaving it out, or expanding the sample. <span class="tag general">general knowledge</span></p>
+</details>
+<details class="answer"><summary>5. Why do readout probes bind so much faster than encoding probes?</summary>
+<p>Probably because their targets are designed sequences sitting exposed on overhangs (general knowledge; the cited result is the timing). The first paper reported about 15 minutes against more than 10 hours for direct hybridization.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Mouse brain MERFISH atlas (Allen)</td><td>data</td><td><a href="https://github.com/AllenInstitute/abc_atlas_access">github.com/AllenInstitute/abc_atlas_access</a><br><a href="https://alleninstitute.github.io/abc_atlas_access/intro.html">alleninstitute.github.io/abc_atlas_access/intro.html</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Several sources were checked at abstract level only: the two 2016 methods papers, the smFISH and osmFISH papers, the motor cortex atlas, PIPEFISH, and most of the two platform comparisons. The reference list states this for each one.</li>
+<li>The sequential hybridization letter has no abstract; only its record was checked.</li>
+<li>Supplementary files were not retrieved, so some experimental details (for example the hypothalamus code length) are omitted.</li>
+<li>Vendor specifications were deliberately left out.</li>
+<li>The two worked examples are teaching analyses, not a reproduction of any paper's pipeline.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-femino1998">Femino AM, Fay FS, Fogarty K, Singer RH (1998). Visualization of single RNA transcripts in situ. <i>Science 280:585</i>. <a href="https://doi.org/10.1126/science.280.5363.585">10.1126/science.280.5363.585</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-raj2008">Raj A, van den Bogaard P, Rifkin SA, van Oudenaarden A, Tyagi S (2008). Imaging individual mRNA molecules using multiple singly labeled probes. <i>Nature Methods 5:877</i>. <a href="https://doi.org/10.1038/nmeth.1253">10.1038/nmeth.1253</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-lubeck2014">Lubeck E, Coskun AF, Zhiyentayev T, Ahmad M, Cai L (2014). Single-cell in situ RNA profiling by sequential hybridization. <i>Nature Methods 11:360</i>. <a href="https://doi.org/10.1038/nmeth.2892">10.1038/nmeth.2892</a><span class="how">Peer-reviewed correspondence. No abstract; checked against the PubMed Central full text.</span></li>
+<li id="ref-codeluppi2018">Codeluppi S, Borm LE, Zeisel A, La Manno G, van Lunteren JA, Svensson CI, Linnarsson S (2018). Spatial organization of the somatosensory cortex revealed by osmFISH. <i>Nature Methods 15:932</i>. <a href="https://doi.org/10.1038/s41592-018-0175-z">10.1038/s41592-018-0175-z</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-chen2015">Chen KH, Boettiger AN, Moffitt JR, Wang S, Zhuang X (2015). Spatially resolved, highly multiplexed RNA profiling in single cells. <i>Science 348:aaa6090</i>. <a href="https://doi.org/10.1126/science.aaa6090">10.1126/science.aaa6090</a><span class="how">Peer-reviewed. Numbers checked against the PubMed Central full text.</span></li>
+<li id="ref-wang2018">Wang G, Moffitt JR, Zhuang X (2018). Multiplexed imaging of high-density libraries of RNAs with MERFISH and expansion microscopy. <i>Scientific Reports 8:4847</i>. <a href="https://doi.org/10.1038/s41598-018-22297-7">10.1038/s41598-018-22297-7</a><span class="how">Peer-reviewed. Numbers checked against the full text.</span></li>
+<li id="ref-xia2019">Xia C, Fan J, Emanuel G, Hao J, Zhuang X (2019). Spatial transcriptome profiling by MERFISH reveals subcellular RNA compartmentalization and cell cycle-dependent gene expression. <i>PNAS 116:19490</i>. <a href="https://doi.org/10.1073/pnas.1912459116">10.1073/pnas.1912459116</a><span class="how">Peer-reviewed. Numbers checked against the main text.</span></li>
+<li id="ref-zhang2023">Zhang M, Pan X, Jung W, Halpern AR, Eichhorn SW, Lei Z, et al., Zhuang X (2023). Molecularly defined and spatially resolved cell atlas of the whole mouse brain. <i>Nature 624:343</i>. <a href="https://doi.org/10.1038/s41586-023-06808-9">10.1038/s41586-023-06808-9</a><span class="how">Peer-reviewed. Numbers checked against the full text. Data used under CC BY 4.0.</span></li>
+<li id="ref-fang2024">Fang R, Halpern A, Rahman MM, et al., Zhuang X (2024). Three-dimensional single-cell transcriptome imaging of thick tissues. <i>eLife 12:RP90029</i>. <a href="https://doi.org/10.7554/eLife.90029">10.7554/eLife.90029</a><span class="how">Peer-reviewed. Numbers checked against the full text.</span></li>
+<li id="ref-moffitt2016c">Moffitt JR, Hao J, Bambah-Mukku D, Lu T, Dulac C, Zhuang X (2016). High-performance multiplexed FISH in culture and tissue with matrix imprinting and clearing. <i>PNAS 113:14456</i>. <a href="https://doi.org/10.1073/pnas.1617699113">10.1073/pnas.1617699113</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-moffitt2016t">Moffitt JR, Hao J, Wang G, Chen KH, Babcock HP, Zhuang X (2016). High-throughput single-cell gene-expression profiling with MERFISH. <i>PNAS 113:11046</i>. <a href="https://doi.org/10.1073/pnas.1612826113">10.1073/pnas.1612826113</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-cisar2023">Cisar C, Keener N, Ruffalo M, Paten B (2023). A unified pipeline for FISH spatial transcriptomics. <i>Cell Genomics 3:100384</i>. <a href="https://doi.org/10.1016/j.xgen.2023.100384">10.1016/j.xgen.2023.100384</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-eng2019">Eng CHL, Lawson M, Zhu Q, et al., Cai L (2019). Transcriptome-scale super-resolved imaging in tissues by RNA seqFISH+. <i>Nature 568:235</i>. <a href="https://doi.org/10.1038/s41586-019-1049-y">10.1038/s41586-019-1049-y</a><span class="how">Peer-reviewed. Numbers checked against the full text.</span></li>
+<li id="ref-moffitt2018">Moffitt JR, Bambah-Mukku D, Eichhorn SW, et al., Zhuang X (2018). Molecular, spatial, and functional single-cell profiling of the hypothalamic preoptic region. <i>Science 362:eaau5324</i>. <a href="https://doi.org/10.1126/science.aau5324">10.1126/science.aau5324</a><span class="how">Peer-reviewed. Checked against the main text; supplement not retrieved.</span></li>
+<li id="ref-zhang2021">Zhang M, Eichhorn SW, Zingg B, et al., Zhuang X (2021). Spatially resolved cell atlas of the mouse primary motor cortex by MERFISH. <i>Nature 598:137</i>. <a href="https://doi.org/10.1038/s41586-021-03705-x">10.1038/s41586-021-03705-x</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-wang2025">Wang H, Huang R, Nelson J, et al., Farhi SL (2025). Systematic benchmarking of imaging spatial transcriptomics platforms in FFPE tissues. <i>Nature Communications 16:10215</i>. <a href="https://doi.org/10.1038/s41467-025-64990-y">10.1038/s41467-025-64990-y</a><span class="how">Peer-reviewed. Abstract and the quoted comparisons checked in the full text.</span></li>
+<li id="ref-rademacher2025">Rademacher A, Huseynov A, Bortolomeazzi M, et al., Mallm JP, Rippe K (2025). Comparison of spatial transcriptomics technologies using tumor cryosections. <i>Genome Biology 26:176</i>. <a href="https://doi.org/10.1186/s13059-025-03624-4">10.1186/s13059-025-03624-4</a><span class="how">Peer-reviewed. Abstract and the quoted comparisons checked in the full text.</span></li>
+</ol>
+
+<div class="pager"><a href="13-smfish.html">Previous: 13. From smFISH to combinatorial barcodes</a><a href="15-in-situ-sequencing.html">Next: 15. In situ sequencing</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/atlas-data.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

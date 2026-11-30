@@ -1,0 +1,7 @@
+{
+ "clustering": "Grouping cells so that members of a group are more alike than cells in different groups.",
+ "marker gene": "A gene whose expression helps to recognise a particular cell type or state.",
+ "resolution parameter": "A clustering setting that controls how finely cells are divided into groups.",
+ "segmentation": "Deciding which pixels or molecules belong to which cell.",
+ "umap": "Uniform manifold approximation and projection: a method that draws high-dimensional data as a two-dimensional map."
+}

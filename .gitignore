@@ -1,0 +1,33 @@
+# downloaded data and tools: large, and each source has its own terms
+data/
+node_modules/
+__pycache__/
+# local complete build (includes figures that are not published); docs/ is the public one
+site/
+examples/output_original/
+*.log
+# figures and data made from sources without clear permission to republish (see build.mjs)
+examples/output/atac-*
+examples/output/visium-*.png
+examples/output/batch-*.png
+examples/output/celltyping-*.png
+examples/output/iss-*.png
+examples/output/segmentation-assign.png
+examples/output/spatial-*.png
+examples/output/domains*.png
+examples/output/merfish-niches*.png
+examples/output/niches-*.png
+examples/output/communication*.png
+examples/output/alignment*.png
+examples/output/deconv-*.png
+!examples/output/atac.md
+# private working notes and earlier drafts
+STATUS.md
+PLAN.md
+PRODUCT.md
+shots.mjs
+content/AUTHORING.md
+research/*.md
+!research/software-census.md
+/index.html
+/Spatial omics handbook.*

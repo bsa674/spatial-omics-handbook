@@ -1,0 +1,18 @@
+{
+ "spot": "On a capture array, one small patch of slide whose capture strands all carry the same spatial barcode.",
+ "capture area": "The region of a slide covered with barcoded capture strands, on which RNA can be recorded.",
+ "deconvolution": "Estimating the shares of cell types that make up a mixed measurement.",
+ "binning": "Adding together the counts of neighbouring small features to make larger units.",
+ "spot swapping": "Capture of RNA from one location by the barcoded strands of another.",
+ "spatial barcode": "A known DNA sequence that stands for a position in the sample.",
+ "section": "A thin slice of tissue, usually mounted on a glass slide.",
+ "permeabilisation": "Making membranes and protein mesh porous so that molecules can move in or out.",
+ "reverse transcription": "Making a DNA copy of an RNA.",
+ "library": "The collection of DNA molecules, with adapters, prepared for sequencing.",
+ "umi": "Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised.",
+ "transcriptome": "All the RNA molecules present in a cell or sample.",
+ "poly(a) tail": "A run of A bases added to the 3' end of most animal messenger RNAs.",
+ "ligase": "An enzyme that joins two pieces of nucleic acid end to end.",
+ "diffusion": "Spreading of molecules away from where they came from before they are captured.",
+ "sequencing saturation": "The share of reads that repeat molecules already seen."
+}

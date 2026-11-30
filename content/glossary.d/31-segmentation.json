@@ -1,0 +1,8 @@
+{
+ "segmentation": "Deciding which pixels or molecules belong to which cell.",
+ "segmentation mask": "An image in which each pixel holds the number of the object it belongs to, or zero for none.",
+ "instance segmentation": "Segmentation that gives every object its own number, not only a class.",
+ "watershed": "A segmentation method that floods an image like a landscape and draws borders where floods from different peaks meet.",
+ "nuclear expansion": "Growing each nucleus outline outwards by a set distance to stand in for the cell.",
+ "intersection over union": "The area shared by two shapes divided by the area covered by either of them."
+}

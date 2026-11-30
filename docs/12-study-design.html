@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Study design · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li aria-current="page"><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Study design</h1>
+<p class="lede">A spatial experiment can return millions of measurements and still answer nothing, because they come from too few individuals or because the comparison is tangled with how the work was done. Design is the set of choices, made before any tissue is cut, that prevents this.</p>
+<p class="meta">Chapter 12. Reading time about 16 minutes. Helpful first: <a href="11-tissue-handling.html">tissue handling</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Turn a broad interest into a question with a stated comparison and measurement.</li>
+<li>Tell biological replicates from technical ones and spot pseudoreplication.</li>
+<li>Choose regions without steering the answer.</li>
+<li>Lay out slides and days so that batch is not mixed up with the condition.</li>
+<li>Say what a power analysis for a spatial study needs.</li>
+<li>List the records and permissions a human tissue study requires.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="question-first">Question first</h2>
+<p>&quot;Let us run spatial transcriptomics on these tumours&quot; names a technique, not a question. A usable question states four things <span class="tag general">general knowledge</span>:</p>
+<ol>
+<li><strong>Units.</strong> Who or what is being compared: patients, mice, organoids.</li>
+<li><strong>Contrast.</strong> Which groups or time points.</li>
+<li><strong>Readout.</strong> The one or two quantities that would answer it.</li>
+<li><strong>Scale.</strong> The distance at which the effect should appear: inside a cell, between neighbours, between tissue regions.</li>
+</ol>
+<p>Compare &quot;How does the immune system differ in this tumour?&quot; with &quot;Among patients with this tumour type, is the share of <button type="button" class="term" data-def="A type of white blood cell of the adaptive immune system.">T cells</button> within 50 µm of tumour cells higher in those who responded to treatment than in those who did not?&quot; The second names the units, the groups, the quantity and the distance.</p>
+<p>The question then picks the method. Scale sets the resolution needed. The readout sets whether a chosen list of genes is enough or whether you need all of them. If a cheaper method answers the question, such as a stain for two proteins on many patients, use it <span class="tag general">general knowledge</span>.</p>
+<p>Separate <strong>confirmatory</strong> from <strong>exploratory</strong> aims. A confirmatory aim names its test in advance. An exploratory aim looks for patterns, which then need checking in new samples <span class="tag general">general knowledge</span>. Both are respectable. Presenting the second as the first is not.</p>
+<h2 id="replicates">Replicates</h2>
+<p>A <button type="button" class="term" data-def="A repeated measurement of the same kind.">replicate</button> is a repeated measurement. What it tells you depends on what was repeated.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Example</th>
+<th>What its spread shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><button type="button" class="term" data-def="An independent individual or sample, as opposed to a repeated measurement of the same one.">Biological replicate</button></td>
+<td>Another patient or animal</td>
+<td>How much individuals differ</td>
+</tr>
+<tr>
+<td><button type="button" class="term" data-def="A repeated measurement of the same biological material, showing how much the method varies.">Technical replicate</button></td>
+<td>Another section of the same block, or a second run</td>
+<td>How much the measurement process varies</td>
+</tr>
+<tr>
+<td>Neither: a sub-sample</td>
+<td>Another cell, spot or field of view in one section</td>
+<td>Variation within one specimen</td>
+</tr>
+</tbody>
+</table></div>
+<p>If your claim is about patients with a disease, only more patients tell you how general it is. Technical replicates show whether a method is stable, which matters when it is new to you, but they do not add individuals <span class="tag general">general knowledge</span>.</p>
+<p>The unit that is independently exposed to the condition is the <button type="button" class="term" data-def="The smallest thing that independently receives the condition being studied.">experimental unit</button>. If a drug is given to a cage of mice in their water, the cage is the unit, not the mouse <span class="tag general">general knowledge</span>.</p>
+<h2 id="pseudoreplication">Pseudoreplication</h2>
+<p><button type="button" class="term" data-def="Treating measurements from the same individual as if they were independent individuals.">Pseudoreplication</button> means treating measurements that are not independent as if they were<sup class="cite"><a href="#ref-lazic2010" aria-label="Reference 1">1</a></sup>. Cells from one person share genes, history and handling, so they are sub-samples of that person<sup class="cite"><a href="#ref-zimmerman2021" aria-label="Reference 2">2</a></sup>.</p>
+<p>It is not a rare mistake. A survey of one issue of Nature Neuroscience found pseudoreplication in 12% of papers and suspected it in a further 36% where reporting was too thin to tell<sup class="cite"><a href="#ref-lazic2010" aria-label="Reference 1">1</a></sup>.</p>
+<p>It matters because a statistical test uses the number of observations to judge how surprising a difference is. Count cells as independent and the test believes it has thousands of witnesses when it has a handful.</p>
+<ul>
+<li>For single-cell expression data, methods that ignore variation between biological replicates were shown to be prone to false discoveries, and some widely used ones could report hundreds of changed genes where there was no biological difference<sup class="cite"><a href="#ref-squair2021" aria-label="Reference 3">3</a></sup>.</li>
+<li>A second study documented highly inflated false positive rates, including with methods that treat the individual as a batch to be corrected away<sup class="cite"><a href="#ref-zimmerman2021" aria-label="Reference 2">2</a></sup>.</li>
+</ul>
+<p>Two common remedies:</p>
+<ol>
+<li><strong>Summarise per individual first.</strong> Add up or average within each person, then compare the people. For counts this is called <button type="button" class="term" data-def="Adding up counts from many cells of one individual, so that each individual gives one profile.">pseudobulk</button>.</li>
+<li><strong>Model the nesting.</strong> A <button type="button" class="term" data-def="A statistical model with terms for both the effects of interest and the grouping of observations, such as by individual.">mixed model</button> includes a term for the individual, so it knows which cells belong together.</li>
+</ol>
+<p>The two papers differ in emphasis. One study found that the relative performance of methods depends on how well they account for replicate variation<sup class="cite"><a href="#ref-squair2021" aria-label="Reference 3">3</a></sup>. The other found pseudobulk summing conservative and underpowered compared with a mixed model with a random effect for individual<sup class="cite"><a href="#ref-zimmerman2021" aria-label="Reference 2">2</a></sup>. Neither tested every spatial data type.</p>
+<p>Spatial data add a second layer: neighbouring cells or spots within one section tend to resemble each other. This <button type="button" class="term" data-def="The tendency of nearby locations to have more similar, or more different, values than locations picked at random.">spatial autocorrelation</button> means that even within a section the observations are not independent <span class="tag general">general knowledge</span>. <a href="35-spatial-statistics.html">Chapter 35</a> deals with it.</p>
+<h3 id="a-worked-count">A worked count</h3>
+<p>Invented data. <span class="tag teach">teaching example</span> Four disease patients and four controls each give one section with 5,000 cells. The share of cells that are T cells is:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Patient values</th>
+<th>Mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Disease</td>
+<td>12%, 18%, 9%, 15%</td>
+<td>13.5%</td>
+</tr>
+<tr>
+<td>Control</td>
+<td>8%, 11%, 7%, 10%</td>
+<td>9.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pool all cells, 20,000 per group, and a test of two proportions sees a difference of 4.5 points with a standard error of about 0.3 points. That is about 14 standard errors, which looks overwhelming.</p>
+<p>Now compare the eight patient values. The standard error of the difference is about 2.1 points, so the difference is about 2.1 standard errors. With so few patients, a Welch t test gives a two-sided p value of roughly 0.1.</p>
+<p>Same data, same difference. The first analysis answers &quot;do these two piles of cells differ?&quot; The second answers the question you asked: &quot;do patients with the disease differ from controls?&quot; The honest report is a suggestive difference that needs more patients.</p>
+<h3 id="try-it">Try it</h3>
+<p>The same trap can be measured. The simulator below invents studies in which disease and control patients are drawn from the same population, then analyses each study both ways. <span class="tag teach">teaching example</span></p>
+<div class="widget" data-widget="pseudorep">
+<h4>Try it: 2,000 studies in which the two groups do not differ</h4>
+<div class="sliders">
+<label>Patients per group <input type="range" min="3" max="20" step="1" value="4"><span class="num" data-patients></span></label>
+<label>Cells counted per patient <input type="range" min="50" max="5000" step="50" value="1000"><span class="num" data-cells></span></label>
+<label>How much patients differ (standard deviation, percentage points) <input type="range" min="0" max="6" step="0.5" value="3"><span class="num" data-spread></span></label>
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>Analysis</th><th>Studies reporting a difference at p below 0.05</th></tr></thead>
+<tbody></tbody>
+</table></div>
+<p class="bitlabel">Simulated teaching example: a cell type averaging 12% in both groups, so every reported difference is false. A sound test should report about 5% or fewer.</p>
+</div>
+<p>Three things to try:</p>
+<ol>
+<li>Add cells per patient. The pooled analysis gets <strong>more</strong> often wrong, because it grows more certain about differences that belong to individuals.</li>
+<li>Set the difference between patients to zero. Now cells really are interchangeable and pooling behaves. Real patients are not like this <span class="tag general">general knowledge</span>.</li>
+<li>Add patients while keeping patients different. The pooled analysis stays unreliable; only the analysis of one value per patient holds its error near 5%.</li>
+</ol>
+<details class="deeper"><summary>Go deeper: effective sample size</summary>
+<p>If each individual contributes <code>m</code> observations, and observations from one individual correlate with strength <code>r</code> (the <button type="button" class="term" data-def="A number describing how alike observations from the same group are, compared with observations from different groups.">intraclass correlation</button>), a standard approximation gives the number of independent observations that the data are worth <span class="tag general">general knowledge</span>:</p>
+<p><code>effective n = total observations / (1 + (m - 1) x r)</code></p>
+<p>With 8 patients, <code>m = 5000</code> and a small <code>r = 0.05</code>, the divisor is about 251, so 40,000 cells are worth about 160 independent ones. <span class="tag teach">teaching example</span> As <code>m</code> grows, the effective number approaches <code>number of individuals / r</code>, so extra cells stop helping. The formula assumes equal group sizes and one shared correlation, and it ignores spatial structure.</p>
+</details>
+<h2 id="choosing-regions">Choosing regions</h2>
+<p>Most spatial methods image or capture only part of a section, or only part of a block. Someone chooses that part, and the choice can create a result <span class="tag general">general knowledge</span>.</p>
+<ul>
+<li>A pathologist picks &quot;good-looking&quot; tumour in responders and whatever is left in non-responders.</li>
+<li>Regions are drawn around the immune cells you hope to study, then the study reports that immune cells are common.</li>
+<li>A <button type="button" class="term" data-def="The area the microscope captures in one image.">field of view</button> is moved after a first look at the stain you will analyse.</li>
+</ul>
+<p>Ways to limit <button type="button" class="term" data-def="A distortion caused by how samples or regions were chosen.">selection bias</button> <span class="tag general">general knowledge</span>:</p>
+<ol>
+<li>Write the selection rule before looking, in words another person could follow (&quot;the invasive margin, three fields spaced evenly along it&quot;).</li>
+<li>Choose using a different signal from the one you will test, such as H&amp;E rather than the marker of interest.</li>
+<li>Blind the chooser to the group.</li>
+<li>Sample at random or at regular spacing within a defined compartment.</li>
+<li>Record every region, including rejected ones and why.</li>
+</ol>
+<p>How much area is enough depends on how the tissue is organised. One study built a statistical framework, using a spatial transcriptomic atlas of healthy and tumour human tissues, to estimate the number and area of fields of view needed to identify all cell phenotypes, and then used imaging mass cytometry data to derive a measure of how spatially segregated a tissue is, which informs the design<sup class="cite"><a href="#ref-bost2023" aria-label="Reference 4">4</a></sup>. In plain terms: where cell types sit in separate patches, a few small fields can easily miss one <span class="tag general">general knowledge</span>.</p>
+<h2 id="batches-confounding-and-randomisation">Batches, confounding and randomisation</h2>
+<p>A <button type="button" class="term" data-def="A difference between measurements caused by how they were processed, such as day or reagent lot.">batch effect</button> is a difference caused by how samples were processed: reagent lot, person, day, instrument<sup class="cite"><a href="#ref-leek2010" aria-label="Reference 5">5</a></sup>. A factor is <button type="button" class="term" data-def="Two factors changing together so that their effects cannot be told apart.">confounded</button> with your condition when the two change together, so their effects cannot be separated. Batch effects are most dangerous when they line up with the outcome of interest, and then they can lead to wrong conclusions<sup class="cite"><a href="#ref-leek2010" aria-label="Reference 5">5</a></sup>. Confounded experiments also worsen the confusion of technical and biological variation in single-cell data<sup class="cite"><a href="#ref-hicks2018" aria-label="Reference 6">6</a></sup>.</p>
+<p>The classical tools apply directly to sequencing experiments: replication, <button type="button" class="term" data-def="Assigning samples to slides, positions or order by chance.">randomisation</button> and <button type="button" class="term" data-def="Arranging each batch to contain all the groups being compared.">blocking</button><sup class="cite"><a href="#ref-auer2010" aria-label="Reference 7">7</a></sup>.</p>
+<ul>
+<li><strong>Block</strong> what you know about. Put one sample of each group on every slide, and process every group on every day.</li>
+<li><strong>Randomise</strong> what remains: which patient goes on which slide, which position, which order.</li>
+<li><strong>Balance</strong> what you cannot randomise, such as age, sex, biopsy site and storage time, and record it.</li>
+</ul>
+<figure class="diagram">
+<svg viewBox="0 0 900 330" role="img" aria-labelledby="sd-t">
+<title id="sd-t">Two layouts of eight patients on four slides. In the confounded layout slides 1 and 2 hold only disease and slides 3 and 4 only control. In the balanced layout every slide holds one disease and one control section.</title>
+<g fill="#0b0f15" stroke="#93a0b3" stroke-width="1.5">
+<rect x="150" y="45" width="150" height="90" rx="8"/><rect x="330" y="45" width="150" height="90" rx="8"/><rect x="510" y="45" width="150" height="90" rx="8"/><rect x="690" y="45" width="150" height="90" rx="8"/>
+<rect x="150" y="195" width="150" height="90" rx="8"/><rect x="330" y="195" width="150" height="90" rx="8"/><rect x="510" y="195" width="150" height="90" rx="8"/><rect x="690" y="195" width="150" height="90" rx="8"/>
+</g>
+<g fill="#ff6bd0">
+<circle cx="190" cy="90" r="22"/><circle cx="260" cy="90" r="22"/><circle cx="370" cy="90" r="22"/><circle cx="440" cy="90" r="22"/>
+<circle cx="190" cy="240" r="22"/><circle cx="370" cy="240" r="22"/><circle cx="620" cy="240" r="22"/><circle cx="800" cy="240" r="22"/>
+</g>
+<g fill="#47d7ff">
+<rect x="528" y="68" width="44" height="44"/><rect x="598" y="68" width="44" height="44"/><rect x="708" y="68" width="44" height="44"/><rect x="778" y="68" width="44" height="44"/>
+<rect x="238" y="218" width="44" height="44"/><rect x="418" y="218" width="44" height="44"/><rect x="528" y="218" width="44" height="44"/><rect x="708" y="218" width="44" height="44"/>
+</g>
+<g text-anchor="middle" font-size="15" style="fill:#0b0f15">
+<text x="190" y="95" style="fill:#0b0f15">D1</text><text x="260" y="95" style="fill:#0b0f15">D2</text><text x="370" y="95" style="fill:#0b0f15">D3</text><text x="440" y="95" style="fill:#0b0f15">D4</text>
+<text x="550" y="95" style="fill:#0b0f15">C1</text><text x="620" y="95" style="fill:#0b0f15">C2</text><text x="730" y="95" style="fill:#0b0f15">C3</text><text x="800" y="95" style="fill:#0b0f15">C4</text>
+<text x="190" y="245" style="fill:#0b0f15">D1</text><text x="260" y="245" style="fill:#0b0f15">C3</text><text x="370" y="245" style="fill:#0b0f15">D4</text><text x="440" y="245" style="fill:#0b0f15">C1</text>
+<text x="550" y="245" style="fill:#0b0f15">C4</text><text x="620" y="245" style="fill:#0b0f15">D2</text><text x="730" y="245" style="fill:#0b0f15">C2</text><text x="800" y="245" style="fill:#0b0f15">D3</text>
+</g>
+<g text-anchor="middle" font-size="15">
+<text x="225" y="35">slide 1, week 1</text><text x="405" y="35">slide 2, week 1</text><text x="585" y="35">slide 3, week 2</text><text x="765" y="35">slide 4, week 2</text>
+<text x="225" y="185">slide 1, week 1</text><text x="405" y="185">slide 2, week 1</text><text x="585" y="185">slide 3, week 2</text><text x="765" y="185">slide 4, week 2</text>
+<text x="70" y="95">Confounded</text><text x="70" y="245">Balanced</text>
+<text x="450" y="315">D (circle) = disease patient. C (square) = control patient.</text>
+</g>
+</svg>
+<figcaption>The same eight patients and four slides. In the top layout, disease cannot be told apart from slide or week. In the bottom layout, each slide holds one of each, in random pairing and position.</figcaption>
+</figure>
+<p>Handling counts as batch too. Post-mortem interval changes the levels of many genes in a tissue-specific manner; the authors of one study report that this confounding can be reduced by including suitable <button type="button" class="term" data-def="A recorded variable, such as age or delay time, included in an analysis to account for its effect.">covariates</button> in the model<sup class="cite"><a href="#ref-ferreira2018" aria-label="Reference 8">8</a></sup>. A covariate can only be adjusted for if it was recorded and if it is not identical to the group.</p>
+<p>Software for batch correction cannot rescue a fully confounded design. If every disease sample ran on Monday and every control on Friday, removing the Monday to Friday difference also removes the disease difference <span class="tag general">general knowledge</span>.</p>
+<h2 id="worked-example-a-confounded-plan-and-a-fixed-one">Worked example: a confounded plan and a fixed one</h2>
+<p>Everything here is invented. <span class="tag teach">teaching example</span></p>
+<p><strong>The plan as first drafted.</strong> A team compares inflamed and healthy colon, four people each. Inflamed samples are surgical resections from hospital A, stored as FFPE blocks for four years. Healthy samples are fresh endoscopic biopsies from hospital B. Slides 1 and 2 take the inflamed samples in March; slides 3 and 4 take the controls in June with a new reagent lot.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Inflamed</th>
+<th>Healthy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hospital</td>
+<td>A</td>
+<td>B</td>
+</tr>
+<tr>
+<td>Collection</td>
+<td>Resection</td>
+<td>Biopsy</td>
+</tr>
+<tr>
+<td>Preservation</td>
+<td>Old FFPE</td>
+<td>Fresh</td>
+</tr>
+<tr>
+<td>Slides</td>
+<td>1, 2</td>
+<td>3, 4</td>
+</tr>
+<tr>
+<td>Month and lot</td>
+<td>March, lot 1</td>
+<td>June, lot 2</td>
+</tr>
+</tbody>
+</table></div>
+<p>Suppose the result is that stress-response genes are 3 times higher in inflamed tissue. Inflammation could do that. So could surgery, waiting time, fixation, storage or the reagent lot. No analysis can choose between them, because every one of those differs between exactly the same two sets of samples.</p>
+<p><strong>The fixed plan.</strong></p>
+<ol>
+<li>Use one hospital, or take both groups from both hospitals.</li>
+<li>Take both groups by the same procedure and preserve them the same way, with matched storage times.</li>
+<li>Put one inflamed and one healthy section on each of the four slides, paired and placed at random.</li>
+<li>Use one reagent lot; if two are needed, give each lot equal numbers of both groups.</li>
+<li>Have the pathologist choose regions without knowing group, as far as the tissue allows (inflammation is often visible; say so).</li>
+<li>Name the primary readout and the per-person analysis in advance.</li>
+</ol>
+<p>If matching is impossible, say what is confounded and narrow the claim. &quot;These inflamed resections differ from these biopsies&quot; is true. &quot;Inflammation raises these genes&quot; is not yet supported.</p>
+<h2 id="controls">Controls</h2>
+<p>A <button type="button" class="term" data-def="A sample or probe with a known expected result, used to detect failure or provide a comparison.">control</button> is a sample or probe whose result you know in advance, so that it can expose a failure <span class="tag general">general knowledge</span>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Biological comparison group</td>
+<td>What does this tissue look like without the condition?</td>
+</tr>
+<tr>
+<td>Positive control tissue or gene</td>
+<td>Can the assay detect what is surely there?</td>
+</tr>
+<tr>
+<td>Negative control probes, blank barcodes or isotype antibodies</td>
+<td>How much signal arises by mistake?</td>
+</tr>
+<tr>
+<td>No-probe or no-primary-antibody section</td>
+<td>How bright is the tissue by itself?</td>
+</tr>
+<tr>
+<td>Reference sample repeated in every batch</td>
+<td>Did the runs behave alike?</td>
+</tr>
+</tbody>
+</table></div>
+<p>A repeated reference sample, such as one core on every slide, costs space but turns batch effects from a guess into a measurement <span class="tag general">general knowledge</span>.</p>
+<h2 id="power">Power</h2>
+<p><button type="button" class="term" data-def="The probability that a study detects an effect of a given size when the effect is real.">Power</button> is the chance that a study detects an effect of a given size, if the effect is real. It depends on the effect size, the variation between individuals, the number of individuals, the error you tolerate and how many tests you run <span class="tag general">general knowledge</span>.</p>
+<p>For spatial studies it also depends on what is looked for and how the tissue is arranged. One group set out many parameters relevant to a properly powered spatial study and built simulated tissues to explore power. They note that a universal predictor of sampling needs is out of reach, because the number of relevant spatial features is unknown and spatial analysis is complex; their framework is exploratory<sup class="cite"><a href="#ref-baker2023" aria-label="Reference 9">9</a></sup>. For single-cell (not specifically spatial) comparisons, one group published power estimates across a range of designs under a mixed model<sup class="cite"><a href="#ref-zimmerman2021" aria-label="Reference 2">2</a></sup>.</p>
+<p>A practical route <span class="tag general">general knowledge</span>:</p>
+<ol>
+<li>Name one primary quantity.</li>
+<li>Get its variation between individuals from pilot or public data of the same tissue and platform.</li>
+<li>State the smallest difference worth knowing about.</li>
+<li>Calculate or simulate, varying the number of individuals and the area per individual.</li>
+<li>Report the assumptions. A pilot of three samples gives a very rough estimate of variation.</li>
+</ol>
+<p>There is no safe universal number such as &quot;three per group&quot;.</p>
+<h2 id="cost-trade-offs">Cost trade-offs</h2>
+<p>A fixed budget can be spent on more individuals, more area per individual, more genes or more depth. Invented illustration, with a budget of 16 equal units and one unit per standard capture area. <span class="tag teach">teaching example</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Design</th>
+<th>Strength</th>
+<th>Weakness</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>2 patients per group, 4 areas each</td>
+<td>Detailed view of each patient</td>
+<td>Hardly any information on variation between people</td>
+</tr>
+<tr>
+<td>B</td>
+<td>8 patients per group, 1 area each</td>
+<td>Best view of differences between people</td>
+<td>Little within-patient coverage; small areas may miss structures</td>
+</tr>
+<tr>
+<td>C</td>
+<td>4 per group, 2 areas each</td>
+<td>Compromise</td>
+<td>Neither extreme</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a claim about groups of people, extra individuals usually buy more than extra area, once each section is large enough to measure the quantity reliably <span class="tag general">general knowledge</span>. For mapping the anatomy of one organ, the opposite can hold.</p>
+<p>A staged design often stretches money: a broad, expensive method on a few samples to find candidates, then a targeted, cheaper one on many new samples, for example on a <button type="button" class="term" data-def="A single block holding many small cores of tissue from different specimens.">tissue microarray</button> <span class="tag general">general knowledge</span>. The second stage must use different individuals if it is to count as a test.</p>
+<h2 id="metadata-ethics-and-consent">Metadata, ethics and consent</h2>
+<p><strong>Metadata</strong> are data about the data. Without them a shared dataset cannot be checked or reused. The MITI guideline (Minimum Information about highly multiplexed Tissue Imaging) sets out a standard for images of this kind and for histology<sup class="cite"><a href="#ref-schapiro2022" aria-label="Reference 10">10</a></sup>. Whatever the method, record at least <span class="tag general">general knowledge</span>:</p>
+<ul>
+<li>donor or animal identifier (coded), group, age, sex and relevant clinical facts;</li>
+<li>collection method, times, preservation and storage;</li>
+<li>block, section, slide, position, region and the rule used to choose it;</li>
+<li>reagent lots, panel version, instrument, operator, date;</li>
+<li>software versions and parameters.</li>
+</ul>
+<p>Keep one table with one row per section, filled in as you go.</p>
+<p><strong>Human tissue</strong> needs permission before it is used. The World Medical Association's Declaration of Helsinki is a widely cited statement of ethical principles for research on human participants<sup class="cite"><a href="#ref-wma2025" aria-label="Reference 11">11</a></sup>. National law and your institution decide the actual requirements. Ask <span class="tag general">general knowledge</span>:</p>
+<ol>
+<li>Has an ethics committee or review board approved this use?</li>
+<li>Does the consent cover this kind of analysis, genetic information, sharing and commercial partners?</li>
+<li>Can donors withdraw, and what happens to their data then?</li>
+<li>Who may access the raw files, and under what agreement?</li>
+</ol>
+<p>Removing names does not make molecular data anonymous. Surnames have been recovered from some publicly shared personal genomes using Y chromosome markers and genealogy databases<sup class="cite"><a href="#ref-gymrek2013" aria-label="Reference 12">12</a></sup>. A study also showed that genotypes predicted from gene expression data could identify individuals in large populations<sup class="cite"><a href="#ref-schadt2012" aria-label="Reference 13">13</a></sup>. Neither study used spatial data, but spatial experiments produce expression values and often sequence reads, so plan controlled access for human data <span class="tag general">general knowledge</span>.</p>
+<p>For how to carry out the comparison itself, see <a href="55-comparing-conditions.html">comparing conditions</a>.</p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;We analysed 100,000 cells, so n is large.&quot;</strong> <code>n</code> is the number of independent units.</li>
+<li><strong>&quot;Two sections per patient doubles the sample size.&quot;</strong> They are technical or sub-samples.</li>
+<li><strong>&quot;We will correct the batch effect later.&quot;</strong> Not if batch and group are the same thing.</li>
+<li><strong>&quot;Randomising and balancing are the same.&quot;</strong> Balancing arranges known factors; randomising protects against unknown ones.</li>
+<li><strong>&quot;A non-significant result shows no difference.&quot;</strong> With low power it shows little either way.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Six mice, three per group, ten fields of view each. What is n per group for a claim about mice?</summary>
+<p>Three. The 30 fields per group improve each mouse's estimate but add no mice.</p>
+</details>
+<details class="answer"><summary>2. All controls are on one slide and all cases on another. Can batch correction fix it?</summary>
+<p>No. Slide and group are identical, so their effects cannot be separated from these data.</p>
+</details>
+<details class="answer"><summary>3. Why choose regions on H&E and not on the marker you will test?</summary>
+<p>Choosing on the tested signal builds the answer into the sample.</p>
+</details>
+<details class="answer"><summary>4. A colleague proposes pooling all cells and testing each gene. What do you suggest?</summary>
+<p>Summarise per individual (pseudobulk) or use a mixed model with the individual included.</p>
+</details>
+<details class="answer"><summary>5. A dataset has donor names removed. Is it safe to post the raw reads openly?</summary>
+<p>Not necessarily. Genetic information can identify people. Follow the consent and use controlled access.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Sources were checked at abstract level, except the MITI guideline, which has no abstract and whose text was read. For the Declaration of Helsinki only the publication record was checked, and its clauses are not quoted.</li>
+<li>The simulator is simplified: it treats each patient value as roughly normally distributed and ignores spatial structure within a section. It does not estimate power for a real study.</li>
+<li>No sample size recommendation for any particular platform or tissue is given, because none was verified.</li>
+<li>Law on consent and data protection differs between countries and is not covered.</li>
+<li>Longitudinal, paired and multi-factor designs are not treated in detail.</li>
+<li>Choosing between platforms is the subject of <a href="53-choosing-reading.html">chapter 53</a>.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-lazic2010">Lazic SE (2010). The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?. <i>BMC Neuroscience 11:5</i>. <a href="https://doi.org/10.1186/1471-2202-11-5">10.1186/1471-2202-11-5</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-zimmerman2021">Zimmerman KD, Espeland MA, Langefeld CD (2021). A practical solution to pseudoreplication bias in single-cell studies. <i>Nature Communications 12:738</i>. <a href="https://doi.org/10.1038/s41467-021-21038-1">10.1038/s41467-021-21038-1</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-squair2021">Squair JW, Gautier M, Kathe C, et al., Courtine G (2021). Confronting false discoveries in single-cell differential expression. <i>Nature Communications 12:5692</i>. <a href="https://doi.org/10.1038/s41467-021-25960-2">10.1038/s41467-021-25960-2</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-bost2023">Bost P, Schulz D, Engler S, Wasserfall C, Bodenmiller B (2023). Optimizing multiplexed imaging experimental design through tissue spatial segregation estimation. <i>Nature Methods 20:418</i>. <a href="https://doi.org/10.1038/s41592-022-01692-z">10.1038/s41592-022-01692-z</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-leek2010">Leek JT, Scharpf RB, Bravo HC, et al., Irizarry RA (2010). Tackling the widespread and critical impact of batch effects in high-throughput data. <i>Nature Reviews Genetics 11:733</i>. <a href="https://doi.org/10.1038/nrg2825">10.1038/nrg2825</a><span class="how">Peer-reviewed review. Checked against the PubMed abstract.</span></li>
+<li id="ref-hicks2018">Hicks SC, Townes FW, Teng M, Irizarry RA (2018). Missing data and technical variability in single-cell RNA-sequencing experiments. <i>Biostatistics 19:562</i>. <a href="https://doi.org/10.1093/biostatistics/kxx053">10.1093/biostatistics/kxx053</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-auer2010">Auer PL, Doerge RW (2010). Statistical design and analysis of RNA sequencing data. <i>Genetics 185:405</i>. <a href="https://doi.org/10.1534/genetics.110.114983">10.1534/genetics.110.114983</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-ferreira2018">Ferreira PG, Muñoz-Aguirre M, Reverter F, et al., Guigó R (2018). The effects of death and post-mortem cold ischemia on human tissue transcriptomes. <i>Nature Communications 9:490</i>. <a href="https://doi.org/10.1038/s41467-017-02772-x">10.1038/s41467-017-02772-x</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-baker2023">Baker EAG, Schapiro D, Dumitrascu B, Vickovic S, Regev A (2023). In silico tissue generation and power analysis for spatial omics. <i>Nature Methods 20:424</i>. <a href="https://doi.org/10.1038/s41592-023-01766-6">10.1038/s41592-023-01766-6</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-schapiro2022">Schapiro D, Yapp C, Sokolov A, et al., Sorger PK (2022). MITI minimum information guidelines for highly multiplexed tissue images. <i>Nature Methods 19:262</i>. <a href="https://doi.org/10.1038/s41592-022-01415-4">10.1038/s41592-022-01415-4</a><span class="how">Peer-reviewed. No abstract; checked against the PubMed Central full text.</span></li>
+<li id="ref-wma2025">World Medical Association (2025). World Medical Association Declaration of Helsinki: ethical principles for medical research involving human participants. <i>JAMA 333:71</i>. <a href="https://doi.org/10.1001/jama.2024.21972">10.1001/jama.2024.21972</a><span class="how">Official statement. Publication record checked in PubMed; no abstract, text not read.</span></li>
+<li id="ref-gymrek2013">Gymrek M, McGuire AL, Golan D, Halperin E, Erlich Y (2013). Identifying personal genomes by surname inference. <i>Science 339:321</i>. <a href="https://doi.org/10.1126/science.1229566">10.1126/science.1229566</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-schadt2012">Schadt EE, Woo S, Hao K (2012). Bayesian method to predict individual SNP genotypes from gene expression data. <i>Nature Genetics 44:603</i>. <a href="https://doi.org/10.1038/ng.2248">10.1038/ng.2248</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="11-tissue-handling.html">Previous: 11. Tissue handling</a><a href="13-smfish.html">Next: 13. From smFISH to combinatorial barcodes</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Cyclic immunofluorescence · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li aria-current="page"><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Cyclic immunofluorescence</h1>
+<p class="lede">A fluorescence microscope can separate only a few colours at once, but it takes dozens of proteins to tell apart the cell types in a tissue section. Cyclic methods stain a few proteins, take pictures, remove the signal and repeat on the same section until the list is complete.</p>
+<p class="meta">Chapter 22. Reading time about 17 minutes. Helpful first: <a href="05-microscopy.html">microscopy and fluorescence</a> and <a href="04-molecules.html">the molecules</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain how an antibody makes one protein visible, and why only a few can be seen at once.</li>
+<li>Compare t-CyCIF, CODEX (PhenoCycler), 4i and IBEX by how they add and remove signal.</li>
+<li>Work out the number of imaging cycles for a given antibody panel.</li>
+<li>Describe how an antibody is validated before its signal is trusted.</li>
+<li>Recognise two main image artefacts: spectral bleed and poor registration.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="antibodies-briefly">Antibodies, briefly</h2>
+<p>An <button type="button" class="term" data-def="An immune protein that binds a particular target, used in the laboratory to mark proteins.">antibody</button> is a protein made by the immune system that binds one particular target. The small part of the target that it recognises is the <button type="button" class="term" data-def="The small part of a target that an antibody binds.">epitope</button>. In <strong>immunofluorescence</strong> a researcher attaches a fluorescent dye to the antibody, lets it bind in a tissue section, and photographs where the light comes from. <span class="tag general">general knowledge</span></p>
+<p>There are two layouts. In <strong>direct</strong> staining the dye sits on the antibody that binds the target. In <strong>indirect</strong> staining an unlabelled <strong>primary antibody</strong> binds the target, and a dye-carrying <strong>secondary antibody</strong> then binds the primary. Indirect staining gives a stronger signal, but the secondary recognises the animal species the primary was raised in, so primaries used together usually have to come from different species. <span class="tag general">general knowledge</span></p>
+<p>Two limits follow. Dyes have broad, overlapping colour ranges, so a conventional microscope typically separates about four of them, one of which is often used for a DNA stain that marks nuclei. And the supply of suitable species combinations is small. <span class="tag general">general knowledge</span> A panel of 40 proteins cannot be read in one picture this way.</p>
+<h2 id="the-idea-stain-image-remove-repeat">The idea: stain, image, remove, repeat</h2>
+<p>Time can stand in for colour. Each <strong>cycle</strong> adds a few labelled reagents, images them, then destroys or removes the signal. The DNA stain is present in every cycle, so that the pictures can later be laid exactly on top of one another.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 270" role="img" aria-labelledby="cif-t">
+<title id="cif-t">A loop of add labels, image and remove signal, repeated on one section, followed by registration into a stack of image layers.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><rect x="20" y="70" width="170" height="64" rx="8"/><rect x="250" y="70" width="170" height="64" rx="8"/><rect x="480" y="70" width="170" height="64" rx="8"/><rect x="710" y="70" width="170" height="64" rx="8"/></g>
+<g stroke="#47d7ff" stroke-width="2" fill="none"><path d="M190 102H244M236 95l9 7-9 7"/><path d="M420 102H474M466 95l9 7-9 7"/><path d="M565 70V45H105V63M98 55l7 9 7-9"/><path d="M650 102H704M696 95l9 7-9 7"/></g>
+<g text-anchor="middle" font-size="15"><text x="105" y="98">1. add labels</text><text x="105" y="120">3 targets + DNA</text><text x="335" y="98">2. image</text><text x="335" y="120">4 channels</text><text x="565" y="98">3. remove signal</text><text x="565" y="120">bleach or strip</text><text x="795" y="98">4. register</text><text x="795" y="120">by DNA stain</text><text x="335" y="30">next cycle, same section</text></g>
+<g fill="#0b0f15" stroke-width="2"><rect x="270" y="160" width="190" height="56" stroke="#47d7ff"/><rect x="310" y="178" width="190" height="56" stroke="#ffd84a"/><rect x="350" y="196" width="190" height="56" stroke="#6ee7a0"/></g>
+<g font-size="14"><text x="364" y="229">layer from cycle 3</text><text x="570" y="190">one image layer per target</text><text x="570" y="214">per cell: a list of intensities</text></g>
+</svg>
+<figcaption>One section passes through the loop many times. The layers are aligned afterwards.</figcaption>
+</figure>
+<p>The number of cycles is simple arithmetic. Suppose each cycle reads three antibodies plus one DNA stain, and the panel has 36 antibodies. You need <code>36 / 3 = 12</code> cycles. If one cycle takes a day, that is 12 days for one batch of slides. <span class="tag teach">teaching example</span> Real timings depend heavily on the method, the imaged area and how much is automated.</p>
+<p>The number of targets read from one sample is called its <button type="button" class="term" data-def="The number of different targets measured in one experiment.">plex</button>. A 40-plex image has 40 targets.</p>
+<div class="stagebox hero" data-scene="cycles" data-label="A tissue section stained, imaged and bleached over three cycles, with the three images side by side at the end">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">Stain, image, remove, repeat, then line the pictures up.</p>
+</div>
+<h2 id="four-ways-to-run-the-cycle">Four ways to run the cycle</h2>
+<p>The methods differ mainly in where the label is and how it is made to go away.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>What happens in a cycle</th>
+<th>Reported scale</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>t-CyCIF</td>
+<td>Stain with dye-labelled antibodies, image, bleach the dyes chemically</td>
+<td>Up to 60-plex on FFPE sections<sup class="cite"><a href="#ref-lin2018" aria-label="Reference 1">1</a></sup></td>
+<td>Uses conventional microscopes</td>
+</tr>
+<tr>
+<td>CODEX / PhenoCycler</td>
+<td>All antibodies bound once; dye-labelled DNA strands added and stripped off</td>
+<td>Up to 60 markers<sup class="cite"><a href="#ref-black2021" aria-label="Reference 2">2</a></sup></td>
+<td>Needs DNA-conjugated antibodies</td>
+</tr>
+<tr>
+<td>4i</td>
+<td>Indirect staining, image, remove antibodies</td>
+<td>40-plex<sup class="cite"><a href="#ref-gut2018" aria-label="Reference 3">3</a></sup></td>
+<td>Shown from millimetre to nanometre scale</td>
+</tr>
+<tr>
+<td>IBEX</td>
+<td>Stain, image, bleach with a borohydride chemical</td>
+<td>More than 65 parameters<sup class="cite"><a href="#ref-radtke2020" aria-label="Reference 4">4</a></sup></td>
+<td>Open method, commercial antibodies</td>
+</tr>
+</tbody>
+</table></div>
+<p>The scale column gives what each source reports. The values come from different tissues, panels and years, so they are not a ranking.</p>
+<h3 id="t-cycif">t-CyCIF</h3>
+<p><strong>Tissue-based cyclic immunofluorescence</strong> (t-CyCIF) works on <button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button> sections, the form in which hospitals usually store tissue<sup class="cite"><a href="#ref-lin2018" aria-label="Reference 1">1</a></sup>. In the published implementation each cycle stains three antigens (targets) and a DNA dye and images four channels. The dyes are then inactivated with hydrogen peroxide at high pH under white light, for one hour at room temperature. Before the first cycle, a round with secondary antibodies alone followed by bleaching reduces <button type="button" class="term" data-def="Light emitted by the sample itself without any added label.">autofluorescence</button> (light that tissue gives off by itself) and unspecific binding<sup class="cite"><a href="#ref-lin2018" aria-label="Reference 1">1</a></sup>.</p>
+<p>The authors report that the ratio of signal to background often <em>rose</em> with cycle number, because background fell with repeated bleaching. They also tested tissue loss over 10 cycles on a tissue microarray, a slide holding many small cores. Among four example cores, the fall in cell number ranged from about 2% to what the authors call an unusually high 46%<sup class="cite"><a href="#ref-lin2018" aria-label="Reference 1">1</a></sup>. Loss can differ greatly between samples, so measure it on your own material.</p>
+<h3 id="codex-now-sold-as-phenocycler">CODEX, now sold as PhenoCycler</h3>
+<p><strong>Co-detection by indexing</strong> (CODEX) separates binding from reading. Every antibody carries its own short DNA tag, a barcode, and all antibodies are applied to the section together. The first version revealed the tags a few at a time by extending DNA in place with fluorescent building blocks, and was used on normal and autoimmune mouse spleens<sup class="cite"><a href="#ref-goltsev2018" aria-label="Reference 5">5</a></sup>. The later protocol instead cycles dye-carrying DNA strands that pair with the tags, called <strong>reporters</strong>: add, image, strip off, add the next set. It covers both FFPE and fresh-frozen tissue<sup class="cite"><a href="#ref-black2021" aria-label="Reference 2">2</a></sup>.</p>
+<p>Because the antibodies stay bound, only the small reporters move in and out. The protocol's authors state that their washing, hybridisation and stripping steps did not reduce marker intensity or damage tissue shape, citing their own earlier test<sup class="cite"><a href="#ref-black2021" aria-label="Reference 2">2</a></sup>. The price is paid up front: antibodies have to be coupled to DNA and checked after coupling. Akoya Biosciences sells an instrument and reagent line based on this approach under the name PhenoCycler. <span class="tag general">general knowledge</span></p>
+<h3 id="4i">4i</h3>
+<p><strong>Iterative indirect immunofluorescence imaging</strong> (4i) uses indirect staining over repeated rounds. It was shown to give 40-plex readouts, capturing tissue-scale context as well as organelles and other structures inside cells<sup class="cite"><a href="#ref-gut2018" aria-label="Reference 3">3</a></sup>. After imaging, the antibodies are washed off with an elution buffer so that the next set can bind. <span class="tag general">general knowledge</span> Its appeal is that unmodified antibodies work. Its risks are incomplete removal, so that an old signal carries into a later cycle, and epitopes that change under repeated treatment. <span class="tag general">general knowledge</span></p>
+<h3 id="ibex">IBEX</h3>
+<p><strong>Iterative bleaching extends multiplexity</strong> (IBEX) repeats antibody labelling, imaging and chemical bleaching on one section. Its authors report more than 65 parameters without physical degradation of the section, using various conventional microscopes<sup class="cite"><a href="#ref-radtke2020" aria-label="Reference 4">4</a></sup>. In the manual protocol, 15 minutes in 1 mg/ml lithium borohydride removed the signal of a listed set of dyes<sup class="cite"><a href="#ref-radtke2022" aria-label="Reference 6">6</a></sup>. The list matters: a dye that does not bleach cannot be used early in the schedule. The protocol also provides antibody lists, tissue panels and alignment software<sup class="cite"><a href="#ref-radtke2022" aria-label="Reference 6">6</a></sup>.</p>
+<details class="deeper"><summary>Go deeper: why the order of a panel matters</summary>
+<p>A cyclic panel is a schedule, not just a list. Several constraints act on the order. <span class="tag general">general knowledge</span></p>
+<ul>
+<li>Some epitopes weaken after repeated chemical treatment, so fragile targets go early.</li>
+<li>Dim markers are placed in channels and cycles with low background. Since background can fall with cycle number, as t-CyCIF reported<sup class="cite"><a href="#ref-lin2018" aria-label="Reference 1">1</a></sup>, a later cycle is sometimes the better place.</li>
+<li>Two antibodies whose targets sit very close can block each other, which is called <strong>steric hindrance</strong>.</li>
+<li>A dye that bleaches slowly can leave residue, so it should not be followed by a dim marker in the same channel.</li>
+<li>With indirect staining, a left-over primary can catch the next round's secondary.</li>
+</ul>
+<p>A useful habit is to image once after removal and before the next stain. That picture shows what is left over. Repeating one marker early and late shows how much its signal changed.</p>
+</details>
+<h2 id="related-methods-that-are-not-cyclic">Related methods that are not cyclic</h2>
+<p>Imaging mass cytometry and multiplexed ion beam imaging (MIBI) also use antibodies, but tag them with metals and read the metals by mass instead of by light. All tags are read without staining cycles. MIBI was described as able to analyse up to 100 targets, and its first paper showed ten labels on FFPE breast tumour sections<sup class="cite"><a href="#ref-angelo2014" aria-label="Reference 7">7</a></sup>. These methods are the subject of <a href="23-imc-mibi.html">chapter 23</a>.</p>
+<h2 id="is-the-antibody-telling-the-truth">Is the antibody telling the truth?</h2>
+<p>Every method in this chapter measures where antibodies are, not where proteins are. The two agree only if each antibody is specific and sensitive enough under the exact conditions used.</p>
+<p>An international working group proposed five &quot;pillars&quot; of validation, to be applied separately for each use<sup class="cite"><a href="#ref-uhlen2016" aria-label="Reference 8">8</a></sup>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Pillar</th>
+<th>The question it asks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Genetic</td>
+<td>Does the signal vanish when the gene is knocked out or turned down?</td>
+</tr>
+<tr>
+<td>Orthogonal</td>
+<td>Does it agree with a method that does not use antibodies?</td>
+</tr>
+<tr>
+<td>Independent antibodies</td>
+<td>Does a second antibody to a different epitope give the same pattern?</td>
+</tr>
+<tr>
+<td>Tagged protein</td>
+<td>Does it match a version of the protein carrying a known label?</td>
+</tr>
+<tr>
+<td>Capture then mass spectrometry</td>
+<td>What does the antibody actually pull out?</td>
+</tr>
+</tbody>
+</table></div>
+<p>The group suggested at least one pillar as the minimum for calling an antibody validated for a given application<sup class="cite"><a href="#ref-uhlen2016" aria-label="Reference 8">8</a></sup>. A test in a western blot, where proteins are unfolded on a membrane, says little about fixed tissue. <span class="tag general">general knowledge</span></p>
+<p>Multiplexing adds work. A Perspective on these methods notes that each antibody has to be checked alone and then within the whole panel, that this can take weeks or months for a complex panel on a new tissue, and that antibody databases do not report multiplexing issues such as epitope stability and steric hindrance<sup class="cite"><a href="#ref-hickey2022" aria-label="Reference 9">9</a></sup>.</p>
+<p>In practice, look for the following. <span class="tag general">general knowledge</span></p>
+<ul>
+<li>A <strong>positive control</strong> tissue known to express the target, and a <strong>negative control</strong> known not to.</li>
+<li>The right place in the cell: a nuclear protein should look nuclear.</li>
+<li>Sensible combinations: many cells positive for two markers that should never occur together suggest a problem.</li>
+<li>A titration, meaning a series of dilutions, to find the concentration that best separates signal from background.</li>
+<li>Comparison of the antibody before and after any chemical coupling.</li>
+</ul>
+<h2 id="spectral-bleed">Spectral bleed</h2>
+<p>A dye's light does not stop at the edge of its filter. Light from one dye that is recorded in a neighbouring channel is called <strong>bleed-through</strong>, an effect of <button type="button" class="term" data-def="Overlap between the colour ranges of dyes, which lets signal from one appear in another's channel.">spectral overlap</button>. <span class="tag general">general knowledge</span></p>
+<p>Suppose channel B records 5% of whatever channel A emits. A cell reads 4,000 in channel A for a bright marker and carries none of marker B. Channel B still reads <code>0.05 × 4000 = 200</code>. If true positives for B read around 300, that false 200 is hard to tell apart from them. <span class="tag teach">teaching example</span></p>
+<p>Defences are: put markers that occur in the same cells into well separated channels or different cycles; avoid placing a dim marker next to a very bright one; image single-dye controls and subtract the measured fraction, a step called <strong>compensation</strong> or <strong>unmixing</strong>. <span class="tag general">general knowledge</span> Autofluorescence is a related problem, often strong in FFPE tissue. A cycle imaged with no reporter, a blank cycle, records it so that it can be subtracted. <span class="tag general">general knowledge</span></p>
+<h2 id="registration">Registration</h2>
+<p><strong>Registration</strong> means moving and, if needed, warping images so that the same point of tissue falls on the same pixel. Between cycles the slide is moved or re-mounted, and the tissue can shift or deform. Large sections add a second problem: they are photographed as many overlapping tiles that have to be <strong>stitched</strong> into one picture. <span class="tag general">general knowledge</span></p>
+<p>ASHLAR is an open-source Python tool that stitches and registers cycles together and writes whole-slide images in the OME-TIFF format<sup class="cite"><a href="#ref-muhlich2022" aria-label="Reference 10">10</a></sup>. It is one part of larger pipelines, which <a href="47-mcmicro.html">chapter 47</a> covers.</p>
+<p>Why it matters: suppose a pixel is 0.5 µm and one cycle is offset by 10 pixels, which is 5 µm. A lymphocyte is only several micrometres across, so a marker from that cycle would be assigned to a neighbouring cell. <span class="tag teach">teaching example</span> To check, overlay the DNA stain of the first and last cycles in two colours. Coloured fringes show misalignment, and nuclei present in only one show tissue loss. <span class="tag general">general knowledge</span></p>
+<h2 id="from-images-to-cells">From images to cells</h2>
+<p>After registration the usual steps are these. <span class="tag general">general knowledge</span></p>
+<ol>
+<li>Correct background and uneven illumination.</li>
+<li>Find nuclei and cell outlines (<button type="button" class="term" data-def="Deciding which pixels or molecules belong to which cell.">segmentation</button>, see <a href="31-segmentation.html">chapter 31</a>).</li>
+<li>Average each marker over each cell, giving a table of cells by proteins.</li>
+<li>Group cells and name the groups from their marker combinations.</li>
+<li>Study which types sit next to which.</li>
+</ol>
+<p>Step 4 differs from RNA analysis. There are tens of features, not thousands, and each was chosen in advance. A cell type with no distinguishing marker in the panel cannot be identified. Intensities are relative: twice the brightness does not guarantee twice the protein, and values from separately stained batches need care before they are compared. <span class="tag general">general knowledge</span></p>
+<p>Spill-over between cells is a further trap. In dense lymphoid tissue the membrane of one cell lies against the next, so the measured average of a cell can include its neighbour's signal. <span class="tag general">general knowledge</span></p>
+<p>A small panel decision shows how this plays out. Suppose a study asks which T cells sit next to tumour cells. It needs at least a marker for tumour cells, markers that separate the T cell subsets of interest, a few markers for common neighbours so that they are not mistaken for T cells, a membrane or nuclear stain to help segmentation, and any state markers the question requires. Listing these before buying antibodies shows which ones the conclusion depends on, and those deserve the strictest validation. <span class="tag teach">teaching example</span></p>
+<h2 id="worked-example-phenotyping-cells-in-colorectal-cancer">Worked example: phenotyping cells in colorectal cancer</h2>
+<p>This was run on a published table of measurements from colorectal cancer tissue microarrays<sup class="cite"><a href="#ref-schurch2020" aria-label="Reference 11">11</a></sup>: 258,385 cells from 140 tissue cores of 35 patients, each with the average intensity of every antibody. The data are shared under CC BY 4.0. The script is <code>examples/05_codex_phenotyping.py</code>; segmentation had already been done by the authors.</p>
+<p><strong>1. Choose markers.</strong> 17 antibodies that mark cell lineage are used. Markers of cell state, such as checkpoint proteins, are left out, because they would split one type into several.</p>
+<p><strong>2. Transform.</strong> Intensities are very skewed: most cells have little of most proteins and a few have a lot. Each value is passed through <code>arcsinh(x / 50)</code>, which behaves like a logarithm for large values, then each marker is shifted and scaled to mean 0 and standard deviation 1.</p>
+<p><strong>3. Cluster and name.</strong> A random 30,000 cells are linked to their nearest neighbours and grouped by the Leiden method. Each cluster is named by a written rule: the type whose best marker has the highest average, if that average is at least 0.8; otherwise it stays unnamed.</p>
+<pre><code class="language-python">z = zscore(np.arcsinh(raw / 50))
+sc.pp.neighbors(a, use_rep=&quot;X&quot;, n_neighbors=15)
+sc.tl.leiden(a, resolution=1.0)
+scores = {type: means[markers].max(axis=1) for type, markers in TYPES.items()}
+</code></pre>
+<figure><img src="assets/img/codex-heatmap.png" alt="A grid with one row per cluster and one column per antibody; each named cluster is bright in the antibodies for its type" loading="lazy"><figcaption>Average marker level in each cluster, with the number of cells. Check the names against this grid, not the other way round. Computed from the data of Schürch and colleagues.</figcaption></figure>
+<p><strong>4. Read the grid and correct the rule.</strong> The first version of the rule named a large cluster &quot;plasma cells&quot; because its best marker was CD138. The grid shows that the same cluster is also high in cytokeratin and MUC-1, which mark epithelium, and CD138 occurs on epithelial cells too <span class="tag general">general knowledge</span>. Of 2,201 compared cells first called plasma cells, the authors had 702 as tumour. A second rule was added to catch this. Agreement went from 54% to 55%. The rule was changed <strong>after</strong> seeing the result, which is normal in cell typing and must be reported.</p>
+<p><strong>5. Compare with the authors.</strong> The authors labelled every cell, by clustering followed by manual curation. After collapsing their labels to the same broad types, the two agree for 55% of the compared cells; 14% of all cells here fall in unnamed clusters.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Cells in authors' labels</th>
+<th>Cells named here</th>
+<th>Authors' cells found here</th>
+<th>Cells named here that authors agree with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tumour / epithelium</td>
+<td>5,513</td>
+<td>4,462</td>
+<td>52%</td>
+<td>65%</td>
+</tr>
+<tr>
+<td>T cells</td>
+<td>4,541</td>
+<td>4,738</td>
+<td>69%</td>
+<td>66%</td>
+</tr>
+<tr>
+<td>B cells</td>
+<td>1,502</td>
+<td>1,784</td>
+<td>73%</td>
+<td>61%</td>
+</tr>
+<tr>
+<td>plasma cells</td>
+<td>982</td>
+<td>569</td>
+<td>9%</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>macrophages</td>
+<td>4,993</td>
+<td>2,488</td>
+<td>39%</td>
+<td>79%</td>
+</tr>
+<tr>
+<td>granulocytes</td>
+<td>2,630</td>
+<td>1,590</td>
+<td>38%</td>
+<td>63%</td>
+</tr>
+<tr>
+<td>smooth muscle</td>
+<td>3,190</td>
+<td>3,720</td>
+<td>75%</td>
+<td>64%</td>
+</tr>
+<tr>
+<td>vasculature</td>
+<td>1,311</td>
+<td>2,683</td>
+<td>86%</td>
+<td>42%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Best recovered: vasculature (86%). Worst: plasma cells (9%). This agreement is <strong>not</strong> a measure of correctness: both labellings come from the same intensities, and the authors' version had manual review that this one lacks.</p>
+<figure><img src="assets/img/codex-core.png" alt="Two tissue cores, each mapped twice. In the typical core the two maps share much of their pattern with many local differences. In the hard core, a tumour region in the authors' map is missing from this example's map" loading="lazy"><figcaption>Every cell of two cores. Top: a core whose agreement is close to the median of 56%. Bottom: a core with many cell types where the method fails visibly. Each cell here takes the name of the closest cluster average. Grey cells are unnamed, or have a label that was not compared.</figcaption></figure>
+<p>Look at the lower pair. The authors mark a tumour region that this analysis almost entirely misses: it names only 1% of those cells as epithelium. Their average z-scores for the three epithelial markers are Cytokeratin -0.2, CDX2 -0.1, MUC-1 -0.5, none above the dataset average, so no marker rule could call them. The authors' dataset description says their labels also drew on cell shape and position in the tissue<sup class="cite"><a href="#ref-schurch2020data" aria-label="Reference 12">12</a></sup>. A table of average intensities has lost the first and was not used here for the second. Always look at maps and images, not only at a percentage.</p>
+<p><strong>6. Change the analysis and see what moves.</strong> The same steps with a different transform and three random seeds:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Transform</th>
+<th>Agreement with authors</th>
+<th>Adjusted Rand index</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arcsinh, then z-score</td>
+<td>55% to 58%</td>
+<td>0.30 to 0.33</td>
+</tr>
+<tr>
+<td>z-score only</td>
+<td>53% to 56%</td>
+<td>0.30 to 0.35</td>
+</tr>
+<tr>
+<td>log, then z-score</td>
+<td>32% to 38%</td>
+<td>0.12 to 0.14</td>
+</tr>
+</tbody>
+</table></div>
+<p>Report such a table with any cell typing. A type that appears under one transform and vanishes under another needs a closer look at the images.</p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/05_codex_phenotyping.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Running the script replaces the results shown above with yours after the rebuild. The results as first published are saved in <code>examples/output_original/</code>. Some sentences in the results and elsewhere in the chapter quote the original numbers or settings and will not change by themselves.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>N_CELLS</code> (24)</td>
+<td>30,000</td>
+<td>whether rare types appear with more cells</td>
+</tr>
+<tr>
+<td><code>TYPES</code> (27)</td>
+<td>marker lists</td>
+<td>how naming depends on the markers you choose</td>
+</tr>
+<tr>
+<td>the <code>50</code> in <code>arcsinh(x / 50)</code> (63)</td>
+<td>50</td>
+<td>the effect of the transform</td>
+</tr>
+<tr>
+<td><code>resolution</code> (77 and 192)</td>
+<td>1.0</td>
+<td>more or fewer clusters</td>
+</tr>
+<tr>
+<td>the <code>0.8</code> cut for &quot;unnamed&quot; (82)</td>
+<td>0.8</td>
+<td>the trade between naming more clusters and naming them wrongly</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Edit <code>examples/05_codex_phenotyping.py</code>.</li>
+</ul>
+<h2 id="explore-the-data">Explore the data</h2>
+<div class="widget wide mapview" data-widget="map" data-var="MAP_CODEX" data-js="codex-map-data.js">
+<h4>Real data: six colorectal cancer tissue cores (CODEX)</h4>
+<div class="filters">
+<select class="ctl" aria-label="Tissue piece"></select>
+<select class="ctl" aria-label="What to show"></select>
+<button type="button" class="ctl" data-act="in">Zoom in</button>
+<button type="button" class="ctl" data-act="out">Zoom out</button>
+<button type="button" class="ctl" data-act="turn">Rotate</button>
+<button type="button" class="ctl" data-act="reset">Reset</button>
+</div>
+<canvas tabindex="0" role="img" aria-label="Map"></canvas>
+<div class="legend"></div>
+<p class="bitlabel" data-note></p>
+<p class="bitlabel">From Schürch and colleagues, Mendeley Data, CC BY 4.0: three cores from each of the study's two patient groups, the largest by cell count. Changes: labels collapsed to broad types, intensities transformed. Positions are image pixels. Script: examples/20_viewer_export.py. Flat 2D data, not a 3D volume. Drag to move; arrow keys and + or - also work.</p>
+</div>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;High plex means every protein is measured.&quot;</strong> Only the chosen antibodies are measured. A panel of 40 or 60 is a small, targeted set.</li>
+<li><strong>&quot;A bright signal proves the protein is there.&quot;</strong> It shows that light is there. Unspecific binding, autofluorescence and bleed-through also give light.</li>
+<li><strong>&quot;CODEX stains in cycles.&quot;</strong> The antibodies are applied together; it is the DNA reporters that cycle.</li>
+<li><strong>&quot;A published antibody is validated for my experiment.&quot;</strong> Validation applies to a use: this clone, this fixation, this retrieval step, this tissue.</li>
+<li><strong>&quot;Extra cycles are free.&quot;</strong> Each cycle adds time and a chance of tissue loss or misalignment.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>A panel has 30 antibodies and each cycle reads three plus a DNA stain. How many antibody cycles are needed, and why repeat the DNA stain?</summary>
+<p>Ten cycles. The nuclear pattern is the common landmark used to register cycles, and it also reveals lost cells.</p>
+</details>
+<details class="answer"><summary>What is the main difference between t-CyCIF and CODEX?</summary>
+<p>t-CyCIF adds new dye-labelled antibodies each cycle and then inactivates the dyes. CODEX binds the DNA-tagged antibodies at the start and cycles short dye-carrying DNA strands.</p>
+</details>
+<details class="answer"><summary>Why can indirect staining cause trouble in a cyclic experiment?</summary>
+<p>Secondary antibodies recognise a species, not a target. If a primary from an earlier cycle is not fully removed, the next secondary against that species will light it up again.</p>
+</details>
+<details class="answer"><summary>Two markers that should never share a cell appear together along the border between two cell groups. Give three explanations.</summary>
+<p>Spill-over from imperfect segmentation, misregistration between the two cycles, or bleed-through between channels if the two were imaged together. An unspecific antibody is a fourth possibility.</p>
+</details>
+<details class="answer"><summary>An antibody works well in a western blot. Is it validated for your FFPE sections?</summary>
+<p>No. Validation is specific to the application. It needs testing in FFPE tissue with controls, alone and then in the panel.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Colorectal cancer CODEX table</td><td>data</td><td><a href="https://data.mendeley.com/datasets/mpjzbtfgfr/1">data.mendeley.com/datasets/mpjzbtfgfr/1</a></td></tr>
+<tr><td>Scanpy</td><td>package</td><td><a href="https://github.com/scverse/scanpy">github.com/scverse/scanpy</a><br><a href="https://scanpy.readthedocs.io/">scanpy.readthedocs.io</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The antibody removal step of 4i, the PhenoCycler product name and current instrument specifications are background knowledge and were not checked against a source. Vendor specifications change.</li>
+<li>Several sources were checked by abstract only, as marked in the reference list. Their headline plex numbers were not traced into the full text.</li>
+<li>No head-to-head comparison of these four methods on the same tissue is cited, so none is ranked.</li>
+<li>Signal amplification variants, super-resolution use and thick-tissue versions are not covered.</li>
+<li>The worked example starts from per-cell averages published by the authors. Image processing and segmentation were not rerun, and the R version has not been written.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-lin2018">Lin JR, Izar B, Wang S, Yapp C, Mei S, Shah PM, Santagata S, Sorger PK (2018). Highly multiplexed immunofluorescence imaging of human tissues and tumors using t-CyCIF and conventional optical microscopes. <i>eLife 7:e31657</i>. <a href="https://doi.org/10.7554/eLife.31657">10.7554/eLife.31657</a><span class="how">Peer-reviewed. Abstract read; PubMed Central full text searched for the passages on cycle steps, bleaching conditions, background and tissue loss.</span></li>
+<li id="ref-black2021">Black S, Phillips D, Hickey JW, Kennedy-Darling J, Venkataraaman VG, Samusik N, Goltsev Y, Schürch CM, Nolan GP (2021). CODEX multiplexed tissue imaging with DNA-conjugated antibodies. <i>Nature Protocols 16:3802</i>. <a href="https://doi.org/10.1038/s41596-021-00556-8">10.1038/s41596-021-00556-8</a><span class="how">Peer-reviewed protocol. Abstract read; PubMed Central full text searched for the passages on reporters and stripping.</span></li>
+<li id="ref-gut2018">Gut G, Herrmann MD, Pelkmans L (2018). Multiplexed protein maps link subcellular organization to cellular states. <i>Science 361:eaar7042</i>. <a href="https://doi.org/10.1126/science.aar7042">10.1126/science.aar7042</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-radtke2020">Radtke AJ, Kandov E, Lowekamp B, Speranza E, Chu CJ, Gola A, et al. (2020). IBEX: A versatile multiplex optical imaging approach for deep phenotyping and spatial analysis of cells in complex tissues. <i>PNAS 117:33455</i>. <a href="https://doi.org/10.1073/pnas.2018488117">10.1073/pnas.2018488117</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-goltsev2018">Goltsev Y, Samusik N, Kennedy-Darling J, et al., Nolan GP (2018). Deep profiling of mouse splenic architecture with CODEX multiplexed imaging. <i>Cell 174:968</i>. <a href="https://doi.org/10.1016/j.cell.2018.07.010">10.1016/j.cell.2018.07.010</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-radtke2022">Radtke AJ, Chu CJ, Yaniv Z, Yao L, Marr J, Beuschel RT, et al. (2022). IBEX: an iterative immunolabeling and chemical bleaching method for high-content imaging of diverse tissues. <i>Nature Protocols 17:378</i>. <a href="https://doi.org/10.1038/s41596-021-00644-9">10.1038/s41596-021-00644-9</a><span class="how">Peer-reviewed protocol. Abstract read; PubMed Central full text searched for the bleaching conditions.</span></li>
+<li id="ref-angelo2014">Angelo M, Bendall SC, Finck R, et al., Nolan GP (2014). Multiplexed ion beam imaging of human breast tumors. <i>Nature Medicine 20:436</i>. <a href="https://doi.org/10.1038/nm.3488">10.1038/nm.3488</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-uhlen2016">Uhlen M, Bandrowski A, Carr S, et al., Yamamoto T (2016). A proposal for validation of antibodies. <i>Nature Methods 13:823</i>. <a href="https://doi.org/10.1038/nmeth.3995">10.1038/nmeth.3995</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text.</span></li>
+<li id="ref-hickey2022">Hickey JW, Neumann EK, Radtke AJ, Camarillo JM, Beuschel RT, Albanese A, et al. (2022). Spatial mapping of protein composition and tissue organization: a primer for multiplexed antibody-based imaging. <i>Nature Methods 19:284</i>. <a href="https://doi.org/10.1038/s41592-021-01316-y">10.1038/s41592-021-01316-y</a><span class="how">Peer-reviewed Perspective. Abstract read; PubMed Central full text searched for the validation passages.</span></li>
+<li id="ref-muhlich2022">Muhlich JL, Chen YA, Yapp C, Russell D, Santagata S, Sorger PK (2022). Stitching and registering highly multiplexed whole-slide images of tissues and tumors using ASHLAR. <i>Bioinformatics 38:4613</i>. <a href="https://doi.org/10.1093/bioinformatics/btac544">10.1093/bioinformatics/btac544</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-schurch2020">Schürch CM, Bhate SS, Barlow GL, et al., Nolan GP (2020). Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front. <i>Cell 182:1341</i>. <a href="https://doi.org/10.1016/j.cell.2020.07.005">10.1016/j.cell.2020.07.005</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-schurch2020data">Schürch CM, Bhate SS, Barlow GL, et al., Nolan GP (2020). Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front (dataset). <i>Mendeley Data (CC BY 4.0)</i>. <a href="https://doi.org/10.17632/mpjzbtfgfr.1">10.17632/mpjzbtfgfr.1</a><span class="how">Dataset description read and the table downloaded (checksum matched) and analysed, 25 November 2026.</span></li>
+</ol>
+
+<div class="pager"><a href="c5-more-platforms.html">Previous: C5. More platforms and newcomers</a><a href="23-imc-mibi.html">Next: 23. IMC and MIBI</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/codex-map-data.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

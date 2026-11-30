@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Choosing and critical reading · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li aria-current="page"><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Choosing and critical reading</h1>
+<p class="lede">No spatial method does everything, and no paper tests everything it suggests. This chapter turns the rest of the book into two tools: a way to choose a method from your question, and a way to read a result without believing more than it shows.</p>
+<p class="meta">Chapter 53. Reading time about 10 minutes. Helpful first: metrics (<a href="10-metrics.html">chapter 10</a>) and study design (<a href="12-study-design.html">chapter 12</a>).</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Write your question in a form that rules methods in or out.</li>
+<li>Name what you give up with each family of methods.</li>
+<li>Read a benchmark and say how far its result reaches.</li>
+<li>Spot four common weaknesses in a spatial omics paper.</li>
+<li>List problems that were still open when this book was written.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background or advice not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="start-from-the-question">Start from the question</h2>
+<p>Write one sentence before looking at any platform: <em>in this tissue, from these samples, I want to know whether X differs between A and B, at the scale of Y.</em> Each blank removes options. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 420" role="img" aria-labelledby="ch53-t">
+<title id="ch53-t">A first path to a method family. First ask which molecule. For protein, use antibody imaging or mass spectrometry. For metabolites and lipids, use mass spectrometry imaging. For chromatin or DNA, see the epigenomics and genomics chapters. For RNA, ask whether the genes are known. If yes, consider targeted imaging. If no, consider sequencing capture or region of interest methods.</title>
+<rect x="340" y="16" width="220" height="48" rx="8" fill="#121822" stroke="#47d7ff"/><text x="450" y="46" text-anchor="middle" font-size="16">Which molecule?</text>
+<path d="M450 64V92M110 92H790M110 92V124M330 92V124M570 92V124M790 92V124" fill="none" stroke="#93a0b3"/>
+<rect x="20" y="124" width="180" height="48" rx="8" fill="#121822" stroke="#93a0b3"/><text x="110" y="154" text-anchor="middle" font-size="15">RNA</text>
+<rect x="240" y="124" width="180" height="48" rx="8" fill="#121822" stroke="#93a0b3"/><text x="330" y="154" text-anchor="middle" font-size="15">Protein</text>
+<rect x="480" y="124" width="180" height="48" rx="8" fill="#121822" stroke="#93a0b3"/><text x="570" y="154" text-anchor="middle" font-size="15">Metabolite, lipid</text>
+<rect x="700" y="124" width="180" height="48" rx="8" fill="#121822" stroke="#93a0b3"/><text x="790" y="154" text-anchor="middle" font-size="15">Chromatin, DNA</text>
+<path d="M330 172V204M570 172V204M790 172V204" stroke="#93a0b3"/>
+<rect x="240" y="204" width="180" height="76" rx="8" fill="#0b0f15" stroke="#6ee7a0"/><text x="330" y="229" text-anchor="middle" font-size="14">antibody imaging or</text><text x="330" y="248" text-anchor="middle" font-size="14">mass spectrometry</text><text x="330" y="267" text-anchor="middle" font-size="14">(ch. 22, 23, 25)</text>
+<rect x="480" y="204" width="180" height="76" rx="8" fill="#0b0f15" stroke="#6ee7a0"/><text x="570" y="236" text-anchor="middle" font-size="14">mass spectrometry</text><text x="570" y="258" text-anchor="middle" font-size="14">imaging (ch. 24)</text>
+<rect x="700" y="204" width="180" height="76" rx="8" fill="#0b0f15" stroke="#6ee7a0"/><text x="790" y="236" text-anchor="middle" font-size="14">chapters 26</text><text x="790" y="258" text-anchor="middle" font-size="14">and 27</text>
+<path d="M110 172V300" stroke="#93a0b3"/>
+<rect x="20" y="300" width="180" height="48" rx="8" fill="#121822" stroke="#47d7ff"/><text x="110" y="330" text-anchor="middle" font-size="15">Genes known?</text>
+<path d="M200 324H300M110 348V384H300" fill="none" stroke="#93a0b3"/>
+<text x="250" y="314" text-anchor="middle" font-size="14">yes</text><text x="250" y="376" text-anchor="middle" font-size="14">no</text>
+<rect x="300" y="302" width="400" height="44" rx="8" fill="#0b0f15" stroke="#ffd84a"/><text x="500" y="329" text-anchor="middle" font-size="14">targeted imaging (ch. 13 to 17)</text>
+<rect x="300" y="362" width="400" height="44" rx="8" fill="#0b0f15" stroke="#ff6bd0"/><text x="500" y="389" text-anchor="middle" font-size="14">capture or region of interest (ch. 18 to 20)</text>
+</svg>
+<figcaption>A first cut only. Resolution, area, preservation, replicates and access narrow it further, and some methods cross these branches.</figcaption>
+</figure>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Question to answer</th>
+<th>Why it matters</th>
+<th>Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Which molecule?</td>
+<td>RNA, protein, metabolite, chromatin and DNA need different chemistry</td>
+<td><a href="04-molecules.html">4</a></td>
+</tr>
+<tr>
+<td>Are the targets known in advance?</td>
+<td>A known list allows targeted probes or antibodies; discovery favours untargeted capture</td>
+<td><a href="10-metrics.html">10</a></td>
+</tr>
+<tr>
+<td>How small is the thing you care about?</td>
+<td>A layer, a cell and a compartment inside a cell need different resolution</td>
+<td><a href="10-metrics.html">10</a></td>
+</tr>
+<tr>
+<td>How rare or weakly expressed?</td>
+<td>Sets the sensitivity you need</td>
+<td><a href="10-metrics.html">10</a></td>
+</tr>
+<tr>
+<td>How much tissue, how many people?</td>
+<td>Area and replicates often cost more than the method</td>
+<td><a href="12-study-design.html">12</a></td>
+</tr>
+<tr>
+<td>How was the tissue preserved?</td>
+<td>Not every chemistry works on <button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button> material</td>
+<td><a href="11-tissue-handling.html">11</a></td>
+</tr>
+<tr>
+<td>What can you run and analyse?</td>
+<td>An instrument you cannot reach and files you cannot process are not options</td>
+<td><a href="29-computing.html">29</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>All rows are <span class="tag general">general knowledge</span>; the linked chapters give sources.</p>
+<h2 id="what-each-family-trades">What each family trades</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Suits</th>
+<th>You give up</th>
+<th>Chapters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Imaging transcriptomics</td>
+<td>Single cells and molecules, a chosen gene panel</td>
+<td>Genes outside the panel; area costs imaging time</td>
+<td><a href="13-smfish.html">13</a> to <a href="17-commercial-imaging.html">17</a></td>
+</tr>
+<tr>
+<td>Spot or bead capture</td>
+<td>Broad discovery across many genes</td>
+<td>A spot may mix several cells</td>
+<td><a href="18-spot-arrays.html">18</a></td>
+</tr>
+<tr>
+<td>High-resolution capture</td>
+<td>Discovery with finer positions</td>
+<td>Few molecules in each small pixel</td>
+<td><a href="19-high-resolution.html">19</a></td>
+</tr>
+<tr>
+<td>Region of interest</td>
+<td>Deep measurement of places you pick</td>
+<td>Everything you did not pick</td>
+<td><a href="20-roi-methods.html">20</a></td>
+</tr>
+<tr>
+<td>Antibody imaging</td>
+<td>Proteins in single cells</td>
+<td>Only proteins with antibodies that work</td>
+<td><a href="22-cyclic-if.html">22</a>, <a href="23-imc-mibi.html">23</a></td>
+</tr>
+<tr>
+<td>Mass spectrometry imaging</td>
+<td>Metabolites, lipids, peptides without probes</td>
+<td>Certain identification of every peak</td>
+<td><a href="24-mass-spec-imaging.html">24</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>These are tendencies, not rules, and individual products differ. <span class="tag general">general knowledge</span> Commercial products are covered in <a href="c1-visium.html">chapters C1 to C5</a>.</p>
+<p><strong>Often the answer is two methods.</strong> One for discovery on a few sections, then a targeted one on many samples to test what you found. The test then uses data that played no part in finding the hypothesis. <span class="tag general">general knowledge</span></p>
+<h2 id="a-worked-choice">A worked choice</h2>
+<p>An invented case. <span class="tag teach">teaching example</span> A group asks whether one immune cell type sits closer to tumour cells in patients who respond to a drug. They have FFPE blocks from 20 patients.</p>
+<ol>
+<li>Single cells are needed, because &quot;closer&quot; is a statement about cells.</li>
+<li>The cell types can be named with a few dozen known markers, so a targeted method is enough.</li>
+<li>FFPE rules out chemistries that need fresh-frozen tissue.</li>
+<li>Twenty patients matter more than a very large gene list.</li>
+<li>Antibody imaging or a targeted imaging transcriptomics panel both fit. The choice then rests on which markers work, access and cost.</li>
+<li>A <button type="button" class="term" data-def="A small trial run made before the main experiment to check that it can work.">pilot study</button> on two or three blocks comes before the rest.</li>
+</ol>
+<h2 id="before-you-spend-money">Before you spend money</h2>
+<ul>
+<li>Run your own tissue through a pilot. A vendor example is usually a tissue that works well. <span class="tag general">general knowledge</span></li>
+<li>Decide the analysis, including the statistical test, before seeing results. <span class="tag general">general knowledge</span></li>
+<li>Check that <button type="button" class="term" data-def="A probe or barcode that should match nothing, so that any signal from it measures error.">negative controls</button> are in the design.</li>
+<li>Randomise samples across slides and runs, so that batch and condition are not the same thing (<a href="12-study-design.html">chapter 12</a>).</li>
+<li>Plan an independent check by a second method.</li>
+</ul>
+<h2 id="reading-a-paper">Reading a paper</h2>
+<p>Take the claims one at a time and ask what would have to be true for each. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Ask</th>
+<th>Warning sign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Samples</td>
+<td>How many people or animals, not cells or spots?</td>
+<td>p-values with thousands of &quot;n&quot; from three donors</td>
+</tr>
+<tr>
+<td>Controls</td>
+<td>Are negative control rates reported?</td>
+<td>Sensitivity shown alone</td>
+</tr>
+<tr>
+<td>Segmentation</td>
+<td>How were cells outlined, and was it checked?</td>
+<td>A rare &quot;double-positive&quot; cell type at crowded borders</td>
+</tr>
+<tr>
+<td>Clusters</td>
+<td>Would they survive other settings?</td>
+<td>One resolution, no stability check</td>
+</tr>
+<tr>
+<td>Spatial claim</td>
+<td>Compared with what random arrangement?</td>
+<td>&quot;Co-localised&quot; with no null model</td>
+</tr>
+<tr>
+<td>Validation</td>
+<td>A second method, or the same data viewed again?</td>
+<td>A marker used to define a group, then shown as its evidence</td>
+</tr>
+<tr>
+<td>Availability</td>
+<td>Raw data, code, versions, parameters?</td>
+<td>&quot;Available on request&quot;</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="four-weaknesses-to-look-for">Four weaknesses to look for</h3>
+<p><strong>Counting cells as replicates.</strong> Cells from one donor are not independent. A survey of one issue of Nature Neuroscience found <button type="button" class="term" data-def="Treating measurements from the same individual as if they were independent individuals.">pseudoreplication</button> in 12% of papers and suspected it in a further 36% where reporting was too thin to tell<sup class="cite"><a href="#ref-lazic2010" aria-label="Reference 1">1</a></sup>. For single-cell expression data, methods that ignore variation between biological replicates were shown to be prone to false discoveries<sup class="cite"><a href="#ref-squair2021" aria-label="Reference 2">2</a>,<a href="#ref-zimmerman2021" aria-label="Reference 3">3</a></sup>.</p>
+<p><strong>Using the data twice.</strong> Choosing something from a data set and then testing it on the same numbers can produce effects out of noise. This was demonstrated for neuroscience analyses<sup class="cite"><a href="#ref-kriegeskorte2009" aria-label="Reference 4">4</a></sup>, and the same problem arises when cells are clustered and then tested for differences between the clusters; count splitting is one proposed remedy<sup class="cite"><a href="#ref-neufeld2024" aria-label="Reference 5">5</a></sup>.</p>
+<p><strong>A pattern with no null model.</strong> Neighbouring spots are alike for many dull reasons, including smoothing, spreading of molecules and tissue shape. A claim of co-occurrence needs a comparison that keeps those features and removes only the effect claimed (<a href="35-spatial-statistics.html">chapter 35</a>). <span class="tag general">general knowledge</span></p>
+<p><strong>Inference presented as measurement.</strong> Cell-cell communication scores, <button type="button" class="term" data-def="Estimating the shares of cell types that make up a mixed measurement.">deconvolution</button> proportions and genes predicted from histology are outputs of models. They are hypotheses until something independent supports them. <span class="tag general">general knowledge</span></p>
+<h2 id="reading-a-benchmark">Reading a benchmark</h2>
+<p>Benchmarks need careful design to give accurate and unbiased results, and guidelines for designing them have been published<sup class="cite"><a href="#ref-weber2019bench" aria-label="Reference 6">6</a></sup>. Before using one, ask <span class="tag general">general knowledge</span>:</p>
+<ol>
+<li>Who ran it, and did they develop any method in it?</li>
+<li>On which tissue, preservation, platform and software versions?</li>
+<li>Against what truth: simulation, expert labels or another measurement?</li>
+<li>Were methods tuned equally?</li>
+<li>Which metrics, and would another metric reorder the list?</li>
+</ol>
+<p>What several benchmarks found, each for its own data:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spatial domains</td>
+<td>13 methods on 34 data sets were complementary, with no single best<sup class="cite"><a href="#ref-yuan2024" aria-label="Reference 7">7</a></sup>; a study of 19 methods agreed and found the platform mattered<sup class="cite"><a href="#ref-kang2025" aria-label="Reference 8">8</a></sup></td>
+</tr>
+<tr>
+<td>Spatially variable genes</td>
+<td>In 14 methods on 96 data sets most were poorly calibrated, so their p-values cannot be taken at face value<sup class="cite"><a href="#ref-li2025svg" aria-label="Reference 9">9</a></sup></td>
+</tr>
+<tr>
+<td>Deconvolution</td>
+<td>Plain non-negative least squares beat almost half of the dedicated methods tested<sup class="cite"><a href="#ref-sangaram2024" aria-label="Reference 10">10</a></sup></td>
+</tr>
+<tr>
+<td>Cell-cell communication</td>
+<td>Both the method and the database of pairs strongly changed the predictions, in single-cell data<sup class="cite"><a href="#ref-dimitrov2022" aria-label="Reference 11">11</a></sup></td>
+</tr>
+<tr>
+<td>Trajectories</td>
+<td>45 single-cell methods were complementary; data size and trajectory shape decided the best choice<sup class="cite"><a href="#ref-saelens2019" aria-label="Reference 12">12</a></sup></td>
+</tr>
+<tr>
+<td>Cell type labelling</td>
+<td>Among 22 classifiers on single-cell data, accuracy fell when classes overlapped or were fine-grained<sup class="cite"><a href="#ref-abdelaal2019" aria-label="Reference 13">13</a></sup></td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>Sequencing-based methods differed in diffusion and sensitivity, and the results depended on the tissue<sup class="cite"><a href="#ref-you2024" aria-label="Reference 14">14</a></sup>; imaging platforms have been compared on FFPE tumours<sup class="cite"><a href="#ref-ren2025" aria-label="Reference 15">15</a>,<a href="#ref-wang2025" aria-label="Reference 16">16</a></sup> and frozen tumour sections<sup class="cite"><a href="#ref-rademacher2025" aria-label="Reference 17">17</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>The practical lesson is to run a simple baseline beside whatever you choose, and to try a second method on a conclusion that matters. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: what to report so that others can judge you</summary>
+<p>For highly multiplexed tissue images there is a published minimum-information standard, MITI, which covers the data and the metadata needed to deposit and reuse them<sup class="cite"><a href="#ref-schapiro2022miti" aria-label="Reference 18">18</a></sup>. Whatever your data type, record at least the following <span class="tag general">general knowledge</span>:</p>
+<ul>
+<li>donor, sample, block and section identifiers</li>
+<li>preservation, storage time and section thickness</li>
+<li>panel or kit with its version, and the instrument</li>
+<li>slide and run, so that batches can be reconstructed</li>
+<li>software versions, parameters and reference files</li>
+<li>every sample or region removed, and why</li>
+</ul>
+</details>
+<h2 id="open-problems">Open problems</h2>
+<p>This list is the author's reading of the limits met in earlier chapters, not a survey of experts. <span class="tag general">general knowledge</span> Reviews give wider views of the field<sup class="cite"><a href="#ref-palla2022" aria-label="Reference 19">19</a>,<a href="#ref-moses2022" aria-label="Reference 20">20</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Why it is hard</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Truth for cell boundaries</td>
+<td>A thin section cuts cells, and membranes are not always visible (<a href="31-segmentation.html">31</a>)</td>
+</tr>
+<tr>
+<td>Three dimensions</td>
+<td>Serial sections deform, and thick-tissue methods are limited in depth and volume (<a href="38-alignment-3d.html">38</a>)</td>
+</tr>
+<tr>
+<td>Several layers from one cell</td>
+<td>One chemistry can damage what the next needs to measure (<a href="28-multi-omics.html">28</a>)</td>
+</tr>
+<tr>
+<td>Many patients</td>
+<td>Cost and time per section limit replication (<a href="12-study-design.html">12</a>)</td>
+</tr>
+<tr>
+<td>Calibrated spatial statistics</td>
+<td>Neighbouring measurements are dependent (<a href="35-spatial-statistics.html">35</a>)</td>
+</tr>
+<tr>
+<td>Comparable metrics</td>
+<td>Definitions and references differ between studies (<a href="10-metrics.html">10</a>)</td>
+</tr>
+<tr>
+<td>Predicting from histology</td>
+<td>A benchmark of eleven methods exists<sup class="cite"><a href="#ref-wang2025histology" aria-label="Reference 21">21</a></sup>, and results on one collection need testing on others (<a href="39-integration-histology.html">39</a>)</td>
+</tr>
+<tr>
+<td>Large pretrained models</td>
+<td>In some cases simpler methods did better than two single-cell <button type="button" class="term" data-def="A large model pretrained on very large data and then adapted to many tasks.">foundation models</button> used without further training<sup class="cite"><a href="#ref-kedzierska2025" aria-label="Reference 22">22</a></sup></td>
+</tr>
+<tr>
+<td>Lasting software</td>
+<td>Versions move, and some pipelines are no longer maintained (<a href="52-pipelines-compared.html">52</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="a-one-page-checklist">A one-page checklist</h2>
+<ol>
+<li>Question written with tissue, comparison and scale.</li>
+<li>Number of biological replicates fixed and justified.</li>
+<li>Preservation compatible with the method.</li>
+<li>Pilot done on your own tissue.</li>
+<li>Negative controls included.</li>
+<li>Batches not confounded with condition.</li>
+<li>Analysis plan written before results.</li>
+<li>Simple baseline included.</li>
+<li>Independent validation planned.</li>
+<li>Data, code and versions ready to share.</li>
+</ol>
+<p><span class="tag general">general knowledge</span></p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>The newest platform is not automatically the right one.</strong> It may have the least independent testing.</li>
+<li><strong>A peer-reviewed benchmark is not a verdict for your tissue.</strong> It describes what it tested.</li>
+<li><strong>Two methods agreeing is not proof</strong> if they share data, a reference or an assumption.</li>
+<li><strong>A striking map is not a result.</strong> It becomes one with replicates and a comparison.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. A paper reports p &lt; 0.0000000001 for a difference between two patients with 20,000 cells each. What is the sample size?</summary>
+<p>One per group. The cells describe those two people very precisely and say little about patients in general.</p>
+</details>
+<details class="answer"><summary>2. Cells were clustered on 2,000 genes, then the genes differing between two clusters were tested on the same counts. What is wrong with the p-values?</summary>
+<p>The groups were chosen to differ, so the test is circular. The genes are useful descriptions, but the p-values do not show that the groups exist.</p>
+</details>
+<details class="answer"><summary>3. You need to discover which genes mark an unknown region. Targeted panel or untargeted capture?</summary>
+<p>Untargeted capture, because a panel only measures what someone already chose. A targeted method can then test the findings.</p>
+</details>
+<details class="answer"><summary>4. A benchmark ranks method A first on mouse brain, frozen. You have human FFPE tumour. What do you do?</summary>
+<p>Treat A as one candidate. Test it and a simple baseline on your own data against an independent check.</p>
+</details>
+<details class="answer"><summary>5. Name one thing a negative control cannot tell you.</summary>
+<p>Whether cells were outlined correctly. A correctly detected molecule can still be given to the wrong cell. It also says nothing about how many real molecules were missed.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The tables on choosing, trade-offs, warning signs and open problems are advice and judgement, not findings.</li>
+<li>Most benchmark findings repeat statements checked for earlier chapters, many by abstract only; each reference says which.</li>
+<li>Only the abstracts of the benchmarking guidelines, the circular analysis paper and the MITI standard were read for this chapter. Their detailed recommendations are not reproduced here.</li>
+<li>No prices, access conditions or service providers are given.</li>
+<li>The worked choice is invented and is not clinical or study design advice for a real project.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-lazic2010">Lazic SE (2010). The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?. <i>BMC Neuroscience 11:5</i>. <a href="https://doi.org/10.1186/1471-2202-11-5">10.1186/1471-2202-11-5</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-squair2021">Squair JW, Gautier M, Kathe C, et al., Courtine G (2021). Confronting false discoveries in single-cell differential expression. <i>Nature Communications 12:5692</i>. <a href="https://doi.org/10.1038/s41467-021-25960-2">10.1038/s41467-021-25960-2</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-zimmerman2021">Zimmerman KD, Espeland MA, Langefeld CD (2021). A practical solution to pseudoreplication bias in single-cell studies. <i>Nature Communications 12:738</i>. <a href="https://doi.org/10.1038/s41467-021-21038-1">10.1038/s41467-021-21038-1</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-kriegeskorte2009">Kriegeskorte N, Simmons WK, Bellgowan PSF, Baker CI (2009). Circular analysis in systems neuroscience: the dangers of double dipping. <i>Nature Neuroscience 12:535</i>. <a href="https://doi.org/10.1038/nn.2303">10.1038/nn.2303</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract on 2026-11-30.</span></li>
+<li id="ref-neufeld2024">Neufeld A, Gao LL, Popp J, Battle A, Witten D (2023). Inference after latent variable estimation for single-cell RNA sequencing data. <i>Biostatistics 25:270</i>. <a href="https://doi.org/10.1093/biostatistics/kxac047">10.1093/biostatistics/kxac047</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-weber2019bench">Weber LM, Saelens W, Cannoodt R, et al., Robinson MD (2019). Essential guidelines for computational method benchmarking. <i>Genome Biology 20:125</i>. <a href="https://doi.org/10.1186/s13059-019-1738-8">10.1186/s13059-019-1738-8</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract on 2026-11-30.</span></li>
+<li id="ref-yuan2024">Yuan Z, Zhao F, Lin S, et al., Zhao Y (2024). Benchmarking spatial clustering methods with spatially resolved transcriptomics data. <i>Nature Methods 21:712</i>. <a href="https://doi.org/10.1038/s41592-024-02215-8">10.1038/s41592-024-02215-8</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-kang2025">Kang L, Zhang Q, Qian F, Liang J, Wu X (2025). Benchmarking computational methods for detecting spatial domains and domain-specific spatially variable genes from spatial transcriptomics data. <i>Nucleic Acids Research 53:gkaf303</i>. <a href="https://doi.org/10.1093/nar/gkaf303">10.1093/nar/gkaf303</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-li2025svg">Li Z, Patel ZM, Song D, et al., Pinello L (2025). Systematic benchmarking of computational methods to identify spatially variable genes. <i>Genome Biology 26:285</i>. <a href="https://doi.org/10.1186/s13059-025-03731-2">10.1186/s13059-025-03731-2</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-sangaram2024">Sang-Aram C, Browaeys R, Seurinck R, Saeys Y (2024). Spotless, a reproducible pipeline for benchmarking cell type deconvolution in spatial transcriptomics. <i>eLife 12:RP88431</i>. <a href="https://doi.org/10.7554/eLife.88431">10.7554/eLife.88431</a><span class="how">Peer-reviewed. Abstract and relevant passages of the PubMed Central full text checked.</span></li>
+<li id="ref-dimitrov2022">Dimitrov D, Türei D, Garrido-Rodriguez M, et al., Saez-Rodriguez J (2022). Comparison of methods and resources for cell-cell communication inference from single-cell RNA-seq data. <i>Nature Communications 13:3224</i>. <a href="https://doi.org/10.1038/s41467-022-30755-0">10.1038/s41467-022-30755-0</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-saelens2019">Saelens W, Cannoodt R, Todorov H, Saeys Y (2019). A comparison of single-cell trajectory inference methods. <i>Nature Biotechnology 37:547</i>. <a href="https://doi.org/10.1038/s41587-019-0071-9">10.1038/s41587-019-0071-9</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-abdelaal2019">Abdelaal T, Michielsen L, Cats D, Hoogduin D, Mei H, Reinders MJT, Mahfouz A (2019). A comparison of automatic cell identification methods for single-cell RNA sequencing data. <i>Genome Biology 20:194</i>. <a href="https://doi.org/10.1186/s13059-019-1795-z">10.1186/s13059-019-1795-z</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-you2024">You Y, Fu Y, Li L, et al., Tian L (2024). Systematic comparison of sequencing-based spatial transcriptomic methods. <i>Nature Methods 21:1743</i>. <a href="https://doi.org/10.1038/s41592-024-02325-3">10.1038/s41592-024-02325-3</a><span class="how">Peer-reviewed. Abstract checked; design, downsampling and diffusion statements checked in the full text.</span></li>
+<li id="ref-ren2025">Ren P, Zhang R, Wang Y, et al., Zeng Z (2025). Systematic benchmarking of high-throughput subcellular spatial transcriptomics platforms across human tumors. <i>Nature Communications 16:9232</i>. <a href="https://doi.org/10.1038/s41467-025-64292-3">10.1038/s41467-025-64292-3</a><span class="how">Peer-reviewed. Abstract checked; sample preparation, negative control and diffusion statements checked in the full text.</span></li>
+<li id="ref-wang2025">Wang H, Huang R, Nelson J, et al., Farhi SL (2025). Systematic benchmarking of imaging spatial transcriptomics platforms in FFPE tissues. <i>Nature Communications 16:10215</i>. <a href="https://doi.org/10.1038/s41467-025-64990-y">10.1038/s41467-025-64990-y</a><span class="how">Peer-reviewed. Abstract and the quoted comparisons checked in the full text.</span></li>
+<li id="ref-rademacher2025">Rademacher A, Huseynov A, Bortolomeazzi M, et al., Mallm JP, Rippe K (2025). Comparison of spatial transcriptomics technologies using tumor cryosections. <i>Genome Biology 26:176</i>. <a href="https://doi.org/10.1186/s13059-025-03624-4">10.1186/s13059-025-03624-4</a><span class="how">Peer-reviewed. Abstract and the quoted comparisons checked in the full text.</span></li>
+<li id="ref-schapiro2022miti">Schapiro D, Yapp C, Sokolov A, et al., Sorger PK (2022). MITI minimum information guidelines for highly multiplexed tissue images. <i>Nature Methods 19:262</i>. <a href="https://doi.org/10.1038/s41592-022-01415-4">10.1038/s41592-022-01415-4</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract on 2026-11-30.</span></li>
+<li id="ref-palla2022">Palla G, Fischer DS, Regev A, Theis FJ (2022). Spatial components of molecular tissue biology. <i>Nature Biotechnology 40:308</i>. <a href="https://doi.org/10.1038/s41587-021-01182-1">10.1038/s41587-021-01182-1</a><span class="how">Peer-reviewed review. Checked against the PubMed abstract.</span></li>
+<li id="ref-moses2022">Moses L, Pachter L (2022). Museum of spatial transcriptomics. <i>Nature Methods 19:534</i>. <a href="https://doi.org/10.1038/s41592-022-01409-2">10.1038/s41592-022-01409-2</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-wang2025histology">Wang C, Chan AS, Fu X, et al., Yang JYH (2025). Benchmarking the translational potential of spatial gene expression prediction from histology. <i>Nature Communications 16:1544</i>. <a href="https://doi.org/10.1038/s41467-025-56618-y">10.1038/s41467-025-56618-y</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-kedzierska2025">Kedzierska KZ, Crawford L, Amini AP, Lu AX (2025). Zero-shot evaluation reveals limitations of single-cell foundation models. <i>Genome Biology 26:101</i>. <a href="https://doi.org/10.1186/s13059-025-03574-x">10.1186/s13059-025-03574-x</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+</ol>
+
+<div class="pager"><a href="52-pipelines-compared.html">Previous: 52. Pipelines compared</a><a href="54-projects-glossary.html">Next: 54. Projects and glossary</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

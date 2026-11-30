@@ -1,0 +1,7 @@
+{
+ "deconvolution": "Estimating the shares of cell types that make up a mixed measurement.",
+ "non-negative least squares": "Fitting a measurement as a sum of known profiles with weights that cannot be negative, keeping the squared error small.",
+ "platform effect": "A difference between two technologies in how readily each gene is captured, which shifts expression values for reasons unrelated to biology.",
+ "single-nucleus rna sequencing": "Measuring the RNA of one nucleus at a time, usable on frozen tissue.",
+ "spot": "On a capture array, one small patch of slide whose capture strands all carry the same spatial barcode."
+}

@@ -1,0 +1,106 @@
+{
+ "lazic2010": {
+  "authors": "Lazic SE",
+  "year": 2010,
+  "title": "The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?",
+  "venue": "BMC Neuroscience 11:5",
+  "doi": "10.1186/1471-2202-11-5",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "squair2021": {
+  "authors": "Squair JW, Gautier M, Kathe C, et al., Courtine G",
+  "year": 2021,
+  "title": "Confronting false discoveries in single-cell differential expression",
+  "venue": "Nature Communications 12:5692",
+  "doi": "10.1038/s41467-021-25960-2",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "zimmerman2021": {
+  "authors": "Zimmerman KD, Espeland MA, Langefeld CD",
+  "year": 2021,
+  "title": "A practical solution to pseudoreplication bias in single-cell studies",
+  "venue": "Nature Communications 12:738",
+  "doi": "10.1038/s41467-021-21038-1",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "leek2010": {
+  "authors": "Leek JT, Scharpf RB, Bravo HC, et al., Irizarry RA",
+  "year": 2010,
+  "title": "Tackling the widespread and critical impact of batch effects in high-throughput data",
+  "venue": "Nature Reviews Genetics 11:733",
+  "doi": "10.1038/nrg2825",
+  "how": "Peer-reviewed review. Checked against the PubMed abstract."
+ },
+ "hicks2018": {
+  "authors": "Hicks SC, Townes FW, Teng M, Irizarry RA",
+  "year": 2018,
+  "title": "Missing data and technical variability in single-cell RNA-sequencing experiments",
+  "venue": "Biostatistics 19:562",
+  "doi": "10.1093/biostatistics/kxx053",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "auer2010": {
+  "authors": "Auer PL, Doerge RW",
+  "year": 2010,
+  "title": "Statistical design and analysis of RNA sequencing data",
+  "venue": "Genetics 185:405",
+  "doi": "10.1534/genetics.110.114983",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "bost2023": {
+  "authors": "Bost P, Schulz D, Engler S, Wasserfall C, Bodenmiller B",
+  "year": 2023,
+  "title": "Optimizing multiplexed imaging experimental design through tissue spatial segregation estimation",
+  "venue": "Nature Methods 20:418",
+  "doi": "10.1038/s41592-022-01692-z",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "baker2023": {
+  "authors": "Baker EAG, Schapiro D, Dumitrascu B, Vickovic S, Regev A",
+  "year": 2023,
+  "title": "In silico tissue generation and power analysis for spatial omics",
+  "venue": "Nature Methods 20:424",
+  "doi": "10.1038/s41592-023-01766-6",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "ferreira2018": {
+  "authors": "Ferreira PG, Muñoz-Aguirre M, Reverter F, et al., Guigó R",
+  "year": 2018,
+  "title": "The effects of death and post-mortem cold ischemia on human tissue transcriptomes",
+  "venue": "Nature Communications 9:490",
+  "doi": "10.1038/s41467-017-02772-x",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "schapiro2022": {
+  "authors": "Schapiro D, Yapp C, Sokolov A, et al., Sorger PK",
+  "year": 2022,
+  "title": "MITI minimum information guidelines for highly multiplexed tissue images",
+  "venue": "Nature Methods 19:262",
+  "doi": "10.1038/s41592-022-01415-4",
+  "how": "Peer-reviewed. No abstract; checked against the PubMed Central full text."
+ },
+ "wma2025": {
+  "authors": "World Medical Association",
+  "year": 2025,
+  "title": "World Medical Association Declaration of Helsinki: ethical principles for medical research involving human participants",
+  "venue": "JAMA 333:71",
+  "doi": "10.1001/jama.2024.21972",
+  "how": "Official statement. Publication record checked in PubMed; no abstract, text not read."
+ },
+ "gymrek2013": {
+  "authors": "Gymrek M, McGuire AL, Golan D, Halperin E, Erlich Y",
+  "year": 2013,
+  "title": "Identifying personal genomes by surname inference",
+  "venue": "Science 339:321",
+  "doi": "10.1126/science.1229566",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "schadt2012": {
+  "authors": "Schadt EE, Woo S, Hao K",
+  "year": 2012,
+  "title": "Bayesian method to predict individual SNP genotypes from gene expression data",
+  "venue": "Nature Genetics 44:603",
+  "doi": "10.1038/ng.2248",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "lipid": "A water-avoiding molecule such as a fat or a membrane phospholipid.",
+ "cytoplasm": "The contents of a cell between its outer membrane and its nucleus.",
+ "extracellular matrix": "The meshwork of proteins and sugar-rich molecules outside cells that holds tissue together.",
+ "tissue": "Cells and their matrix organised to do a particular job.",
+ "epithelium": "A sheet of tightly joined cells that covers a surface or lines a tube or gland.",
+ "basement membrane": "A thin sheet of matrix on which an epithelium rests.",
+ "stroma": "The supporting framework of an organ or tumour: connective tissue, vessels and the cells within them.",
+ "histology": "The study of tissue structure under the microscope.",
+ "section": "A thin slice of tissue, usually mounted on a glass slide.",
+ "fixation": "Chemical or physical treatment that stops decay and holds molecules in place.",
+ "h&e": "Haematoxylin and eosin, the routine tissue stain that colours nuclei blue-purple and cytoplasm and matrix pink.",
+ "immunohistochemistry": "Detecting a chosen protein in a tissue section with an antibody that produces a visible signal.",
+ "pathologist": "A doctor who diagnoses disease by examining tissues and cells.",
+ "necrosis": "Uncontrolled cell death, usually with the cell contents spilling out.",
+ "cell type": "A class of cells sharing a lasting identity in structure, function, origin and active genes.",
+ "cell state": "A changeable condition of a cell, such as dividing, stressed or activated.",
+ "marker gene": "A gene whose activity is characteristic of a particular cell type or state.",
+ "neighbourhood": "The cells and matrix surrounding a given cell, within a stated distance or number of neighbours."
+}

@@ -1,0 +1,15 @@
+{
+"in situ sequencing": "Reading sequence information from nucleic acid molecules where they sit in fixed cells or tissue.",
+"padlock probe": "A single DNA strand whose two ends pair with neighbouring stretches of a target, so that they can be joined into a circle.",
+"ligase": "An enzyme that joins two pieces of nucleic acid end to end.",
+"rolling circle amplification": "Copying a circular template again and again with a polymerase, giving one long strand made of repeats.",
+"amplicon": "The DNA product of an amplification reaction; here the ball of repeats made from one circle.",
+"reverse transcription": "Making a DNA copy of an RNA with the enzyme reverse transcriptase.",
+"cdna": "Complementary DNA: a DNA copy made from RNA.",
+"sequencing by ligation": "Reading a template by letting a ligase join short labelled DNA pieces that match it.",
+"sequencing by synthesis": "Reading a template by adding labelled nucleotides one at a time with a polymerase.",
+"sequencing by hybridization": "Here, reading a barcode by pairing and stripping labelled DNA probes over several cycles, with no enzyme.",
+"untargeted method": "A method that can pick up molecules without a gene list chosen in advance.",
+"optical crowding": "Spots so close together that the microscope cannot separate them.",
+"detection efficiency": "The share of the molecules present that a method records."
+}

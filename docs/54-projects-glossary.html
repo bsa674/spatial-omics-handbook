@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Projects and glossary · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li aria-current="page"><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Projects and glossary</h1>
+<p class="lede">Reading about a method is not the same as having used it. These projects reuse the book's own scripts to ask questions of your own, followed by short exercises and every glossary term in one place.</p>
+<p class="meta">Chapter 54. Reading time about 6 minutes, not counting the projects or the glossary. Helpful first: <a href="00-setup.html">set up and download</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Change one setting of an analysis and say what it did.</li>
+<li>Write a result down with its limits.</li>
+<li>Check an analysis against a case where the answer is known, or against chance.</li>
+<li>Do the field's everyday calculations by hand.</li>
+<li>Look up any term used in this book.</li>
+</ul>
+<p><strong>Evidence labels.</strong> <span class="tag general">general knowledge</span> marks advice and standard background not checked against a source. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="how-to-do-a-project">How to do a project</h2>
+<figure class="diagram">
+<svg viewBox="0 0 900 190" role="img" aria-labelledby="ch54-t">
+<title id="ch54-t">The project cycle in five steps: run the script unchanged, predict, change one setting, check against truth or chance, write down the result and its limits. Then return to predicting for the next change.</title>
+<g fill="#121822" stroke="#93a0b3"><rect x="10" y="30" width="150" height="70" rx="8"/><rect x="192" y="30" width="150" height="70" rx="8"/><rect x="374" y="30" width="150" height="70" rx="8"/><rect x="556" y="30" width="150" height="70" rx="8"/><rect x="738" y="30" width="150" height="70" rx="8"/></g>
+<g font-size="15" text-anchor="middle"><text x="85" y="60">1. run it</text><text x="85" y="82">unchanged</text><text x="267" y="60">2. predict</text><text x="267" y="82">in writing</text><text x="449" y="60">3. change</text><text x="449" y="82">one setting</text><text x="631" y="60">4. check truth</text><text x="631" y="82">or chance</text><text x="813" y="60">5. record</text><text x="813" y="82">and limits</text></g>
+<path d="M160 65H188M342 65H370M524 65H552M706 65H734" stroke="#47d7ff" stroke-width="2"/>
+<path d="M182 59L190 65L182 71M364 59L372 65L364 71M546 59L554 65L546 71M728 59L736 65L728 71" fill="none" stroke="#47d7ff" stroke-width="2"/>
+<path d="M813 100V140H267V104" fill="none" stroke="#ffd84a" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M261 112L267 102L273 112" fill="none" stroke="#ffd84a" stroke-width="2"/>
+<text x="540" y="166" font-size="15" text-anchor="middle">next change: predict again</text>
+</svg>
+<figcaption>The first run, with nothing changed, tells you that your setup reproduces the script's own behaviour before you start altering it.</figcaption>
+</figure>
+<p>Copy the script before editing it, so that the original stays runnable. Change <strong>one</strong> thing at a time. Write your prediction down first. <span class="tag general">general knowledge</span> The line numbers of each setting are in the &quot;Run it yourself&quot; section of the chapter named. None of the questions below has an answer printed here: this book draws no conclusions from runs it has not seen.</p>
+<p>The scripts write into <code>examples/output/</code> and the book reads from it. To keep an earlier result, copy it elsewhere before you rerun.</p>
+<h2 id="projects">Projects</h2>
+<p>The order goes roughly from lighter to heavier. <span class="tag general">general knowledge</span></p>
+<h3 id="1-how-much-can-error-correction-rescue">1. How much can error correction rescue?</h3>
+<ul>
+<li><strong>Script:</strong> <code>01_barcode_decoding.py</code> (<a href="14-merfish.html">chapter 14</a>). Needs no data.</li>
+<li><strong>Change:</strong> the two reading error rates <code>P10</code> and <code>P01</code>, then the number of blank barcodes.</li>
+<li><strong>Find out:</strong> where decoding stops being useful, and how steady the error estimate is with few blanks.</li>
+<li><strong>Write down:</strong> a small table of error rate against recovered molecules and estimated false share.</li>
+</ul>
+<h3 id="2-how-many-clusters-are-there">2. How many clusters are there?</h3>
+<ul>
+<li><strong>Script:</strong> <code>04_visium_qc_clustering.py</code> (<a href="18-spot-arrays.html">chapter 18</a>). One cortex section<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 1">1</a></sup>.</li>
+<li><strong>Change:</strong> the resolution list, then the number of highly variable genes.</li>
+<li><strong>Find out:</strong> whether any setting recovers all the hand-drawn layers, and which boundaries move most.</li>
+<li><strong>Careful:</strong> picking the resolution that best matches the layers, then reporting that match, uses the answer twice (<a href="53-choosing-reading.html">chapter 53</a>).</li>
+</ul>
+<h3 id="3-when-does-smoothness-fool-a-correlation">3. When does smoothness fool a correlation?</h3>
+<ul>
+<li><strong>Script:</strong> <code>14_spatial_statistics.py</code> (<a href="35-spatial-statistics.html">chapter 35</a>).</li>
+<li><strong>Change:</strong> <code>SMOOTH</code>, then <code>N_PERM</code>.</li>
+<li><strong>Find out:</strong> how often unrelated patterns look related, and the smallest p-value that a given number of permutations can report.</li>
+</ul>
+<h3 id="4-are-the-niches-real">4. Are the niches real?</h3>
+<ul>
+<li><strong>Script:</strong> <code>16_merfish_niches.py</code> (<a href="36-domains-niches.html">chapter 36</a>). Cells from one mouse<sup class="cite"><a href="#ref-moffitt2018" aria-label="Reference 2">2</a></sup>.</li>
+<li><strong>Change:</strong> <code>K</code> and <code>N_NICHES</code>.</li>
+<li><strong>Find out:</strong> which niches persist across settings, and which differ from the shuffled labels.</li>
+<li><strong>Careful:</strong> one animal cannot show how animals differ.</li>
+</ul>
+<h3 id="5-does-a-setting-that-works-for-one-person-work-for-another">5. Does a setting that works for one person work for another?</h3>
+<ul>
+<li><strong>Script:</strong> <code>15_domains.py</code> (<a href="36-domains-niches.html">chapter 36</a>). Sections from three people<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 1">1</a></sup>.</li>
+<li><strong>Change:</strong> <code>WEIGHT</code> from 0 to 1 in steps.</li>
+<li><strong>Find out:</strong> choose the best value on one person, then report the score it gives on the other two.</li>
+</ul>
+<h3 id="6-does-the-null-model-change-the-answer">6. Does the null model change the answer?</h3>
+<ul>
+<li><strong>Script:</strong> <code>17_communication.py</code> (<a href="37-communication.html">chapter 37</a>).</li>
+<li><strong>Change:</strong> <code>NEIGHBOURS</code> and <code>ALPHA</code>.</li>
+<li><strong>Find out:</strong> which ligand and receptor pairs pass both nulls, and which pass only one.</li>
+<li><strong>Careful:</strong> a passing pair is a candidate, not evidence that two cells signalled.</li>
+</ul>
+<h3 id="7-what-happens-when-a-cell-type-is-missing-from-the-reference">7. What happens when a cell type is missing from the reference?</h3>
+<ul>
+<li><strong>Scripts:</strong> <code>13_deconvolution.py</code> and <code>13_deconvolution_rctd.R</code> (<a href="34-deconvolution.html">chapter 34</a>). Needs Python and R.</li>
+<li><strong>Change:</strong> <code>DROPPED</code>.</li>
+<li><strong>Find out:</strong> where the missing type's share goes, on mixtures whose make-up is known.</li>
+<li><strong>Careful:</strong> this is the longest project, and the full run had not been completed when this chapter was written. Start with smaller <code>N_SPOTS</code> and <code>N_REF_PER_TYPE</code>.</li>
+</ul>
+<h3 id="8-capstone-judge-a-paper">8. Capstone: judge a paper</h3>
+<p>No code needed. Pick one spatial omics paper in a tissue you care about.</p>
+<ol>
+<li>Write its main claim in one sentence.</li>
+<li>Fill in the reading table and checklist from <a href="53-choosing-reading.html">chapter 53</a>.</li>
+<li>Count the biological replicates.</li>
+<li>Find the raw data and code, and note whether you could rerun one figure.</li>
+<li>Name the one experiment that would most change your confidence.</li>
+</ol>
+<p>You are done when someone who has not read the paper can understand your page. <span class="tag general">general knowledge</span></p>
+<h2 id="a-report-template">A report template</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Heading</th>
+<th>One or two lines on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Question</td>
+<td>what you wanted to know</td>
+</tr>
+<tr>
+<td>Prediction</td>
+<td>what you expected before running</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>source, number of donors, what you removed</td>
+</tr>
+<tr>
+<td>Change</td>
+<td>the one setting, old and new value</td>
+</tr>
+<tr>
+<td>Result</td>
+<td>the number or figure, with its spread over seeds if there is one</td>
+</tr>
+<tr>
+<td>Check</td>
+<td>the comparison with truth, chance or a second method</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>what this does not show</td>
+</tr>
+<tr>
+<td>Versions</td>
+<td>script, packages, date</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="exercises">Exercises</h2>
+<p>All numbers are invented. <span class="tag teach">teaching example</span></p>
+<details class="answer"><summary>1. Square capture features 20 µm wide are placed with 40 µm between centres, on a square grid. What share of the area is covered?</summary>
+<p><code>20 × 20 / (40 × 40) = 25%</code>.</p>
+</details>
+<details class="answer"><summary>2. How many 16-bit words contain exactly four 1s? Why would a design use only about 140 of them?</summary>
+<p><code>16 choose 4 = 1,820</code>. Using few, well separated words keeps every pair far enough apart for errors to be detected or corrected.</p>
+</details>
+<details class="answer"><summary>3. 300 genes, 30 blanks, 900,000 gene calls, 1,800 blank calls. Estimate the false share for a typical gene, and for a gene with 120 calls.</summary>
+<p>Per blank <code>1,800 / 30 = 60</code>. Per gene on average <code>900,000 / 300 = 3,000</code>, so <code>60 / 3,000 = 2%</code>. For the rare gene, <code>60 / 120 = 50%</code>.</p>
+</details>
+<details class="answer"><summary>4. A microscope uses 520 nm light and an objective with NA 1.2. About how close can two points be and still be separated?</summary>
+<p><code>0.61 × 520 / 1.2 = 264 nm</code>, roughly.</p>
+</details>
+<details class="answer"><summary>5. One image is 2,048 × 2,048 pixels at 16 bits. An experiment has 1,000 fields, 16 rounds, 4 channels and 10 depths. How much raw data is that?</summary>
+<p>One image is <code>2,048 × 2,048 × 2 bytes</code>, about 8.4 MB. There are <code>1,000 × 16 × 4 × 10 = 640,000</code> images, about 5.4 TB before compression.</p>
+</details>
+<details class="answer"><summary>6. You test 2,000 genes at p &lt; 0.05 and none truly differs. How many do you expect to pass? Could 999 permutations support a Bonferroni cut for this many tests?</summary>
+<p>About 100. The Bonferroni cut is <code>0.05 / 2,000 = 0.000025</code>. The smallest p-value from 999 permutations is <code>1 / 1,000 = 0.001</code>, so no gene could pass.</p>
+</details>
+<details class="answer"><summary>7. Three patients per group, 5,000 cells each. With an exact two-sided rank test on one value per patient, what is the smallest possible p-value?</summary>
+<p>There are <code>6 choose 3 = 20</code> ways to split six patients into two groups of three. The most extreme split and its mirror image give <code>2 / 20 = 0.1</code>. The cells do not change this.</p>
+</details>
+<details class="answer"><summary>8. A gene is high in every spot of the upper half of a section and low in the lower half. Is Moran's I near -1, 0 or +1?</summary>
+<p>Towards +1, because most neighbours are alike. It says the gene is patterned, not why.</p>
+</details>
+<h2 id="where-to-go-next">Where to go next</h2>
+<ul>
+<li>Try your own question on a public data set (<a href="41-atlases-datasets.html">chapter 41</a>). Check its terms of use.</li>
+<li>Look up tools by task in the <a href="40-software-atlas.html">software atlas</a>.</li>
+<li>Check anything dated, such as product facts and software versions, before relying on it. <span class="tag general">general knowledge</span></li>
+</ul>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>A script that runs without errors is not a result that is right.</strong></li>
+<li><strong>A setting that improves one score may worsen another.</strong></li>
+<li><strong>Rerunning with a new seed is not a new biological replicate.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>Why write the prediction down first?</summary>
+<p>Afterwards it is easy to believe you expected whatever appeared.</p>
+</details>
+<details class="answer"><summary>Why change one setting at a time?</summary>
+<p>So that a difference can be attributed to that change. Settings can also interact, so a combination needs its own runs.</p>
+</details>
+<details class="answer"><summary>You tuned a method on the only data you have. What can you still claim?</summary>
+<p>That it can be made to fit these data. How it performs on new data is untested.</p>
+</details>
+<details class="answer"><summary>What makes a project reproducible by someone else?</summary>
+<p>The script, the data source, package versions, settings, random seeds and a note of every manual step.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>None of the projects was run when writing this chapter, so their run times and outcomes are unknown.</li>
+<li>The projects name settings listed in earlier chapters; if you edit a script, line numbers will move.</li>
+<li>Glossary definitions are short working definitions written for this book, not standards.</li>
+</ul>
+<h2 id="glossary">Glossary</h2>
+<p>Terms are listed alphabetically. Use your browser's find command, or the search box.</p>
+<dl class="glossary">
+<dt>affine transformation</dt><dd>A mapping that may shift, rotate, scale and shear an image while keeping straight lines straight.</dd>
+<dt>alignment</dt><dd>Finding where in a reference sequence a read matches.</dd>
+<dt>ambient RNA</dt><dd>RNA floating free in the cell suspension that gets captured along with real cells.</dd>
+<dt>amplicon</dt><dd>The DNA product of an amplification reaction; here the ball of repeats made from one circle.</dd>
+<dt>AnnData</dt><dd>A Python data structure holding a table of measurements with notes on its rows and columns.</dd>
+<dt>annotation</dt><dd>Giving each cluster or cell a biological name, such as a cell type.</dd>
+<dt>antibody</dt><dd>An immune protein that binds a particular target, used in the laboratory to mark proteins.</dd>
+<dt>area of illumination</dt><dd>The exact set of pixels lit to release tags for one profile.</dd>
+<dt>artefact</dt><dd>A feature of an image or dataset caused by handling or measurement, not by biology.</dd>
+<dt>autofluorescence</dt><dd>Light emitted by the sample itself without any added label.</dd>
+<dt>autolysis</dt><dd>The digestion of a tissue by its own enzymes after it loses its blood supply.</dd>
+<dt>autoradiography</dt><dd>Detecting a radioactive label by the mark it leaves on photographic film or emulsion.</dd>
+<dt>barcode</dt><dd>A designed pattern, here of on and off signals across imaging rounds, that identifies a gene.</dd>
+<dt>base pairing</dt><dd>The matching of nucleic acid bases: A with T or U, and G with C.</dd>
+<dt>basement membrane</dt><dd>A thin sheet of matrix on which an epithelium rests.</dd>
+<dt>batch effect</dt><dd>A difference between measurements caused by how they were processed, such as day or reagent lot.</dd>
+<dt>benchmark</dt><dd>A study that runs several methods on comparable material and measures them the same way.</dd>
+<dt>binning</dt><dd>Adding together the counts of neighbouring small features to make larger units.</dd>
+<dt>biological replicate</dt><dd>An independent individual or sample, as opposed to a repeated measurement of the same one.</dd>
+<dt>biomarker</dt><dd>A measurable feature used to indicate something about disease or the response to treatment.</dd>
+<dt>blank barcode</dt><dd>A barcode assigned to no probe, so that any detection of it is a mistake.</dd>
+<dt>blocking</dt><dd>Arranging each batch to contain all the groups being compared.</dd>
+<dt>branched DNA</dt><dd>Amplification by building a tree of DNA strands on a bound probe, each branch offering places for dyes.</dd>
+<dt>capture area</dt><dd>The region of a slide covered with barcoded capture strands, on which RNA can be recorded.</dd>
+<dt>CCF</dt><dd>Common coordinate framework: a shared 3D reference for an organ, here the Allen mouse brain.</dd>
+<dt>cDNA</dt><dd>Complementary DNA, a DNA copy made from RNA by reverse transcriptase.</dd>
+<dt>cell barcode</dt><dd>A short DNA sequence shared by all molecules captured in one droplet, used to group reads by cell.</dd>
+<dt>cell state</dt><dd>A changeable condition of a cell, such as dividing, stressed or activated.</dd>
+<dt>cell type</dt><dd>A class of cells sharing a lasting identity in structure, function, origin and active genes.</dd>
+<dt>central dogma</dt><dd>The principle that sequence information does not flow back out of protein.</dd>
+<dt>checksum</dt><dd>A short code computed from a file's contents, used to confirm that a copy is identical.</dd>
+<dt>chromatic aberration</dt><dd>A small displacement between colours caused by the optics bending them differently.</dd>
+<dt>chromatin</dt><dd>DNA together with the histones and other proteins that package it.</dd>
+<dt>chromatin accessibility</dt><dd>How open a stretch of DNA is to proteins, which hints at whether it is being used.</dd>
+<dt>chunk</dt><dd>A small block of a large array that is stored and read on its own.</dd>
+<dt>clearing</dt><dd>Removing proteins and lipids so tissue becomes transparent and less autofluorescent.</dd>
+<dt>clone</dt><dd>A group of cells descended from one ancestor cell and sharing its genetic changes.</dd>
+<dt>cluster</dt><dd>In sequencing, a small patch of identical DNA copies that gives a signal bright enough to image; in analysis, a group of similar cells or locations.</dd>
+<dt>clustering</dt><dd>Grouping cells so that members of a group are more alike than cells in different groups.</dd>
+<dt>code book</dt><dd>The list that says which barcode stands for which gene.</dd>
+<dt>codebook</dt><dd>The list that says which pattern of signals over the imaging rounds stands for which gene.</dd>
+<dt>compositional data</dt><dd>Values that are parts of a whole, so that one rising forces others to fall.</dd>
+<dt>confocal microscope</dt><dd>A microscope that uses pinholes to reject out-of-focus light, giving optical sectioning.</dd>
+<dt>confocal microscopy</dt><dd>Scanning a focused spot and using a pinhole to reject out-of-focus light.</dd>
+<dt>confounding</dt><dd>Two factors changing together so that their effects cannot be told apart.</dd>
+<dt>container</dt><dd>A package holding a program together with the system software it needs, so that it runs the same way on different computers.</dd>
+<dt>contour</dt><dd>The outline of a shape to be cut, given as a list of points.</dd>
+<dt>control</dt><dd>A sample or probe with a known expected result, used to detect failure or provide a comparison.</dd>
+<dt>coordinate transformation</dt><dd>A rule, such as a shift, rotation or scaling, that converts positions in one image or data set into positions in another frame.</dd>
+<dt>copy number alteration</dt><dd>A gain or loss of copies of a segment of DNA compared with the usual number.</dd>
+<dt>correlation</dt><dd>A number from -1 to 1 describing how closely two measurements follow a straight-line relationship.</dd>
+<dt>count data</dt><dd>Measurements that are whole numbers of things detected: 0, 1, 2 and so on.</dd>
+<dt>count matrix</dt><dd>A table of the number of molecules of each gene in each cell or location.</dd>
+<dt>covariate</dt><dd>A recorded variable, such as age or delay time, included in an analysis to account for its effect.</dd>
+<dt>CRISPR screen</dt><dd>An experiment that disrupts many genes, usually one per cell, and compares what happens afterwards.</dd>
+<dt>crosslink</dt><dd>A chemical bridge joining two molecules or two parts of one molecule.</dd>
+<dt>cryostat</dt><dd>A microtome inside a freezer chamber, for cutting frozen blocks.</dd>
+<dt>CytAssist</dt><dd>A 10x Genomics benchtop instrument that moves molecules from an ordinary slide to a capture slide.</dd>
+<dt>cytoplasm</dt><dd>The contents of a cell between its outer membrane and its nucleus.</dd>
+<dt>data integration</dt><dd>Joining datasets from different assays, samples or technologies so they can be analysed together.</dd>
+<dt>DBiT-seq</dt><dd>Deterministic barcoding in tissue: two sets of crossing microfluidic channels give each tissue pixel its own pair of DNA barcodes.</dd>
+<dt>decalcification</dt><dd>Removing calcium from bone or calcified tissue so that it can be cut.</dd>
+<dt>deconvolution</dt><dd>Estimating the shares of cell types that make up a mixed measurement.</dd>
+<dt>deep visual proteomics</dt><dd>A workflow that picks cells from images, cuts them out with a laser and analyses their proteins by mass spectrometry.</dd>
+<dt>detection efficiency</dt><dd>The share of target molecules that a method records, usually estimated against a reference method.</dd>
+<dt>diffraction limit</dt><dd>The smallest separation a light microscope can resolve, a few hundred nanometres for visible light.</dd>
+<dt>diffusion</dt><dd>Spreading of molecules away from where they came from before they are captured.</dd>
+<dt>digital spatial profiling</dt><dd>A method that frees DNA tags from antibodies or probes by shining light on chosen areas, then counts the tags.</dd>
+<dt>dissociation</dt><dd>Breaking a tissue into a suspension of separate cells, usually with enzymes and mechanical force.</dd>
+<dt>DNA methylation</dt><dd>A methyl group added to DNA, most often to the letter C, which can affect how genes are used.</dd>
+<dt>DNA microscopy</dt><dd>Inferring where molecules were from how often their DNA tags became joined, without optics.</dd>
+<dt>doublet</dt><dd>Two cells that were captured together and are mistakenly recorded as one.</dd>
+<dt>droplet</dt><dd>A tiny water drop in oil that acts as a separate reaction chamber for one cell.</dd>
+<dt>DV200</dt><dd>The percentage of RNA fragments longer than 200 nucleotides.</dd>
+<dt>empty barcode</dt><dd>A code listed in the codebook for which no probe was used, so any detection of it is an error.</dd>
+<dt>enhancer</dt><dd>A stretch of DNA, often far from its gene, that increases how strongly the gene is copied into RNA.</dd>
+<dt>epigenome</dt><dd>The chemical marks and packaging that affect how DNA is used without changing its sequence.</dd>
+<dt>epithelium</dt><dd>A sheet of tightly joined cells that covers a surface or lines a tube or gland.</dd>
+<dt>epitope</dt><dd>The small part of a target that an antibody binds.</dd>
+<dt>expansion microscopy</dt><dd>Embedding a sample in a gel that swells, which physically moves molecules apart.</dd>
+<dt>experimental unit</dt><dd>The smallest thing that independently receives the condition being studied.</dd>
+<dt>extracellular matrix</dt><dd>The meshwork of proteins and sugar-rich molecules outside cells that holds tissue together.</dd>
+<dt>false discovery rate</dt><dd>The expected share of false positives among the results you call positive.</dd>
+<dt>FASTQ</dt><dd>A text format holding sequencing reads and a quality score for every base.</dd>
+<dt>FFPE</dt><dd>Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.</dd>
+<dt>fiducial</dt><dd>A stable reference object, such as a fluorescent bead, used to align images taken at different times.</dd>
+<dt>field of view</dt><dd>The area the microscope captures in one image.</dd>
+<dt>file format</dt><dd>The agreed layout of information inside a file, so that programs can read it.</dd>
+<dt>fixation</dt><dd>Chemical or physical treatment that stops decay and holds molecules in place.</dd>
+<dt>flow cell</dt><dd>The glass chip inside a sequencer, on whose surface DNA clusters are made and read.</dd>
+<dt>fluorophore</dt><dd>A molecule that absorbs light of one colour and emits light of another.</dd>
+<dt>formalin</dt><dd>A solution of formaldehyde in water, used to preserve tissue.</dd>
+<dt>foundation model</dt><dd>A large model pretrained on very large data and then adapted to many tasks.</dd>
+<dt>gene panel</dt><dd>The list of genes a targeted experiment has probes for.</dd>
+<dt>genome</dt><dd>The complete DNA of a cell or organism.</dd>
+<dt>H&amp;E</dt><dd>Haematoxylin and eosin, the routine tissue stain that colours nuclei blue-purple and cytoplasm and matrix pink.</dd>
+<dt>hairpin</dt><dd>A DNA strand folded back and paired with itself, forming a stem and a loop.</dd>
+<dt>Hamming distance</dt><dd>The number of positions at which two equal-length bit strings differ.</dd>
+<dt>Hamming weight</dt><dd>The number of 1s in a bit string.</dd>
+<dt>HDST</dt><dd>High-definition spatial transcriptomics: a capture array of 2 µm barcoded bead wells.</dd>
+<dt>highly variable genes</dt><dd>Genes whose counts differ between cells more than expected for their average level.</dd>
+<dt>histology</dt><dd>The study of tissue structure under the microscope.</dd>
+<dt>histone modification</dt><dd>A chemical tag added to a histone, one of the proteins that DNA is wound around.</dd>
+<dt>hybridization</dt><dd>Two complementary nucleic acid strands pairing with each other.</dd>
+<dt>hybridization chain reaction</dt><dd>A way of amplifying signal in which an initiator strand triggers DNA hairpins to join into a long chain.</dd>
+<dt>hydrogel</dt><dd>A mesh of polymer chains holding a large amount of water.</dd>
+<dt>ice crystal</dt><dd>A crystal of frozen water; large ones formed by slow freezing damage cells.</dd>
+<dt>image pyramid</dt><dd>A stack of progressively smaller copies of an image, used to show large pictures quickly.</dd>
+<dt>image registration</dt><dd>Moving or reshaping one image so that matching structures line up with another.</dd>
+<dt>imaging mass cytometry</dt><dd>Imaging tissue stained with metal-tagged antibodies by ablating it spot by spot with a laser and weighing the metals.</dd>
+<dt>immunohistochemistry</dt><dd>Detecting a chosen protein in a tissue section with an antibody that produces a visible signal.</dd>
+<dt>in situ</dt><dd>Latin for &quot;in place&quot;: measured where the molecule sits, without taking it out of the cell or tissue.</dd>
+<dt>in situ hybridization</dt><dd>Finding a chosen sequence inside fixed cells or tissue by letting a labelled complementary strand pair with it.</dd>
+<dt>in situ sequencing</dt><dd>Reading a nucleic acid sequence, or a barcode, directly inside cells or tissue.</dd>
+<dt>instance segmentation</dt><dd>Segmentation that gives every object its own number, not only a class.</dd>
+<dt>intersection over union</dt><dd>The area shared by two shapes divided by the area covered by either of them.</dd>
+<dt>intraclass correlation</dt><dd>A number describing how alike observations from the same group are, compared with observations from different groups.</dd>
+<dt>ion image</dt><dd>A picture in which each pixel shows the intensity of one mass-to-charge value.</dd>
+<dt>ion suppression</dt><dd>Loss of signal from one molecule because other molecules in the same spot take up the charge.</dd>
+<dt>ischaemia</dt><dd>Loss of blood supply; in handling, the time a tissue spends without it before preservation.</dd>
+<dt>isotropic</dt><dd>The same in every direction.</dd>
+<dt>k-nearest-neighbour graph</dt><dd>A network in which each cell is linked to the k cells most similar to it.</dd>
+<dt>landmark</dt><dd>A point that can be recognised in two images and is used to align them.</dd>
+<dt>Laplacian of Gaussian</dt><dd>A filter that smooths an image and then picks out blob-like spots of a chosen size.</dd>
+<dt>laser ablation</dt><dd>Vaporising a tiny spot of material with a laser pulse so that it can be analysed.</dd>
+<dt>laser capture microdissection</dt><dd>Using a laser under a microscope to lift chosen cells or regions out of a tissue section.</dd>
+<dt>lazy loading</dt><dd>Opening a data set without reading it all, and fetching values only when they are needed.</dd>
+<dt>library</dt><dd>The collection of DNA molecules, with adapters, prepared for sequencing.</dd>
+<dt>ligand</dt><dd>A molecule that binds to a receptor and can change what the receiving cell does.</dd>
+<dt>ligase</dt><dd>An enzyme that joins two pieces of nucleic acid end to end.</dd>
+<dt>light-sheet microscopy</dt><dd>Illuminating a thin sheet from the side and imaging it at right angles.</dd>
+<dt>lipid</dt><dd>A water-avoiding molecule such as a fat or a membrane phospholipid.</dd>
+<dt>liquid chromatography</dt><dd>Separating molecules in a liquid by how long they take to pass through a packed column.</dd>
+<dt>marker gene</dt><dd>A gene whose activity is characteristic of a particular cell type or state.</dd>
+<dt>mass spectrometry imaging</dt><dd>Recording the masses of molecules released from many positions across a surface to map where each mass occurs.</dd>
+<dt>matrix</dt><dd>In MALDI, a light-absorbing chemical coated on the sample that helps molecules leave the surface as ions.</dd>
+<dt>mean</dt><dd>The sum of the values divided by how many there are.</dd>
+<dt>megabase</dt><dd>One million DNA letters.</dd>
+<dt>MERFISH</dt><dd>An imaging method that identifies many RNAs with error-tolerant barcodes read over rounds of imaging.</dd>
+<dt>messenger RNA</dt><dd>RNA that carries a protein-coding sequence from a gene to the ribosome.</dd>
+<dt>metabolite</dt><dd>A small molecule made, used or broken down by a cell's chemistry.</dd>
+<dt>metabolome</dt><dd>All the small molecules of a cell's chemistry.</dd>
+<dt>metadata</dt><dd>Data about the data, such as pixel size, channel names, units, sample identity and software versions.</dd>
+<dt>metal-isotope tag</dt><dd>A chemical carrier loaded with one chosen metal isotope and attached to an antibody as a label read by mass.</dd>
+<dt>microtome</dt><dd>An instrument that cuts very thin slices from a block of tissue.</dd>
+<dt>mixed model</dt><dd>A statistical model with terms for both the effects of interest and the grouping of observations, such as by individual.</dd>
+<dt>multi-omics</dt><dd>Measuring two or more kinds of molecule, such as RNA and protein, in the same study, ideally in the same cells or places.</dd>
+<dt>multiple testing</dt><dd>Carrying out many tests at once, which makes some small p-values appear by chance alone.</dd>
+<dt>necrosis</dt><dd>Uncontrolled cell death, usually with the cell contents spilling out.</dd>
+<dt>negative binomial distribution</dt><dd>A count pattern like the Poisson but with extra spread, so that the variance exceeds the mean.</dd>
+<dt>negative control</dt><dd>A probe or barcode that should match nothing, so that any signal from it measures error.</dd>
+<dt>negative control code</dt><dd>A valid barcode that no probe carries, used to measure decoding errors.</dd>
+<dt>negative control probe</dt><dd>A probe against a sequence that should not be present, used to measure false signal.</dd>
+<dt>neighbourhood</dt><dd>The cells and matrix surrounding a given cell, within a stated distance or number of neighbours.</dd>
+<dt>niche</dt><dd>A recurring local mix of cell types around a cell.</dd>
+<dt>non-negative least squares</dt><dd>Fitting a measurement as a sum of known profiles with weights that cannot be negative, keeping the squared error small.</dd>
+<dt>normalisation</dt><dd>Adjusting counts so that cells measured with different total numbers of molecules can be compared.</dd>
+<dt>nuclear expansion</dt><dd>Growing each nucleus outline outwards by a set distance to stand in for the cell.</dd>
+<dt>null hypothesis</dt><dd>The default claim that there is no effect or difference, which a test tries to cast doubt on.</dd>
+<dt>numerical aperture</dt><dd>A number describing how wide a cone of light a lens collects; higher gives finer detail and more light.</dd>
+<dt>Nyquist sampling</dt><dd>Sampling finely enough, about twice or more per resolvable distance, to keep the detail the optics deliver.</dd>
+<dt>OCT</dt><dd>Optimal cutting temperature compound: a water-soluble medium that supports tissue while it is frozen and cut.</dd>
+<dt>optical crowding</dt><dd>Spots so close together that the microscope cannot separate them.</dd>
+<dt>optical sectioning</dt><dd>Recording light from one focal plane while suppressing light from other depths.</dd>
+<dt>optimal transport</dt><dd>Mathematics for finding the least costly way to match one distribution of things to another.</dd>
+<dt>overdispersion</dt><dd>More variation in counts than a Poisson model predicts.</dd>
+<dt>p-value</dt><dd>The probability, if the null hypothesis were true, of a result at least as extreme as the one seen.</dd>
+<dt>padlock probe</dt><dd>A single DNA strand whose two ends pair with neighbouring stretches of a target, so that they can be joined into a circle.</dd>
+<dt>patch</dt><dd>A piece of a large image processed on its own, usually overlapping its neighbours.</dd>
+<dt>pathologist</dt><dd>A doctor who diagnoses disease by examining tissues and cells.</dd>
+<dt>PCR</dt><dd>Polymerase chain reaction: repeated heating and cooling cycles that copy DNA many times.</dd>
+<dt>peak calling</dt><dd>Finding stretches of the genome where reads pile up more than expected from the background.</dd>
+<dt>peptide</dt><dd>A short chain of amino acids, for example a piece of a digested protein.</dd>
+<dt>permeabilisation</dt><dd>Making membranes and protein mesh porous so that molecules can move in or out.</dd>
+<dt>permutation test</dt><dd>A test that shuffles the group labels many times to see what differences arise by chance.</dd>
+<dt>phase correlation</dt><dd>A way of finding the shift between two images using their Fourier transforms.</dd>
+<dt>photobleaching</dt><dd>Permanent loss of fluorescence caused by repeated excitation.</dd>
+<dt>photocleavable linker</dt><dd>A chemical bond that breaks when light of a suitable wavelength shines on it.</dd>
+<dt>Phred score</dt><dd>A base quality score equal to minus ten times the base-10 logarithm of the estimated error probability.</dd>
+<dt>pilot study</dt><dd>A small trial run made before the main experiment to check that it can work.</dd>
+<dt>pitch</dt><dd>The distance from the centre of one spot or pixel to the centre of the next.</dd>
+<dt>pixel</dt><dd>The smallest unit of position that a measurement records; in capture methods also called a bin or spot.</dd>
+<dt>pixel size</dt><dd>In microscopy, the distance in the sample covered by one image pixel.</dd>
+<dt>platform effect</dt><dd>A difference between two technologies in how readily each gene is captured, which shifts expression values for reasons unrelated to biology.</dd>
+<dt>plex</dt><dd>The number of different targets measured in one experiment.</dd>
+<dt>point spread function</dt><dd>The blurred shape a microscope records for a single point of light.</dd>
+<dt>Poisson distribution</dt><dd>The pattern of counts when independent events happen at a steady average rate; its variance equals its mean.</dd>
+<dt>poly(a) tail</dt><dd>A run of A bases added to the 3' end of most animal messenger RNAs.</dd>
+<dt>principal component analysis</dt><dd>A method that replaces many correlated measurements with a few new axes that keep as much of the variation as possible.</dd>
+<dt>probe</dt><dd>A short synthetic DNA strand designed to bind one chosen sequence.</dd>
+<dt>promoter</dt><dd>The stretch of DNA at the start of a gene where copying into RNA begins.</dd>
+<dt>protein</dt><dd>A folded chain of amino acids that does structural, chemical or signalling work.</dd>
+<dt>protein group</dt><dd>Proteins reported together because the detected peptides cannot tell them apart.</dd>
+<dt>proteome</dt><dd>All the proteins present in a cell or sample.</dd>
+<dt>pseudo-count</dt><dd>A small number added to every count so that the logarithm of zero is never needed.</dd>
+<dt>pseudobulk</dt><dd>Adding up counts from many cells of one individual, so that each individual gives one profile.</dd>
+<dt>pseudocolour</dt><dd>In seqFISH+, one of many separate hybridization and imaging steps that act like extra colours within one barcode digit.</dd>
+<dt>pseudoreplication</dt><dd>Treating measurements from the same individual as if they were independent individuals.</dd>
+<dt>quality control</dt><dd>Checks that find and remove poor measurements before analysis.</dd>
+<dt>randomisation</dt><dd>Assigning samples to slides, positions or order by chance.</dd>
+<dt>read</dt><dd>One stretch of sequence reported by a sequencer.</dd>
+<dt>receptor</dt><dd>A molecule, usually a protein, that a ligand binds to, passing a signal into or within a cell.</dd>
+<dt>refractive index</dt><dd>How strongly a material slows light compared with a vacuum.</dd>
+<dt>region of interest</dt><dd>An area chosen on an image to be measured as one unit.</dd>
+<dt>replicate</dt><dd>A repeated measurement of the same kind.</dd>
+<dt>resolution</dt><dd>The smallest separation at which two objects can still be told apart.</dd>
+<dt>resolution parameter</dt><dd>A clustering setting that controls how finely cells are divided into groups.</dd>
+<dt>reverse transcription</dt><dd>Making a DNA copy of an RNA.</dd>
+<dt>ribosome</dt><dd>The molecular machine that builds proteins from messenger RNA.</dd>
+<dt>RIN</dt><dd>RNA integrity number, a software score of how intact an extracted RNA sample is.</dd>
+<dt>RNase</dt><dd>An enzyme that cuts RNA.</dd>
+<dt>rolling circle amplification</dt><dd>Copying a circular template again and again with a polymerase, giving one long strand made of repeats.</dd>
+<dt>saturation</dt><dd>Pixels reaching the maximum recordable value, so brighter detail is lost.</dd>
+<dt>secondary ion mass spectrometry</dt><dd>Hitting a surface with an ion beam and weighing the charged particles knocked off it.</dd>
+<dt>section</dt><dd>A thin slice of tissue, usually mounted on a glass slide.</dd>
+<dt>segmentation</dt><dd>Deciding which pixels or molecules belong to which cell.</dd>
+<dt>segmentation mask</dt><dd>An image in which each pixel holds the number of the object it belongs to, or zero for none.</dd>
+<dt>selection bias</dt><dd>A distortion caused by how samples or regions were chosen.</dd>
+<dt>sensitivity</dt><dd>How much of what is really there a method detects.</dd>
+<dt>sequencing by hybridization</dt><dd>Here, reading a barcode by pairing and stripping labelled DNA probes over several cycles, with no enzyme.</dd>
+<dt>sequencing by ligation</dt><dd>Reading a template by letting a ligase join short labelled DNA pieces that match it.</dd>
+<dt>sequencing by synthesis</dt><dd>Reading a template by adding labelled nucleotides one at a time with a polymerase.</dd>
+<dt>sequencing depth</dt><dd>The number of sequencing reads spent on a sample.</dd>
+<dt>sequencing saturation</dt><dd>The share of reads that repeat molecules already seen.</dd>
+<dt>signal amplification</dt><dd>Chemistry that places many more dye molecules on a target than the first probe could carry.</dd>
+<dt>signal-to-background ratio</dt><dd>How bright the wanted signal is compared with the glow around it.</dd>
+<dt>signal-to-noise ratio</dt><dd>The size of the wanted signal compared with the size of its random fluctuation.</dd>
+<dt>single-cell RNA sequencing</dt><dd>Measuring the RNA of many cells while keeping track of which cell each molecule came from; often written scRNA-seq.</dd>
+<dt>single-nucleus RNA sequencing</dt><dd>Measuring the RNA of one nucleus at a time, usable on frozen tissue.</dd>
+<dt>Slide-seq</dt><dd>A method that captures RNA onto a surface covered in barcoded beads of known position.</dd>
+<dt>Slide-tags</dt><dd>A method that releases bead-borne spatial barcodes into a tissue section so that nuclei carry an address into single-nucleus sequencing.</dd>
+<dt>software environment</dt><dd>A recorded set of programs and package versions used to run an analysis.</dd>
+<dt>somatic mutation</dt><dd>A change in DNA that arose in a body cell during life and is passed to that cell's descendants.</dd>
+<dt>sparse matrix</dt><dd>A way of storing a table that records only the non-zero values and their positions.</dd>
+<dt>sparsity</dt><dd>The condition of a table in which most entries are zero.</dd>
+<dt>spatial autocorrelation</dt><dd>The tendency of nearby locations to have more similar, or more different, values than locations picked at random.</dd>
+<dt>spatial barcode</dt><dd>A known DNA sequence that stands for a position in the sample.</dd>
+<dt>spatial weights</dt><dd>A table saying which locations count as neighbours and how strongly.</dd>
+<dt>SpatialData</dt><dd>A common format and Python library for holding images, shapes, points and tables of spatial data together.</dd>
+<dt>spatially variable gene</dt><dd>A gene whose expression depends on where in the tissue it is measured.</dd>
+<dt>specificity</dt><dd>How well a method avoids recording things that are not there or putting them in the wrong place.</dd>
+<dt>spectral overlap</dt><dd>Overlap between the colour ranges of dyes, which lets signal from one appear in another's channel.</dd>
+<dt>splicing</dt><dd>Cutting introns out of an RNA and joining the exons.</dd>
+<dt>spot</dt><dd>On a capture array, one small patch of slide whose capture strands all carry the same spatial barcode.</dd>
+<dt>spot swapping</dt><dd>Capture of RNA from one location by the barcoded strands of another.</dd>
+<dt>statistical power</dt><dd>The probability that a study detects an effect of a given size when the effect is real.</dd>
+<dt>stitching</dt><dd>Placing overlapping image tiles in their correct relative positions to form one large image.</dd>
+<dt>Stokes shift</dt><dd>The difference in wavelength between a fluorophore's absorption peak and emission peak.</dd>
+<dt>stroma</dt><dd>The supporting framework of an organ or tumour: connective tissue, vessels and the cells within them.</dd>
+<dt>sum formula</dt><dd>The number of atoms of each element in a molecule, without saying how they are joined.</dd>
+<dt>super-resolution</dt><dd>Light microscopy methods that resolve detail finer than the classical diffraction limit.</dd>
+<dt>T cell</dt><dd>A type of white blood cell of the adaptive immune system.</dd>
+<dt>tagmentation</dt><dd>Cutting DNA and attaching a short DNA handle to the cut ends in one step, done by a transposase enzyme.</dd>
+<dt>technical replicate</dt><dd>A repeated measurement of the same biological material, showing how much the method varies.</dd>
+<dt>thin-plate spline</dt><dd>A way of bending an image smoothly so that chosen landmark points move to their target positions.</dd>
+<dt>throughput</dt><dd>How much tissue or how many samples can be processed in a given time.</dd>
+<dt>tile</dt><dd>One camera field in a larger mosaic of overlapping images.</dd>
+<dt>time-of-flight</dt><dd>Measuring the mass of ions from the time they take to travel a fixed distance.</dd>
+<dt>tissue</dt><dd>Cells and their matrix organised to do a particular job.</dd>
+<dt>tissue domain</dt><dd>A region of tissue, connected or recurring, with a characteristic molecular make-up.</dd>
+<dt>tissue microarray</dt><dd>A single block holding many small cores of tissue from different specimens.</dd>
+<dt>tomo-seq</dt><dd>RNA sequencing of consecutive whole slices, so that position is given by slice order.</dd>
+<dt>top-hat filter</dt><dd>An image filter that removes structures wider than a chosen size, keeping small bright spots.</dd>
+<dt>transcript</dt><dd>One RNA copy made from a gene. A cell can hold many transcripts of the same gene.</dd>
+<dt>transcript spillover</dt><dd>Transcripts from one cell being counted as belonging to a neighbouring cell.</dd>
+<dt>transcription</dt><dd>Copying a stretch of DNA into RNA.</dd>
+<dt>transcriptome</dt><dd>All the RNA molecules present in a cell or sample.</dd>
+<dt>translation</dt><dd>Building a protein by reading messenger RNA three bases at a time.</dd>
+<dt>TSS enrichment</dt><dd>How much more often fragments fall at gene start sites than in the surrounding DNA; a quality measure for accessibility data.</dd>
+<dt>UMAP</dt><dd>Uniform manifold approximation and projection: a method that draws high-dimensional data as a two-dimensional map.</dd>
+<dt>UMI</dt><dd>Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised.</dd>
+<dt>untargeted method</dt><dd>A method that can pick up molecules without a gene list chosen in advance.</dd>
+<dt>variance</dt><dd>The average squared distance of values from their mean, a measure of spread.</dd>
+<dt>watershed</dt><dd>A segmentation method that floods an image like a landscape and draws borders where floods from different peaks meet.</dd>
+<dt>workflow manager</dt><dd>A program that runs the steps of an analysis in the right order, in parallel where possible, and can resume after a failure.</dd>
+<dt>z-stack</dt><dd>A series of images taken at successive focus depths.</dd>
+</dl>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-maynard2021">Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE (2021). Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. <i>Nature Neuroscience 24:425</i>. <a href="https://doi.org/10.1038/s41593-020-00787-0">10.1038/s41593-020-00787-0</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+<li id="ref-moffitt2018">Moffitt JR, Bambah-Mukku D, Eichhorn SW, et al., Zhuang X (2018). Molecular, spatial, and functional single-cell profiling of the hypothalamic preoptic region. <i>Science 362:eaau5324</i>. <a href="https://doi.org/10.1126/science.aau5324">10.1126/science.aau5324</a><span class="how">Peer-reviewed. Checked against the main text; supplement not retrieved.</span></li>
+</ol>
+
+<div class="pager"><a href="53-choosing-reading.html">Previous: 53. Choosing and critical reading</a><a href="55-comparing-conditions.html">Next: 55. Comparing conditions</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

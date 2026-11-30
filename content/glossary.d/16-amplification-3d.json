@@ -1,0 +1,15 @@
+{
+ "signal amplification": "Chemistry that places many more dye molecules on a target than the first probe could carry.",
+ "signal-to-background ratio": "How bright the wanted signal is compared with the glow around it.",
+ "autofluorescence": "Light given off by the tissue itself, without any added dye.",
+ "hybridization chain reaction": "Enzyme-free amplification in which DNA hairpins open one another in turn and build a long polymer.",
+ "hairpin": "A DNA strand folded back and paired with itself, forming a stem and a loop.",
+ "branched dna": "Amplification by building a tree of DNA strands on a bound probe, each branch offering places for dyes.",
+ "rolling circle amplification": "Copying a circular template again and again with a polymerase, giving one long strand made of repeats.",
+ "hydrogel": "A mesh of polymer chains holding a large amount of water.",
+ "optical sectioning": "Recording light from one thin plane of a thick sample while rejecting most light from above and below.",
+ "confocal microscope": "A microscope that uses pinholes to reject out-of-focus light, giving optical sectioning.",
+ "light-sheet microscopy": "Lighting a sample with a thin sheet from the side, so that only the plane being imaged is lit.",
+ "isotropic": "The same in every direction.",
+ "optical crowding": "Spots so close together that the microscope cannot separate them."
+}

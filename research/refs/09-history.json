@@ -1,0 +1,98 @@
+{
+ "gall1969": {
+  "authors": "Gall JG, Pardue ML",
+  "year": 1969,
+  "title": "Formation and detection of RNA-DNA hybrid molecules in cytological preparations",
+  "venue": "PNAS 63:378",
+  "doi": "10.1073/pnas.63.2.378",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "emmertbuck1996": {
+  "authors": "Emmert-Buck MR, Bonner RF, Smith PD, et al., Liotta LA",
+  "year": 1996,
+  "title": "Laser capture microdissection",
+  "venue": "Science 274:998",
+  "doi": "10.1126/science.274.5289.998",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "caprioli1997": {
+  "authors": "Caprioli RM, Farmer TB, Gile J",
+  "year": 1997,
+  "title": "Molecular imaging of biological samples: localization of peptides and proteins using MALDI-TOF MS",
+  "venue": "Analytical Chemistry 69:4751",
+  "doi": "10.1021/ac970888i",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "ke2013": {
+  "authors": "Ke R, Mignardi M, Pacureanu A, et al., Nilsson M",
+  "year": 2013,
+  "title": "In situ sequencing for RNA analysis in preserved tissue and cells",
+  "venue": "Nature Methods 10:857",
+  "doi": "10.1038/nmeth.2563",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "lee2014": {
+  "authors": "Lee JH, Daugharthy ER, Scheiman J, et al., Church GM",
+  "year": 2014,
+  "title": "Highly multiplexed subcellular RNA sequencing in situ",
+  "venue": "Science 343:1360",
+  "doi": "10.1126/science.1250212",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "giesen2014": {
+  "authors": "Giesen C, Wang HAO, Schapiro D, et al., Bodenmiller B",
+  "year": 2014,
+  "title": "Highly multiplexed imaging of tumor tissues with subcellular resolution by mass cytometry",
+  "venue": "Nature Methods 11:417",
+  "doi": "10.1038/nmeth.2869",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "angelo2014": {
+  "authors": "Angelo M, Bendall SC, Finck R, et al., Nolan GP",
+  "year": 2014,
+  "title": "Multiplexed ion beam imaging of human breast tumors",
+  "venue": "Nature Medicine 20:436",
+  "doi": "10.1038/nm.3488",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "stahl2016": {
+  "authors": "Ståhl PL, Salmén F, Vickovic S, et al., Frisén J",
+  "year": 2016,
+  "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+  "venue": "Science 353:78",
+  "doi": "10.1126/science.aaf2403",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "rodriques2019slideseq": {
+  "authors": "Rodriques SG, Stickels RR, Goeva A, et al., Chen F, Macosko EZ",
+  "year": 2019,
+  "title": "Slide-seq: a scalable technology for measuring genome-wide expression at high spatial resolution",
+  "venue": "Science 363:1463",
+  "doi": "10.1126/science.aaw1219",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "deng2022atac": {
+  "authors": "Deng Y, Bartosovic M, Ma S, et al., Fan R",
+  "year": 2022,
+  "title": "Spatial profiling of chromatin accessibility in mouse and human tissues",
+  "venue": "Nature 609:375",
+  "doi": "10.1038/s41586-022-05094-1",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "moses2022": {
+  "authors": "Moses L, Pachter L",
+  "year": 2022,
+  "title": "Museum of spatial transcriptomics",
+  "venue": "Nature Methods 19:534",
+  "doi": "10.1038/s41592-022-01409-2",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract."
+ },
+ "macosko2015": {
+  "authors": "Macosko EZ, Basu A, Satija R, et al., McCarroll SA",
+  "year": 2015,
+  "title": "Highly parallel genome-wide expression profiling of individual cells using nanoliter droplets",
+  "venue": "Cell 161:1202",
+  "doi": "10.1016/j.cell.2015.05.002",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ }
+}

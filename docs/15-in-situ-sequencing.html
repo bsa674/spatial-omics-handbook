@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>In situ sequencing · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li aria-current="page"><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>In situ sequencing</h1>
+<p class="lede">One RNA molecule gives off too little light to survey a large piece of tissue quickly. In situ sequencing turns each captured molecule into a ball containing many copies of a short DNA barcode, then reads that barcode where it sits, over several rounds of imaging.</p>
+<p class="meta">Chapter 15. Reading time about 16 minutes. Helpful first: <a href="14-merfish.html">chapter 14</a> for barcodes and Hamming distance.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain how a padlock probe and rolling circle amplification make one bright spot from one molecule.</li>
+<li>Tell apart readout by ligation, by synthesis and by hybridisation.</li>
+<li>Decode a spot by hand and decide whether to trust it.</li>
+<li>Compare the targeted designs (padlock ISS, HybISS, STARmap, BaristaSeq) with untargeted FISSEQ.</li>
+<li>Say why these methods miss most molecules, and when that is acceptable.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="the-idea-make-the-molecule-bigger">The idea: make the molecule bigger</h2>
+<p><a href="14-merfish.html">Chapter 14</a> described MERFISH, which gathers light by sticking many probes along one RNA. <button type="button" class="term" data-def="Reading a nucleic acid sequence, or a barcode, directly inside cells or tissue.">In situ sequencing</button> (ISS) takes another route. It uses one probe to recognise a short stretch of the molecule, and then copies that probe many times on the spot. The copies stay together, so many dye molecules can bind in one place. The result is bright enough to image with a standard widefield fluorescence microscope, so large areas can be covered quickly<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>.</p>
+<p>&quot;Sequencing&quot; needs a word of care. In most targeted versions, what is read is not the RNA of the cell. It is a barcode that the experimenter built into the probe. A few designs copy a stretch of the real sequence into the product and read that. The difference matters for what you can claim, so each method below states which it does.</p>
+<h2 id="the-padlock-probe">The padlock probe</h2>
+<p>A <button type="button" class="term" data-def="A single DNA strand whose two ends pair with neighbouring stretches of a target, so that they can be joined into a circle.">padlock probe</button> is a single strand of DNA with three parts. The two ends, called arms, are complementary to two stretches of the target that lie right next to each other. The middle, called the backbone, is designed to pair with nothing in the cell and can carry a sequence of your choice. When both arms bind, the two ends of the probe meet. A <button type="button" class="term" data-def="An enzyme that joins two pieces of nucleic acid end to end.">ligase</button> then joins them, and the probe becomes a closed circle wrapped around its target<sup class="cite"><a href="#ref-nilsson1994" aria-label="Reference 2">2</a></sup>.</p>
+<p>The closed circle is useful twice over. First, it works as a specificity check: ligases join ends efficiently only when they are properly paired, so a probe on the wrong sequence tends to stay open <span class="tag general">general knowledge</span>. The 1994 paper that introduced padlock probes, working on DNA targets, reported highly specific detection with minimal background<sup class="cite"><a href="#ref-nilsson1994" aria-label="Reference 2">2</a></sup>. Second, a circle can be copied without end.</p>
+<p><button type="button" class="term" data-def="Copying a circular template again and again with a polymerase, giving one long strand made of repeats.">Rolling circle amplification</button> (RCA) uses a DNA polymerase that goes round the circle and pushes aside the strand it made on the previous lap. With a single primer this produces hundreds of linked copies of the circle within minutes, and if the product is held in place it can be imaged as a point of light<sup class="cite"><a href="#ref-lizardi1998" aria-label="Reference 3">3</a></sup>. The product is called a rolling circle product, <button type="button" class="term" data-def="The DNA product of an amplification reaction; here the ball of repeats made from one circle.">amplicon</button> or rolony. It is smaller than about 1 µm<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup><sup class="cite"><a href="#ref-chen2018barista" aria-label="Reference 4">4</a></sup>.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 430" role="img" aria-labelledby="pl-t">
+<title id="pl-t">Four steps: a padlock probe binds its target with both ends side by side, a ligase closes it into a circle, a polymerase rolls round the circle to make a long repeated strand, and labelled probes bind the repeats to give one bright spot.</title>
+<g font-size="15">
+<text x="20" y="30">1. Both arms bind next to each other</text>
+<path d="M30 150H410" stroke="#93a0b3" stroke-width="5" fill="none"/>
+<path d="M214 144H120C70 60 370 60 320 144H226" stroke="#47d7ff" stroke-width="4" fill="none"/>
+<path d="M190 78H250" stroke="#ffd84a" stroke-width="8" fill="none"/>
+<text x="195" y="62">barcode</text>
+<text x="30" y="178">target (cDNA or RNA)</text>
+<text x="280" y="178">small gap: a nick</text>
+<text x="480" y="30">2. Ligase seals the nick: a circle</text>
+<path d="M490 150H870" stroke="#93a0b3" stroke-width="5" fill="none"/>
+<path d="M680 144H580C530 60 830 60 780 144H680" stroke="#47d7ff" stroke-width="4" fill="none"/>
+<path d="M650 78H710" stroke="#ffd84a" stroke-width="8" fill="none"/>
+<circle cx="680" cy="144" r="7" fill="#6ee7a0"/>
+<text x="640" y="178">sealed here</text>
+<text x="20" y="235">3. Rolling circle amplification</text>
+<circle cx="90" cy="330" r="40" stroke="#47d7ff" stroke-width="4" fill="none"/>
+<rect x="76" y="286" width="28" height="9" fill="#ffd84a"/>
+<path d="M130 330C160 270 190 390 220 330S280 270 310 330S370 390 400 330" stroke="#ff6bd0" stroke-width="4" fill="none"/>
+<g fill="#ffd84a"><circle cx="175" cy="330" r="7"/><circle cx="265" cy="330" r="7"/><circle cx="355" cy="330" r="7"/></g>
+<text x="30" y="405">one long strand, barcode copy repeated</text>
+<text x="480" y="235">4. Readout probes light the spot</text>
+<circle cx="680" cy="320" r="55" fill="#121822" stroke="#ff6bd0" stroke-width="3"/>
+<g fill="#6ee7a0"><circle cx="655" cy="300" r="6"/><circle cx="695" cy="293" r="6"/><circle cx="710" cy="325" r="6"/><circle cx="670" cy="340" r="6"/><circle cx="650" cy="325" r="6"/><circle cx="685" cy="317" r="6"/><circle cx="696" cy="350" r="6"/></g>
+<text x="590" y="405">compact ball, many dyes</text>
+</g>
+<path d="M430 110H460M448 102l12 8-12 8" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<path d="M430 320H520M508 312l12 8-12 8" stroke="#93a0b3" stroke-width="2" fill="none"/>
+</svg>
+<figcaption>Padlock probe, ligation and rolling circle amplification. Schematic, not to scale.</figcaption>
+</figure>
+<p>The 3D version below lets the probe sit straight on the RNA, which is the direct route described in the next section. In the cDNA route, the target of the probe is a DNA copy of that stretch.</p>
+<div class="stagebox hero" data-scene="padlock" data-label="A padlock probe landing on an RNA, being ligated into a circle, amplified into a ball and read over cycles">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">From one molecule to a bright spot that is read over several cycles.</p>
+</div>
+<h3 id="getting-from-rna-to-a-probe-target">Getting from RNA to a probe target</h3>
+<p>For RNA, a widely used ISS route first makes <button type="button" class="term" data-def="Complementary DNA, a DNA copy made from RNA by reverse transcriptase.">cDNA</button> by <button type="button" class="term" data-def="Making a DNA copy of an RNA.">reverse transcription</button> inside the fixed section, removes the RNA strand with an enzyme, and then lets the padlock bind the cDNA<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>. An early demonstration used the target itself to prime RCA in place, and detected and genotyped individual transcripts, including a point mutation, in human and mouse cells and tissue<sup class="cite"><a href="#ref-larsson2010" aria-label="Reference 5">5</a></sup>.</p>
+<p>Reverse transcription is a step where molecules can be lost, and two later designs avoid it:</p>
+<ul>
+<li><strong>Direct RNA ISS</strong> uses chimeric padlock probes and the enzyme T4 RNA ligase 2 to ligate straight on the RNA<sup class="cite"><a href="#ref-lee2024iss" aria-label="Reference 6">6</a></sup>.</li>
+<li><strong>STARmap</strong> uses a pair of probes, called SNAIL probes: a padlock and a separate primer that must bind side by side on the same RNA. Only then can the padlock be closed and copied, so a single stray probe gives no signal<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup>.</li>
+</ul>
+<h2 id="reading-the-barcode">Reading the barcode</h2>
+<p>After RCA the section is full of amplicons, each carrying many copies of one gene's code. Reading it takes several cycles. In each cycle something fluorescent binds, an image is taken, and the signal is removed. There are three chemistries.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Readout</th>
+<th>How a signal is made</th>
+<th>Examples</th>
+<th>Enzyme used to read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><button type="button" class="term" data-def="Reading a template by letting a ligase join short labelled DNA pieces that match it.">Sequencing by ligation</button></td>
+<td>A ligase joins short labelled DNA pieces only where they match</td>
+<td>Original ISS<sup class="cite"><a href="#ref-ke2013" aria-label="Reference 8">8</a></sup><sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>, STARmap<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup>, FISSEQ<sup class="cite"><a href="#ref-lee2014fisseq" aria-label="Reference 9">9</a></sup></td>
+<td>Ligase</td>
+</tr>
+<tr>
+<td><button type="button" class="term" data-def="Reading a template by adding labelled nucleotides one at a time with a polymerase.">Sequencing by synthesis</button></td>
+<td>A polymerase adds one labelled nucleotide, which is imaged and then unblocked</td>
+<td>BaristaSeq<sup class="cite"><a href="#ref-chen2018barista" aria-label="Reference 4">4</a></sup></td>
+<td>Polymerase</td>
+</tr>
+<tr>
+<td><button type="button" class="term" data-def="Here, reading a barcode by pairing and stripping labelled DNA probes over several cycles, with no enzyme.">Sequencing by hybridization</button></td>
+<td>Labelled DNA binds a stretch of the barcode, then is stripped off</td>
+<td>HybISS<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup></td>
+<td>None</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Original ISS.</strong> Ke and colleagues developed a targeted method for sequencing short RNA fragments in preserved cells and tissue, and demonstrated both reading point mutations and multiplexed gene expression profiling in human breast cancer sections<sup class="cite"><a href="#ref-ke2013" aria-label="Reference 8">8</a></sup>.</p>
+<p><strong>HybISS</strong> keeps the padlock and RCA steps and changes the readout. Each gene's backbone has a 20-nucleotide identifier. In every cycle, &quot;bridge probes&quot; bind the identifier and recruit one of four fluorescent detection probes; they are then stripped and the next set is added<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>. In a side-by-side test on sequential mouse brain sections using four reference genes, HybISS reached a better signal-to-noise ratio than the ligation chemistry once several rounds had been run, as background built up with ligation; the authors put this down mostly to its harsher stripping and extra enzyme steps. The authors applied it to a 119-gene panel on a whole mouse brain section and 120 genes on human middle temporal gyrus<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>.</p>
+<p><strong>STARmap</strong> reads by a ligation method its authors designed, called SEDAL, with a two-base encoding scheme that lets many errors be rejected. The amplicons are chemically linked into a hydrogel (a water-filled polymer mesh) and the tissue is cleared of protein and lipid. With five-base barcodes it mapped 160 and then 1,020 genes in sections of mouse cortex<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup>. Its use in thick tissue is covered in <a href="16-amplification-3d.html">chapter 16</a>.</p>
+<p><strong>BaristaSeq</strong> was built to read real, unknown sequences: random barcodes introduced into cells, for uses such as lineage tracing or mapping where neurons send their axons. The padlock arms flank the barcode, a polymerase fills the gap between them, and only then is the circle closed, so the barcode is copied into the product. It is read with Illumina sequencing-by-synthesis reagents. In cultured hamster kidney cells carrying a virus-delivered barcode library, the improved recipe gave about five times more amplicons than the earlier gap-filling one, and 196 of 203 cells (97%) gave a 15-nucleotide read that exactly matched a known barcode. These are cell culture results, not tissue results<sup class="cite"><a href="#ref-chen2018barista" aria-label="Reference 4">4</a></sup>.</p>
+<h2 id="worked-example-decoding-a-spot-by-hand">Worked example: decoding a spot by hand</h2>
+<p>All numbers here are invented. <span class="tag teach">teaching example</span></p>
+<h3 id="the-code-book">The code book</h3>
+<p>Use four colours, called 1 to 4, and four cycles. The number of possible words is colours raised to the power of cycles, <code>4^4 = 256</code>. The HybISS paper writes this as <code>G = F^c</code>: genes equal fluorophores to the power of cycles<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>.</p>
+<p>Our panel has only five genes, so we choose words that differ from each other in at least two positions:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Gene</th>
+<th>Cycle 1</th>
+<th>Cycle 2</th>
+<th>Cycle 3</th>
+<th>Cycle 4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr>
+<td>B</td>
+<td>2</td>
+<td>1</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>C</td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>D</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>E</td>
+<td>1</td>
+<td>3</td>
+<td>2</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<p>A and E are the closest pair: they differ in cycles 2 and 3 only. The smallest <button type="button" class="term" data-def="The number of positions at which two equal-length bit strings differ.">Hamming distance</button> in the code is therefore 2. One misread colour can be noticed, because it cannot turn one listed word into another. It cannot always be repaired, because the wrong word may be equally close to two genes. HybISS likewise designs barcodes at least two apart<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>.</p>
+<h3 id="the-measurements">The measurements</h3>
+<p>The images are first aligned so that the same spot sits at the same place in every cycle. Then the brightness of the spot is measured in each colour.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Cycle</th>
+<th>Colour 1</th>
+<th>Colour 2</th>
+<th>Colour 3</th>
+<th>Colour 4</th>
+<th>Brightest</th>
+<th>Brightest / sum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>820</td>
+<td>60</td>
+<td>70</td>
+<td>50</td>
+<td>1</td>
+<td>820 / 1000 = 0.82</td>
+</tr>
+<tr>
+<td>2</td>
+<td>90</td>
+<td>700</td>
+<td>130</td>
+<td>80</td>
+<td>2</td>
+<td>700 / 1000 = 0.70</td>
+</tr>
+<tr>
+<td>3</td>
+<td>40</td>
+<td>90</td>
+<td>600</td>
+<td>70</td>
+<td>3</td>
+<td>600 / 800 = 0.75</td>
+</tr>
+<tr>
+<td>4</td>
+<td>100</td>
+<td>80</td>
+<td>120</td>
+<td>700</td>
+<td>4</td>
+<td>700 / 1000 = 0.70</td>
+</tr>
+</tbody>
+</table></div>
+<p>The word is <code>1-2-3-4</code>, which is gene A. The last column is the quality score defined in the HybISS paper: the strongest channel divided by the sum of all channels. With four colours it runs from 0.25 (all channels equal, no information) to 1<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>. A later pipeline from the same laboratory found it more reliable to filter on the worst cycle than on the average, and normally used a cut-off of 0.5<sup class="cite"><a href="#ref-lee2024iss" aria-label="Reference 6">6</a></sup>. Here the worst cycle is 0.70, so the spot is kept.</p>
+<h3 id="two-spots-that-go-wrong">Two spots that go wrong</h3>
+<p><strong>Spot X</strong> reads <code>1-3-3-4</code>. No gene has this word. It is one step from A (cycle 2) and one step from E (cycle 3). A strict decoder discards it. A decoder that also uses the brightness values might notice that cycle 2 was a near tie and favour one gene, but that is a probability, not a certainty.</p>
+<p><strong>Spot Y</strong> has intensities <code>400, 380, 120, 100</code> in cycle 2. The brightest is colour 1, with quality <code>400 / 1000 = 0.40</code>. This is below 0.5, so the spot is dropped. A possible cause is two amplicons from different genes overlapping, so that the spot is mixed <span class="tag general">general knowledge</span>.</p>
+<h3 id="spare-words-as-a-warning-system">Spare words as a warning system</h3>
+<p>We used 5 of 256 words. A background speck that gives four random colours lands on a listed gene with chance <code>5 / 256</code>, about 2%, and on an unlisted word the rest of the time. With 200 genes and only four cycles the chance would be <code>200 / 256</code>, about 78%, and most junk would pass as a gene. Longer codes cost time and buy safety. STARmap used this logic: with 160 genes among 1,024 possible five-base codes, it counted reads falling on the unused codes and reported 1 to 4% sequencing errors<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup>. That figure concerns misread sequences, not missed molecules.</p>
+<h3 id="from-spots-to-cells">From spots to cells</h3>
+<p>Decoding gives a list of points with gene names. Cells still have to be outlined and the points assigned to them, the subject of <a href="31-segmentation.html">chapter 31</a>. A targeted panel measures few genes, so cell types are often named with help from single-cell RNA sequencing. pciSeq is a probabilistic method of this kind; applied to inhibitory neurons in mouse hippocampal area CA1, it recovered an arrangement matching what was already known<sup class="cite"><a href="#ref-qian2020" aria-label="Reference 10">10</a></sup>.</p>
+<h2 id="untargeted-sequencing-fisseq">Untargeted sequencing: FISSEQ</h2>
+<p>FISSEQ (fluorescent in situ sequencing) drops the gene panel. Random primers reverse transcribe the RNA they meet. Each cDNA is circularised, copied by RCA, chemically cross-linked in place, and then sequenced by ligation, with no gene-specific probe<sup class="cite"><a href="#ref-lee2014fisseq" aria-label="Reference 9">9</a></sup>. It is an <button type="button" class="term" data-def="A method that can pick up molecules without a gene list chosen in advance.">untargeted method</button>, and it reads real sequence, so it can in principle show splice variants and sequence differences.</p>
+<p>In human fibroblasts the authors reported 27-base reads with a median per-base error of 0.64%. One dataset held 14,960 amplicons representing 4,171 genes; an experiment simulating wound healing gave 156,762 reads covering 8,102 genes<sup class="cite"><a href="#ref-lee2014fisseq" aria-label="Reference 9">9</a></sup>. The authors note that FISSEQ yields far fewer reads than ordinary RNA sequencing, that ribosomal RNA made up a large share (51 to 82% of amplicons in two culture media), and that genes involved in RNA and protein processing were under-represented<sup class="cite"><a href="#ref-lee2014fisseq" aria-label="Reference 9">9</a></sup>. The published protocol states that library construction and sequencing can be done within 14 days, with 2 more days for image analysis<sup class="cite"><a href="#ref-lee2015fisseq" aria-label="Reference 11">11</a></sup>.</p>
+<p>So &quot;8,102 genes&quot; is a total across many cells, not the number measured in each cell.</p>
+<p>ExSeq combines in situ sequencing with <button type="button" class="term" data-def="Embedding a sample in a gel that swells, which physically moves molecules apart.">expansion microscopy</button>, which swells the sample so that molecules move apart. It has both untargeted and targeted forms; the untargeted form read out thousands of genes, including splice variants, in mouse brain<sup class="cite"><a href="#ref-alon2021" aria-label="Reference 12">12</a></sup>. Expansion is explained in <a href="16-amplification-3d.html">chapter 16</a>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Targeted (padlock, STARmap)</th>
+<th>Untargeted (FISSEQ)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gene list</td>
+<td>Chosen before the experiment</td>
+<td>Not needed</td>
+</tr>
+<tr>
+<td>What is read</td>
+<td>Usually a designed barcode</td>
+<td>The cDNA sequence</td>
+</tr>
+<tr>
+<td>Reads spent on unwanted RNA</td>
+<td>Only probed genes are amplified</td>
+<td>Many, including ribosomal RNA</td>
+</tr>
+<tr>
+<td>Can find something unexpected</td>
+<td>Only within probed genes</td>
+<td>Yes, in principle</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-limits-the-method">What limits the method</h2>
+<h3 id="sensitivity">Sensitivity</h3>
+<p><button type="button" class="term" data-def="The share of target molecules that a method records, usually estimated against a reference method.">Detection efficiency</button> is the share of molecules present that end up counted. Each step can lose some: reverse transcription, probe binding, ligation, amplification and readout. Published figures do not agree, and they were not measured the same way.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Figure</th>
+<th>What it refers to</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>About 30%</td>
+<td>RNA detection by padlock probing without gap filling, as summarised by a later paper citing the 2013 work</td>
+<td><sup class="cite"><a href="#ref-chen2018barista" aria-label="Reference 4">4</a></sup></td>
+</tr>
+<tr>
+<td>About 1 to 5%</td>
+<td>Estimated capture efficiency of cDNA-based ISS</td>
+<td><sup class="cite"><a href="#ref-lee2024iss" aria-label="Reference 6">6</a></sup></td>
+</tr>
+<tr>
+<td>About 2 to 10%</td>
+<td>Estimated capture efficiency of direct RNA ISS</td>
+<td><sup class="cite"><a href="#ref-lee2024iss" aria-label="Reference 6">6</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>Do not average these. The practical point is that ISS usually records a minority of molecules, possibly a very small one. The 2024 paper measured direct RNA detection at 2.38 times the sensitivity of the cDNA route (standard deviation 1.18) in mouse brain, or 1.96 times after correcting for spots found off the tissue. The price was some tolerance of mismatches by the ligase, so closely related transcripts can be hard to separate<sup class="cite"><a href="#ref-lee2024iss" aria-label="Reference 6">6</a></sup>.</p>
+<p>Low efficiency is not purely bad. Fewer spots means less overlap and faster imaging at low magnification: the same authors report about 25 minutes per cycle for a square of side 7.5 mm at 20x in five channels. They also note that weakly expressed transcripts can be hard to detect<sup class="cite"><a href="#ref-lee2024iss" aria-label="Reference 6">6</a></sup>.</p>
+<h3 id="optical-crowding">Optical crowding</h3>
+<p>An amplicon takes up room. When spots overlap, colours mix and decoding fails; this is <button type="button" class="term" data-def="Spots so close together that the microscope cannot separate them.">optical crowding</button>. In STARmap, the share of amplicons rejected by error filtering rose from 20% in a four-gene test on very highly expressed genes to 40% in the 1,020-gene experiment, and the authors considered that 1,020 genes approached the optical capacity of a cell<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup>. Ways to cope include reading highly expressed genes in separate later cycles, which HybISS permits<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>, thinning the signal on purpose (FISSEQ &quot;partition sequencing&quot; reads a random subset of amplicons at a time)<sup class="cite"><a href="#ref-lee2014fisseq" aria-label="Reference 9">9</a></sup>, and physically expanding the sample<sup class="cite"><a href="#ref-alon2021" aria-label="Reference 12">12</a></sup>.</p>
+<h3 id="other-limits">Other limits</h3>
+<ul>
+<li><strong>The panel is the experiment.</strong> A gene without probes is invisible in a targeted run.</li>
+<li><strong>Probe design.</strong> Short or very similar transcripts offer few good binding sites <span class="tag general">general knowledge</span>.</li>
+<li><strong>Probes per gene.</strong> Several probes on one gene change how many amplicons each molecule can give; HybISS used up to five<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>. Counts are therefore not directly comparable between genes <span class="tag general">general knowledge</span>.</li>
+<li><strong>Autofluorescence.</strong> In aged human brain, lipofuscin pigment hid many spots until it was chemically quenched<sup class="cite"><a href="#ref-gyllborg2020" aria-label="Reference 1">1</a></sup>.</li>
+</ul>
+<details class="deeper"><summary>Go deeper: why gap filling is harder than a plain padlock</summary>
+<p>To capture real sequence, the polymerase has to fill the gap between the arms and stop exactly at the other arm. Too little copying leaves a gap that cannot be ligated. A polymerase that displaces the far arm copies too far, which also blocks ligation. The BaristaSeq authors traced lost efficiency to this over-extension and switched to a polymerase without strand-displacement activity. Even then, gap filling gave fewer amplicons than a padlock that needed no filling<sup class="cite"><a href="#ref-chen2018barista" aria-label="Reference 4">4</a></sup>.</p>
+</details>
+<h2 id="relation-to-commercial-instruments">Relation to commercial instruments</h2>
+<p>Padlock probes with RCA also underlie some commercial systems, notably 10x Genomics Xenium, which reads its barcodes by hybridisation. <a href="17-commercial-imaging.html">Chapter 17</a> covers them. <a href="43-iss-nf.html">Chapter 43</a> walks through an analysis pipeline for ISS images.</p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;In situ sequencing reads the transcriptome.&quot;</strong> Targeted ISS reads designed barcodes for chosen genes.</li>
+<li><strong>&quot;Brighter spots mean higher sensitivity.&quot;</strong> Amplification makes a captured molecule bright. It says nothing about how many molecules were captured.</li>
+<li><strong>&quot;A low error rate means few missed molecules.&quot;</strong> Decoding errors and detection efficiency are separate quantities.</li>
+<li><strong>&quot;One spot is one molecule, so counts are absolute.&quot;</strong> One spot comes from one circle. Most molecules may never have formed one.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Why does a padlock probe need both arms to bind?</summary>
+<p>Only when both are paired do the ends meet so that the ligase can close the circle. Without a circle there is no rolling circle amplification.</p>
+</details>
+<details class="answer"><summary>2. With four colours and six cycles, how many words exist?</summary>
+<p><code>4^6 = 4,096</code>.</p>
+</details>
+<details class="answer"><summary>3. In the example code book, a spot reads 2-1-4-1. What do you do?</summary>
+<p>It differs from B (2-1-4-3) in one position and from every other gene in at least three, so B is clearly the nearest word. A strict pipeline still rejects inexact reads. One that corrects them should say so and check its error rate with unused words.</p>
+</details>
+<details class="answer"><summary>4. Which kind of method would you consider for reading random barcodes that identify individual neurons?</summary>
+<p>One that copies the unknown sequence into the amplicon and reads it base by base, such as BaristaSeq. A plain padlock backbone would only report the probe's own code.</p>
+</details>
+<details class="answer"><summary>5. Why might lower detection efficiency let you image faster?</summary>
+<p>Spots are sparser, so they can be separated at lower magnification, and each field of view then covers more tissue.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The original ISS paper (Ke 2013) was checked at abstract level only. Statements about its ligation chemistry rest on later papers.</li>
+<li>The padlock, RCA, genotyping, pciSeq, ExSeq and FISSEQ protocol papers were checked at abstract level only.</li>
+<li>The &quot;about 30%&quot; detection figure is quoted second-hand from the BaristaSeq introduction.</li>
+<li>Other readout chemistries and many later ISS variants are not covered. Costs and reagent suppliers were not checked.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-gyllborg2020">Gyllborg D, Langseth CM, Qian X, Choi E, Marco Salas S, Hilscher MM, Lein ES, Nilsson M (2020). Hybridization-based in situ sequencing (HybISS) for spatially resolved transcriptomics in human and mouse brain tissue. <i>Nucleic Acids Research 48:e112</i>. <a href="https://doi.org/10.1093/nar/gkaa792">10.1093/nar/gkaa792</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text.</span></li>
+<li id="ref-nilsson1994">Nilsson M, Malmgren H, Samiotaki M, Kwiatkowski M, Chowdhary BP, Landegren U (1994). Padlock probes: circularizing oligonucleotides for localized DNA detection. <i>Science 265:2085</i>. <a href="https://doi.org/10.1126/science.7522346">10.1126/science.7522346</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-lizardi1998">Lizardi PM, Huang X, Zhu Z, Bray-Ward P, Thomas DC, Ward DC (1998). Mutation detection and single-molecule counting using isothermal rolling-circle amplification. <i>Nature Genetics 19:225</i>. <a href="https://doi.org/10.1038/898">10.1038/898</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-chen2018barista">Chen X, Sun YC, Church GM, Lee JH, Zador AM (2018). Efficient in situ barcode sequencing using padlock probe-based BaristaSeq. <i>Nucleic Acids Research 46:e22</i>. <a href="https://doi.org/10.1093/nar/gkx1206">10.1093/nar/gkx1206</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text.</span></li>
+<li id="ref-larsson2010">Larsson C, Grundberg I, Soderberg O, Nilsson M (2010). In situ detection and genotyping of individual mRNA molecules. <i>Nature Methods 7:395</i>. <a href="https://doi.org/10.1038/nmeth.1448">10.1038/nmeth.1448</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-lee2024iss">Lee H, Langseth CM, Marco Salas S, Sariyar S, Metousis A, Rueda-Alana E, et al., Nilsson M (2024). Open-source, high-throughput targeted in situ transcriptomics for developmental and tissue biology. <i>Development 151:dev202448</i>. <a href="https://doi.org/10.1242/dev.202448">10.1242/dev.202448</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text.</span></li>
+<li id="ref-wang2018starmap">Wang X, Allen WE, Wright MA, Sylwestrak EL, Samusik N, Vesuna S, et al., Deisseroth K (2018). Three-dimensional intact-tissue sequencing of single-cell transcriptional states. <i>Science 361:eaat5691</i>. <a href="https://doi.org/10.1126/science.aat5691">10.1126/science.aat5691</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text; supplement not retrieved.</span></li>
+<li id="ref-ke2013">Ke R, Mignardi M, Pacureanu A, et al., Nilsson M (2013). In situ sequencing for RNA analysis in preserved tissue and cells. <i>Nature Methods 10:857</i>. <a href="https://doi.org/10.1038/nmeth.2563">10.1038/nmeth.2563</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-lee2014fisseq">Lee JH, Daugharthy ER, Scheiman J, Kalhor R, Yang JL, Ferrante TC, et al., Church GM (2014). Highly multiplexed subcellular RNA sequencing in situ. <i>Science 343:1360</i>. <a href="https://doi.org/10.1126/science.1250212">10.1126/science.1250212</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text.</span></li>
+<li id="ref-qian2020">Qian X, Harris KD, Hauling T, Nicoloutsopoulos D, Munoz-Manchado AB, Skene N, Hjerling-Leffler J, Nilsson M (2020). Probabilistic cell typing enables fine mapping of closely related cell types in situ. <i>Nature Methods 17:101</i>. <a href="https://doi.org/10.1038/s41592-019-0631-4">10.1038/s41592-019-0631-4</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-lee2015fisseq">Lee JH, Daugharthy ER, Scheiman J, Kalhor R, Ferrante TC, Terry R, et al., Church GM (2015). Fluorescent in situ sequencing (FISSEQ) of RNA for gene expression profiling in intact cells and tissues. <i>Nature Protocols 10:442</i>. <a href="https://doi.org/10.1038/nprot.2014.191">10.1038/nprot.2014.191</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-alon2021">Alon S, Goodwin DR, Sinha A, Wassie AT, Chen F, Daugharthy ER, et al., Boyden ES (2021). Expansion sequencing: spatially precise in situ transcriptomics in intact biological systems. <i>Science 371:eaax2656</i>. <a href="https://doi.org/10.1126/science.aax2656">10.1126/science.aax2656</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+</ol>
+
+<div class="pager"><a href="14-merfish.html">Previous: 14. MERFISH and error-correcting codes</a><a href="16-amplification-3d.html">Next: 16. Amplification and thick tissue</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

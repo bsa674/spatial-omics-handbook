@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Microscopy and fluorescence · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li aria-current="page"><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Microscopy and fluorescence</h1>
+<p class="lede">Many spatial methods are, at heart, a microscope taking pictures of glowing labels. What the microscope can separate, and what drowns in background, limits what the data can say.</p>
+<p class="meta">Chapter 5. Reading time about 12 minutes. Helpful first: probes and antibodies (<a href="04-molecules.html">chapter 4</a>).</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain fluorescence and the job of each filter in a fluorescence microscope.</li>
+<li>Estimate the smallest separation an objective can resolve.</li>
+<li>Tell resolution apart from pixel size and from magnification.</li>
+<li>Choose between widefield, confocal and light-sheet imaging for a given sample.</li>
+<li>Name the main sources of background and noise, and what reduces them.</li>
+</ul>
+<div class="stagebox hero" data-scene="confocal" data-label="A thick section with fluorescent molecules at several depths beside the picture recorded by widefield, confocal and z-stack imaging">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">A thick section holds molecules at many depths. Widefield records them all with haze; a confocal microscope records one depth at a time.</p>
+</div>
+<p class="meta">The recorded picture in this view is computed from a simplified blur model, not from a real microscope. It shows the direction of each effect, not its true size.</p>
+<h2 id="light-and-the-objective">Light and the objective</h2>
+<p>Light behaves as a wave. Its <strong>wavelength</strong>, the distance between wave crests, sets its colour. Visible light runs from roughly 400 nm (violet) to 700 nm (red). <span class="tag general">general knowledge</span> A <strong>nanometre</strong> (nm) is a thousandth of a micrometre.</p>
+<p>The most important part of a microscope is the <strong>objective</strong>, the lens nearest the sample. Two numbers are printed on it. <span class="tag general">general knowledge</span></p>
+<ul>
+<li><strong>Magnification</strong>, such as 20x or 60x: how much larger the image is than the object.</li>
+<li><button type="button" class="term" data-def="A number describing how wide a cone of light a lens collects; higher gives finer detail and more light.">Numerical aperture</button> (NA): how wide a cone of light the lens collects. <code>NA = n x sin(θ)</code>, where <code>n</code> is the <button type="button" class="term" data-def="How strongly a material slows light compared with a vacuum.">refractive index</button> of the material between lens and sample (how much it slows light) and <code>θ</code> is half the angle of the cone.</li>
+</ul>
+<p>Air has <code>n</code> of 1.0, water about 1.33 and immersion oil about 1.5, so oil objectives can reach NA around 1.4, while dry objectives stay below 1. <span class="tag general">general knowledge</span> A higher NA gives finer detail and gathers more light. It usually also means a shorter working distance, the gap available between lens and sample. <span class="tag general">general knowledge</span></p>
+<h2 id="resolution-and-the-diffraction-limit">Resolution and the diffraction limit</h2>
+<p>Because light is a wave, a lens cannot focus a point to a point. A single tiny fluorescent molecule appears as a blurred spot with faint rings. The shape of that blur is the <button type="button" class="term" data-def="The blurred shape a microscope records for a single point of light.">point spread function</button>. <span class="tag general">general knowledge</span> Two molecules much closer than the width of the blur look like one.</p>
+<p><button type="button" class="term" data-def="The smallest separation at which two objects can still be told apart.">Resolution</button> is the smallest separation at which two objects can still be told apart. The <button type="button" class="term" data-def="The smallest separation a light microscope can resolve, a few hundred nanometres for visible light.">diffraction limit</button> is the bound that wave optics places on it. Two common estimates for separation in the plane of the image are: <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Estimate</th>
+<th>Formula</th>
+<th>Comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Abbe</td>
+<td><code>d = λ / (2 x NA)</code></td>
+<td>The finest periodic pattern that can be imaged</td>
+</tr>
+<tr>
+<td>Rayleigh</td>
+<td><code>d = 0.61 x λ / NA</code></td>
+<td>Separating two point sources</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>λ</code> (lambda) is the wavelength. For fluorescence use the wavelength of the emitted light. These are idealised values; real samples usually do worse. <span class="tag general">general knowledge</span></p>
+<h3 id="worked-abbe-estimate">Worked Abbe estimate</h3>
+<p>Take a far-red dye emitting at about 670 nm and an oil objective with NA 1.4.</p>
+<p><code>d = 670 / (2 x 1.4) = 670 / 2.8 = 239 nm</code></p>
+<p>The Rayleigh form gives <code>0.61 x 670 / 1.4 = 292 nm</code>. Now swap in a dry objective with NA 0.75, often chosen to cover more area:</p>
+<p><code>d = 670 / (2 x 0.75) = 447 nm</code></p>
+<p>Along the direction of the light, the <strong>axial</strong> direction, resolution is worse. One common estimate is <code>2 x λ x n / NA²</code>. For the oil objective: <code>2 x 670 x 1.5 / 1.96 = 1,026 nm</code>, about 1 µm, roughly four times the in-plane figure. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 250" role="img">
+<title>Brightness profiles of two point sources: well separated, barely separated and merged</title>
+<g stroke="#222b38" stroke-width="2">
+<path d="M40 180 H280 M330 180 H570 M620 180 H860"/>
+</g>
+<g fill="none" stroke="#47d7ff" stroke-width="3">
+<path d="M45 180 C80 180 82 60 105 60 C128 60 130 180 165 180 C170 180 175 180 180 180 C190 130 195 60 215 60 C238 60 240 180 275 180"/>
+<path d="M360 180 C395 180 400 70 425 70 C440 70 440 105 450 105 C460 105 460 70 475 70 C500 70 505 180 540 180"/>
+<path d="M670 180 C710 180 712 40 740 40 C768 40 770 180 810 180"/>
+</g>
+<g fill="#ffd84a">
+<circle cx="105" cy="196" r="5"/><circle cx="215" cy="196" r="5"/>
+<circle cx="425" cy="196" r="5"/><circle cx="475" cy="196" r="5"/>
+<circle cx="732" cy="196" r="5"/><circle cx="748" cy="196" r="5"/>
+</g>
+<g font-size="15" fill="currentColor" text-anchor="middle">
+<text x="160" y="225">Far apart: two peaks</text>
+<text x="450" y="225">Near the limit: slight dip</text>
+<text x="740" y="225">Too close: one peak</text>
+<text x="450" y="30">brightness along a line</text>
+</g>
+</svg>
+<figcaption>Schematic. Yellow dots mark where the two molecules really are. The curves are what the microscope records after blurring.</figcaption>
+</figure>
+<p>What this means for spatial omics: a nucleus several micrometres across is easy to see, but two RNA molecules 100 nm apart merge into one spot. A single isolated molecule can still be <strong>detected</strong>, and its centre located much more precisely than the width of its blur, because you are fitting one known shape. Detecting, locating and resolving are three different things. <span class="tag general">general knowledge</span></p>
+<p><button type="button" class="term" data-def="Light microscopy methods that resolve detail finer than the classical diffraction limit.">Super-resolution</button> methods get past the classical limit. Three families are STED, structured illumination (SIM) and single-molecule methods such as STORM and PALM<sup class="cite"><a href="#ref-huang2010" aria-label="Reference 1">1</a></sup>. In outline, STED switches off the outer part of the excitation spot, SIM illuminates with fine patterns, and STORM and PALM make molecules blink so that only a sparse few are seen at a time. <span class="tag general">general knowledge</span> Another route enlarges the sample itself by <button type="button" class="term" data-def="Embedding a sample in a gel that swells, which physically moves molecules apart.">expansion microscopy</button> (used in <a href="14-merfish.html">chapter 14</a>).</p>
+<h2 id="fluorescence">Fluorescence</h2>
+<p>A <button type="button" class="term" data-def="A molecule that absorbs light of one colour and emits light of another.">fluorophore</button> absorbs light of one colour and, a few billionths of a second later, emits light of another<sup class="cite"><a href="#ref-lichtman2005" aria-label="Reference 2">2</a></sup>. <span class="tag general">general knowledge</span> The emitted light has less energy per photon, so it normally has a longer wavelength. The gap between the peak of absorption and the peak of emission is the <button type="button" class="term" data-def="The difference in wavelength between a fluorophore's absorption peak and emission peak.">Stokes shift</button>. A <strong>photon</strong> is one packet of light.</p>
+<p>The shift is what makes the method so sensitive: you can block the bright excitation light and keep only the faint emission, giving glowing objects on a dark background. <span class="tag general">general knowledge</span> Three optical parts do this. <span class="tag general">general knowledge</span></p>
+<ol>
+<li><strong>Excitation filter</strong> (or a laser of one colour): chooses the light sent to the sample.</li>
+<li><strong>Dichroic mirror</strong>: a mirror that reflects short wavelengths and passes longer ones. It sends excitation down to the sample and lets emission up to the detector.</li>
+<li><strong>Emission filter</strong>: removes remaining excitation light and unwanted colours before the camera.</li>
+</ol>
+<figure class="diagram">
+<svg viewBox="0 0 900 390" role="img">
+<title>Light path of a fluorescence microscope with excitation filter, dichroic mirror, objective, sample, emission filter and camera</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="2">
+<rect x="50" y="150" width="130" height="60" rx="6"/>
+<rect x="255" y="135" width="20" height="90"/>
+<ellipse cx="450" cy="270" rx="70" ry="16"/>
+<rect x="360" y="330" width="180" height="16"/>
+<rect x="400" y="95" width="100" height="16"/>
+<rect x="385" y="25" width="130" height="40" rx="6"/>
+</g>
+<path d="M415 145 L485 215" stroke="#93a0b3" stroke-width="6" fill="none"/>
+<g fill="none" stroke="#47d7ff" stroke-width="3">
+<path d="M180 180 H440 V322 M430 310 L440 326 L450 310"/>
+</g>
+<g fill="none" stroke="#6ee7a0" stroke-width="3" stroke-dasharray="9 6">
+<path d="M462 322 V70 M452 82 L462 68 L472 82"/>
+</g>
+<g font-size="15" fill="currentColor">
+<text x="72" y="185">light source</text>
+<text x="205" y="125">excitation filter</text>
+<text x="500" y="185">dichroic mirror</text>
+<text x="535" y="275">objective</text>
+<text x="555" y="343">sample with fluorophores</text>
+<text x="515" y="108">emission filter</text>
+<text x="530" y="50">camera or detector</text>
+<text x="640" y="170">solid line: excitation</text>
+<text x="640" y="195">(shorter wavelength)</text>
+<text x="640" y="225">dashed line: emission</text>
+<text x="640" y="250">(longer wavelength)</text>
+</g>
+</svg>
+<figcaption>A common arrangement. The same objective delivers the excitation light and collects the emission.</figcaption>
+</figure>
+<p>Fluorophores wear out. Repeated excitation eventually destroys their ability to emit, which is <button type="button" class="term" data-def="Permanent loss of fluorescence caused by repeated excitation.">photobleaching</button>. It is a nuisance when you want to image the same spot repeatedly and a tool when you want to erase a signal between rounds. <span class="tag general">general knowledge</span> Strong light can also damage living samples (phototoxicity). <span class="tag general">general knowledge</span></p>
+<h2 id="spectral-overlap">Spectral overlap</h2>
+<p>Each dye absorbs and emits over a broad range of wavelengths, not one sharp line. When ranges overlap, light from one dye leaks into another's channel. This is <button type="button" class="term" data-def="Overlap between the colour ranges of dyes, which lets signal from one appear in another's channel.">bleed-through</button>, also called crosstalk. Overlap limits how many labels can be told apart at once with ordinary microscopy<sup class="cite"><a href="#ref-zimmermann2003" aria-label="Reference 3">3</a></sup>.</p>
+<p>Practical answers are: <span class="tag general">general knowledge</span></p>
+<ul>
+<li>choose dyes far apart in colour and filters that are narrow enough;</li>
+<li>image channels one after another rather than together;</li>
+<li>measure single-dye controls to see how much leaks;</li>
+<li>use <strong>spectral unmixing</strong>: record many wavelength bands and solve for the mix of known dye spectra, which extends what can be separated<sup class="cite"><a href="#ref-zimmermann2003" aria-label="Reference 3">3</a></sup>.</li>
+</ul>
+<p>Usually only about four or five colours are used per round. <span class="tag general">general knowledge</span> Spatial methods get more targets by imaging in repeated rounds (<a href="14-merfish.html">chapter 14</a>, <a href="22-cyclic-if.html">chapter 22</a>).</p>
+<p>A worked case <span class="tag teach">teaching example</span>: 5% of dye A's signal leaks into channel B. A spot of A with 2,000 counts puts 100 counts into channel B. If a real, dim B spot is 80 counts, the leak is brighter than the signal.</p>
+<h2 id="widefield-confocal-and-light-sheet">Widefield, confocal and light sheet</h2>
+<p>The problem with thick samples is <strong>out-of-focus light</strong>: planes above and below the focus glow too and add haze. Getting an image of one plane only is called <button type="button" class="term" data-def="Recording light from one focal plane while suppressing light from other depths.">optical sectioning</button>. <span class="tag general">general knowledge</span></p>
+<p><strong>Widefield</strong> microscopy lights the whole field and the whole depth, and records it all with a camera. It is fast and efficient with light, but has no optical sectioning of its own. <span class="tag general">general knowledge</span> Computer methods can reduce the blur afterwards (deconvolution)<sup class="cite"><a href="#ref-conchello2005" aria-label="Reference 4">4</a></sup>.</p>
+<p><button type="button" class="term" data-def="Scanning a focused spot and using a pinhole to reject out-of-focus light.">Confocal</button> microscopy scans a focused spot and places a <strong>pinhole</strong> in front of the detector. Light from other planes is mostly blocked. This removes out-of-focus background and scatter, and can improve resolution over widefield<sup class="cite"><a href="#ref-conchello2005" aria-label="Reference 4">4</a></sup>. The price is that points are measured one at a time (spinning-disc versions use many pinholes at once), and light from the rejected planes is wasted while still bleaching the dyes there. <span class="tag general">general knowledge</span> A smaller pinhole gives thinner sections and less signal. <span class="tag general">general knowledge</span></p>
+<p><button type="button" class="term" data-def="Illuminating a thin sheet from the side and imaging it at right angles.">Light-sheet</button> microscopy illuminates a thin sheet from the side and images it with a second lens at right angles, so only the plane being recorded is lit. An early version imaged samples up to a few millimetres in size with optical sectioning and low light damage<sup class="cite"><a href="#ref-huisken2004" aria-label="Reference 5">5</a></sup>. It needs a sample that light can cross, often after clearing, and a geometry that lets two objectives get close. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Widefield</th>
+<th>Confocal</th>
+<th>Light sheet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Illumination</td>
+<td>Whole depth</td>
+<td>Focused spot, scanned</td>
+<td>Thin side sheet</td>
+</tr>
+<tr>
+<td>Optical sectioning</td>
+<td>No</td>
+<td>Yes, by pinhole</td>
+<td>Yes, by illumination</td>
+</tr>
+<tr>
+<td>Typical strength</td>
+<td>Thin sections, speed</td>
+<td>Thicker samples</td>
+<td>Large, transparent volumes</td>
+</tr>
+<tr>
+<td>Main cost</td>
+<td>Haze in thick samples</td>
+<td>Speed, bleaching</td>
+<td>Sample mounting, data volume</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table gives general tendencies, not a ranking. <span class="tag general">general knowledge</span></p>
+<h2 id="pixel-size-is-not-resolution">Pixel size is not resolution</h2>
+<p>A camera divides the image into <strong>pixels</strong>. The <button type="button" class="term" data-def="In microscopy, the distance in the sample covered by one image pixel.">pixel size</button> that matters is the size each pixel covers in the sample:</p>
+<p><code>sample pixel size = camera pixel size / total magnification</code></p>
+<p>With 6.5 µm camera pixels <span class="tag teach">teaching example</span>: at 60x each pixel covers 108 nm; at 20x it covers 325 nm.</p>
+<p>To keep the detail the optics deliver, sample at least about twice per resolvable distance. This is the <button type="button" class="term" data-def="Sampling finely enough, about twice or more per resolvable distance, to keep the detail the optics deliver.">Nyquist sampling</button> rule of thumb. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setup</th>
+<th>Abbe <code>d</code> at 670 nm</th>
+<th>Largest suitable pixel (about d/2)</th>
+<th>Actual pixel</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60x, NA 1.4</td>
+<td>239 nm</td>
+<td>about 120 nm</td>
+<td>108 nm</td>
+<td>Adequately sampled</td>
+</tr>
+<tr>
+<td>20x, NA 0.75</td>
+<td>447 nm</td>
+<td>about 220 nm</td>
+<td>325 nm</td>
+<td>Undersampled: pixels limit detail</td>
+</tr>
+</tbody>
+</table></div>
+<p>Smaller pixels than needed do not add detail. They spread the same photons over more pixels, so each is noisier, and files grow. Magnification beyond what the NA supports is called empty magnification. <span class="tag general">general knowledge</span></p>
+<p>There is also a trade-off with area. A 2,048-pixel-wide image at 108 nm per pixel covers about 221 µm; at 325 nm it covers about 666 µm, roughly nine times the area per picture. <span class="tag teach">teaching example</span></p>
+<h2 id="autofluorescence">Autofluorescence</h2>
+<p>Tissue glows without any added label. This <button type="button" class="term" data-def="Light emitted by the sample itself without any added label.">autofluorescence</button> comes from natural molecules, including the cell chemistry cofactors NAD(P)H and flavins, the matrix proteins collagen and elastin, pigments called lipofuscins, and porphyrins<sup class="cite"><a href="#ref-croce2014" aria-label="Reference 6">6</a></sup>. Aldehyde fixatives such as formaldehyde can create further fluorescent products<sup class="cite"><a href="#ref-croce2014" aria-label="Reference 6">6</a></sup>. FFPE tissue is therefore often troublesome. <span class="tag general">general knowledge</span></p>
+<p>Background can be reduced by bleaching it with light before labelling, an approach shown for immunofluorescence on arterial vessels among other uses<sup class="cite"><a href="#ref-croce2014" aria-label="Reference 6">6</a></sup>. Other ways to cope include far-red dyes where background tends to be lower, chemical quenching, clearing, recording an unlabelled image to subtract, and spectral unmixing. <span class="tag general">general knowledge</span> Each should be checked on your tissue; a treatment that removes background may also affect the signal or the target. <span class="tag general">general knowledge</span></p>
+<h2 id="signal-to-noise">Signal to noise</h2>
+<p><strong>Signal</strong> is the light from your label. <strong>Background</strong> is other light. <strong>Noise</strong> is the random fluctuation that makes repeated measurements differ. The <button type="button" class="term" data-def="The size of the wanted signal compared with the size of its random fluctuation.">signal-to-noise ratio</button> (SNR) compares signal with noise. Many things in image acquisition affect how accurate (close to the truth) and precise (repeatable) an intensity measurement is<sup class="cite"><a href="#ref-waters2009" aria-label="Reference 7">7</a></sup>.</p>
+<p>Photons arrive at random times. If you expect <code>N</code> photons, the spread is about <code>√N</code>, called shot noise. With signal <code>S</code>, background <code>B</code> (both in photons) and camera read noise <code>r</code>, a simple model is: <span class="tag general">general knowledge</span></p>
+<p><code>SNR = S / √(S + B + r²)</code></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Case <span class="tag teach">teaching example</span></th>
+<th>S</th>
+<th>B</th>
+<th>r</th>
+<th>SNR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clean sample</td>
+<td>400</td>
+<td>100</td>
+<td>2</td>
+<td>17.8</td>
+</tr>
+<tr>
+<td>High background</td>
+<td>400</td>
+<td>1,600</td>
+<td>2</td>
+<td>8.9</td>
+</tr>
+<tr>
+<td>High background, 4 times longer exposure</td>
+<td>1,600</td>
+<td>6,400</td>
+<td>2</td>
+<td>17.9</td>
+</tr>
+</tbody>
+</table></div>
+<p>Background hurts even if you subtract its average, because its noise stays. Four times the exposure only doubles the SNR, and costs time and bleaching.</p>
+<p>Two habits protect your numbers. Avoid <button type="button" class="term" data-def="Pixels reaching the maximum recordable value, so brighter detail is lost.">saturation</button>, where pixels hit the maximum value and all brighter detail is lost. And keep settings identical for images you intend to compare. <span class="tag general">general knowledge</span> For a beginner's guide to acquisition pitfalls see North<sup class="cite"><a href="#ref-north2006" aria-label="Reference 8">8</a></sup>, and for a protocol on quantitative confocal imaging see Jonkman and colleagues<sup class="cite"><a href="#ref-jonkman2020" aria-label="Reference 9">9</a></sup>.</p>
+<h2 id="z-stacks-and-large-areas">Z-stacks and large areas</h2>
+<p>A <button type="button" class="term" data-def="A series of images taken at successive focus depths.">z-stack</button> is a series of images taken at different focus depths. A thin section is still thicker than the depth of focus of a high-NA objective, so one plane misses molecules above and below. <span class="tag general">general knowledge</span> The last two steps of the 3D view at the top of this page show what fine and coarse stacks capture.</p>
+<p>How many planes? Using the axial estimate of about 1 µm and sampling about twice per resolution distance suggests steps of about 0.5 µm: 20 planes for a 10 µm section. Many experiments use coarser steps to save time and accept gaps or blur. <span class="tag general">general knowledge</span></p>
+<p>Data volume adds up quickly <span class="tag teach">teaching example</span>. One 2,048 x 2,048 image at 2 bytes per pixel is about 8.4 MB. Twenty planes in 4 colours is about 670 MB for one field. A thousand fields is about 0.67 TB, per imaging round.</p>
+<p>Areas bigger than one field are covered by <strong>tiling</strong>: moving the stage and stitching overlapping pictures. Expect uneven brightness across each field and small alignment errors at joins, both of which software must correct. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: crosstalk as a small system of equations</summary>
+<p>With two dyes, measured channels <code>m1</code> and <code>m2</code> can be modelled as <code>m1 = a + k21 x b</code> and <code>m2 = k12 x a + b</code>, where <code>a</code> and <code>b</code> are the true signals and <code>k12</code> is the fraction of dye A leaking into channel 2. <span class="tag general">general knowledge</span></p>
+<p>With <code>k12 = 0.05</code>, <code>k21 = 0</code> and measurements <code>m1 = 2,000</code>, <code>m2 = 180</code> <span class="tag teach">teaching example</span>: <code>a = 2,000</code> and <code>b = 180 - 0.05 x 2,000 = 80</code>.</p>
+<p>This works when the leak fractions are measured with the same settings and signals add linearly (no saturation). Subtraction removes the average leak, not its noise. With more bands than dyes the same idea is solved by least squares, the basis of linear unmixing<sup class="cite"><a href="#ref-zimmermann2003" aria-label="Reference 3">3</a></sup>.</p>
+</details>
+<div class="widget" data-widget="optics">
+<h4>Try it: when do two points merge?</h4>
+<div class="sliders">
+<label>Wavelength of light <input type="range" min="400" max="750" step="10" value="600"><span class="num"></span></label>
+<label>Numerical aperture <input type="range" min="0.2" max="1.45" step="0.05" value="1.4"><span class="num"></span></label>
+<label>True distance between the points <input type="range" min="50" max="1500" step="10" value="300"><span class="num"></span></label>
+</div>
+<svg viewBox="0 0 400 190" role="img" aria-label="Brightness along a line through two blurred points; dashed lines mark their true positions" style="width:100%;height:auto">
+<line data-point y1="20" y2="170" stroke="#93a0b3" stroke-dasharray="4 4"></line>
+<line data-point y1="20" y2="170" stroke="#93a0b3" stroke-dasharray="4 4"></line>
+<line x1="0" y1="170" x2="400" y2="170" stroke="#222b38"></line>
+<path data-curve fill="none" stroke="#47d7ff" stroke-width="2.5"></path>
+</svg>
+<p data-out aria-live="polite"></p>
+<p class="bitlabel">Teaching model: the limit is 0.61 × wavelength / NA; each point is drawn as a bell curve, an approximation of the real blur.</p>
+</div>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Magnification is not resolution.</strong> Resolution depends on wavelength and NA.</li>
+<li><strong>Small pixels are not high resolution.</strong> Pixels can only fail to record what the optics deliver, never add to it.</li>
+<li><strong>Localising precisely is not resolving.</strong> A lone spot can be located to a fraction of its width; two overlapping spots may not be separable.</li>
+<li><strong>Brighter is not more molecules</strong> unless illumination, exposure, depth and background are controlled.</li>
+<li><strong>Confocal is not automatically better.</strong> For thin samples, widefield may collect the light more efficiently.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Estimate the Abbe limit for 520 nm emission and NA 1.2.</summary>
+<p><code>520 / (2 x 1.2) = 217 nm</code>.</p>
+</details>
+<details class="answer"><summary>2. Camera pixels are 6.5 µm and the objective is 40x. What does one pixel cover, and is it enough for the case in question 1?</summary>
+<p>163 nm. Half of 217 nm is about 108 nm, so by the rule of thumb the image is undersampled.</p>
+</details>
+<details class="answer"><summary>3. What does the dichroic mirror do?</summary>
+<p>It reflects the shorter excitation wavelengths towards the sample and lets the longer emission wavelengths pass to the detector.</p>
+</details>
+<details class="answer"><summary>4. Your tissue glows strongly in the green channel with no label added. What is happening, and what would you try?</summary>
+<p>Autofluorescence. Move the target to a longer-wavelength dye if possible, and test quenching or bleaching, keeping an unlabelled control.</p>
+</details>
+<details class="answer"><summary>5. Signal doubles and background stays zero, with negligible read noise. How does SNR change?</summary>
+<p>It rises by <code>√2</code>, about 1.4 times.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The formulas, refractive indices, wavelength ranges and practical remedies are standard optics, not checked against a source here. The 6.5 µm camera pixel and all worked numbers are teaching examples.</li>
+<li>Sources other than the autofluorescence review were checked at abstract level; passages of that review were checked in the full text.</li>
+<li>The picture in the 3D view uses an invented blur model. Real point spread functions have a different shape along the depth axis, and real confocal pictures are noisier.</li>
+<li>Brightfield imaging of stained slides, two-photon microscopy, camera types and the details of super-resolution methods are not covered.</li>
+<li>No instrument specifications or comparisons between vendors are given.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-huang2010">Huang B, Babcock H, Zhuang X (2010). Breaking the diffraction barrier: super-resolution imaging of cells. <i>Cell 143:1047</i>. <a href="https://doi.org/10.1016/j.cell.2010.12.002">10.1016/j.cell.2010.12.002</a><span class="how">Peer-reviewed primer. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-lichtman2005">Lichtman JW, Conchello JA (2005). Fluorescence microscopy. <i>Nature Methods 2:910</i>. <a href="https://doi.org/10.1038/nmeth817">10.1038/nmeth817</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-zimmermann2003">Zimmermann T, Rietdorf J, Pepperkok R (2003). Spectral imaging and its applications in live cell microscopy. <i>FEBS Letters 546:87</i>. <a href="https://doi.org/10.1016/s0014-5793(03)00521-0">10.1016/s0014-5793(03)00521-0</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-conchello2005">Conchello JA, Lichtman JW (2005). Optical sectioning microscopy. <i>Nature Methods 2:920</i>. <a href="https://doi.org/10.1038/nmeth815">10.1038/nmeth815</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-huisken2004">Huisken J, Swoger J, Del Bene F, Wittbrodt J, Stelzer EHK (2004). Optical sectioning deep inside live embryos by selective plane illumination microscopy. <i>Science 305:1007</i>. <a href="https://doi.org/10.1126/science.1100035">10.1126/science.1100035</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-croce2014">Croce AC, Bottiroli G (2014). Autofluorescence spectroscopy and imaging: a tool for biomedical research and diagnosis. <i>European Journal of Histochemistry 58:2461</i>. <a href="https://doi.org/10.4081/ejh.2014.2461">10.4081/ejh.2014.2461</a><span class="how">Peer-reviewed review. Relevant passages checked in the PubMed Central full text.</span></li>
+<li id="ref-waters2009">Waters JC (2009). Accuracy and precision in quantitative fluorescence microscopy. <i>Journal of Cell Biology 185:1135</i>. <a href="https://doi.org/10.1083/jcb.200903097">10.1083/jcb.200903097</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-north2006">North AJ (2006). Seeing is believing? A beginners' guide to practical pitfalls in image acquisition. <i>Journal of Cell Biology 172:9</i>. <a href="https://doi.org/10.1083/jcb.200507103">10.1083/jcb.200507103</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract. Cited as further reading.</span></li>
+<li id="ref-jonkman2020">Jonkman J, Brown CM, Wright GD, Anderson KI, North AJ (2020). Tutorial: guidance for quantitative confocal microscopy. <i>Nature Protocols 15:1585</i>. <a href="https://doi.org/10.1038/s41596-020-0313-9">10.1038/s41596-020-0313-9</a><span class="how">Peer-reviewed tutorial. Checked against the PubMed record and abstract. Cited as further reading.</span></li>
+</ol>
+
+<div class="pager"><a href="04-molecules.html">Previous: 4. The molecules</a><a href="06-sequencing.html">Next: 6. Sequencing and barcodes</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

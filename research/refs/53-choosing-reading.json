@@ -1,0 +1,178 @@
+{
+ "lazic2010": {
+  "authors": "Lazic SE",
+  "year": 2010,
+  "title": "The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?",
+  "venue": "BMC Neuroscience 11:5",
+  "doi": "10.1186/1471-2202-11-5",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "squair2021": {
+  "authors": "Squair JW, Gautier M, Kathe C, et al., Courtine G",
+  "year": 2021,
+  "title": "Confronting false discoveries in single-cell differential expression",
+  "venue": "Nature Communications 12:5692",
+  "doi": "10.1038/s41467-021-25960-2",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "zimmerman2021": {
+  "authors": "Zimmerman KD, Espeland MA, Langefeld CD",
+  "year": 2021,
+  "title": "A practical solution to pseudoreplication bias in single-cell studies",
+  "venue": "Nature Communications 12:738",
+  "doi": "10.1038/s41467-021-21038-1",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "kriegeskorte2009": {
+  "authors": "Kriegeskorte N, Simmons WK, Bellgowan PSF, Baker CI",
+  "year": 2009,
+  "title": "Circular analysis in systems neuroscience: the dangers of double dipping",
+  "venue": "Nature Neuroscience 12:535",
+  "doi": "10.1038/nn.2303",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract on 2026-11-30."
+ },
+ "neufeld2024": {
+  "authors": "Neufeld A, Gao LL, Popp J, Battle A, Witten D",
+  "year": 2023,
+  "title": "Inference after latent variable estimation for single-cell RNA sequencing data",
+  "venue": "Biostatistics 25:270",
+  "doi": "10.1093/biostatistics/kxac047",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "weber2019bench": {
+  "authors": "Weber LM, Saelens W, Cannoodt R, et al., Robinson MD",
+  "year": 2019,
+  "title": "Essential guidelines for computational method benchmarking",
+  "venue": "Genome Biology 20:125",
+  "doi": "10.1186/s13059-019-1738-8",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract on 2026-11-30."
+ },
+ "yuan2024": {
+  "authors": "Yuan Z, Zhao F, Lin S, et al., Zhao Y",
+  "year": 2024,
+  "title": "Benchmarking spatial clustering methods with spatially resolved transcriptomics data",
+  "venue": "Nature Methods 21:712",
+  "doi": "10.1038/s41592-024-02215-8",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "kang2025": {
+  "authors": "Kang L, Zhang Q, Qian F, Liang J, Wu X",
+  "year": 2025,
+  "title": "Benchmarking computational methods for detecting spatial domains and domain-specific spatially variable genes from spatial transcriptomics data",
+  "venue": "Nucleic Acids Research 53:gkaf303",
+  "doi": "10.1093/nar/gkaf303",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "li2025svg": {
+  "authors": "Li Z, Patel ZM, Song D, et al., Pinello L",
+  "year": 2025,
+  "title": "Systematic benchmarking of computational methods to identify spatially variable genes",
+  "venue": "Genome Biology 26:285",
+  "doi": "10.1186/s13059-025-03731-2",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "sangaram2024": {
+  "authors": "Sang-Aram C, Browaeys R, Seurinck R, Saeys Y",
+  "year": 2024,
+  "title": "Spotless, a reproducible pipeline for benchmarking cell type deconvolution in spatial transcriptomics",
+  "venue": "eLife 12:RP88431",
+  "doi": "10.7554/eLife.88431",
+  "how": "Peer-reviewed. Abstract and relevant passages of the PubMed Central full text checked."
+ },
+ "dimitrov2022": {
+  "authors": "Dimitrov D, Türei D, Garrido-Rodriguez M, et al., Saez-Rodriguez J",
+  "year": 2022,
+  "title": "Comparison of methods and resources for cell-cell communication inference from single-cell RNA-seq data",
+  "venue": "Nature Communications 13:3224",
+  "doi": "10.1038/s41467-022-30755-0",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "saelens2019": {
+  "authors": "Saelens W, Cannoodt R, Todorov H, Saeys Y",
+  "year": 2019,
+  "title": "A comparison of single-cell trajectory inference methods",
+  "venue": "Nature Biotechnology 37:547",
+  "doi": "10.1038/s41587-019-0071-9",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "abdelaal2019": {
+  "authors": "Abdelaal T, Michielsen L, Cats D, Hoogduin D, Mei H, Reinders MJT, Mahfouz A",
+  "year": 2019,
+  "title": "A comparison of automatic cell identification methods for single-cell RNA sequencing data",
+  "venue": "Genome Biology 20:194",
+  "doi": "10.1186/s13059-019-1795-z",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "you2024": {
+  "authors": "You Y, Fu Y, Li L, et al., Tian L",
+  "year": 2024,
+  "title": "Systematic comparison of sequencing-based spatial transcriptomic methods",
+  "venue": "Nature Methods 21:1743",
+  "doi": "10.1038/s41592-024-02325-3",
+  "how": "Peer-reviewed. Abstract checked; design, downsampling and diffusion statements checked in the full text."
+ },
+ "ren2025": {
+  "authors": "Ren P, Zhang R, Wang Y, et al., Zeng Z",
+  "year": 2025,
+  "title": "Systematic benchmarking of high-throughput subcellular spatial transcriptomics platforms across human tumors",
+  "venue": "Nature Communications 16:9232",
+  "doi": "10.1038/s41467-025-64292-3",
+  "how": "Peer-reviewed. Abstract checked; sample preparation, negative control and diffusion statements checked in the full text."
+ },
+ "wang2025": {
+  "authors": "Wang H, Huang R, Nelson J, et al., Farhi SL",
+  "year": 2025,
+  "title": "Systematic benchmarking of imaging spatial transcriptomics platforms in FFPE tissues",
+  "venue": "Nature Communications 16:10215",
+  "doi": "10.1038/s41467-025-64990-y",
+  "how": "Peer-reviewed. Abstract and the quoted comparisons checked in the full text."
+ },
+ "rademacher2025": {
+  "authors": "Rademacher A, Huseynov A, Bortolomeazzi M, et al., Mallm JP, Rippe K",
+  "year": 2025,
+  "title": "Comparison of spatial transcriptomics technologies using tumor cryosections",
+  "venue": "Genome Biology 26:176",
+  "doi": "10.1186/s13059-025-03624-4",
+  "how": "Peer-reviewed. Abstract and the quoted comparisons checked in the full text."
+ },
+ "schapiro2022miti": {
+  "authors": "Schapiro D, Yapp C, Sokolov A, et al., Sorger PK",
+  "year": 2022,
+  "title": "MITI minimum information guidelines for highly multiplexed tissue images",
+  "venue": "Nature Methods 19:262",
+  "doi": "10.1038/s41592-022-01415-4",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract on 2026-11-30."
+ },
+ "palla2022": {
+  "authors": "Palla G, Fischer DS, Regev A, Theis FJ",
+  "year": 2022,
+  "title": "Spatial components of molecular tissue biology",
+  "venue": "Nature Biotechnology 40:308",
+  "doi": "10.1038/s41587-021-01182-1",
+  "how": "Peer-reviewed review. Checked against the PubMed abstract."
+ },
+ "moses2022": {
+  "authors": "Moses L, Pachter L",
+  "year": 2022,
+  "title": "Museum of spatial transcriptomics",
+  "venue": "Nature Methods 19:534",
+  "doi": "10.1038/s41592-022-01409-2",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract."
+ },
+ "wang2025histology": {
+  "authors": "Wang C, Chan AS, Fu X, et al., Yang JYH",
+  "year": 2025,
+  "title": "Benchmarking the translational potential of spatial gene expression prediction from histology",
+  "venue": "Nature Communications 16:1544",
+  "doi": "10.1038/s41467-025-56618-y",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "kedzierska2025": {
+  "authors": "Kedzierska KZ, Crawford L, Amini AP, Lu AX",
+  "year": 2025,
+  "title": "Zero-shot evaluation reveals limitations of single-cell foundation models",
+  "venue": "Genome Biology 26:101",
+  "doi": "10.1186/s13059-025-03574-x",
+  "how": "Peer-reviewed. Abstract only checked."
+ }
+}

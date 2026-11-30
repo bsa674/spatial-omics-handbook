@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>QC and normalisation · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li aria-current="page"><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Quality control, normalisation and batch correction</h1>
+<p class="lede">Raw counts mix biology with accidents of the experiment. Three steps try to separate them: remove bad measurements, put the rest on a comparable scale, and reduce differences between batches. Each can also remove the thing you came to study.</p>
+<p class="meta">Chapter 32. Reading time about 12 minutes. Helpful first: <a href="07-single-cell.html">single-cell omics</a>, <a href="08-maths.html">the maths you need</a> and <a href="12-study-design.html">study design</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Choose quality checks suited to the kind of data.</li>
+<li>Explain why a fixed cut-off can remove a tissue region.</li>
+<li>Say what normalisation assumes and when that assumption fails.</li>
+<li>Describe what batch correction methods change.</li>
+<li>Judge a correction by what it preserves as well as by what it mixes.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 220" role="img" aria-labelledby="qs-t">
+<title id="qs-t">Three steps in a row, each with its risk. Quality control may remove real tissue. Normalisation may remove real differences in amount. Batch correction may remove real differences between samples.</title>
+<g fill="#121822" stroke="#47d7ff" stroke-width="2"><rect x="30" y="40" width="240" height="60" rx="8"/><rect x="330" y="40" width="240" height="60" rx="8"/><rect x="630" y="40" width="240" height="60" rx="8"/></g>
+<path d="M275 70H322M312 62L324 70L312 78M575 70H622M612 62L624 70L612 78" stroke="#93a0b3" stroke-width="2.5" fill="none"/>
+<g fill="#121822" stroke="#ffd84a" stroke-width="2" stroke-dasharray="8 5"><rect x="30" y="140" width="240" height="60" rx="8"/><rect x="330" y="140" width="240" height="60" rx="8"/><rect x="630" y="140" width="240" height="60" rx="8"/></g>
+<path d="M150 104V136M450 104V136M750 104V136" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<g font-size="15" text-anchor="middle"><text x="150" y="75">quality control</text><text x="450" y="75">normalisation</text><text x="750" y="75">batch correction</text><text x="150" y="165">risk: removes</text><text x="150" y="187">real tissue</text><text x="450" y="165">risk: removes real</text><text x="450" y="187">differences in amount</text><text x="750" y="165">risk: removes real</text><text x="750" y="187">differences in samples</text></g>
+</svg>
+<figcaption>Solid boxes are steps; dashed boxes are what each can take away by mistake.</figcaption>
+</figure>
+<p>Work on a copy. Keep the raw counts unchanged, because several later methods need them. <span class="tag general">general knowledge</span></p>
+<h2 id="quality-control">Quality control</h2>
+<p><button type="button" class="term" data-def="Checks that find and remove poor measurements before analysis.">Quality control</button> asks which measurements are too poor to use. What to look at depends on the technology <span class="tag general">general knowledge</span>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Common measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Capture arrays</td>
+<td>Counts and genes per spot, mitochondrial share, whether the spot is under tissue</td>
+</tr>
+<tr>
+<td>Imaging transcriptomics</td>
+<td>Molecules and genes per cell, cell area, blank or negative-control calls, decoding quality</td>
+</tr>
+<tr>
+<td>Multiplexed protein imaging</td>
+<td>Background, saturation, antibody controls, lost tissue between cycles</td>
+</tr>
+<tr>
+<td>Mass spectrometry imaging</td>
+<td>Total signal per pixel, mass accuracy, matrix and background peaks</td>
+</tr>
+<tr>
+<td>Spatial ATAC</td>
+<td>Fragments per pixel, enrichment at gene starts</td>
+</tr>
+</tbody>
+</table></div>
+<p>Look at each measure <strong>on the tissue</strong>, not only as a histogram. A patch of low counts shaped like a fold, a bubble or an edge is probably technical. One shaped like an anatomical structure may not be. <span class="tag general">general knowledge</span></p>
+<h3 id="low-is-not-the-same-as-bad">Low is not the same as bad</h3>
+<p>White matter, fat, necrosis and dense collagen can give low counts for biological reasons. A cut-off chosen on one tissue region, or borrowed from dissociated cells, can erase them. <span class="tag general">general knowledge</span> The mitochondrial share has the same problem: it is high in damaged cells and also in some healthy ones. <span class="tag general">general knowledge</span></p>
+<p><strong>SpotSweeper</strong> compares each spot with its spatial neighbourhood instead of with the whole section, to find local outliers and regional artefacts; its authors argue that checks borrowed from single-cell work are confounded by tissue biology<sup class="cite"><a href="#ref-totty2025" aria-label="Reference 1">1</a></sup>.</p>
+<h3 id="signal-that-moved">Signal that moved</h3>
+<p>In capture arrays some RNA is detected away from where it was. SpotClean models this <strong>spot swapping</strong> and adjusts counts<sup class="cite"><a href="#ref-ni2022" aria-label="Reference 2">2</a></sup>. <a href="31-segmentation.html">Segmentation errors</a> are the cell-level version of the same problem. <span class="tag general">general knowledge</span></p>
+<h3 id="record-what-you-remove">Record what you remove</h3>
+<p>Report the thresholds, how many spots or cells each removed, and where they were. Rerun a key result without the filter. <span class="tag general">general knowledge</span></p>
+<h2 id="normalisation">Normalisation</h2>
+<p><button type="button" class="term" data-def="Adjusting counts so that cells measured with different total numbers of molecules can be compared.">Normalisation</button> adjusts for differences in how much was measured in each spot or cell. The common recipe divides by the total, multiplies by a constant and takes a logarithm. It assumes that the total mostly reflects measurement efficiency. <span class="tag general">general knowledge</span></p>
+<p>Alternatives model the counts directly:</p>
+<ul>
+<li><strong>sctransform</strong> uses residuals from a negative binomial regression that includes sequencing depth<sup class="cite"><a href="#ref-hafemeister2019" aria-label="Reference 3">3</a></sup>.</li>
+<li><strong>Analytic Pearson residuals</strong> are a simpler form of the same idea; their authors report that they outperform other methods at finding variable genes<sup class="cite"><a href="#ref-lause2021" aria-label="Reference 4">4</a></sup>.</li>
+</ul>
+<p>More complex is not always better. A comparison of transformations for single-cell data found that a simple logarithm with a pseudo-count, followed by <button type="button" class="term" data-def="A method that replaces many correlated measurements with a few new axes that keep as much of the variation as possible.">principal component analysis</button>, performed as well as or better than more sophisticated options<sup class="cite"><a href="#ref-ahlmann2023" aria-label="Reference 5">5</a></sup>.</p>
+<p><strong>In tissue the assumption can break.</strong> The total can differ between regions because regions differ in cell number, size and activity. A 2024 study reported that library size is associated with tissue structure, and that removing it with common single-cell methods harms the identification of spatial domains; its authors advise against correcting spatial data for library size before analysis<sup class="cite"><a href="#ref-bhuva2024" aria-label="Reference 6">6</a></sup>. That is one position in an open question. A practical response is to run the main analysis with and without, and say what changes. <span class="tag general">general knowledge</span></p>
+<p>For imaging data with a small, chosen gene panel, the total depends on which genes were chosen. Dividing by it, or by cell area, rests on assumptions that deserve a stated reason. <span class="tag general">general knowledge</span></p>
+<h2 id="batch-correction">Batch correction</h2>
+<p>A <button type="button" class="term" data-def="A difference between measurements caused by how they were processed, such as day or reagent lot.">batch effect</button> is a difference caused by processing rather than biology. <a href="12-study-design.html">Chapter 12</a> covers preventing them. Correction afterwards is the weaker tool. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scaling genes within each batch</td>
+<td>Gives each gene the same mean and spread in every batch <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>ComBat</td>
+<td>Estimates per-gene shifts and spreads for each batch, borrowing strength across genes<sup class="cite"><a href="#ref-johnson2007" aria-label="Reference 7">7</a></sup></td>
+</tr>
+<tr>
+<td>Harmony</td>
+<td>Adjusts the reduced coordinates so that cells group by type rather than by data set<sup class="cite"><a href="#ref-korsunsky2019" aria-label="Reference 8">8</a></sup></td>
+</tr>
+<tr>
+<td>Neural network models</td>
+<td>Learn a shared representation with batch as a known input <span class="tag general">general knowledge</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>What benchmarks say, for <strong>dissociated single-cell</strong> data:</p>
+<ul>
+<li>A 2020 comparison of 14 methods recommended Harmony, LIGER and Seurat 3, suggesting Harmony first because it was fast<sup class="cite"><a href="#ref-tran2020" aria-label="Reference 9">9</a></sup>.</li>
+<li>A larger 2022 benchmark found scANVI, Scanorama, scVI and scGen did well, especially on complex tasks, and that scaling pushes methods towards removing batch differences at the cost of biology<sup class="cite"><a href="#ref-luecken2022" aria-label="Reference 10">10</a></sup>.</li>
+</ul>
+<p>The two recommend different tools. They used different data, methods and scores, and neither tested tissue sections.</p>
+<h3 id="over-correction-and-confounding">Over-correction and confounding</h3>
+<p>If one condition was processed in one batch and the other in another, no method can tell which difference is which. <span class="tag general">general knowledge</span> Even with a design that is only unbalanced, adjusting for batch while &quot;protecting&quot; the group difference can produce falsely confident results<sup class="cite"><a href="#ref-nygaard2016" aria-label="Reference 11">11</a></sup>.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 250" role="img" aria-labelledby="qc2-t">
+<title id="qc2-t">Two designs. Confounded: batch 1 holds only disease samples and batch 2 only controls. Balanced: each batch holds both disease and control samples. D marks disease, C marks control.</title>
+<g fill="none" stroke="#93a0b3" stroke-width="1.5"><rect x="40" y="60" width="170" height="110" rx="8"/><rect x="230" y="60" width="170" height="110" rx="8"/><rect x="500" y="60" width="170" height="110" rx="8"/><rect x="690" y="60" width="170" height="110" rx="8"/></g>
+<g fill="#121822" stroke="#ff6bd0" stroke-width="2"><circle cx="90" cy="115" r="26"/><circle cx="160" cy="115" r="26"/><circle cx="550" cy="115" r="26"/><circle cx="740" cy="115" r="26"/></g>
+<g fill="#121822" stroke="#47d7ff" stroke-width="2"><rect x="256" y="90" width="50" height="50"/><rect x="326" y="90" width="50" height="50"/><rect x="596" y="90" width="50" height="50"/><rect x="786" y="90" width="50" height="50"/></g>
+<g font-size="15" text-anchor="middle"><text x="90" y="120">D</text><text x="160" y="120">D</text><text x="550" y="120">D</text><text x="740" y="120">D</text><text x="281" y="120">C</text><text x="351" y="120">C</text><text x="621" y="120">C</text><text x="811" y="120">C</text><text x="125" y="195">batch 1</text><text x="315" y="195">batch 2</text><text x="585" y="195">batch 1</text><text x="775" y="195">batch 2</text><text x="220" y="35">confounded: cannot be separated</text><text x="680" y="35">balanced: can be separated</text></g>
+</svg>
+<figcaption>Software cannot undo the left-hand design. D, disease; C, control.</figcaption>
+</figure>
+<p>For tests between conditions, it is usually better to keep the original values and include batch as a term in the statistical model, with samples rather than cells as replicates. Use corrected coordinates for grouping and display. <span class="tag general">general knowledge</span></p>
+<h2 id="worked-example-three-people-one-tissue">Worked example: three people, one tissue</h2>
+<p>This uses one cortex section from each of three people<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 12">12</a></sup>: 151507, 151669 and 151673. The script is <code>examples/11_qc_normalisation_batch.py</code>. The hand-drawn layers are used only to score. Settings were fixed in advance.</p>
+<h3 id="1-one-cut-off-for-everything">1. One cut-off for everything?</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Spots</th>
+<th>Median UMIs</th>
+<th>Median genes</th>
+<th>Median mitochondrial share</th>
+<th>Under 1,500 UMIs</th>
+<th>Low outliers within the section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>151507</td>
+<td>4,226</td>
+<td>2,464</td>
+<td>1,384</td>
+<td>18.0%</td>
+<td>803</td>
+<td>233</td>
+</tr>
+<tr>
+<td>151669</td>
+<td>3,661</td>
+<td>3,470</td>
+<td>1,737</td>
+<td>21.4%</td>
+<td>281</td>
+<td>137</td>
+</tr>
+<tr>
+<td>151673</td>
+<td>3,639</td>
+<td>4,120</td>
+<td>2,113</td>
+<td>16.7%</td>
+<td>181</td>
+<td>159</td>
+</tr>
+</tbody>
+</table></div>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<p>The last column marks spots more than three median absolute deviations below their own section's median, on a log scale. Now see <em>where</em> the removed spots are:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Removed by the fixed cut-off</th>
+<th>Removed by the within-section rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1</td>
+<td>53.6%</td>
+<td>18.5%</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>0.9%</td>
+<td>0.4%</td>
+</tr>
+<tr>
+<td>L3</td>
+<td>7.1%</td>
+<td>3.4%</td>
+</tr>
+<tr>
+<td>L4</td>
+<td>3.3%</td>
+<td>1.9%</td>
+</tr>
+<tr>
+<td>L5</td>
+<td>1.6%</td>
+<td>0.7%</td>
+</tr>
+<tr>
+<td>L6</td>
+<td>5.5%</td>
+<td>3.4%</td>
+</tr>
+<tr>
+<td>WM</td>
+<td>19.6%</td>
+<td>8.2%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fixed cut-off removes 54% of layer 1 and 0.9% of layer 2. Judging each section against itself removes fewer, but still not evenly. A cut-off on counts is not neutral about anatomy: compare the layers before applying one.</p>
+<h3 id="2-what-normalisation-changes">2. What normalisation changes</h3>
+<p>The three sections are pooled and reduced to 30 principal components in three ways. &quot;Depth&quot; below is the logarithm of each spot's total UMIs. &quot;Same section&quot; is the share of a spot's 30 nearest neighbours that come from its own section; perfect mixing would give about 0.34. &quot;Layer accuracy&quot; asks whether a spot's layer can be read from its nearest neighbours <strong>in the other two people</strong>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Preparation</th>
+<th>Correlation of component 1 with depth</th>
+<th>Strongest correlation of any component</th>
+<th>Same section</th>
+<th>Layer accuracy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Log of raw counts</td>
+<td>0.93</td>
+<td>0.93 (component 1)</td>
+<td>0.59</td>
+<td>0.57</td>
+</tr>
+<tr>
+<td>Scaled to the same total, then log</td>
+<td>0.11</td>
+<td>0.58 (component 4)</td>
+<td>0.57</td>
+<td>0.51</td>
+</tr>
+<tr>
+<td>Analytic Pearson residuals</td>
+<td>0.08</td>
+<td>0.45 (component 2)</td>
+<td>0.79</td>
+<td>0.56</td>
+</tr>
+</tbody>
+</table></div>
+<p>With raw counts the first component is almost entirely depth. Scaling to the same total takes depth out of that component, but it stays visible in later ones, and layer accuracy falls. A likely reason is that layers really differ in total counts, so some of what was removed was information. This is not an argument for skipping normalisation: accuracy here is one narrow test.</p>
+<h3 id="3-batch-correction">3. Batch correction</h3>
+<p>All start from the scaled and logged counts.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Same section</th>
+<th>Layer accuracy</th>
+<th>Layer accuracy, each layer weighted equally</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No correction</td>
+<td>0.57</td>
+<td>0.51</td>
+<td>0.33</td>
+</tr>
+<tr>
+<td>Scale genes within each section</td>
+<td>0.49</td>
+<td>0.50</td>
+<td>0.32</td>
+</tr>
+<tr>
+<td>ComBat</td>
+<td>0.48</td>
+<td>0.50</td>
+<td>0.33</td>
+</tr>
+<tr>
+<td>Harmony</td>
+<td>0.36</td>
+<td>0.49</td>
+<td>0.31</td>
+</tr>
+</tbody>
+</table></div>
+<p>Harmony (harmonypy 0.0.10) brings the sections close to full mixing, yet no method made layers easier to read across people. <strong>Better mixing is not the same as better biology.</strong></p>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<h3 id="4-what-if-one-section-has-something-the-others-lack">4. What if one section has something the others lack?</h3>
+<p>Layer 1 is now removed from two sections, leaving it only in 151673, as if one patient had a structure the others did not. Those spots make up 3% of the data. A good result keeps their neighbours mostly layer 1.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Neighbours of these spots that are also layer 1</th>
+<th>Neighbours from section 151673</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No correction</td>
+<td>13%</td>
+<td>37%</td>
+</tr>
+<tr>
+<td>Scale genes within each section</td>
+<td>17%</td>
+<td>47%</td>
+</tr>
+<tr>
+<td>ComBat</td>
+<td>16%</td>
+<td>43%</td>
+</tr>
+<tr>
+<td>Harmony</td>
+<td>8%</td>
+<td>24%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Even without correction only 13% of these neighbours are layer 1 (blind choice would give 3%), so the spots were never well set apart, which limits what this test can show. Harmony lowered the figure to 8%: forcing sections to mix also mixed some of what only one of them had.</p>
+<p><strong>What this does not show.</strong></p>
+<ul>
+<li>Three sections, one tissue, one technology and one setting per method: this does not rank the methods.</li>
+<li>Here &quot;section&quot; mixes up the person with everything done to that sample, so some of the removed difference may be real biology.</li>
+<li>The layers were drawn by hand from the same data and images, and layer prediction is only one thing one might want to preserve.</li>
+<li>Methods that use spatial position were not tried.</li>
+</ul>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/11_qc_normalisation_batch.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Running the script replaces the results shown above with yours after the rebuild. The results as first published are saved in <code>examples/output_original/</code>. Some sentences in the results and elsewhere in the chapter quote the original numbers or settings and will not change by themselves.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SAMPLES</code> (29)</td>
+<td>three sections</td>
+<td>other sections, including two from one person</td>
+</tr>
+<tr>
+<td><code>K</code> (33)</td>
+<td>30</td>
+<td>the neighbourhood used to score mixing and layers</td>
+</tr>
+<tr>
+<td><code>N_PCS</code> (33)</td>
+<td>30</td>
+<td>more or fewer components</td>
+</tr>
+<tr>
+<td><code>N_HVG</code> (33)</td>
+<td>2000</td>
+<td>more or fewer genes</td>
+</tr>
+<tr>
+<td><code>CUT</code> (33)</td>
+<td>1500 UMIs</td>
+<td>which layers lose most spots to one fixed cut-off</td>
+</tr>
+<tr>
+<td>the <code>3</code> in <code>mad_low</code> (69)</td>
+<td>3</td>
+<td>a stricter or looser outlier rule</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Edit <code>examples/11_qc_normalisation_batch.py</code>.</li>
+</ul>
+<h2 id="a-checklist">A checklist</h2>
+<ol>
+<li>Plot quality measures on every section before choosing thresholds.</li>
+<li>Judge each sample against itself, then compare samples.</li>
+<li>Check which regions and cell types a filter removes.</li>
+<li>Keep raw counts; record every transformation.</li>
+<li>Measure both mixing and preservation of known biology.</li>
+<li>Repeat the main finding with a different choice.</li>
+</ol>
+<p><span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: measuring mixing and preservation</summary>
+<p>Mixing scores ask whether a cell's neighbours come from many batches. The score in the example is the share from its own batch; others, such as LISI and kBET, refine the idea<sup class="cite"><a href="#ref-tran2020" aria-label="Reference 9">9</a></sup>. Preservation scores ask whether known groups stay together. <span class="tag general">general knowledge</span></p>
+<p>Both have traps. A method that scrambles everything mixes perfectly. A score built on labels that were derived from the same data rewards agreement with itself. And if samples really differ in composition, perfect mixing is the wrong target: with batches of unequal composition, some separation should remain. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Filtering is not neutral.</strong> It changes which tissue is analysed.</li>
+<li><strong>Normalised does not mean comparable.</strong> It means adjusted under an assumption.</li>
+<li><strong>A well mixed plot is not a correct one.</strong></li>
+<li><strong>Corrected values are not new measurements.</strong> Do not treat them as raw data in tests.</li>
+<li><strong>Batch and patient are often the same thing.</strong> Then removing &quot;batch&quot; removes patients' differences too.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>Your filter removes 40% of spots in one region and 1% elsewhere. What now?</summary>
+<p>Look at the region. If it is real tissue with naturally low counts, lower or change the rule, and report results with and without those spots.</p>
+</details>
+<details class="answer"><summary>Why might total counts carry biological information in a tissue section?</summary>
+<p>Regions differ in how many cells a spot covers and how much RNA they hold, so the total varies with anatomy.</p>
+</details>
+<details class="answer"><summary>All tumours were stained in March and all normals in April. Can Harmony separate tumour from month?</summary>
+<p>No. The two are the same split. The design has to be changed or the claim limited.</p>
+</details>
+<details class="answer"><summary>A method mixes samples perfectly but a rare structure seen in one patient has vanished. Is it a success?</summary>
+<p>No. It removed real difference. Check preservation as well as mixing.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Cortex Visium sections (DLPFC)</td><td>data</td><td><a href="https://github.com/LieberInstitute/HumanPilot">github.com/LieberInstitute/HumanPilot</a><br><a href="https://bioconductor.org/packages/spatialLIBD">bioconductor.org/packages/spatialLIBD</a></td></tr>
+<tr><td>Scanpy</td><td>package</td><td><a href="https://github.com/scverse/scanpy">github.com/scverse/scanpy</a><br><a href="https://scanpy.readthedocs.io/">scanpy.readthedocs.io</a></td></tr>
+<tr><td>harmonypy</td><td>package used</td><td><a href="https://github.com/slowkow/harmonypy">github.com/slowkow/harmonypy</a></td></tr>
+<tr><td>Harmony</td><td>original method</td><td><a href="https://github.com/immunogenomics/harmony">github.com/immunogenomics/harmony</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The table of quality measures, the descriptions of filtering practice and the checklist are standard knowledge not checked against a source.</li>
+<li>All method and benchmark papers cited in this chapter were checked by abstract only.</li>
+<li>No benchmark of batch correction on spatial data is cited, and methods that use spatial position are not discussed here.</li>
+<li>Integration with single-cell references is covered in chapters <a href="34-deconvolution.html">34</a> and <a href="39-integration-histology.html">39</a>.</li>
+<li>The worked example uses three sections of one tissue and one technology, with one setting per method.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-totty2025">Totty M, Hicks SC, Guo B (2025). SpotSweeper: spatially aware quality control for spatial transcriptomics. <i>Nature Methods 22:1520</i>. <a href="https://doi.org/10.1038/s41592-025-02713-3">10.1038/s41592-025-02713-3</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-ni2022">Ni Z, Prasad A, Chen S, et al., Kendziorski C (2022). SpotClean adjusts for spot swapping in spatial transcriptomics data. <i>Nature Communications 13:2971</i>. <a href="https://doi.org/10.1038/s41467-022-30587-y">10.1038/s41467-022-30587-y</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+<li id="ref-hafemeister2019">Hafemeister C, Satija R (2019). Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. <i>Genome Biology 20:296</i>. <a href="https://doi.org/10.1186/s13059-019-1874-1">10.1186/s13059-019-1874-1</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-lause2021">Lause J, Berens P, Kobak D (2021). Analytic Pearson residuals for normalization of single-cell RNA-seq UMI data. <i>Genome Biology 22:258</i>. <a href="https://doi.org/10.1186/s13059-021-02451-7">10.1186/s13059-021-02451-7</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-ahlmann2023">Ahlmann-Eltze C, Huber W (2023). Comparison of transformations for single-cell RNA-seq data. <i>Nature Methods 20:665</i>. <a href="https://doi.org/10.1038/s41592-023-01814-1">10.1038/s41592-023-01814-1</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-bhuva2024">Bhuva DD, Tan CW, Salim A, et al., Davis MJ (2024). Library size confounds biology in spatial transcriptomics data. <i>Genome Biology 25:99</i>. <a href="https://doi.org/10.1186/s13059-024-03241-7">10.1186/s13059-024-03241-7</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-johnson2007">Johnson WE, Li C, Rabinovic A (2007). Adjusting batch effects in microarray expression data using empirical Bayes methods. <i>Biostatistics 8:118</i>. <a href="https://doi.org/10.1093/biostatistics/kxj037">10.1093/biostatistics/kxj037</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-korsunsky2019">Korsunsky I, Millard N, Fan J, et al., Raychaudhuri S (2019). Fast, sensitive and accurate integration of single-cell data with Harmony. <i>Nature Methods 16:1289</i>. <a href="https://doi.org/10.1038/s41592-019-0619-0">10.1038/s41592-019-0619-0</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-tran2020">Tran HTN, Ang KS, Chevrier M, Zhang X, Lee NYS, Goh M, Chen J (2020). A benchmark of batch-effect correction methods for single-cell RNA sequencing data. <i>Genome Biology 21:12</i>. <a href="https://doi.org/10.1186/s13059-019-1850-9">10.1186/s13059-019-1850-9</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-luecken2022">Luecken MD, Büttner M, Chaichoompu K, et al., Theis FJ (2022). Benchmarking atlas-level data integration in single-cell genomics. <i>Nature Methods 19:41</i>. <a href="https://doi.org/10.1038/s41592-021-01336-8">10.1038/s41592-021-01336-8</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-nygaard2016">Nygaard V, Rødland EA, Hovig E (2016). Methods that remove batch effects while retaining group differences may lead to exaggerated confidence in downstream analyses. <i>Biostatistics 17:29</i>. <a href="https://doi.org/10.1093/biostatistics/kxv027">10.1093/biostatistics/kxv027</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-maynard2021">Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE (2021). Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. <i>Nature Neuroscience 24:425</i>. <a href="https://doi.org/10.1038/s41593-020-00787-0">10.1038/s41593-020-00787-0</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+</ol>
+
+<div class="pager"><a href="31-segmentation.html">Previous: 31. Segmentation</a><a href="33-clustering-typing.html">Next: 33. Clustering and cell typing</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

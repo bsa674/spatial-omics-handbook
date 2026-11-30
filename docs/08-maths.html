@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>The maths you need · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li aria-current="page"><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>The maths you need</h1>
+<p class="lede">Spatial data are mostly counts, thousands of them per location, and conclusions come from comparing them. A small set of ideas covers most of what the later chapters use. Each is shown here with numbers small enough to check by hand.</p>
+<p class="meta">Chapter 8. Reading time about 13 minutes. Helpful first: <a href="07-single-cell.html">single-cell omics</a>. School algebra is enough.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Say why counts vary even when nothing biological differs.</li>
+<li>Choose between a Poisson and a negative binomial picture of noise.</li>
+<li>Apply a log transform and compute simple distances.</li>
+<li>Explain principal components and neighbour graphs in plain words.</li>
+<li>Run a Benjamini-Hochberg correction by hand.</li>
+<li>Spot common traps with correlation and with replicates.</li>
+</ul>
+<p>All example numbers in this chapter are invented for practice <span class="tag teach">teaching example</span>. Textbook facts that were not checked against a source are marked <span class="tag general">general knowledge</span>, and the numbered references say how each was checked.</p>
+<h2 id="counts-and-their-noise">Counts and their noise</h2>
+<p><button type="button" class="term" data-def="Measurements that are whole numbers of things detected: 0, 1, 2 and so on.">Count data</button> are whole numbers: molecules of a gene in a cell or spot. Counting is a form of sampling. Even if two cells held exactly the same RNA, you would capture slightly different numbers from each.</p>
+<p>Two summaries describe a set of counts. The <button type="button" class="term" data-def="The sum of the values divided by how many there are.">mean</button> is the average. The <button type="button" class="term" data-def="The average squared distance of values from their mean, a measure of spread.">variance</button> is the average squared distance from the mean. For counts <code>2, 4, 4, 6</code> the mean is 4, the squared distances are <code>4, 0, 0, 4</code>, and the sample variance (dividing by one less than the number of values) is <code>8 / 3 = 2.7</code> <span class="tag general">general knowledge</span>.</p>
+<h3 id="poisson-the-pure-sampling-case">Poisson: the pure sampling case</h3>
+<p>The <button type="button" class="term" data-def="The pattern of counts when independent events happen at a steady average rate; its variance equals its mean.">Poisson distribution</button> describes counts of independent events at a steady average rate. If the mean is <code>m</code>, the probability of seeing zero is <code>exp(-m)</code>, and the variance equals <code>m</code> <span class="tag general">general knowledge</span>.</p>
+<p>For <code>m = 2</code>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Count</th>
+<th>Probability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0.135</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0.271</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0.271</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0.180</td>
+</tr>
+<tr>
+<td>4 or more</td>
+<td>0.143</td>
+</tr>
+</tbody>
+</table></div>
+<p>So a gene averaging two molecules per cell is missed entirely in about one cell in seven, by chance alone. Many zeros in sparse data are therefore expected. Work on molecule counts with UMIs has reported that droplet data do not need an extra &quot;zero inflation&quot; term on top of count sampling<sup class="cite"><a href="#ref-townes2019" aria-label="Reference 1">1</a>,<a href="#ref-svensson2020" aria-label="Reference 2">2</a></sup>.</p>
+<h3 id="negative-binomial-extra-spread">Negative binomial: extra spread</h3>
+<p>Real samples also differ for biological reasons, so counts often spread more than Poisson allows. This is <button type="button" class="term" data-def="More variation in counts than a Poisson model predicts.">overdispersion</button>. The <button type="button" class="term" data-def="A count pattern like the Poisson but with extra spread, so that the variance exceeds the mean.">negative binomial distribution</button> adds a dispersion parameter <code>a</code>:</p>
+<p><code>variance = m + a × m²</code></p>
+<p>With <code>m = 10</code>: a Poisson variance is 10, while a negative binomial with <code>a = 0.2</code> has <code>10 + 0.2 × 100 = 30</code>. Notice that the extra term grows with the square of the mean, so it matters most for highly expressed genes. With <code>m = 1</code> the same <code>a</code> gives 1.2, barely different from Poisson.</p>
+<p>DESeq, a method for comparing sequencing counts, is built on the negative binomial with variance linked to the mean<sup class="cite"><a href="#ref-anders2010" aria-label="Reference 3">3</a></sup>. For single-cell data, an analysis of 59 datasets found Poisson adequate for sparse data but clear overdispersion for genes sequenced deeply enough<sup class="cite"><a href="#ref-choudhary2022" aria-label="Reference 4">4</a></sup>. A study of control data without biological variation found technical noise close to Poisson with only moderate overdispersion<sup class="cite"><a href="#ref-lause2021" aria-label="Reference 5">5</a></sup>. These need not conflict. One looked at controls with no biological variation and the other at biological datasets of differing depth, and how much extra spread you see is likely to depend on both. <span class="tag general">general knowledge</span></p>
+<h2 id="log-transforms">Log transforms</h2>
+<p>Counts span a wide range, and large ones dominate any average or distance. A logarithm compresses them. Because <code>log(0)</code> is undefined, a <button type="button" class="term" data-def="A small number added to every count so that the logarithm of zero is never needed.">pseudo-count</button> (usually 1) is added first.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Count</th>
+<th>0</th>
+<th>1</th>
+<th>3</th>
+<th>7</th>
+<th>15</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>log2(count + 1)</td>
+<td>0</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each step of 1 in log2 means a doubling of <code>count + 1</code>. Differences of logs are therefore ratios: <code>3 - 1 = 2</code> means fourfold <span class="tag general">general knowledge</span>.</p>
+<p><strong>Scale first.</strong> Cell A has 5 molecules of a gene among 1,000 in total. Cell B has 20 among 4,000. Dividing by the total and multiplying by 10,000 gives 50 for both.</p>
+<p>Two cautions. The pseudo-count has a large effect on small counts, and dividing by the total turns values into shares: if one gene rises sharply, every other share falls even though those genes did not change <span class="tag general">general knowledge</span>. Statistical alternatives exist, yet in one benchmark the plain logarithm followed by principal component analysis held up as well as or better than more elaborate transformations<sup class="cite"><a href="#ref-ahlmanneltze2023" aria-label="Reference 6">6</a></sup>. Others have argued from different tests that residuals from a count model do better, especially at picking variable genes<sup class="cite"><a href="#ref-lause2021" aria-label="Reference 5">5</a></sup>.</p>
+<h2 id="distances">Distances</h2>
+<p>Many methods ask how different two cells are. Treat each cell as a point whose coordinates are its gene values. <span class="tag general">general knowledge</span></p>
+<p>For <code>A = (1, 2)</code> and <code>B = (4, 6)</code>:</p>
+<ul>
+<li><strong>Euclidean</strong> (straight line): <code>sqrt(3² + 4²) = 5</code></li>
+<li><strong>Manhattan</strong> (along the grid): <code>3 + 4 = 7</code></li>
+</ul>
+<p>Now take <code>C = (10, 20)</code>, ten times A. The Euclidean distance from A to C is <code>sqrt(9² + 18²) = 20.1</code>, large. <strong>Cosine similarity</strong>, which compares only the direction of the two points seen from zero, equals 1: identical proportions. Neither is correct in general. The choice states what you consider &quot;the same&quot;.</p>
+<p>With thousands of noisy dimensions, distances between points become less informative, one reason to reduce dimensions first. <span class="tag general">general knowledge</span></p>
+<h2 id="principal-component-analysis">Principal component analysis</h2>
+<p><button type="button" class="term" data-def="A method that replaces many correlated measurements with a few new axes that keep as much of the variation as possible.">Principal component analysis</button> (PCA) finds new axes that are uncorrelated and capture, in turn, as much variance as possible<sup class="cite"><a href="#ref-jolliffe2016" aria-label="Reference 7">7</a></sup>.</p>
+<p>Take four cells measured on two genes, already centred so each gene averages zero:</p>
+<p><code>(-2, -1), (-1, -2), (1, 2), (2, 1)</code></p>
+<p>The two genes rise together, so the points stretch along the diagonal.</p>
+<ol>
+<li>Variance of each gene: <code>(4 + 1 + 1 + 4) / 3 = 3.33</code></li>
+<li>Covariance (how they move together): <code>(2 + 2 + 2 + 2) / 3 = 2.67</code></li>
+<li>When both variances are equal, the diagonal direction <code>(1, 1)</code> has variance <code>3.33 + 2.67 = 6.0</code>, and the opposite diagonal <code>(1, -1)</code> has <code>3.33 - 2.67 = 0.67</code>.</li>
+</ol>
+<p>The first principal component is the diagonal. It holds <code>6.0 / 6.67 = 90%</code> of the variation, so one number per cell keeps most of the picture.</p>
+<p>What PCA does not do: it does not know which variation is interesting. Sequencing depth, batch or stress can easily be the largest source and take the first component. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: loadings, scores and eigenvalues</summary>
+<p>The weights that define an axis are its <strong>loadings</strong>, here <code>0.71</code> and <code>0.71</code>. A cell's position along the axis is its <strong>score</strong>: for <code>(2, 1)</code> it is <code>0.71 × 2 + 0.71 × 1 = 2.1</code>. The variance along each axis is an <strong>eigenvalue</strong> of the covariance matrix, and finding the components means solving that eigenvalue problem<sup class="cite"><a href="#ref-jolliffe2016" aria-label="Reference 7">7</a></sup>. Scaling each gene to equal variance before PCA changes the result, because it gives quiet and loud genes the same weight <span class="tag general">general knowledge</span>.</p>
+</details>
+<h2 id="nearest-neighbour-graphs">Nearest-neighbour graphs</h2>
+<p>A <button type="button" class="term" data-def="A network in which each cell is linked to the k cells most similar to it.">k-nearest-neighbour graph</button> links each point to its <code>k</code> closest points. Put four cells on a line at positions <code>0, 1, 3, 7</code> and use <code>k = 1</code>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Cell at</th>
+<th>Nearest neighbour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>7</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<p>The relation is not mutual: 7 chooses 3, but 3 chooses 1. Every point also gets a neighbour, even the isolated one at 7. The graph can be built on expression (similar cells) or on tissue coordinates (adjacent cells). Always check which one a paper means. <span class="tag general">general knowledge</span></p>
+<h2 id="hypothesis-tests">Hypothesis tests</h2>
+<p>A test starts from a <button type="button" class="term" data-def="The default claim that there is no effect or difference, which a test tries to cast doubt on.">null hypothesis</button>, such as &quot;the two groups do not differ&quot;. The <button type="button" class="term" data-def="The probability, if the null hypothesis were true, of a result at least as extreme as the one seen.">p-value</button> is the probability, if that were true, of a result at least as extreme as the one observed. It is not the probability that the null hypothesis is true. <span class="tag general">general knowledge</span></p>
+<p>A <button type="button" class="term" data-def="A test that shuffles the group labels many times to see what differences arise by chance.">permutation test</button> makes this concrete. A gene measures <code>5, 6, 7</code> in three treated animals and <code>1, 2, 3</code> in three controls. If treatment did nothing, any three of the six values could have carried the label &quot;treated&quot;. There are 20 ways to choose them. Only two (the observed one and its mirror image) give a difference in means as large as 4. So <code>p = 2 / 20 = 0.10</code>.</p>
+<p>Even a perfect separation gives only 0.10 here. With three against three, this test cannot go lower, however large the effect.</p>
+<h3 id="what-counts-as-one-observation">What counts as one observation</h3>
+<p>An individual animal or patient is a <button type="button" class="term" data-def="An independent individual or sample, as opposed to a repeated measurement of the same one.">biological replicate</button>. A thousand cells from one animal are not a thousand replicates, because they share that animal's quirks. Treating them as independent is <button type="button" class="term" data-def="Treating measurements from the same individual as if they were independent individuals.">pseudoreplication</button>. A comparison of differential expression methods found that those ignoring variation between replicates were biased towards false discoveries, and that widely used ones could report hundreds of differences where no biological difference existed<sup class="cite"><a href="#ref-squair2021" aria-label="Reference 8">8</a></sup>. A common remedy is to add up counts per cell type per individual and test the individuals <span class="tag general">general knowledge</span>.</p>
+<h2 id="multiple-testing">Multiple testing</h2>
+<p>Test 20,000 genes at the 0.05 level when none truly differs, and about <code>20,000 × 0.05 = 1,000</code> will pass by chance. This is the <button type="button" class="term" data-def="Carrying out many tests at once, which makes some small p-values appear by chance alone.">multiple testing</button> problem. <span class="tag general">general knowledge</span></p>
+<p>Two answers:</p>
+<ul>
+<li><strong>Bonferroni</strong> divides the threshold by the number of tests: <code>0.05 / 20,000 = 0.0000025</code>. It guards against even one false positive and is strict <span class="tag general">general knowledge</span>.</li>
+<li><strong><button type="button" class="term" data-def="The expected share of false positives among the results you call positive.">False discovery rate</button> (FDR)</strong> control limits the expected share of false positives among the results you accept. Benjamini and Hochberg gave a simple procedure and showed that it controls this rate for independent tests, with more power than the stricter approach<sup class="cite"><a href="#ref-benjamini1995" aria-label="Reference 9">9</a></sup>.</li>
+</ul>
+<h3 id="worked-example">Worked example</h3>
+<p>Ten genes, sorted p-values, target FDR 0.05. Compare the value at rank <code>i</code> with <code>i / 10 × 0.05</code>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>p-value</th>
+<th>Threshold</th>
+<th>At or below?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0.001</td>
+<td>0.005</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0.004</td>
+<td>0.010</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0.012</td>
+<td>0.015</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>4</td>
+<td>0.018</td>
+<td>0.020</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>5</td>
+<td>0.031</td>
+<td>0.025</td>
+<td>no</td>
+</tr>
+<tr>
+<td>6</td>
+<td>0.040</td>
+<td>0.030</td>
+<td>no</td>
+</tr>
+<tr>
+<td>7 to 10</td>
+<td>0.12, 0.30, 0.55, 0.90</td>
+<td>0.035 to 0.050</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram">
+<svg viewBox="0 0 900 400" role="img" aria-labelledby="bh-t">
+<title id="bh-t">Benjamini-Hochberg procedure on ten sorted p-values. The four smallest lie on or below the rising threshold line and are called discoveries; the fifth and sixth are above it.</title>
+<path d="M80 40V340H860" fill="none" stroke="#93a0b3" stroke-width="1.5"/>
+<path d="M80 340L780 40" fill="none" stroke="#ffd84a" stroke-width="2"/>
+<g fill="#47d7ff"><circle cx="150" cy="334" r="8"/><circle cx="220" cy="316" r="8"/><circle cx="290" cy="268" r="8"/><circle cx="360" cy="232" r="8"/></g>
+<g fill="none" stroke="#ff6bd0" stroke-width="2.5"><path d="M413 147l14 14m0-14l-14 14M483 93l14 14m0-14l-14 14"/></g>
+<g text-anchor="middle" font-size="14">
+<text x="150" y="362">1</text><text x="220" y="362">2</text><text x="290" y="362">3</text><text x="360" y="362">4</text><text x="420" y="362">5</text><text x="490" y="362">6</text>
+<text x="150" y="318">.001</text><text x="220" y="300">.004</text><text x="290" y="252">.012</text><text x="360" y="216">.018</text><text x="420" y="135">.031</text><text x="490" y="81">.040</text>
+</g>
+<text x="470" y="390" text-anchor="middle" font-size="15">rank i of the p-value (smallest first)</text>
+<text x="95" y="30" font-size="15">p-value (0 at the bottom, 0.05 at the top)</text>
+<text x="660" y="130" font-size="15">line: i/10 × 0.05</text>
+<g font-size="15"><circle cx="600" cy="250" r="8" fill="#47d7ff"/><text x="618" y="255">circle: discovery</text><path d="M593 273l14 14m0-14l-14 14" stroke="#ff6bd0" stroke-width="2.5"/><text x="618" y="285">cross: not a discovery</text></g>
+<text x="620" y="320" font-size="14">ranks 7 to 10 are off the chart</text>
+</svg>
+<figcaption>The Benjamini-Hochberg rule on the ten invented p-values of the worked example. Find the largest rank whose point is on or below the line; it and every smaller p-value are accepted.</figcaption>
+</figure>
+<p>Take the largest rank that says yes (4) and accept it and all smaller ones. Compare:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Genes accepted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uncorrected, p below 0.05</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Benjamini-Hochberg, FDR 0.05</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Bonferroni, p below 0.005</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<div class="widget" data-widget="fdr">
+<h4>Try it: 1,000 genes, three ways of deciding</h4>
+<div class="sliders">
+<label>Genes that truly differ <input type="range" min="0" max="200" step="10" value="50"><span class="num" data-k></span></label>
+<label>Size of their effect, in noise units <input type="range" min="0" max="6" step="0.5" value="3"><span class="num" data-effect></span></label>
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>Rule</th><th>Genes accepted</th><th>Of which false</th><th>True genes found</th></tr></thead>
+<tbody></tbody>
+</table></div>
+<p class="bitlabel">Simulated teaching example: one fixed random draw per gene, with independent tests. A real analysis does not know which genes truly differ.</p>
+</div>
+<p>Try setting the number of true genes to zero: the uncorrected rule still accepts dozens. Then raise the effect size and watch how many true genes each rule recovers.</p>
+<p>An FDR of 0.05 does not mean each accepted gene has a 5% chance of being wrong. It describes the list on average. Storey and Tibshirani introduced the <strong>q-value</strong>, a per-result measure expressed in FDR terms<sup class="cite"><a href="#ref-storey2003" aria-label="Reference 10">10</a></sup>. Corrections cannot rescue p-values that were wrong to begin with, for instance from pseudoreplication.</p>
+<h2 id="correlation-pitfalls">Correlation pitfalls</h2>
+<p><button type="button" class="term" data-def="A number from -1 to 1 describing how closely two measurements follow a straight-line relationship.">Correlation</button> (Pearson's <code>r</code>) measures how well two quantities follow a straight line, from -1 to 1 <span class="tag general">general knowledge</span>.</p>
+<p><strong>Mixing groups creates it.</strong> Cell type 1 has points <code>(1,1), (1,2), (2,1), (2,2)</code>: within it, <code>r = 0</code>. Cell type 2 has <code>(8,8), (8,9), (9,8), (9,9)</code>: again <code>r = 0</code>. Pool all eight and <code>r = 0.98</code>. The two genes do not move together in any cell; they merely mark the same type.</p>
+<p>Other traps <span class="tag general">general knowledge</span>:</p>
+<ul>
+<li><strong>Depth.</strong> Cells with more total counts tend to have more of everything.</li>
+<li><strong>Shares.</strong> Proportions that must sum to 1 are forced to correlate negatively.</li>
+<li><strong>Outliers.</strong> One extreme point can produce or hide a trend.</li>
+<li><strong>Zeros.</strong> Two sparse genes can look unrelated simply because molecules are missed.</li>
+<li><strong>Cause.</strong> Correlation does not say which drives which, or whether a third factor drives both.</li>
+</ul>
+<h2 id="spatial-autocorrelation-a-preview">Spatial autocorrelation: a preview</h2>
+<p><button type="button" class="term" data-def="The tendency of nearby locations to have more similar, or more different, values than locations picked at random.">Spatial autocorrelation</button> asks whether neighbouring locations resemble each other more than chance would suggest. <strong>Moran's I</strong> is a classic measure<sup class="cite"><a href="#ref-moran1950" aria-label="Reference 11">11</a></sup>. Positive values mean neighbours are alike, negative values that they alternate.</p>
+<p>Four spots in a row, each neighbouring the next, with a gene on (1) or off (0). Subtract the mean (0.5) to get deviations of <code>+0.5</code> or <code>-0.5</code>. Then <code>I</code> is the number of spots divided by the number of neighbour links, times the sum over links of the product of the two deviations, divided by the sum of squared deviations (here 1). Count each link in both directions, so there are 6.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Products over 3 links, doubled</th>
+<th>Moran's I</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>1 1 0 0</code> (patch)</td>
+<td><code>2 × (0.25 - 0.25 + 0.25) = 0.5</code></td>
+<td><code>4/6 × 0.5 = 0.33</code></td>
+</tr>
+<tr>
+<td><code>1 0 1 0</code> (alternating)</td>
+<td><code>2 × (-0.75) = -1.5</code></td>
+<td><code>4/6 × -1.5 = -1.0</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>With few spots the value expected for random arrangements is not zero but slightly negative, <code>-1 / (n - 1)</code> <span class="tag general">general knowledge</span>. Judge significance by shuffling, as above. Model-based tests such as SpatialDE look for genes whose expression varies with position<sup class="cite"><a href="#ref-svensson2018" aria-label="Reference 12">12</a></sup>. <a href="35-spatial-statistics.html">Chapter 35</a> goes further.</p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Zero does not mean absent.</strong> With a low mean, zeros are expected.</li>
+<li><strong>A small p-value is not a large effect.</strong> With huge numbers of cells, trivial differences become &quot;significant&quot;.</li>
+<li><strong>FDR is not the p-value.</strong> It concerns a whole list.</li>
+<li><strong>Neighbours in a graph may not be neighbours in tissue.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. A gene has mean 4 and variance 20 across cells. Is Poisson adequate, and what dispersion would a negative binomial need?</summary>
+<p>No, Poisson would give variance 4. From <code>20 = 4 + a × 16</code>, <code>a = 1</code>. Remember that mixing cell types also inflates variance.</p>
+</details>
+<details class="answer"><summary>2. What is log2(31 + 1)?</summary>
+<p>5, because 32 is 2 to the power 5.</p>
+</details>
+<details class="answer"><summary>3. In the worked example, suppose the fifth and sixth p-values were 0.027 and 0.029. How many genes pass?</summary>
+<p>Six. The fifth is above its own threshold of 0.025, but the sixth is below its threshold of 0.030, so the sixth and every smaller p-value are accepted, the fifth included.</p>
+</details>
+<details class="answer"><summary>4. One mouse per condition, 5,000 cells each. How many replicates per group?</summary>
+<p>One. No test on the cells can say how much mice differ from each other.</p>
+</details>
+<details class="answer"><summary>5. Two genes correlate strongly across all cells of a tissue. What would you check?</summary>
+<p>The correlation within each cell type, and its relation to total counts.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Regression, Bayesian models and optimal transport, which appear in later analysis chapters, are not introduced.</li>
+<li>The Moran reference was checked only as a record; the formula and the expected value under randomness are general background.</li>
+<li>The report that droplet data are not zero-inflated has no abstract in PubMed; only its title and record were checked.</li>
+<li>Distance, probability and correlation facts marked general knowledge were not checked against a textbook.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-townes2019">Townes FW, Hicks SC, Aryee MJ, Irizarry RA (2019). Feature selection and dimension reduction for single-cell RNA-Seq based on a multinomial model. <i>Genome Biology 20:295</i>. <a href="https://doi.org/10.1186/s13059-019-1861-6">10.1186/s13059-019-1861-6</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-svensson2020">Svensson V (2020). Droplet scRNA-seq is not zero-inflated. <i>Nature Biotechnology 38:147</i>. <a href="https://doi.org/10.1038/s41587-019-0379-5">10.1038/s41587-019-0379-5</a><span class="how">Peer-reviewed. Title and record checked in PubMed; no abstract available.</span></li>
+<li id="ref-anders2010">Anders S, Huber W (2010). Differential expression analysis for sequence count data. <i>Genome Biology 11:R106</i>. <a href="https://doi.org/10.1186/gb-2010-11-10-r106">10.1186/gb-2010-11-10-r106</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-choudhary2022">Choudhary S, Satija R (2022). Comparison and evaluation of statistical error models for scRNA-seq. <i>Genome Biology 23:27</i>. <a href="https://doi.org/10.1186/s13059-021-02584-9">10.1186/s13059-021-02584-9</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-lause2021">Lause J, Berens P, Kobak D (2021). Analytic Pearson residuals for normalization of single-cell RNA-seq UMI data. <i>Genome Biology 22:258</i>. <a href="https://doi.org/10.1186/s13059-021-02451-7">10.1186/s13059-021-02451-7</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-ahlmanneltze2023">Ahlmann-Eltze C, Huber W (2023). Comparison of transformations for single-cell RNA-seq data. <i>Nature Methods 20:665</i>. <a href="https://doi.org/10.1038/s41592-023-01814-1">10.1038/s41592-023-01814-1</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-jolliffe2016">Jolliffe IT, Cadima J (2016). Principal component analysis: a review and recent developments. <i>Philosophical Transactions of the Royal Society A 374:20150202</i>. <a href="https://doi.org/10.1098/rsta.2015.0202">10.1098/rsta.2015.0202</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-squair2021">Squair JW, Gautier M, Kathe C, et al., Courtine G (2021). Confronting false discoveries in single-cell differential expression. <i>Nature Communications 12:5692</i>. <a href="https://doi.org/10.1038/s41467-021-25960-2">10.1038/s41467-021-25960-2</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-benjamini1995">Benjamini Y, Hochberg Y (1995). Controlling the false discovery rate: a practical and powerful approach to multiple testing. <i>Journal of the Royal Statistical Society B 57:289</i>. <a href="https://doi.org/10.1111/j.2517-6161.1995.tb02031.x">10.1111/j.2517-6161.1995.tb02031.x</a><span class="how">Peer-reviewed. Record and abstract checked through the Crossref DOI record.</span></li>
+<li id="ref-storey2003">Storey JD, Tibshirani R (2003). Statistical significance for genomewide studies. <i>PNAS 100:9440</i>. <a href="https://doi.org/10.1073/pnas.1530509100">10.1073/pnas.1530509100</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-moran1950">Moran PAP (1950). Notes on continuous stochastic phenomena. <i>Biometrika 37:17</i>. <a href="https://doi.org/10.1093/biomet/37.1-2.17">10.1093/biomet/37.1-2.17</a><span class="how">Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as the origin of the statistic.</span></li>
+<li id="ref-svensson2018">Svensson V, Teichmann SA, Stegle O (2018). SpatialDE: identification of spatially variable genes. <i>Nature Methods 15:343</i>. <a href="https://doi.org/10.1038/nmeth.4636">10.1038/nmeth.4636</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="07-single-cell.html">Previous: 7. Single-cell omics</a><a href="09-history.html">Next: 9. History and family tree</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

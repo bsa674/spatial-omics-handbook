@@ -1,0 +1,9 @@
+{
+ "metabolite": "A small molecule made or used by the chemical reactions of a cell.",
+ "mass spectrometry imaging": "Recording a mass spectrum at each point of a sample to map where molecules are.",
+ "ion image": "A picture in which each pixel shows the intensity of one mass-to-charge value.",
+ "matrix": "In MALDI, a light-absorbing chemical coated on the sample that helps molecules leave the surface as ions.",
+ "ion suppression": "Loss of signal from one molecule because other molecules in the same spot take up the charge.",
+ "sum formula": "The number of atoms of each element in a molecule, without saying how they are joined.",
+ "false discovery rate": "The expected share of false results among all results that were accepted."
+}

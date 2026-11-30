@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Spatial statistics · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li aria-current="page"><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Spatial statistics</h1>
+<p class="lede">Spatial data record where each measurement was taken. Spatial statistics asks whether that position matters: which genes form patterns, which cells sit together, and whether an apparent pattern could have arisen by chance.</p>
+<p class="meta">Chapter 35. Reading time about 9 minutes. Helpful first: <a href="08-maths.html">the maths you need</a>, <a href="12-study-design.html">study design</a> and <a href="32-qc-normalisation.html">quality control</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Say what a neighbourhood graph is and why the choice of it matters.</li>
+<li>Read Moran's I, Geary's C and a local statistic.</li>
+<li>Name ways of finding spatially variable genes.</li>
+<li>Ask whether cell types sit together more than expected.</li>
+<li>Avoid the common ways of overstating a spatial result.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented or simulated numbers. <span class="tag vendor">preprint</span> marks a preprint.</p>
+<h2 id="first-decide-who-is-a-neighbour">First decide who is a neighbour</h2>
+<p>Almost every method starts from a list of who is near whom, with a weight for each pair. This is the <button type="button" class="term" data-def="A table saying which locations count as neighbours and how strongly.">neighbourhood graph</button>. Common choices <span class="tag general">general knowledge</span>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Suits</th>
+<th>Watch for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Touching spots on a grid</td>
+<td>Capture arrays</td>
+<td>Edges and holes give fewer neighbours</td>
+</tr>
+<tr>
+<td>The k nearest</td>
+<td>Cells of uneven density</td>
+<td>&quot;Near&quot; can mean very far in sparse areas</td>
+</tr>
+<tr>
+<td>All within a distance</td>
+<td>Questions about a length scale</td>
+<td>Dense areas get many neighbours</td>
+</tr>
+<tr>
+<td>Triangulation</td>
+<td>Scattered cells</td>
+<td>Long links across gaps</td>
+</tr>
+</tbody>
+</table></div>
+<p>The answer to &quot;is there a pattern?&quot; is always &quot;at this scale&quot;. Choose the scale from the biology you care about, and check that a nearby choice tells the same story. <span class="tag general">general knowledge</span></p>
+<h2 id="one-number-for-the-whole-section">One number for the whole section</h2>
+<p><strong>Moran's I</strong> compares each location's value with those of its neighbours<sup class="cite"><a href="#ref-moran1950" aria-label="Reference 1">1</a></sup>. Positive means neighbours are alike, about zero means no tendency, negative means they differ. <strong>Geary's C</strong> looks at the differences between neighbours instead, so it runs the other way: about 1 means no pattern and smaller values mean neighbours are alike<sup class="cite"><a href="#ref-geary1954" aria-label="Reference 2">2</a></sup>. <span class="tag general">general knowledge</span> <a href="08-maths.html">Chapter 8</a> works a Moran's I by hand.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 280" role="img" aria-labelledby="sp-t">
+<title id="sp-t">Three grids of sixteen squares with the same number of filled squares. When filled squares sit together Moran's I is well above zero. When they are scattered with as many unlike neighbours as like ones it can be zero. When filled and empty squares alternate like a chessboard it is below zero.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5">
+<path d="M80 50h160v160H80zM120 50v160M160 50v160M200 50v160M80 90h160M80 130h160M80 170h160"/>
+<path d="M370 50h160v160H370zM410 50v160M450 50v160M490 50v160M370 90h160M370 130h160M370 170h160"/>
+<path d="M660 50h160v160H660zM700 50v160M740 50v160M780 50v160M660 90h160M660 130h160M660 170h160"/>
+</g>
+<g fill="#47d7ff">
+<path d="M86 56h28v28H86zM126 56h28v28h-28zM86 96h28v28H86zM126 96h28v28h-28zM86 136h28v28H86zM126 136h28v28h-28zM86 176h28v28H86zM126 176h28v28h-28z"/>
+<path d="M376 56h28v28h-28zM456 56h28v28h-28zM496 56h28v28h-28zM376 96h28v28h-28zM496 96h28v28h-28zM376 136h28v28h-28zM416 136h28v28h-28zM496 176h28v28h-28z"/>
+<path d="M666 56h28v28h-28zM746 56h28v28h-28zM706 96h28v28h-28zM786 96h28v28h-28zM666 136h28v28h-28zM746 136h28v28h-28zM706 176h28v28h-28zM786 176h28v28h-28z"/>
+</g>
+<g font-size="15" text-anchor="middle"><text x="160" y="30">together</text><text x="450" y="30">no clear tendency</text><text x="740" y="30">alternating</text><text x="160" y="240">Moran's I above 0</text><text x="450" y="240">Moran's I = 0</text><text x="740" y="240">Moran's I below 0</text><text x="450" y="268">each grid has the same eight filled squares; only their places differ</text></g>
+</svg>
+<figcaption>Moran's I measures whether neighbours are alike. It does not say what shape the pattern has or where it is.</figcaption>
+</figure>
+<h2 id="where-is-the-pattern">Where is the pattern</h2>
+<p>A single number cannot say where. <strong>Local statistics</strong> give one value per location. Anselin's local indicators of spatial association break a global statistic into local parts<sup class="cite"><a href="#ref-anselin1995" aria-label="Reference 3">3</a></sup>. The Getis-Ord statistics, built on distances, are used to find hot and cold spots<sup class="cite"><a href="#ref-getis1992" aria-label="Reference 4">4</a></sup>. <span class="tag general">general knowledge</span> Each location is then a test of its own, so correct for the number of tests (<a href="08-maths.html">chapter 8</a>). <span class="tag general">general knowledge</span></p>
+<h2 id="spatially-variable-genes">Spatially variable genes</h2>
+<p>A <button type="button" class="term" data-def="A gene whose expression depends on where in the tissue it is measured.">spatially variable gene</button> is one whose expression depends on position. Some methods and what they do:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Moran's I</td>
+<td>Ranks genes by how alike neighbours are</td>
+</tr>
+<tr>
+<td>SpatialDE</td>
+<td>A model-based test for expression that varies with position<sup class="cite"><a href="#ref-svensson2018" aria-label="Reference 5">5</a></sup></td>
+</tr>
+<tr>
+<td>SPARK</td>
+<td>Models the counts directly with a spatial generalised linear model<sup class="cite"><a href="#ref-sun2020" aria-label="Reference 6">6</a></sup></td>
+</tr>
+<tr>
+<td>SPARK-X</td>
+<td>A test without a parametric model, built for large data<sup class="cite"><a href="#ref-zhu2021" aria-label="Reference 7">7</a></sup></td>
+</tr>
+<tr>
+<td>nnSVG</td>
+<td>A Gaussian process model that uses nearest neighbours; it can look for variation within given regions<sup class="cite"><a href="#ref-weber2023" aria-label="Reference 8">8</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>A 2025 benchmark of 14 methods on 96 data sets reported that SPARK-X did best overall, that Moran's I performed competitively and is a strong baseline, and that most methods were poorly calibrated, meaning their p-values cannot be taken at face value<sup class="cite"><a href="#ref-li2025svg" aria-label="Reference 9">9</a></sup>. An earlier preprint by overlapping authors, on a smaller collection, had named a different method as best<sup class="cite"><a href="#ref-li2023svg" aria-label="Reference 10">10</a></sup><span class="tag vendor">preprint</span>. Rankings depend on what was tested.</p>
+<p>&quot;Spatially variable&quot; often means no more than &quot;differs between the tissue's layers or regions&quot;. To ask what varies inside a region, remove the regional average first, or use a method that accepts regions. <span class="tag general">general knowledge</span></p>
+<h2 id="which-cells-sit-together">Which cells sit together</h2>
+<p>For cells with types and positions, count how often type A has type B among its neighbours. Then shuffle the type labels many times and count again. Far more than the shuffles suggests the two are found together; far fewer suggests they avoid each other. <span class="tag general">general knowledge</span> Toolboxes such as histoCAT<sup class="cite"><a href="#ref-schapiro2017" aria-label="Reference 11">11</a></sup> and Squidpy<sup class="cite"><a href="#ref-palla2022squidpy" aria-label="Reference 12">12</a></sup> provide analyses of this kind for spatial data.</p>
+<p>Shuffling every label across the whole section assumes any cell could have been anywhere. In layered tissue that is false, and two types that merely share a layer will look attracted. Shuffling within regions asks a sharper question. <span class="tag general">general knowledge</span></p>
+<p>When positions are treated as points, <strong>Ripley's K</strong> counts neighbours within growing distances and compares the count with what a random scatter would give<sup class="cite"><a href="#ref-ripley1977" aria-label="Reference 13">13</a></sup>. It needs care at the edges of the region and assumes something about what &quot;random&quot; means there. <span class="tag general">general knowledge</span></p>
+<h2 id="four-ways-to-fool-yourself">Four ways to fool yourself</h2>
+<p><strong>1. Neighbours are not independent.</strong> Because nearby locations resemble each other, 4,000 spots carry much less information than 4,000 independent samples. Tests of correlation between two smooth maps are therefore too confident. Clifford and colleagues proposed correcting such tests by working out a smaller effective sample size<sup class="cite"><a href="#ref-clifford1989" aria-label="Reference 14">14</a></sup>.</p>
+<p><strong>2. Large numbers make small effects &quot;significant&quot;.</strong> Report how big the effect is, not only the p-value. <span class="tag general">general knowledge</span></p>
+<p><strong>3. Spots are not replicates.</strong> A pattern seen in one section describes that section. Comparing groups needs several people or animals (<a href="12-study-design.html">chapter 12</a>). <span class="tag general">general knowledge</span></p>
+<p><strong>4. Technical patterns are patterns too.</strong> Capture efficiency, folds and tissue damage vary across a slide, and these tests will detect them. Look at the map of total counts beside any gene map. <span class="tag general">general knowledge</span></p>
+<h2 id="worked-example-patterns-in-a-cortex-section">Worked example: patterns in a cortex section</h2>
+<p>This uses section 151673 of the human dorsolateral prefrontal cortex study used in earlier chapters, with its hand-drawn layers<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 15">15</a></sup>. The script computes Moran's I and Geary's C for every gene detected in enough spots, then asks four questions: what changes when layers are removed, how many genes pass a significance cut with real and with shuffled positions, how the neighbourhood size matters, and how often two unrelated smooth maps look correlated. A second script repeats part of the calculation in R with the package spdep.</p>
+<p><em>Run it yourself to see the results: follow the steps under &quot;Run it yourself&quot; above.</em></p>
+<p><em>Run the R step yourself to see the comparison.</em></p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell"># 1. statistics, figures and the results text
+conda run --no-capture-output -n spatial-py python examples/14_spatial_statistics.py
+
+# 2. the same quantities in R, for comparison (run after step 1)
+conda run --no-capture-output -n spatial-r Rscript examples/14_spatial_statistics_check.R
+
+# 3. rebuild the book so the results appear
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SAMPLE</code> (28)</td>
+<td>151673</td>
+<td>another section; its files are downloaded</td>
+</tr>
+<tr>
+<td><code>MIN_FRACTION</code> (29)</td>
+<td>0.10</td>
+<td>whether rarely detected genes show patterns</td>
+</tr>
+<tr>
+<td><code>RINGS</code> (30)</td>
+<td>1</td>
+<td>how a wider neighbourhood changes the ranking</td>
+</tr>
+<tr>
+<td><code>OTHER_RINGS</code> (31)</td>
+<td>2 and 4</td>
+<td>the comparison table</td>
+</tr>
+<tr>
+<td><code>N_PERM</code> (32)</td>
+<td>999</td>
+<td>how small a permutation p-value can get</td>
+</tr>
+<tr>
+<td><code>FDR</code> (33)</td>
+<td>0.05</td>
+<td>how the count of &quot;significant&quot; genes moves</td>
+</tr>
+<tr>
+<td><code>N_TOP</code> (34)</td>
+<td>10</td>
+<td>a longer list</td>
+</tr>
+<tr>
+<td><code>N_SIM</code> (35)</td>
+<td>1000</td>
+<td>how steady the simulated percentages are</td>
+</tr>
+<tr>
+<td><code>SMOOTH</code> (36)</td>
+<td>3.0 spot spacings</td>
+<td>how smoothness drives false correlations</td>
+</tr>
+</tbody>
+</table></div>
+<p>Edit <code>examples/14_spatial_statistics.py</code>. Both scripts have been tested on a small made-up grid, not yet run on the real section.</p>
+<h2 id="reporting-a-spatial-result">Reporting a spatial result</h2>
+<p>State the neighbour rule and its size, the transformation of the values, the statistic and software version, how significance was judged and corrected, what was shuffled, and how many sections and individuals there were. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: the two formulas</summary>
+<p>With values <code>x</code> at <code>n</code> locations, mean <code>m</code>, and weights <code>w</code> between pairs:</p>
+<p><code>I = (n / sum of all w) × sum of w_ij (x_i − m)(x_j − m) / sum of (x_i − m)²</code></p>
+<p><code>C = ((n − 1) / (2 × sum of all w)) × sum of w_ij (x_i − x_j)² / sum of (x_i − m)²</code></p>
+<p>Under no pattern, I is expected to be <code>−1 / (n − 1)</code> and C to be 1. A p-value can come from a formula that assumes a bell-shaped statistic, or from shuffling values among locations. Shuffling can give no p-value smaller than one divided by the number of shuffles plus one. <span class="tag general">general knowledge</span></p>
+</details>
+<div class="widget" data-widget="moran">
+<h4>Try it: the same squares, arranged differently</h4>
+<p>
+<button type="button" class="ctl" data-pattern="halves">Two halves</button>
+<button type="button" class="ctl" data-pattern="patch">One patch</button>
+<button type="button" class="ctl" data-pattern="stripes">Stripes</button>
+<button type="button" class="ctl" data-pattern="board">Chessboard</button>
+<button type="button" class="ctl" data-shuffle>Shuffle positions</button>
+</p>
+<svg viewBox="0 0 240 240" role="img" style="width:min(100%,18rem);height:auto"></svg>
+<p data-out aria-live="polite"></p>
+<p class="bitlabel">12 by 12 grid, four neighbours per square, equal weights. Shuffling keeps the values and destroys the arrangement.</p>
+</div>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>A high Moran's I does not say what the pattern is.</strong></li>
+<li><strong>A significant gene is not necessarily an interesting one.</strong></li>
+<li><strong>Being neighbours is not the same as communicating</strong> (<a href="37-communication.html">chapter 37</a>).</li>
+<li><strong>Shuffling is only as good as its assumption</strong> about what could have been where.</li>
+<li><strong>Thousands of spots from one section are still one sample.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>A gene has Moran's I of 0.6 in a layered tissue. What might this mean, and what would you check?</summary>
+<p>It may simply be higher in one layer than another. Remove the layer averages, or analyse within a layer, and see how much pattern is left.</p>
+</details>
+<details class="answer"><summary>You run 999 shuffles and none reaches the observed value. What p-value do you report?</summary>
+<p>0.001, which is one divided by 1,000. It means &quot;at most about this&quot;, not zero.</p>
+</details>
+<details class="answer"><summary>Two cell types are neighbours far more often than after shuffling all labels. Do they interact?</summary>
+<p>Not shown. They may share a region. Shuffle within regions, and remember that contact is not signalling.</p>
+</details>
+<details class="answer"><summary>Why can two unrelated maps show a strong correlation?</summary>
+<p>If each map is smooth, large areas move together, so the number of independent observations is far smaller than the number of spots.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Cortex Visium sections (DLPFC)</td><td>data</td><td><a href="https://github.com/LieberInstitute/HumanPilot">github.com/LieberInstitute/HumanPilot</a><br><a href="https://bioconductor.org/packages/spatialLIBD">bioconductor.org/packages/spatialLIBD</a></td></tr>
+<tr><td>spdep</td><td>R package</td><td><a href="https://github.com/r-spatial/spdep">github.com/r-spatial/spdep</a><br><a href="https://r-spatial.github.io/spdep/">r-spatial.github.io/spdep</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The neighbour rules, the reading of the statistics, the advice on shuffling, pitfalls and reporting, and the formulas are standard knowledge not checked against a source.</li>
+<li>The Moran, Geary, Anselin, Getis and Ripley papers were checked as records only and are cited as origins.</li>
+<li>The method, benchmark, toolbox and Clifford papers were checked by abstract only.</li>
+<li>The worked example computes Moran's I, Geary's C and a local Moran's I on one section. SpatialDE, SPARK, SPARK-X and nnSVG were not run, and no cell neighbourhood or point pattern analysis is included.</li>
+<li>The example's results are not reported in this text: the scripts are given for you to run.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-moran1950">Moran PAP (1950). Notes on continuous stochastic phenomena. <i>Biometrika 37:17</i>. <a href="https://doi.org/10.1093/biomet/37.1-2.17">10.1093/biomet/37.1-2.17</a><span class="how">Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as the origin of the statistic.</span></li>
+<li id="ref-geary1954">Geary RC (1954). The contiguity ratio and statistical mapping. <i>The Incorporated Statistician 5:115</i>. <a href="https://doi.org/10.2307/2986645">10.2307/2986645</a><span class="how">Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as an origin.</span></li>
+<li id="ref-anselin1995">Anselin L (1995). Local indicators of spatial association: LISA. <i>Geographical Analysis 27:93</i>. <a href="https://doi.org/10.1111/j.1538-4632.1995.tb00338.x">10.1111/j.1538-4632.1995.tb00338.x</a><span class="how">Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as an origin.</span></li>
+<li id="ref-getis1992">Getis A, Ord JK (1992). The analysis of spatial association by use of distance statistics. <i>Geographical Analysis 24:189</i>. <a href="https://doi.org/10.1111/j.1538-4632.1992.tb00261.x">10.1111/j.1538-4632.1992.tb00261.x</a><span class="how">Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as an origin.</span></li>
+<li id="ref-svensson2018">Svensson V, Teichmann SA, Stegle O (2018). SpatialDE: identification of spatially variable genes. <i>Nature Methods 15:343</i>. <a href="https://doi.org/10.1038/nmeth.4636">10.1038/nmeth.4636</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-sun2020">Sun S, Zhu J, Zhou X (2020). Statistical analysis of spatial expression patterns for spatially resolved transcriptomic studies. <i>Nature Methods 17:193</i>. <a href="https://doi.org/10.1038/s41592-019-0701-7">10.1038/s41592-019-0701-7</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-zhu2021">Zhu J, Sun S, Zhou X (2021). SPARK-X: non-parametric modeling enables scalable and robust detection of spatial expression patterns for large spatial transcriptomic studies. <i>Genome Biology 22:184</i>. <a href="https://doi.org/10.1186/s13059-021-02404-0">10.1186/s13059-021-02404-0</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-weber2023">Weber LM, Saha A, Datta A, Hansen KD, Hicks SC (2023). nnSVG for the scalable identification of spatially variable genes using nearest-neighbor Gaussian processes. <i>Nature Communications 14:4059</i>. <a href="https://doi.org/10.1038/s41467-023-39748-z">10.1038/s41467-023-39748-z</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-li2025svg">Li Z, Patel ZM, Song D, et al., Pinello L (2025). Systematic benchmarking of computational methods to identify spatially variable genes. <i>Genome Biology 26:285</i>. <a href="https://doi.org/10.1186/s13059-025-03731-2">10.1186/s13059-025-03731-2</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-li2023svg">Li Z, Patel ZM, Song D, Yan G, Li JJ, Pinello L (2023). Benchmarking computational methods to identify spatially variable genes and peaks. <i>bioRxiv</i>. <a href="https://doi.org/10.1101/2023.12.02.569717">10.1101/2023.12.02.569717</a><span class="how">Preprint, not peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-schapiro2017">Schapiro D, Jackson HW, Raghuraman S, et al., Bodenmiller B (2017). histoCAT: analysis of cell phenotypes and interactions in multiplex image cytometry data. <i>Nature Methods 14:873</i>. <a href="https://doi.org/10.1038/nmeth.4391">10.1038/nmeth.4391</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-palla2022squidpy">Palla G, Spitzer H, Klein M, Fischer D, Schaar AC, Kuemmerle LB, et al. (2022). Squidpy: a scalable framework for spatial omics analysis. <i>Nature Methods 19:171</i>. <a href="https://doi.org/10.1038/s41592-021-01358-2">10.1038/s41592-021-01358-2</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-ripley1977">Ripley BD (1977). Modelling spatial patterns. <i>Journal of the Royal Statistical Society B 39:172</i>. <a href="https://doi.org/10.1111/j.2517-6161.1977.tb01615.x">10.1111/j.2517-6161.1977.tb01615.x</a><span class="how">Peer-reviewed. Only the Crossref DOI record was checked (no abstract); cited as an origin.</span></li>
+<li id="ref-clifford1989">Clifford P, Richardson S, Hémon D (1989). Assessing the significance of the correlation between two spatial processes. <i>Biometrics 45:123</i>. <a href="https://pubmed.ncbi.nlm.nih.gov/2720048/">https://pubmed.ncbi.nlm.nih.gov/2720048/</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-maynard2021">Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE (2021). Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. <i>Nature Neuroscience 24:425</i>. <a href="https://doi.org/10.1038/s41593-020-00787-0">10.1038/s41593-020-00787-0</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+</ol>
+
+<div class="pager"><a href="34-deconvolution.html">Previous: 34. Deconvolution</a><a href="36-domains-niches.html">Next: 36. Domains and niches</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

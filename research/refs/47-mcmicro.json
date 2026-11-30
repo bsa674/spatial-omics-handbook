@@ -1,0 +1,66 @@
+{
+ "mcmicrodata": {
+  "authors": "MCMICRO",
+  "year": 2026,
+  "title": "Example datasets",
+  "venue": "Documentation",
+  "how": "Documentation page read, accessed 2026-11-26.",
+  "url": "https://mcmicro.org/datasets/"
+ },
+ "mcmicroparams": {
+  "authors": "MCMICRO",
+  "year": 2026,
+  "title": "Parameters and workflow parameters",
+  "venue": "Documentation",
+  "how": "Documentation page read, accessed 2026-11-26.",
+  "url": "https://mcmicro.org/parameters/workflow.html"
+ },
+ "mcmicrorepo": {
+  "authors": "labsyspharm",
+  "year": 2026,
+  "title": "MCMICRO: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/labsyspharm/mcmicro"
+ },
+ "mcmicrotut": {
+  "authors": "MCMICRO",
+  "year": 2026,
+  "title": "Tutorial",
+  "venue": "Documentation",
+  "how": "Documentation page read, accessed 2026-11-26.",
+  "url": "https://mcmicro.org/tutorial/tutorial.html"
+ },
+ "nfmcmicro": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/mcmicro: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/nf-core/mcmicro"
+ },
+ "nfmcmicrotest": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/mcmicro: test profile configuration",
+  "venue": "Configuration file",
+  "how": "File read, accessed 2026-11-26.",
+  "url": "https://github.com/nf-core/mcmicro/blob/master/conf/test.config"
+ },
+ "schapiro2022mcmicro": {
+  "authors": "Schapiro D, Sokolov A, Yapp C, et al., Sorger PK",
+  "year": 2022,
+  "title": "MCMICRO: a scalable, modular image-processing pipeline for multiplexed tissue imaging",
+  "venue": "Nature Methods 19:311",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1038/s41592-021-01308-y"
+ },
+ "windhager2023": {
+  "authors": "Windhager J, Zanotelli VRT, Schulz D, Meyer L, Daniel M, Bodenmiller B, Eling N",
+  "year": 2023,
+  "title": "An end-to-end workflow for multiplexed image processing and analysis",
+  "venue": "Nature Protocols 18:3565",
+  "doi": "10.1038/s41596-023-00881-0",
+  "how": "Peer-reviewed protocol. Abstract only checked."
+ }
+}

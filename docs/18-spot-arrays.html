@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Spot and bead arrays · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li aria-current="page"><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Spot and bead arrays</h1>
+<p class="lede">A sequencer reads millions of molecules but has no idea where in a tissue any of them came from. Capture arrays solve this by tagging each RNA with an address while it is still close to home. This chapter covers the first generation of such arrays and what their measurements can and cannot tell you.</p>
+<p class="meta">Chapter 18. Reading time about 17 minutes. Helpful first: <a href="06-sequencing.html">sequencing and barcodes</a> and <a href="07-single-cell.html">single-cell omics</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain how a spatial barcode turns sequencing reads into a map.</li>
+<li>Tell apart Spatial Transcriptomics, Visium, Slide-seq and HDST.</li>
+<li>Choose between poly(A) capture and probe-based capture for a given sample.</li>
+<li>Explain why a spot is not a cell, and what deconvolution does about it.</li>
+<li>Recognise diffusion and spot swapping, and know what files an experiment produces.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented or illustrative numbers.</p>
+<h2 id="the-idea-write-the-address-into-the-molecule">The idea: write the address into the molecule</h2>
+<p>Start with a glass slide. In small patches on it, attach very many copies of a short DNA strand. All copies in one patch share a sequence that no other patch has: the <button type="button" class="term" data-def="A known DNA sequence that stands for a position in the sample.">spatial barcode</button>. Keep a table that says which barcode sits at which position.</p>
+<p>Now lay a thin tissue <button type="button" class="term" data-def="A thin slice of tissue, usually mounted on a glass slide.">section</button> on the slide, stain and photograph it, then carry out <button type="button" class="term" data-def="Making membranes and protein mesh porous so that molecules can move in or out.">permeabilisation</button>, which makes the cell membranes leaky. RNA escapes and is caught by the strands directly beneath. An enzyme copies each caught RNA into DNA (<button type="button" class="term" data-def="Making a DNA copy of an RNA.">reverse transcription</button>), and the copy carries the barcode. The copies are collected into a <button type="button" class="term" data-def="The collection of DNA molecules, with adapters, prepared for sequencing.">library</button> and sequenced. Each read now answers two questions: which gene, and which patch.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 300" role="img" aria-labelledby="sa-t">
+<title id="sa-t">A tissue section lies on a slide of barcoded capture spots. RNA released downwards is caught by the spot beneath. Each captured molecule is copied into DNA carrying the spot barcode, then sequenced.</title>
+<rect x="30" y="50" width="390" height="60" fill="#121822" stroke="#93a0b3"/>
+<g fill="none" stroke="#6ee7a0" stroke-width="2"><circle cx="75" cy="80" r="20"/><circle cx="125" cy="80" r="20"/><circle cx="215" cy="80" r="20"/><circle cx="262" cy="80" r="20"/><circle cx="370" cy="80" r="20"/></g>
+<g stroke="#ffd84a" stroke-width="2" fill="none"><path d="M102 114v46m-6-9l6 9 6-9"/><path d="M242 114v46m-6-9l6 9 6-9"/><path d="M382 114v46m-6-9l6 9 6-9"/></g>
+<rect x="30" y="190" width="390" height="30" fill="#0b0f15" stroke="#93a0b3"/>
+<g fill="#47d7ff"><rect x="75" y="166" width="55" height="24"/><rect x="215" y="166" width="55" height="24"/><rect x="355" y="166" width="55" height="24"/></g>
+<g font-size="15" text-anchor="middle"><text x="225" y="30">1. section on a barcoded slide</text><text x="102" y="245">spot A</text><text x="242" y="245">spot B</text><text x="382" y="245">spot C</text><text x="225" y="280">cells between spots are not sampled</text></g>
+<path d="M440 140h55m-9-6l9 6-9 6" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<g stroke-width="6" fill="none"><path d="M520 100h70" stroke="#47d7ff"/><path d="M590 100h50" stroke="#ff6bd0"/><path d="M640 100h220" stroke="#ffd84a"/></g>
+<g font-size="14" text-anchor="middle"><text x="555" y="82">spot barcode</text><text x="615" y="130">UMI</text><text x="750" y="82">copy of the RNA</text></g>
+<g font-size="15" text-anchor="middle"><text x="690" y="30">2. one library molecule</text><text x="690" y="185">sequence both ends, then count</text><text x="690" y="210">distinct UMIs per gene per spot</text></g>
+</svg>
+<figcaption>The principle of capture arrays. Position is written into each molecule as a barcode, so an ordinary sequencer can report where it came from. Not to scale.</figcaption>
+</figure>
+<p>The strands also carry a <button type="button" class="term" data-def="Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised.">UMI</button> (unique molecular identifier), a random tag that differs between individual strands. Reads sharing barcode, gene and UMI are copies of one captured molecule and are counted once. <span class="tag general">general knowledge</span></p>
+<p>Nothing here requires you to choose genes in advance, and no microscope has to resolve single molecules. The price is that position is only as fine as the patches, and only a fraction of the RNA is caught.</p>
+<div class="stagebox hero" data-scene="capture" data-label="A tissue section transferring molecules to a capture slide with round spots, then with a continuous grid of squares">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">Round spots with gaps, and the continuous grid that came later.</p>
+</div>
+<h2 id="spatial-transcriptomics-2016">Spatial Transcriptomics, 2016</h2>
+<p>The method that gave the field one of its names placed histological sections on arrayed reverse transcription primers with unique positional barcodes. It was demonstrated on mouse brain and human breast cancer, giving RNA sequencing data that kept two-dimensional position<sup class="cite"><a href="#ref-stahl2016" aria-label="Reference 1">1</a></sup>. Its features were about 100 µm across, which a later paper from partly the same group describes as covering roughly 3 to 30 cells each<sup class="cite"><a href="#ref-vickovic2019" aria-label="Reference 2">2</a></sup>.</p>
+<p>This was coarse, but it joined two things that were usually separate: a stained image of the tissue and a <button type="button" class="term" data-def="All the RNA molecules present in a cell or sample.">transcriptome</button>-wide readout on the same section.</p>
+<h2 id="visium">Visium</h2>
+<p>Visium, sold by 10x Genomics, is the commercial successor of this design. <span class="tag general">general knowledge</span> A <button type="button" class="term" data-def="On a capture array, one small patch of slide whose capture strands all carry the same spatial barcode.">spot</button> is one barcoded circular patch, and the square region of the slide that holds the spots is the <button type="button" class="term" data-def="The region of a slide covered with barcoded capture strands, on which RNA can be recorded.">capture area</button>. Visium slides have spots 55 µm across with their centres 100 µm apart, and a 6.5 × 6.5 mm capture area holds about 5,000 of them<sup class="cite"><a href="#ref-oliveira2025" aria-label="Reference 3">3</a></sup>.</p>
+<p>Those two numbers matter more than they look. Assume the spots sit on a regular hexagonal grid <span class="tag general">general knowledge</span>. A 55 µm circle has an area of about 2,400 µm². Each grid position at 100 µm spacing occupies about 8,700 µm². So the spots cover only a little over a quarter of the area, and roughly <strong>three quarters of the section lies between spots</strong>. This is arithmetic from the published dimensions, not a measured capture figure. A small structure, such as a little cluster of immune cells, can fall largely in a gap.</p>
+<p>A widely cited example is a study of the human dorsolateral prefrontal cortex, a layered brain region. It ran 12 fresh-frozen sections from three neurotypical adult donors and identified gene expression signatures of the cortical layers<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 4">4</a></sup>. Because the layers are known from anatomy, the data have often been used to test software <span class="tag general">general knowledge</span>.</p>
+<h3 id="two-ways-to-catch-rna">Two ways to catch RNA</h3>
+<p><strong>Poly(A) capture.</strong> Most messenger RNAs end in a long run of A bases, the <button type="button" class="term" data-def="A run of A bases added to the 3' end of most animal messenger RNAs.">poly(A) tail</button>. A slide strand ending in a run of T bases pairs with it. This needs no gene-specific design, reads from one end of the transcript, and works for species with no probe set. It depends on the RNA being intact enough that the tail is still joined to a useful stretch of the gene. <span class="tag general">general knowledge</span></p>
+<p><strong>Probe-based capture.</strong> Here you first add a designed set of DNA <button type="button" class="term" data-def="A short synthetic DNA strand designed to bind one chosen sequence.">probes</button> to the tissue. Two probes bind side by side on each target RNA, are joined by a <button type="button" class="term" data-def="An enzyme that joins two pieces of nucleic acid end to end.">ligase</button>, and the joined product is then captured by the oligo(dT) strands on the slide and tagged with the barcode<sup class="cite"><a href="#ref-mirzazadeh2023" aria-label="Reference 5">5</a></sup>. Only a short intact stretch of RNA is needed, but genes without probes are invisible. In one 10x Genomics study the human probe set targeted 18,536 genes<sup class="cite"><a href="#ref-janesick2023" aria-label="Reference 6">6</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Poly(A) capture</th>
+<th>Probe-based capture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What is sequenced</td>
+<td>A copy of the RNA's end</td>
+<td>A joined pair of probes</td>
+</tr>
+<tr>
+<td>Genes seen</td>
+<td>Anything with a captured tail <span class="tag general">general knowledge</span></td>
+<td>Only genes in the probe set</td>
+</tr>
+<tr>
+<td>Species</td>
+<td>Flexible <span class="tag general">general knowledge</span></td>
+<td>Those with probe sets <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Degraded or fixed samples</td>
+<td>More fragile <span class="tag general">general knowledge</span></td>
+<td>Better suited, see below</td>
+</tr>
+<tr>
+<td>Variants, new isoforms</td>
+<td>Limited to the captured end <span class="tag general">general knowledge</span></td>
+<td>Not read outside probe sites <span class="tag general">general knowledge</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>Hospital archives mostly hold <button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button> (formalin-fixed, paraffin-embedded) tissue, in which RNA is fragmented and chemically modified <span class="tag general">general knowledge</span>. Probe-based chemistry is the usual route for such samples <span class="tag general">general knowledge</span>, and it can also rescue fresh-frozen ones: a workflow that applies the probes to frozen sections improved RNA recovery from specimens of moderate to low quality<sup class="cite"><a href="#ref-mirzazadeh2023" aria-label="Reference 5">5</a></sup>. Poly(dT) capture on FFPE sections is not impossible either; one group published a protocol for it<sup class="cite"><a href="#ref-gracia2021" aria-label="Reference 7">7</a></sup>.</p>
+<h3 id="cytassist">CytAssist</h3>
+<p>With direct placement, the tissue has to be mounted on the capture area itself, which is small and unforgiving. <span class="tag general">general knowledge</span> CytAssist is a benchtop instrument that transfers the molecules to be captured from a section on a standard glass slide to a Visium slide<sup class="cite"><a href="#ref-janesick2023" aria-label="Reference 6">6</a></sup>. This means you can section, stain and inspect on ordinary slides first, then choose which region to measure. The instrument also controls the flow of reagents during release, which the Visium HD authors (all at the company) say limits free <button type="button" class="term" data-def="Spreading of molecules away from where they came from before they are captured.">diffusion</button><sup class="cite"><a href="#ref-oliveira2025" aria-label="Reference 3">3</a></sup>. CytAssist changes how molecules reach the slide. It does not make the spots smaller.</p>
+<h2 id="slide-seq-beads-instead-of-printed-spots">Slide-seq: beads instead of printed spots</h2>
+<p>Slide-seq packs barcoded beads, each 10 µm across, in a single layer on a coated coverslip called a puck. The beads fall at random, so their barcodes are read afterwards, on the puck, by a form of sequencing done under a microscope (sequencing by ligation). A 10 µm fresh-frozen section is then placed on the beads<sup class="cite"><a href="#ref-rodriques2019slideseq" aria-label="Reference 8">8</a></sup>.</p>
+<p>The finer grain showed structures as thin as a single-cell layer. In mouse cerebellum, the authors' computational assignment found that 65.8% of beads matched a single cell type and 32.6% showed RNA from two. Brain structures had the same dimensions as in in situ hybridization, which the authors took to mean that RNA moves very little sideways during transfer<sup class="cite"><a href="#ref-rodriques2019slideseq" aria-label="Reference 8">8</a></sup>.</p>
+<p>The weakness was yield. <strong>Slide-seqV2</strong> changed bead synthesis, the way beads are indexed and the library preparation. In embryonic mouse tissue the median rose from 59 to 550 UMIs per bead. In hippocampus, detection was estimated at about 44% (with a wide spread, ±26%) of that of Drop-seq, a single-cell method<sup class="cite"><a href="#ref-stickels2021" aria-label="Reference 9">9</a></sup>.</p>
+<p>A few hundred UMIs is still a thin sample of a cell. <span class="tag general">general knowledge</span></p>
+<h2 id="hdst-2-m-wells">HDST: 2 µm wells</h2>
+<p>High-definition spatial transcriptomics (HDST) loads 2 µm barcoded beads into more than 1.4 million etched wells, then identifies which bead is where by 14 rounds of hybridizing fluorescent decoder strands<sup class="cite"><a href="#ref-vickovic2019" aria-label="Reference 2">2</a></sup>. It was shown on mouse olfactory bulb and breast cancer.</p>
+<p>The catch is plain in the authors' numbers. In olfactory bulb, each barcode held on average 7.1 UMIs, and capture efficiency per bead, estimated against single-molecule imaging of three genes, was 1.3%. Neighbouring wells had to be pooled (<button type="button" class="term" data-def="Adding together the counts of neighbouring small features to make larger units.">binning</button>) before layer-specific genes could be tested<sup class="cite"><a href="#ref-vickovic2019" aria-label="Reference 2">2</a></sup>. Small features gave fine position and very little signal. <a href="19-high-resolution.html">Chapter 19</a> follows this trade-off further.</p>
+<h2 id="comparing-the-designs">Comparing the designs</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Feature size</th>
+<th>How position is learned</th>
+<th>Tissue shown in the paper cited</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spatial Transcriptomics<sup class="cite"><a href="#ref-stahl2016" aria-label="Reference 1">1</a></sup></td>
+<td>about 100 µm<sup class="cite"><a href="#ref-vickovic2019" aria-label="Reference 2">2</a></sup></td>
+<td>Barcodes arrayed at known positions</td>
+<td>Mouse brain, human breast cancer</td>
+</tr>
+<tr>
+<td>Visium<sup class="cite"><a href="#ref-oliveira2025" aria-label="Reference 3">3</a></sup></td>
+<td>55 µm, 100 µm apart</td>
+<td>Known from slide manufacture <span class="tag general">general knowledge</span></td>
+<td>Human cortex<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 4">4</a></sup> and many others</td>
+</tr>
+<tr>
+<td>Slide-seq<sup class="cite"><a href="#ref-rodriques2019slideseq" aria-label="Reference 8">8</a></sup></td>
+<td>10 µm beads</td>
+<td>Sequenced on the puck</td>
+<td>Mouse brain and other organs</td>
+</tr>
+<tr>
+<td>HDST<sup class="cite"><a href="#ref-vickovic2019" aria-label="Reference 2">2</a></sup></td>
+<td>2 µm wells</td>
+<td>Decoded by hybridization</td>
+<td>Mouse olfactory bulb, breast cancer</td>
+</tr>
+</tbody>
+</table></div>
+<p>Smaller is not simply better. A systematic comparison of 11 sequencing-based methods used mouse embryonic eye, hippocampus and olfactory bulb. When sequencing depth was equalised, Slide-seqV2 was the most sensitive in the eye, while in hippocampus probe-based Visium, then another spot method called DynaSpatial, then Slide-seqV2 led. None of the sequencing runs had reached <button type="button" class="term" data-def="The share of reads that repeat molecules already seen.">saturation</button>, so more reads would have found more molecules. The authors also note that probes may over-count UMIs<sup class="cite"><a href="#ref-you2024" aria-label="Reference 10">10</a></sup>. Rankings from these tissues and protocol versions should not be carried to yours.</p>
+<h2 id="spots-are-not-cells">Spots are not cells</h2>
+<p>A 55 µm spot is much wider than most cells, and the section has depth as well <span class="tag general">general knowledge</span>. In the cortex study, estimates from the stained image averaged 3.3 cells per spot (interquartile range 1 to 4). Only 15.0% of spots contained a single cell body, and 9.7% contained none, only the tangle of cell processes called neuropil<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 4">4</a></sup>. Densely packed tissues, such as tumours or lymph nodes, would be expected to hold more cells per spot <span class="tag general">general knowledge</span>.</p>
+<p>So a spot's profile is a <strong>mixture</strong>. Suppose a spot holds three tumour cells and one T cell <span class="tag teach">teaching example</span>. It will show tumour genes and some T cell genes. Standard clustering may call it a slightly different tumour state, or invent an intermediate type that does not exist. <span class="tag general">general knowledge</span></p>
+<p><button type="button" class="term" data-def="Estimating the shares of cell types that make up a mixed measurement.">Deconvolution</button> tries to undo the mixing. Using a single-cell reference that says what each cell type's profile looks like, it estimates the share of each type in each spot. RCTD does this while correcting for differences between sequencing technologies<sup class="cite"><a href="#ref-cable2022" aria-label="Reference 11">11</a></sup>; cell2location is a Bayesian model that shares information across locations<sup class="cite"><a href="#ref-kleshchevnikov2022" aria-label="Reference 12">12</a></sup>. The results are estimates. A cell type missing from the reference cannot be reported, and proportions are not cell counts. <span class="tag general">general knowledge</span> <a href="34-deconvolution.html">Chapter 34</a> covers this.</p>
+<details class="deeper"><summary>Go deeper: why mixtures mislead differential expression</summary>
+<p>Imagine gene G is expressed only by T cells. Spots in region 1 contain 5% T cells and spots in region 2 contain 20% <span class="tag teach">teaching example</span>. All else equal, G looks about four times higher in region 2. Nothing about any cell's regulation has changed; only the mixture has. The same arithmetic can hide a real change: if each T cell doubles its output of G while the share of T cells halves, the spot average is unchanged. Before reading a difference between regions as a change in cell state, ask whether composition explains it. Methods such as RCTD can model expression within a cell type as a function of its spatial surroundings<sup class="cite"><a href="#ref-cable2022" aria-label="Reference 11">11</a></sup>, but they depend on good composition estimates.</p>
+</details>
+<h2 id="diffusion-and-spot-swapping">Diffusion and spot swapping</h2>
+<p>Capture assumes RNA drops straight down. In practice some drifts sideways before it is caught. The comparison of 11 methods found that this <button type="button" class="term" data-def="Spreading of molecules away from where they came from before they are captured.">diffusion</button> varied between methods and between tissues, changed the effective resolution, and was strongly affected by permeabilisation time<sup class="cite"><a href="#ref-you2024" aria-label="Reference 10">10</a></sup>. Too little permeabilisation releases little RNA; too much lets it wander. <span class="tag general">general knowledge</span></p>
+<p>A study of Visium data named one result <button type="button" class="term" data-def="Capture of RNA from one location by the barcoded strands of another.">spot swapping</button>: RNA from one location is captured by another. The clearest symptom is counts in spots that have no tissue over them. In most of the datasets examined, these background spots held 5% to 20% of all UMI counts. The authors also ran sections combining human and mouse tissue, where a read from the wrong species gives itself away, to measure a lower bound on the share of swapped counts, which was 10% to 15%<sup class="cite"><a href="#ref-ni2022" aria-label="Reference 13">13</a></sup>. Their correction tool, SpotClean, estimates the original counts.</p>
+<p>Practical consequences:</p>
+<ul>
+<li>A sharp boundary in the tissue can look gradual in the data.</li>
+<li>A highly expressed gene can seem to be expressed next door, which matters for any claim about neighbouring cells signalling to each other. <span class="tag general">general knowledge</span></li>
+<li>Plot a known restricted marker gene, and the counts outside the tissue, before believing fine detail. <span class="tag general">general knowledge</span></li>
+</ul>
+<h2 id="what-an-experiment-produces">What an experiment produces</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FASTQ files</td>
+<td>The raw reads <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Count matrix</td>
+<td>Genes by barcodes: the number of distinct molecules for each pair <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Position table</td>
+<td>Row, column and pixel coordinates of each spot on the image<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 4">4</a></sup></td>
+</tr>
+<tr>
+<td>Tissue image</td>
+<td>Usually an H&amp;E stain, or fluorescence <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Quality metrics</td>
+<td>Reads, saturation, genes and UMIs per spot, fraction of reads under tissue <span class="tag general">general knowledge</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>For scale, the cortex study sequenced each section to a median of 291 million reads and obtained means of 3,462 UMIs and 1,734 genes per spot<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 4">4</a></sup>. With roughly 4,000 spots per section (47,681 across 12), that is of the order of 70,000 reads per spot for a few thousand counted molecules. The gap is made up of repeat copies of the same molecule and reads that are discarded <span class="tag general">general knowledge</span>.</p>
+<p>The count matrix is small enough to analyse on a laptop; the images and FASTQ files are the bulky part. <span class="tag general">general knowledge</span></p>
+<h2 id="worked-example-quality-control-and-clustering-of-a-visium-section">Worked example: quality control and clustering of a Visium section</h2>
+<p>The usual first pass is to look at counts and genes per spot on top of the image, remove poor spots, normalise, cluster, and then ask whether the clusters make anatomical sense. <span class="tag general">general knowledge</span></p>
+<p>This was run on one real section, number 151673 of the cortex study described above<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 4">4</a></sup>. The script is <code>examples/04_visium_qc_clustering.py</code> (Python, using Scanpy). It needs three files downloaded from the study's own hosting; they stay on your machine.</p>
+<p><strong>1. Load.</strong> The count table has 3,639 spots under tissue and 33,538 genes. The authors also drew the cortical layers by hand, and 3,611 spots carry one of those labels. That gives something to check the computer against.</p>
+<p><strong>2. Quality control.</strong> The median spot has 4,120 UMIs, 2,113 genes and 16.7% of counts from mitochondrial genes. Genes seen in fewer than 3 spots are dropped, leaving 19,151. No spot is removed.</p>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<p>Look at the maps before setting any cut-off. The totals differ between layers, so a single threshold on UMIs would remove more spots from some layers than others:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Spots</th>
+<th>Median UMIs per spot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1</td>
+<td>273</td>
+<td>1,711</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>253</td>
+<td>4,873</td>
+</tr>
+<tr>
+<td>L3</td>
+<td>989</td>
+<td>5,547</td>
+</tr>
+<tr>
+<td>L4</td>
+<td>218</td>
+<td>4,924</td>
+</tr>
+<tr>
+<td>L5</td>
+<td>673</td>
+<td>4,748</td>
+</tr>
+<tr>
+<td>L6</td>
+<td>692</td>
+<td>3,435</td>
+</tr>
+<tr>
+<td>WM</td>
+<td>513</td>
+<td>3,404</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>3. Cluster.</strong> Counts are scaled to the same total per spot and log transformed; the 2,000 most variable genes are reduced to 30 principal components; spots with similar components are linked and grouped by the Leiden method. This uses no positions at all. A second run first averages each spot's components with those of its 18 nearest spots.</p>
+<pre><code class="language-python">sc.pp.normalize_total(adata, target_sum=1e4)
+sc.pp.log1p(adata)
+sc.pp.highly_variable_genes(adata, n_top_genes=2000)
+variable = adata[:, adata.var[&quot;highly_variable&quot;]].copy()
+sc.pp.scale(variable, max_value=10)
+sc.pp.pca(variable, n_comps=30)
+smoothed = variable.obsm[&quot;X_pca&quot;][nearest_spots].mean(axis=1)
+</code></pre>
+<p class="box">A figure or viewer is left out of this copy, because permission to republish its data is unclear. Run the chapter&#39;s script and build the book on your own computer to see it.</p>
+<p><strong>4. Score.</strong> The adjusted Rand index compares two groupings of the same spots: 1 means identical, and about 0 means no better than chance. The two maps above, each with seven clusters, score 0.24 (expression only) and 0.17 (neighbour-averaged).</p>
+<p>One map is one choice of settings. So each input was also clustered at eleven settings with five random seeds each, and runs with the same number of clusters were compared:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Clusters found</th>
+<th>Expression only: median score (range)</th>
+<th>Neighbour-averaged: median score (range)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7</td>
+<td>0.22 (0.21 to 0.24; 2 runs)</td>
+<td>0.19 (0.17 to 0.20; 4 runs)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>0.23 (0.23 to 0.24; 2 runs)</td>
+<td>0.22 (0.21 to 0.24; 3 runs)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>0.24 (0.22 to 0.25; 4 runs)</td>
+<td>0.25 (0.22 to 0.28; 3 runs)</td>
+</tr>
+<tr>
+<td>10</td>
+<td>0.24 (0.23 to 0.25; 4 runs)</td>
+<td>0.25 (0.23 to 0.29; 6 runs)</td>
+</tr>
+<tr>
+<td>11</td>
+<td>0.21 (0.20 to 0.22; 2 runs)</td>
+<td>0.29 (0.26 to 0.29; 3 runs)</td>
+</tr>
+</tbody>
+</table></div>
+<p>What this does and does not show:</p>
+<ul>
+<li>Agreement with the hand-drawn layers is modest in every run; the best of all runs scored 0.29.</li>
+<li>Averaging over neighbours has <strong>no consistent effect</strong> here. The difference in median score runs from -0.03 to +0.07 as the number of clusters changes. Anyone who tried one setting could have reported either that it helps or that it harms.</li>
+<li>Averaging also blurs real sharp edges and thin structures. Methods built for finding tissue domains use position more carefully than this simple average <span class="tag general">general knowledge</span>; none was tried here.</li>
+<li>Wanting seven clusters uses knowledge of the answer. On a new tissue you would not have it.</li>
+<li>This is one section from one person, and it says nothing about how methods rank in general.</li>
+</ul>
+<p><strong>5. Check with genes.</strong> MBP, a gene of the myelin around nerve fibres, averages highest in WM; PCP4 averages highest in L5. The study uses these as markers of white matter and layer 5<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 4">4</a></sup>, so the labels, the genes and the image agree on the broad plan.</p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/04_visium_qc_clustering.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Running the script replaces the results shown above with yours after the rebuild. The results as first published are saved in <code>examples/output_original/</code>. Some sentences in the results and elsewhere in the chapter quote the original numbers or settings and will not change by themselves.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SAMPLE</code> (32)</td>
+<td>151673</td>
+<td>another section; its files must be in <code>data/dlpfc/</code> first</td>
+</tr>
+<tr>
+<td><code>n_top_genes</code> (60 and 190)</td>
+<td>2000</td>
+<td>how gene choice changes the clusters</td>
+</tr>
+<tr>
+<td><code>n_comps</code> (63 and 193)</td>
+<td>30</td>
+<td>the effect of keeping more or fewer components</td>
+</tr>
+<tr>
+<td><code>k=19</code> (68)</td>
+<td>19</td>
+<td>stronger or weaker averaging over neighbouring spots (7 is one ring)</td>
+</tr>
+<tr>
+<td><code>n_neighbors</code> (78)</td>
+<td>15</td>
+<td>a coarser or finer neighbour graph</td>
+</tr>
+<tr>
+<td>resolution list (85)</td>
+<td>0.05 to 1.2</td>
+<td>more or fewer clusters</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Edit <code>examples/04_visium_qc_clustering.py</code>.</li>
+<li>The maps need at least one run that gives exactly seven clusters; otherwise the script stops at line 100.</li>
+</ul>
+<div class="widget" data-widget="spots">
+<h4>Try it: spot size, spacing and cell size</h4>
+<div class="sliders">
+<label>Spot diameter <input type="range" min="10" max="100" step="1" value="55"><span class="num"></span></label>
+<label>Distance between spot centres <input type="range" min="10" max="150" step="1" value="100"><span class="num"></span></label>
+<label>Cell diameter <input type="range" min="5" max="30" step="1" value="10"><span class="num"></span></label>
+</div>
+<svg viewBox="0 0 400 200" role="img" aria-label="Shaded spots on a hexagonal grid drawn over outlined cells" style="width:100%;height:auto"></svg>
+<p data-out aria-live="polite"></p>
+<p class="bitlabel">Drawn to scale in a window 400 by 200 µm. Cells are idealised as circles in a grid; real tissue is not.</p>
+</div>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;Visium measures single cells.&quot;</strong> The spot design described here measures small neighbourhoods. Deconvolution estimates mixtures; it does not separate the cells.</li>
+<li><strong>&quot;The map covers the whole section.&quot;</strong> Spots leave gaps between them.</li>
+<li><strong>&quot;Probe-based means targeted like an imaging panel.&quot;</strong> It is limited to the probe set, but that set can cover most protein-coding genes.</li>
+<li><strong>&quot;Zero counts mean the gene is off.&quot;</strong> With partial capture, a zero often means the molecule was not caught.</li>
+<li><strong>&quot;4,000 spots are 4,000 replicates.&quot;</strong> They come from one section. Replicates are individuals.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. How does a read tell you where it came from?</summary>
+<p>Its sequence includes the spatial barcode of the strand that captured the molecule, and a table links each barcode to a position on the slide.</p>
+</details>
+<details class="answer"><summary>2. You have old FFPE blocks of human tumour. Which capture chemistry would you try first, and what do you give up?</summary>
+<p>Probe-based capture, because it needs only short intact stretches. You see only genes in the probe set and lose sequence information outside the probe sites.</p>
+</details>
+<details class="answer"><summary>3. A spot expresses markers of both B cells and epithelium. Name two explanations other than a hybrid cell.</summary>
+<p>The spot contains both kinds of cell, or RNA from a neighbouring location diffused into it.</p>
+</details>
+<details class="answer"><summary>4. Why did HDST need binning despite its 2 µm wells?</summary>
+<p>Each barcode held only a handful of UMIs, too few for most tests. Pooling neighbours trades position for signal.</p>
+</details>
+<details class="answer"><summary>5. Roughly what share of a Visium capture area lies under spots, and how do you know?</summary>
+<p>A little over a quarter, from the area of a 55 µm circle divided by the area per position on a 100 µm hexagonal grid. It is geometry, not a measurement of capture.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Cortex Visium sections (DLPFC)</td><td>data</td><td><a href="https://github.com/LieberInstitute/HumanPilot">github.com/LieberInstitute/HumanPilot</a><br><a href="https://bioconductor.org/packages/spatialLIBD">bioconductor.org/packages/spatialLIBD</a></td></tr>
+<tr><td>Scanpy</td><td>package</td><td><a href="https://github.com/scverse/scanpy">github.com/scverse/scanpy</a><br><a href="https://scanpy.readthedocs.io/">scanpy.readthedocs.io</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The worked example uses one section from one study, in Python only. Its R version has not been written, and no quality-control cut-offs on spots were tested.</li>
+<li>The 10x Genomics support pages refused automated access, so current Visium specifications, species coverage, capture area sizes and protocol versions were not checked. Use the vendor documentation for them.</li>
+<li>The 2016 paper was checked at abstract level only, so its spot spacing and spot count are not quoted.</li>
+<li>The hexagonal layout used in the coverage estimate is background knowledge, not checked here.</li>
+<li>Slide-seq descendants and commercial bead arrays are not covered.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-stahl2016">Ståhl PL, Salmén F, Vickovic S, et al., Frisén J (2016). Visualization and analysis of gene expression in tissue sections by spatial transcriptomics. <i>Science 353:78</i>. <a href="https://doi.org/10.1126/science.aaf2403">10.1126/science.aaf2403</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-vickovic2019">Vickovic S, Eraslan G, Salmén F, et al., Ståhl PL (2019). High-definition spatial transcriptomics for in situ tissue profiling. <i>Nature Methods 16:987</i>. <a href="https://doi.org/10.1038/s41592-019-0548-y">10.1038/s41592-019-0548-y</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-oliveira2025">Oliveira MF, Romero JP, Chung M, et al., Taylor SEB (2025). High-definition spatial transcriptomic profiling of immune cell populations in colorectal cancer. <i>Nature Genetics 57:1512</i>. <a href="https://doi.org/10.1038/s41588-025-02193-3">10.1038/s41588-025-02193-3</a><span class="how">Peer-reviewed. Checked against the PubMed abstract. Authored by the company that sells the platform.</span></li>
+<li id="ref-maynard2021">Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE (2021). Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. <i>Nature Neuroscience 24:425</i>. <a href="https://doi.org/10.1038/s41593-020-00787-0">10.1038/s41593-020-00787-0</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+<li id="ref-mirzazadeh2023">Mirzazadeh R, Andrusivova Z, Larsson L, et al., Lundeberg J (2023). Spatially resolved transcriptomic profiling of degraded and challenging fresh frozen samples. <i>Nature Communications 14:509</i>. <a href="https://doi.org/10.1038/s41467-023-36071-5">10.1038/s41467-023-36071-5</a><span class="how">Peer-reviewed. Abstract and the workflow description in the full text checked.</span></li>
+<li id="ref-janesick2023">Janesick A, Shelansky R, Gottscho AD, et al., Taylor SEB (2023). High resolution mapping of the tumor microenvironment using integrated single-cell, spatial and in situ analysis. <i>Nature Communications 14:8353</i>. <a href="https://doi.org/10.1038/s41467-023-43458-x">10.1038/s41467-023-43458-x</a><span class="how">Peer-reviewed. Written by 10x Genomics staff. Selected sections of the PubMed Central full text.</span></li>
+<li id="ref-gracia2021">Gracia Villacampa E, Larsson L, Mirzazadeh R, et al., Lundeberg J (2021). Genome-wide spatial expression profiling in formalin-fixed tissues. <i>Cell Genomics 1:100065</i>. <a href="https://doi.org/10.1016/j.xgen.2021.100065">10.1016/j.xgen.2021.100065</a><span class="how">Peer-reviewed. Statements on RNA quality metrics and permeabilisation checked in the full text.</span></li>
+<li id="ref-rodriques2019slideseq">Rodriques SG, Stickels RR, Goeva A, et al., Chen F, Macosko EZ (2019). Slide-seq: a scalable technology for measuring genome-wide expression at high spatial resolution. <i>Science 363:1463</i>. <a href="https://doi.org/10.1126/science.aaw1219">10.1126/science.aaw1219</a><span class="how">Peer-reviewed. Numbers checked against the PubMed Central full text.</span></li>
+<li id="ref-stickels2021">Stickels RR, Murray E, Kumar P, et al., Chen F (2021). Highly sensitive spatial transcriptomics at near-cellular resolution with Slide-seqV2. <i>Nature Biotechnology 39:313</i>. <a href="https://doi.org/10.1038/s41587-020-0739-1">10.1038/s41587-020-0739-1</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+<li id="ref-you2024">You Y, Fu Y, Li L, et al., Tian L (2024). Systematic comparison of sequencing-based spatial transcriptomic methods. <i>Nature Methods 21:1743</i>. <a href="https://doi.org/10.1038/s41592-024-02325-3">10.1038/s41592-024-02325-3</a><span class="how">Peer-reviewed. Abstract checked; design, downsampling and diffusion statements checked in the full text.</span></li>
+<li id="ref-cable2022">Cable DM, Murray E, Zou LS, et al., Irizarry RA (2022). Robust decomposition of cell type mixtures in spatial transcriptomics. <i>Nature Biotechnology 40:517</i>. <a href="https://doi.org/10.1038/s41587-021-00830-w">10.1038/s41587-021-00830-w</a><span class="how">Peer-reviewed. Abstract and relevant passages of the PubMed Central full text checked.</span></li>
+<li id="ref-kleshchevnikov2022">Kleshchevnikov V, Shmatko A, Dann E, et al., Bayraktar OA (2022). Cell2location maps fine-grained cell types in spatial transcriptomics. <i>Nature Biotechnology 40:661</i>. <a href="https://doi.org/10.1038/s41587-021-01139-4">10.1038/s41587-021-01139-4</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-ni2022">Ni Z, Prasad A, Chen S, et al., Kendziorski C (2022). SpotClean adjusts for spot swapping in spatial transcriptomics data. <i>Nature Communications 13:2971</i>. <a href="https://doi.org/10.1038/s41467-022-30587-y">10.1038/s41467-022-30587-y</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+</ol>
+
+<div class="pager"><a href="17-commercial-imaging.html">Previous: 17. Commercial in situ platforms</a><a href="19-high-resolution.html">Next: 19. High-resolution arrays</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

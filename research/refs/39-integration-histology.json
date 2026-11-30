@@ -1,0 +1,90 @@
+{
+ "argelaguet2021": {
+  "authors": "Argelaguet R, Cuomo ASE, Stegle O, Marioni JC",
+  "year": 2021,
+  "title": "Computational principles and challenges in single-cell data integration",
+  "venue": "Nature Biotechnology 39:1202",
+  "doi": "10.1038/s41587-021-00895-7",
+  "how": "Peer-reviewed review. Abstract only checked."
+ },
+ "chen2024uni": {
+  "authors": "Chen RJ, Ding T, Lu MY, et al., Mahmood F",
+  "year": 2024,
+  "title": "Towards a general-purpose foundation model for computational pathology",
+  "venue": "Nature Medicine 30:850",
+  "doi": "10.1038/s41591-024-02857-3",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "cui2024": {
+  "authors": "Cui H, Wang C, Maan H, et al., Wang B",
+  "year": 2024,
+  "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
+  "venue": "Nature Methods 21:1470",
+  "doi": "10.1038/s41592-024-02201-0",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "fu2025ghist": {
+  "authors": "Fu X, Cao Y, Bian B, et al., Yang JYH",
+  "year": 2025,
+  "title": "Spatial gene expression at single-cell resolution from histology using deep learning with GHIST",
+  "venue": "Nature Methods 22:1900",
+  "doi": "10.1038/s41592-025-02795-z",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "hao2021": {
+  "authors": "Hao Y, Hao S, Andersen-Nissen E, et al., Satija R",
+  "year": 2021,
+  "title": "Integrated analysis of multimodal single-cell data",
+  "venue": "Cell 184:3573",
+  "doi": "10.1016/j.cell.2021.04.048",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "he2020": {
+  "authors": "He B, Bergenstråhle L, Stenbeck L, et al., Zou J",
+  "year": 2020,
+  "title": "Integrating spatial gene expression and breast tumour morphology via deep learning",
+  "venue": "Nature Biomedical Engineering 4:827",
+  "doi": "10.1038/s41551-020-0578-x",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "kedzierska2025": {
+  "authors": "Kedzierska KZ, Crawford L, Amini AP, Lu AX",
+  "year": 2025,
+  "title": "Zero-shot evaluation reveals limitations of single-cell foundation models",
+  "venue": "Genome Biology 26:101",
+  "doi": "10.1186/s13059-025-03574-x",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "tejadalapuerta2025": {
+  "authors": "Tejada-Lapuerta A, Schaar AC, Gutgesell R, et al., Theis FJ",
+  "year": 2025,
+  "title": "Nicheformer: a foundation model for single-cell and spatial omics",
+  "venue": "Nature Methods 22:2525",
+  "doi": "10.1038/s41592-025-02814-z",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "vorontsov2024": {
+  "authors": "Vorontsov E, Bozkurt A, Casson A, et al., Fuchs TJ",
+  "year": 2024,
+  "title": "A foundation model for clinical-grade computational pathology and rare cancers detection",
+  "venue": "Nature Medicine 30:2924",
+  "doi": "10.1038/s41591-024-03141-0",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "wang2025histology": {
+  "authors": "Wang C, Chan AS, Fu X, et al., Yang JYH",
+  "year": 2025,
+  "title": "Benchmarking the translational potential of spatial gene expression prediction from histology",
+  "venue": "Nature Communications 16:1544",
+  "doi": "10.1038/s41467-025-56618-y",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "zhang2024istar": {
+  "authors": "Zhang D, Schroeder A, Yan H, et al., Li M",
+  "year": 2024,
+  "title": "Inferring super-resolution tissue architecture by integrating spatial transcriptomics with histology",
+  "venue": "Nature Biotechnology 42:1372",
+  "doi": "10.1038/s41587-023-02019-9",
+  "how": "Peer-reviewed. Abstract only checked."
+ }
+}

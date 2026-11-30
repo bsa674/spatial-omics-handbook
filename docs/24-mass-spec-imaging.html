@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Mass spectrometry imaging · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li aria-current="page"><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Mass spectrometry imaging</h1>
+<p class="lede">Many molecules that matter in tissue, such as lipids, sugars, amino acids and drugs, cannot be tagged with an antibody or a DNA probe. Mass spectrometry imaging weighs the molecules themselves, spot by spot, and draws a picture for each mass.</p>
+<p class="meta">Chapter 24. Reading time about 13 minutes. Helpful first: <a href="04-molecules.html">the molecules</a> and time-of-flight in <a href="23-imc-mibi.html">chapter 23</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain how an ion image is built from a grid of mass spectra.</li>
+<li>Compare MALDI, DESI and SIMS.</li>
+<li>Say what a matrix does and why its application matters.</li>
+<li>Explain what an annotation is and what its false discovery rate means.</li>
+<li>Explain why two different molecules can be indistinguishable.</li>
+<li>Describe how SpaceM links these measurements to single cells.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="the-idea">The idea</h2>
+<p>A <button type="button" class="term" data-def="A small molecule made, used or broken down by a cell's chemistry.">metabolite</button> is a small molecule made or used by the chemistry of a cell. Lipids are the fatty molecules that, among other things, make up membranes. Neither is written directly in the genome, so sequencing cannot read them. <span class="tag general">general knowledge</span></p>
+<p>A <strong>mass spectrometer</strong> turns molecules into <strong>ions</strong>, charged particles, and records how many arrive at each mass-to-charge ratio, <code>m/z</code>. The result is a <strong>mass spectrum</strong>: a list of peaks, each with a position (<code>m/z</code>) and a height (intensity). <span class="tag general">general knowledge</span></p>
+<p><button type="button" class="term" data-def="Recording the masses of molecules released from many positions across a surface to map where each mass occurs.">Mass spectrometry imaging</button> (MSI) records one spectrum at each point of a grid across a tissue section. Choose one <code>m/z</code> value, colour every pixel by the height of that peak, and you have an <button type="button" class="term" data-def="A picture in which each pixel shows the intensity of one mass-to-charge value.">ion image</button>. One run gives thousands of such images. No label is needed and no target has to be chosen in advance, although only molecules that become ions and rise above noise are seen. <span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 270" role="img" aria-labelledby="msi-t">
+<title id="msi-t">A grid over a tissue section gives one spectrum per pixel. Choosing one peak across all pixels gives an ion image.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><rect x="40" y="50" width="180" height="150"/><path d="M85 50V200M130 50V200M175 50V200M40 100H220M40 150H220" fill="none"/></g>
+<rect x="130" y="100" width="45" height="50" fill="none" stroke="#ffd84a" stroke-width="3"/>
+<g fill="none" stroke="#93a0b3" stroke-width="1.5"><path d="M340 180H560"/><path d="M360 180V140M390 180V160M495 180V120M535 180V165"/></g>
+<path d="M440 180V70" stroke="#ff6bd0" stroke-width="4"/>
+<g fill="#0b0f15" stroke="#93a0b3" stroke-width="1.5"><rect x="680" y="50" width="180" height="150"/></g>
+<g fill="#ff6bd0"><rect x="725" y="100" width="45" height="50"/><rect x="770" y="100" width="45" height="50" opacity="0.6"/><rect x="725" y="150" width="45" height="50" opacity="0.35"/></g>
+<g stroke="#47d7ff" stroke-width="2" fill="none"><path d="M230 125H320M312 118l9 7-9 7"/><path d="M575 125H665M657 118l9 7-9 7"/></g>
+<g text-anchor="middle" font-size="15"><text x="130" y="30">grid on the section</text><text x="450" y="30">spectrum of one pixel</text><text x="770" y="30">ion image of one peak</text><text x="450" y="205">m/z</text><text x="440" y="62">chosen peak</text><text x="130" y="230">outlined pixel</text><text x="450" y="245">repeat for every pixel</text><text x="770" y="230">brightness = peak height</text></g>
+</svg>
+<figcaption>The data are a stack of values: two directions in space and one along m/z.</figcaption>
+</figure>
+<div class="stagebox hero" data-scene="maldi" data-label="A laser stepping over a matrix-coated section, a spectrum at each pixel, and three ion images">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">One spectrum per pixel, then one picture per mass.</p>
+</div>
+<h2 id="three-ways-to-get-ions-off-a-surface">Three ways to get ions off a surface</h2>
+<h3 id="maldi">MALDI</h3>
+<p>In <strong>matrix-assisted laser desorption/ionisation</strong>, the section is coated with a thin layer of a light-absorbing chemical, the <button type="button" class="term" data-def="In MALDI, a light-absorbing chemical coated on the sample that helps molecules leave the surface as ions.">matrix</button>. A laser pulse heats the matrix, which lifts molecules off the surface and helps them gain or lose a charge. An early imaging paper coated tissue sections with matrix and collected an ordered array of spectra, producing ion images of peptides and proteins<sup class="cite"><a href="#ref-caprioli1997" aria-label="Reference 1">1</a></sup>.</p>
+<h3 id="desi">DESI</h3>
+<p>In <strong>desorption electrospray ionisation</strong>, a fine spray of charged solvent droplets is aimed at the surface, and the impact produces gaseous ions of the material there. It works on conducting and insulating surfaces in open air, and changing the sprayed solution can favour particular compounds<sup class="cite"><a href="#ref-takats2004" aria-label="Reference 2">2</a></sup>. No matrix and no vacuum around the sample are needed. The sprayed spot is usually much wider than a laser spot, so the pictures are usually coarser. <span class="tag general">general knowledge</span></p>
+<h3 id="sims">SIMS</h3>
+<p><strong>Secondary ion mass spectrometry</strong>, met in <a href="23-imc-mibi.html">chapter 23</a>, strikes the surface with an ion beam. It can reach very fine spots, below a micrometre, but the impact tends to break larger molecules into fragments. <span class="tag general">general knowledge</span> In MIBI the thing measured is a metal tag; here it is whatever the tissue itself releases.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>MALDI</th>
+<th>DESI</th>
+<th>SIMS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Energy source</td>
+<td>Laser</td>
+<td>Charged solvent spray</td>
+<td>Ion beam</td>
+</tr>
+<tr>
+<td>Added chemical</td>
+<td>Matrix</td>
+<td>Solvent</td>
+<td>None required <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Environment</td>
+<td>Vacuum or near-ambient <span class="tag general">general knowledge</span></td>
+<td>Open air<sup class="cite"><a href="#ref-takats2004" aria-label="Reference 2">2</a></sup></td>
+<td>Vacuum <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Typical strength <span class="tag general">general knowledge</span></td>
+<td>Broad range: lipids, metabolites, peptides</td>
+<td>Gentle, little preparation</td>
+<td>Finest detail, elements and small fragments</td>
+</tr>
+<tr>
+<td>Typical weakness <span class="tag general">general knowledge</span></td>
+<td>Matrix peaks and uneven coating</td>
+<td>Coarser pixels</td>
+<td>Fragmentation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-matrix">The matrix</h2>
+<p>The matrix is a choice that shapes what you see. Different matrix chemicals favour different molecule classes, and each is used in <strong>positive mode</strong> (collecting positive ions) or <strong>negative mode</strong>. <span class="tag general">general knowledge</span> It can be applied by spraying a solution or by <strong>sublimation</strong>, in which solid matrix is vapourised and condenses on the cold section. Spraying wets the tissue and can extract more molecules but can also move them; dry application moves less but may extract less. <span class="tag general">general knowledge</span> Crystal size can limit resolution, and the matrix itself produces peaks, mostly at low mass. <span class="tag general">general knowledge</span></p>
+<p>Molecules also compete for charge. A compound that is abundant and easy to ionise can hide another in the same spot, an effect called <button type="button" class="term" data-def="Loss of signal from one molecule because other molecules in the same spot take up the charge.">ion suppression</button>. <span class="tag general">general knowledge</span> So a dim region in an ion image may mean less of the molecule, or the same amount in a region that suppresses it. Intensities are not concentrations without calibration.</p>
+<h2 id="pixel-size-against-signal">Pixel size against signal</h2>
+<p>A smaller pixel contains less material. Halving the pixel width divides its area, and the number of molecules available, by four; it also needs four times as many pixels to cover the same area. <span class="tag teach">teaching example</span></p>
+<p>At 50 µm pixels, a 10 mm by 10 mm section has <code>200 × 200 = 40,000</code> pixels. At 10 µm it has one million. At 10 pixels per second these take about 67 minutes and 28 hours. <span class="tag teach">teaching example</span></p>
+<p>Sensitivity is therefore the usual limit. <strong>MALDI-2</strong> fires a second laser into the lifted plume to ionise more molecules. Its developers report up to two orders of magnitude more ions for a range of lipids, vitamins and sugars, with a 5 µm laser spot<sup class="cite"><a href="#ref-soltwisch2015" aria-label="Reference 3">3</a></sup>. A later version that shines the laser through the sample from behind reached a pixel size of 600 nm on mouse brain tissue<sup class="cite"><a href="#ref-niehaus2019" aria-label="Reference 4">4</a></sup>. These are results for particular compound classes and set-ups.</p>
+<h2 id="from-peak-to-name">From peak to name</h2>
+<p>A peak is a number, not a name. A <strong>high-resolution</strong> instrument measures <code>m/z</code> finely enough to narrow down the <button type="button" class="term" data-def="The number of atoms of each element in a molecule, without saying how they are joined.">sum formula</button>, the count of each element, such as C6H12O6. <span class="tag general">general knowledge</span> A molecule can appear with different charge carriers attached, called <strong>adducts</strong> (for example a proton or a sodium ion), and with a pattern of smaller peaks from naturally heavier isotopes. <span class="tag general">general knowledge</span></p>
+<p>Assigning a formula to an image is called <strong>annotation</strong>. The METASPACE platform is built on a method that scores how well a candidate formula matches the data and estimates the <button type="button" class="term" data-def="The expected share of false positives among the results you call positive.">false discovery rate</button> (FDR), the expected share of wrong entries among those accepted<sup class="cite"><a href="#ref-palmer2017" aria-label="Reference 5">5</a></sup>. The score combines spatial and spectral evidence: do the isotope peaks have the expected sizes, and do their images look alike? <span class="tag general">general knowledge</span></p>
+<p>The FDR comes from a <strong>target-decoy</strong> strategy<sup class="cite"><a href="#ref-palmer2017" aria-label="Reference 5">5</a></sup>. The software also searches for decoys, formulas combined with chemically implausible adducts, which should not match anything real. How often decoys score highly shows how often chance matches occur. <span class="tag general">general knowledge</span></p>
+<p>A small example. At some score threshold, suppose 200 real candidates and 20 decoys pass, with equal numbers of targets and decoys searched. The estimated FDR is <code>20 / 200 = 10%</code>: about 20 of the 200 are expected to be false. It does not say which ones. <span class="tag teach">teaching example</span></p>
+<details class="deeper"><summary>Go deeper: what the FDR does not cover</summary>
+<p>The estimate in the METASPACE method is at the level of the molecular sum formula<sup class="cite"><a href="#ref-palmer2017" aria-label="Reference 5">5</a></sup>. It says nothing about which structure with that formula is present. It also depends on the database searched: a molecule missing from the database cannot be annotated, and a larger, less relevant database adds more chances for accidental matches. <span class="tag general">general knowledge</span></p>
+<p>Reasonable follow-up for an important hit is to confirm it by another route: fragmenting the ion in the instrument (<strong>tandem MS</strong>, or MS/MS), comparing with a chemical standard, or running an extract of a neighbouring section through liquid chromatography and mass spectrometry. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="isomers">Isomers</h2>
+<p><strong>Isomers</strong> are different molecules with the same formula, and so the same mass. Glucose and galactose are both C6H12O6. A review of the field states that imaging MS on its own generally cannot tell structural isomers apart, which is why &quot;annotation&quot; is a more honest word than &quot;identification&quot;<sup class="cite"><a href="#ref-alexandrov2020" aria-label="Reference 6">6</a></sup>. Related trouble comes from <strong>isobars</strong>, different formulas whose masses are too close for the instrument. <span class="tag general">general knowledge</span></p>
+<p>Two ways to add a second dimension of separation:</p>
+<ul>
+<li><strong>Ion mobility</strong>: ions drift through a gas and separate by their size and shape before being weighed<sup class="cite"><a href="#ref-alexandrov2020" aria-label="Reference 6">6</a></sup>.</li>
+<li><strong>A chemical reaction inside the instrument</strong>: for lipids, reaction with ozone breaks double bonds. One study combined this with imaging and showed that lipid isomers differing in double-bond position, or in which position of the backbone holds each chain, had distinct distributions in tissue<sup class="cite"><a href="#ref-paine2018" aria-label="Reference 7">7</a></sup>.</li>
+</ul>
+<p>The practical point: an ion image may be the sum of several molecules with different locations<sup class="cite"><a href="#ref-paine2018" aria-label="Reference 7">7</a></sup>.</p>
+<h2 id="single-cells-spacem">Single cells: SpaceM</h2>
+<p>MSI pixels do not follow cell borders. <strong>SpaceM</strong> combines MALDI imaging with light microscopy. It images the cells before and after the laser has run, finds the marks that the laser left in the matrix, and so works out which part of which cell each measurement came from. Ambiguous marks that sample several cells can be filtered out. The authors report more than 100 metabolites from more than 1,000 cells per hour. As a test, they grew human epithelial cells and mouse fibroblasts together and predicted the cell type from metabolites alone with 91.3% accuracy<sup class="cite"><a href="#ref-rappez2021" aria-label="Reference 8">8</a></sup>.</p>
+<p>That test used cultured cells of two quite different types. It does not tell us how well cells would be separated in a tissue section, where they are packed in three dimensions and a section cuts through them. <span class="tag general">general knowledge</span></p>
+<h2 id="handling-the-sample">Handling the sample</h2>
+<p>Metabolites change within seconds to minutes after blood supply stops, so tissue is usually frozen quickly. Standard formalin fixation and paraffin embedding removes many lipids and small molecules, although some methods work on such tissue for particular classes. Embedding compounds used for cryosectioning can contaminate spectra. <span class="tag general">general knowledge</span> See <a href="11-tissue-handling.html">tissue handling</a>.</p>
+<h2 id="analysing-the-data">Analysing the data</h2>
+<p>The usual steps are these. <span class="tag general">general knowledge</span></p>
+<ol>
+<li><strong>Pick peaks</strong> and align them across pixels.</li>
+<li><strong>Normalise</strong>, often by the total signal of each pixel, to even out differences in extraction. This can distort results where one very strong molecule dominates a region.</li>
+<li><strong>Annotate</strong> against a database with an FDR threshold.</li>
+<li><strong>Segment</strong> the image into regions with similar spectra, or register it to a stained section and use the pathologist's regions.</li>
+<li><strong>Compare</strong> groups of samples, treating each animal or patient as one replicate.</li>
+</ol>
+<p>MSI data are large images with many channels, and a review discusses the computing this calls for, including machine learning<sup class="cite"><a href="#ref-alexandrov2020" aria-label="Reference 6">6</a></sup>. <a href="49-msiflow-metaspace.html">Chapter 49</a> walks through pipeline code.</p>
+<h2 id="worked-example-analysing-a-mass-spectrometry-image">Worked example: analysing a mass spectrometry image</h2>
+<p>This was run on a small public data set: part of a mouse kidney section, measured by MALDI imaging at 150 µm pixels over m/z 1220 to 1625, with one control spot of a known peptide, bombesin, placed beside the tissue<sup class="cite"><a href="#ref-moritz2018msi" aria-label="Reference 9">9</a></sup>. The section had been formalin fixed and digested with trypsin, so these are <strong>peptides, not metabolites</strong>. The steps are the same for metabolites. The script is <code>examples/06_msi_ion_images.py</code>.</p>
+<p><strong>1. Load.</strong> 1,581 pixels on a 31 × 51 grid, each a spectrum of 9,013 values. All pixels share one m/z axis.</p>
+<p><strong>2. Find peaks.</strong> The spectra are averaged and peaks picked: 79 stand out by at least 1% of the tallest.</p>
+<figure><img src="assets/img/msi-spectrum.png" alt="The average spectrum with its largest peaks labelled, and four ion images of the strongest peaks showing different patterns across the slide" loading="lazy"><figcaption>Average spectrum and four ion images, each shown as a share of the pixel's total signal. Computed from the Zenodo test data set (MIT licence).</figcaption></figure>
+<p><strong>3. Make an ion image.</strong> Sum a narrow m/z window in every pixel and put each value back at its position.</p>
+<pre><code class="language-python">def window(centre, tol=0.25):
+    return spectra[:, (mz &gt;= centre - tol) &amp; (mz &lt;= centre + tol)].sum(axis=1)
+
+image[y, x] = window(m) / spectra.sum(axis=1)   # divided by the pixel's total
+</code></pre>
+<p><strong>4. Group pixels.</strong> Each pixel's 60 strongest peaks, divided by its total and square-root transformed, were grouped by k-means. With two groups, a round patch of 212 pixels at the lower left separates from everything else. From its shape and its signals we take it to be the control spot <span class="tag general">general knowledge</span>; the data file does not label it.</p>
+<p><strong>5. Check against what should be there.</strong> The record says reference peptides were mixed into the matrix, and that the section and spot were treated with trypsin. Trypsin cuts after arginine, and bombesin has one, so the spot should hold a shorter <strong>fragment</strong>, often carrying sodium or potassium instead of a proton. Expected masses are computed from standard values <span class="tag general">general knowledge</span>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Peptide</th>
+<th>Expected m/z</th>
+<th>Observed</th>
+<th>Difference (ppm)</th>
+<th>Mean signal in the round patch</th>
+<th>Mean elsewhere</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>angiotensin I</td>
+<td>1296.685</td>
+<td>1296.635</td>
+<td>-39</td>
+<td>188</td>
+<td>256</td>
+</tr>
+<tr>
+<td>substance P</td>
+<td>1347.735</td>
+<td>1347.708</td>
+<td>-20</td>
+<td>82</td>
+<td>739</td>
+</tr>
+<tr>
+<td>[Glu]-fibrinopeptide B</td>
+<td>1570.677</td>
+<td>1570.617</td>
+<td>-38</td>
+<td>67</td>
+<td>49</td>
+</tr>
+<tr>
+<td>intact bombesin</td>
+<td>1619.822</td>
+<td>1619.754</td>
+<td>-42</td>
+<td>9</td>
+<td>57</td>
+</tr>
+<tr>
+<td>fragment, sodium form</td>
+<td>1246.613</td>
+<td>1246.506</td>
+<td>-86</td>
+<td>28</td>
+<td>9</td>
+</tr>
+<tr>
+<td>fragment, potassium form</td>
+<td>1262.586</td>
+<td>1262.497</td>
+<td>-71</td>
+<td>46</td>
+<td>9</td>
+</tr>
+</tbody>
+</table></div>
+<figure><img src="assets/img/msi-images.png" alt="Total signal, a reference peptide seen across the slide, the bombesin fragment bright only in the round patch, the intact bombesin mass bright outside the patch, pixel groupings with two, three and four groups, and one raw ion image" loading="lazy"><figcaption>Top: total signal, a reference peptide, the bombesin fragment and the mass of intact bombesin. Bottom: pixels grouped by their whole peak pattern, and one image without division by the total.</figcaption></figure>
+<p>Two lessons:</p>
+<ul>
+<li><strong>The fragment is where it should be.</strong> The potassium form averages 46.4 in the round patch against 9.0 elsewhere.</li>
+<li><strong>A matching mass is not an identification.</strong> There is a peak at the mass of intact bombesin, but it averages 57 outside the patch and only 9 inside it. Most likely it is mostly something else with nearly the same mass. Likewise the peak at substance P's mass, the strongest in the data, is far stronger outside the patch (739) than inside (82), more than a sprayed reference peptide alone would explain.</li>
+</ul>
+<p>The observed masses sit below the expected ones by tens of parts per million, which is why the window is as wide as ±0.25. Matches at this accuracy are consistent with the named peptide, not proof of it.</p>
+<p><strong>6. Choices that change pictures.</strong> The number of pixel groups is yours to choose, and k-means returns that many whether or not the tissue has them. Dividing by the total signal is common; for the six strongest peaks, the correlation between raw and divided images ran from 0.64 to 0.81, so the picture depends on that choice.</p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/06_msi_ion_images.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Running the script replaces the results shown above with yours after the rebuild. The results as first published are saved in <code>examples/output_original/</code>. Some sentences in the results and elsewhere in the chapter quote the original numbers or settings and will not change by themselves.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TOL</code> (27)</td>
+<td>0.25</td>
+<td>wider or narrower m/z windows in the ion images</td>
+</tr>
+<tr>
+<td><code>prominence</code> factor (66)</td>
+<td>0.01</td>
+<td>more or fewer peaks picked</td>
+</tr>
+<tr>
+<td><code>60</code> peaks used for grouping (70)</td>
+<td>60</td>
+<td>whether weak peaks matter to the groups</td>
+</tr>
+<tr>
+<td>group numbers (72)</td>
+<td>2, 3, 4</td>
+<td>finer division of the tissue</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Edit <code>examples/06_msi_ion_images.py</code>.</li>
+<li>Keep 2 among the group numbers: line 79 uses it to find the control spot.</li>
+</ul>
+<h2 id="explore-the-data">Explore the data</h2>
+<div class="widget wide mapview" data-widget="map" data-var="MAP_MSI" data-js="msi-map-data.js">
+<h4>Real data: ion images of a mouse kidney (peptides)</h4>
+<div class="filters">
+<select class="ctl" aria-label="Tissue piece"></select>
+<select class="ctl" aria-label="What to show"></select>
+<button type="button" class="ctl" data-act="in">Zoom in</button>
+<button type="button" class="ctl" data-act="out">Zoom out</button>
+<button type="button" class="ctl" data-act="turn">Rotate</button>
+<button type="button" class="ctl" data-act="reset">Reset</button>
+</div>
+<canvas tabindex="0" role="img" aria-label="Map"></canvas>
+<div class="legend"></div>
+<p class="bitlabel" data-note></p>
+<p class="bitlabel">Zenodo record 1560646, MIT licence. These are peptides from a trypsin-digested section, not metabolites, and no peak here is identified. Script: examples/20_viewer_export.py. Flat 2D data, not a 3D volume. Drag to move; arrow keys and + or - also work.</p>
+</div>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;MSI sees all metabolites.&quot;</strong> It sees those that ionise in the chosen mode, from that preparation, above the noise.</li>
+<li><strong>&quot;Brighter means more concentrated.&quot;</strong> Ion suppression and uneven matrix also change brightness.</li>
+<li><strong>&quot;An annotation with 10% FDR is an identification.&quot;</strong> It is a formula-level candidate, and several isomers may share it.</li>
+<li><strong>&quot;Smaller pixels are always better.&quot;</strong> They cost signal and time.</li>
+<li><strong>&quot;No label means no bias.&quot;</strong> Matrix, polarity and instrument settings all select what appears.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>What is plotted in an ion image?</summary>
+<p>The intensity of one chosen <code>m/z</code> value at each pixel position.</p>
+</details>
+<details class="answer"><summary>Which of MALDI, DESI and SIMS uses a solvent spray in open air?</summary>
+<p>DESI.</p>
+</details>
+<details class="answer"><summary>At a score threshold, 500 targets and 25 decoys pass, with equal numbers searched. What is the estimated FDR?</summary>
+<p><code>25 / 500 = 5%</code>. About 25 of the 500 are expected to be wrong, but we do not know which.</p>
+</details>
+<details class="answer"><summary>An ion matches C6H12O6. Can you call it glucose?</summary>
+<p>Not from mass alone. Other sugars share the formula. A further separation or reference standard is needed.</p>
+</details>
+<details class="answer"><summary>Why does SpaceM need microscopy?</summary>
+<p>To know where the laser sampled relative to cell outlines, so that signals can be assigned to cells.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Mouse kidney peptide MALDI test set</td><td>data</td><td><a href="https://zenodo.org/records/1560646">zenodo.org/records/1560646</a></td></tr>
+<tr><td>pyimzML</td><td>package</td><td><a href="https://github.com/alexandrovteam/pyimzML">github.com/alexandrovteam/pyimzML</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Matrix chemistry and application, DESI and SIMS resolution, ion suppression, sample handling and the decoy construction are background knowledge not checked against a source.</li>
+<li>Several sources were checked by abstract only, as marked.</li>
+<li>The worked example uses a peptide data set, not metabolites, with no database annotation or FDR estimate. The map viewer above shows the same peptide data; no 3D viewer of real metabolite data has been built.</li>
+<li>Absolute quantification, imaging of N-glycans and digested peptides, drug imaging, three-dimensional MSI and current commercial instruments are not covered.</li>
+<li>No benchmark comparing annotation tools or ionisation methods on the same tissue is cited.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-caprioli1997">Caprioli RM, Farmer TB, Gile J (1997). Molecular imaging of biological samples: localization of peptides and proteins using MALDI-TOF MS. <i>Analytical Chemistry 69:4751</i>. <a href="https://doi.org/10.1021/ac970888i">10.1021/ac970888i</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-takats2004">Takáts Z, Wiseman JM, Gologan B, Cooks RG (2004). Mass spectrometry sampling under ambient conditions with desorption electrospray ionization. <i>Science 306:471</i>. <a href="https://doi.org/10.1126/science.1104404">10.1126/science.1104404</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-soltwisch2015">Soltwisch J, Kettling H, Vens-Cappell S, Wiegelmann M, Müthing J, Dreisewerd K (2015). Mass spectrometry imaging with laser-induced postionization. <i>Science 348:211</i>. <a href="https://doi.org/10.1126/science.aaa1051">10.1126/science.aaa1051</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-niehaus2019">Niehaus M, Soltwisch J, Belov ME, Dreisewerd K (2019). Transmission-mode MALDI-2 mass spectrometry imaging of cells and tissues at subcellular resolution. <i>Nature Methods 16:925</i>. <a href="https://doi.org/10.1038/s41592-019-0536-2">10.1038/s41592-019-0536-2</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-palmer2017">Palmer A, Phapale P, Chernyavsky I, Lavigne R, Fay D, Tarasov A, et al. (2017). FDR-controlled metabolite annotation for high-resolution imaging mass spectrometry. <i>Nature Methods 14:57</i>. <a href="https://doi.org/10.1038/nmeth.4072">10.1038/nmeth.4072</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-alexandrov2020">Alexandrov T (2020). Spatial metabolomics and imaging mass spectrometry in the age of artificial intelligence. <i>Annual Review of Biomedical Data Science 3:61</i>. <a href="https://doi.org/10.1146/annurev-biodatasci-011420-031537">10.1146/annurev-biodatasci-011420-031537</a><span class="how">Peer-reviewed review. Abstract read; PubMed Central full text searched for the passages on isomers and ion mobility.</span></li>
+<li id="ref-paine2018">Paine MRL, Poad BLJ, Eijkel GB, Marshall DL, Blanksby SJ, Heeren RMA, Ellis SR (2018). Mass spectrometry imaging with isomeric resolution enabled by ozone-induced dissociation. <i>Angewandte Chemie International Edition 57:10530</i>. <a href="https://doi.org/10.1002/anie.201802937">10.1002/anie.201802937</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-rappez2021">Rappez L, Stadler M, Triana S, Gathungu RM, Ovchinnikova K, Phapale P, Heikenwalder M, Alexandrov T (2021). SpaceM reveals metabolic states of single cells. <i>Nature Methods 18:799</i>. <a href="https://doi.org/10.1038/s41592-021-01198-0">10.1038/s41592-021-01198-0</a><span class="how">Peer-reviewed. Abstract read; throughput, accuracy and ablation-mark steps found in the PubMed Central full text.</span></li>
+<li id="ref-moritz2018msi">Moritz L, Föll M, Schilling O (2018). MALDI imaging of mouse kidney peptides - test dataset. <i>Zenodo (dataset, MIT licence)</i>. <a href="https://doi.org/10.5281/zenodo.1560646">10.5281/zenodo.1560646</a><span class="how">Dataset record read, and the files downloaded and analysed, 25 November 2026. Not a peer-reviewed paper.</span></li>
+</ol>
+
+<div class="pager"><a href="23-imc-mibi.html">Previous: 23. IMC and MIBI</a><a href="25-ms-proteomics.html">Next: 25. Proteomics by mass spectrometry</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/msi-map-data.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+ "codebook": "The list that says which pattern of signals over the imaging rounds stands for which gene.",
+ "container": "A package holding a program together with the system software it needs, so that it runs the same way on different computers.",
+ "empty barcode": "A code listed in the codebook for which no probe was used, so any detection of it is an error.",
+ "false discovery rate": "The expected share of false positives among the results you call positive.",
+ "workflow manager": "A program that runs the steps of an analysis in the right order, in parallel where possible, and can resume after a failure."
+}

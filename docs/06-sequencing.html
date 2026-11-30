@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Sequencing and barcodes · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li aria-current="page"><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Sequencing and barcodes</h1>
+<p class="lede">A sequencer reads millions of short pieces of DNA, but on its own it cannot say which cell or which place each piece came from. The answer is to attach short known sequences, called barcodes, before the material is mixed, and to read them along with it.</p>
+<p class="meta">Chapter 6. Reading time about 12 minutes. Helpful first: DNA, RNA and base pairing (<a href="04-molecules.html">chapter 4</a>).</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain how short-read sequencing by synthesis works.</li>
+<li>Describe how RNA is turned into a sequencing library.</li>
+<li>Say what PCR does and why it distorts counting.</li>
+<li>Use UMIs to count molecules, and spatial barcodes to place them.</li>
+<li>Follow data from a FASTQ file to a count matrix and name what is lost on the way.</li>
+</ul>
+<div class="stagebox hero" data-scene="sequencing" data-label="Clusters of identical DNA strands on a flow cell gaining one coloured base per cycle while the reads build up">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">DNA molecules on a surface are copied into clusters, then read one base per cycle by the colour each cluster shows.</p>
+</div>
+<h2 id="the-idea-of-sequencing">The idea of sequencing</h2>
+<p><strong>Sequencing</strong> means finding the order of bases in a nucleic acid. The most widely used approach for counting molecules produces very many <button type="button" class="term" data-def="One stretch of sequence reported by a sequencer.">reads</button>, each a short stretch of sequence, typically some tens to a few hundred bases. <span class="tag general">general knowledge</span> &quot;Short-read&quot; distinguishes it from technologies that read much longer single molecules. Reviews describe both families of approach, those that maximise the number of bases read quickly and those that read long continuous pieces<sup class="cite"><a href="#ref-goodwin2016" aria-label="Reference 1">1</a></sup>.</p>
+<h3 id="sequencing-by-synthesis">Sequencing by synthesis</h3>
+<p>The method used on Illumina instruments works like this. Single DNA molecules are attached to a flat surface and copied in place, so that each becomes a small patch of identical copies, called a <button type="button" class="term" data-def="In sequencing, a small patch of identical DNA copies that gives a signal bright enough to image; in analysis, a group of similar cells or locations.">cluster</button>. The copies then serve as templates for building new strands from nucleotides that carry a fluorescent dye and a reversible block. Images of the surface are analysed to produce the sequences<sup class="cite"><a href="#ref-bentley2008" aria-label="Reference 2">2</a></sup>.</p>
+<p>One cycle runs as follows, and the 3D view at the top of this page steps through it with invented reads. <span class="tag general">general knowledge</span></p>
+<ol>
+<li>Add all four labelled nucleotides. Each growing strand takes the one that pairs with the next base of its template.</li>
+<li>The block stops it after exactly one addition.</li>
+<li>Image the surface. The colour at each cluster says which base was added.</li>
+<li>Remove the dye and the block.</li>
+<li>Repeat. The number of cycles sets the read length.</li>
+</ol>
+<p>A cluster is needed because one molecule's glow is faint. Within a cluster some strands fall behind or run ahead, so the signal becomes muddier as cycles go on and later bases tend to be less reliable. <span class="tag general">general knowledge</span> Some instruments use fewer than four colours and infer the base from combinations. <span class="tag general">general knowledge</span></p>
+<p>In <strong>paired-end</strong> sequencing, a fragment is read from both ends, giving two reads that belong together. <span class="tag general">general knowledge</span></p>
+<h3 id="quality-scores">Quality scores</h3>
+<p>Each called base comes with an estimate of how likely it is to be wrong. This idea was established with the <code>phred</code> program, whose error probabilities were shown to match observed error rates for the sequencing data of its day<sup class="cite"><a href="#ref-ewing1998" aria-label="Reference 3">3</a></sup>. The <button type="button" class="term" data-def="A base quality score equal to minus ten times the base-10 logarithm of the estimated error probability.">Phred score</button> is <code>Q = -10 x log10(p)</code>, where <code>p</code> is the error probability. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Q</th>
+<th>Chance the base is wrong</th>
+<th>Expected errors in 100 bases at this Q</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>1 in 10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>20</td>
+<td>1 in 100</td>
+<td>1</td>
+</tr>
+<tr>
+<td>30</td>
+<td>1 in 1,000</td>
+<td>0.1</td>
+</tr>
+<tr>
+<td>40</td>
+<td>1 in 10,000</td>
+<td>0.01</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="from-rna-to-a-library">From RNA to a library</h2>
+<p>The sequencer reads DNA, so RNA is first copied into <button type="button" class="term" data-def="Complementary DNA, a DNA copy made from RNA by reverse transcriptase.">cDNA</button> by <button type="button" class="term" data-def="Making a DNA copy of an RNA.">reverse transcription</button>. The enzyme, reverse transcriptase, needs a <strong>primer</strong>, a short piece of DNA already paired to the RNA, which it extends. <span class="tag general">general knowledge</span> The choice of primer decides what is captured:</p>
+<ul>
+<li>An <strong>oligo(dT)</strong> primer, a run of T bases, pairs with the <button type="button" class="term" data-def="A run of A bases added to the 3' end of most animal messenger RNAs.">poly(A) tail</button>. It favours messenger RNA and usually yields sequence near the 3' end of each transcript. <span class="tag general">general knowledge</span></li>
+<li><strong>Random primers</strong> or <strong>gene-specific probes</strong> can reach RNA that has lost its tail or broken into pieces, which is why probe-based chemistry is used for fixed tissue. <span class="tag general">general knowledge</span></li>
+</ul>
+<p>A <button type="button" class="term" data-def="The collection of DNA molecules, with adapters, prepared for sequencing.">library</button> is the collection of DNA molecules prepared for sequencing. Besides the insert (the part from your sample), each molecule carries <strong>adapters</strong>: known sequences at the ends that let it attach to the surface and give the sequencing primers a place to start. <span class="tag general">general knowledge</span> A <strong>sample index</strong> is a short barcode that identifies which sample a molecule came from, so that several libraries can share one run; separating them afterwards is <strong>demultiplexing</strong>. <span class="tag general">general knowledge</span></p>
+<p>Losses occur at each step. Only some RNA molecules are captured and copied, so a count is a sample of what was there, not a census. <span class="tag general">general knowledge</span></p>
+<h2 id="pcr-and-its-side-effect">PCR and its side effect</h2>
+<p>The <button type="button" class="term" data-def="Polymerase chain reaction: repeated heating and cooling cycles that copy DNA many times.">polymerase chain reaction</button> (PCR) copies DNA by repeating three temperature steps: separate the strands, let primers pair, extend them. Each cycle can at most double the amount, so 15 cycles give at most <code>2^15</code>, or 32,768 copies of each starting molecule. <span class="tag general">general knowledge</span></p>
+<p>Real efficiency is below 100% and differs between molecules. One study found PCR during library preparation to be a principal source of bias against sequences with very high or very low G and C content, and reduced the bias by changing the conditions<sup class="cite"><a href="#ref-aird2011" aria-label="Reference 4">4</a></sup>.</p>
+<p>For counting this is a problem. If you see 1,000 reads of a gene, did the sample hold 1,000 molecules, or 10 molecules copied 100 times?</p>
+<h2 id="umis-counting-molecules-not-reads">UMIs: counting molecules, not reads</h2>
+<p>A <button type="button" class="term" data-def="Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised.">unique molecular identifier</button> (UMI) is a short, usually random, sequence attached to each molecule <strong>before</strong> amplification. All PCR copies inherit it. Reads that share a UMI, gene and location are counted once<sup class="cite"><a href="#ref-kivioja2012" aria-label="Reference 5">5</a></sup>.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 300" role="img">
+<title>Two RNA molecules receive different UMIs, are copied unequally by PCR, and are counted as two</title>
+<g stroke-width="8" fill="none">
+<path d="M40 90 H150" stroke="#47d7ff"/><path d="M150 90 H185" stroke="#ffd84a"/>
+<path d="M40 200 H150" stroke="#47d7ff"/><path d="M150 200 H185" stroke="#ff6bd0" stroke-dasharray="9 4"/>
+<path d="M360 40 H470 M360 65 H470 M360 90 H470 M360 115 H470 M360 140 H470" stroke="#47d7ff"/>
+<path d="M470 40 H505 M470 65 H505 M470 90 H505 M470 115 H505 M470 140 H505" stroke="#ffd84a"/>
+<path d="M360 200 H470 M360 225 H470" stroke="#47d7ff"/>
+<path d="M470 200 H505 M470 225 H505" stroke="#ff6bd0" stroke-dasharray="9 4"/>
+</g>
+<g fill="none" stroke="#93a0b3" stroke-width="2">
+<path d="M215 90 H335 M325 82 L337 90 L325 98"/>
+<path d="M215 200 H335 M325 192 L337 200 L325 208"/>
+<path d="M535 140 H625 M615 132 L627 140 L615 148"/>
+</g>
+<rect x="650" y="90" width="210" height="100" rx="8" fill="#121822" stroke="#6ee7a0" stroke-width="2"/>
+<g font-size="15" fill="currentColor" text-anchor="middle">
+<text x="112" y="65">molecule 1, UMI X</text>
+<text x="112" y="175">molecule 2, UMI Y</text>
+<text x="275" y="75">PCR</text>
+<text x="275" y="185">PCR</text>
+<text x="432" y="22">5 reads with X</text>
+<text x="432" y="262">2 reads with Y</text>
+<text x="755" y="125">collapse by UMI</text>
+<text x="755" y="152">7 reads</text>
+<text x="755" y="175">= 2 molecules</text>
+</g>
+</svg>
+<figcaption>Solid tags are UMI X, broken tags UMI Y. Unequal copying changes the number of reads but not the number of distinct UMIs.</figcaption>
+</figure>
+<p>With a random UMI of 10 bases there are <code>4^10</code>, about 1 million, possibilities; with 12 bases, about 17 million. <span class="tag general">general knowledge</span> The number needed depends on how many molecules of the same gene can occur in the same place, because only those can be confused.</p>
+<p>A worked example for one gene at one location <span class="tag teach">teaching example</span>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Reads</th>
+<th>UMI</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40</td>
+<td><code>AACGTGTCAA</code></td>
+<td>one molecule</td>
+</tr>
+<tr>
+<td>25</td>
+<td><code>GGTACCTTGA</code></td>
+<td>one molecule</td>
+</tr>
+<tr>
+<td>1</td>
+<td><code>GGTACCTTGC</code></td>
+<td>probably an error copy of the line above</td>
+</tr>
+<tr>
+<td>14</td>
+<td><code>TTGCAAGGCT</code></td>
+<td>one molecule</td>
+</tr>
+</tbody>
+</table></div>
+<p>Eighty reads. Counting distinct UMIs naively gives 4 molecules; merging the single read that differs by one base gives 3. Errors in UMI sequences are common, and methods that group similar UMIs into networks improved quantification in simulations and real data<sup class="cite"><a href="#ref-smith2017" aria-label="Reference 6">6</a></sup>.</p>
+<p>Two limits remain. UMIs cannot recover molecules that were never captured. And an error-correction rule can merge two real molecules whose UMIs happen to be similar. <span class="tag general">general knowledge</span></p>
+<h3 id="sequencing-depth-and-saturation">Sequencing depth and saturation</h3>
+<p><strong>Depth</strong> is how many reads you spend on a library. At first, new reads reveal new molecules. Later, most reads are further copies of molecules already seen. The share of reads that are such repeats is often reported as <button type="button" class="term" data-def="The share of reads that repeat molecules already seen.">sequencing saturation</button>. <span class="tag general">general knowledge</span> In the toy table, <code>1 - 3 / 80</code> is about 96%, so more reads would add little. <span class="tag teach">teaching example</span> Software packages define the figure in slightly different ways. <span class="tag general">general knowledge</span></p>
+<h2 id="spatial-barcodes">Spatial barcodes</h2>
+<p>A <button type="button" class="term" data-def="A known DNA sequence that stands for a position in the sample.">spatial barcode</button> is a known sequence that stands for a position. The trick is to make the position part of the molecule itself.</p>
+<p>In the approach called spatial transcriptomics, tissue sections are placed on an array of reverse transcription primers that carry unique positional barcodes. RNA from the section is captured and copied, and sequencing then gives expression data that keep their two-dimensional position<sup class="cite"><a href="#ref-stahl2016" aria-label="Reference 7">7</a></sup>.</p>
+<p>Slide-seq packs DNA-barcoded beads, 10 µm across, onto a surface. The beads land randomly, so their barcodes are first read on the surface to build a map; a frozen section is then placed on top and its RNA captured<sup class="cite"><a href="#ref-rodriques2019slideseq" aria-label="Reference 8">8</a></sup>.</p>
+<p>The same barcoding idea identifies single cells. Drop-seq encloses cells with barcoded material in tiny droplets, gives each cell's RNA its own barcode and sequences everything together<sup class="cite"><a href="#ref-macosko2015" aria-label="Reference 9">9</a></sup>. There the barcode says which cell, but not where it sat.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 250" role="img">
+<title>A captured molecule on a surface: primer with spatial barcode, UMI and poly T, paired with a messenger RNA</title>
+<rect x="30" y="70" width="40" height="110" fill="#121822" stroke="#93a0b3" stroke-width="2"/>
+<g fill="#121822" stroke-width="2">
+<rect x="70" y="100" width="110" height="44" stroke="#93a0b3"/>
+<rect x="180" y="100" width="170" height="44" stroke="#ffd84a"/>
+<rect x="350" y="100" width="100" height="44" stroke="#ff6bd0"/>
+<rect x="450" y="100" width="110" height="44" stroke="#6ee7a0"/>
+<rect x="560" y="100" width="260" height="44" stroke="#47d7ff" stroke-dasharray="8 5"/>
+</g>
+<path d="M450 80 H840" stroke="#47d7ff" stroke-width="4" fill="none"/>
+<g font-size="15" fill="currentColor" text-anchor="middle">
+<text x="125" y="127">adapter</text>
+<text x="265" y="127">spatial barcode</text>
+<text x="400" y="127">UMI</text>
+<text x="505" y="127">poly(T)</text>
+<text x="690" y="127">new cDNA</text>
+<text x="505" y="65">poly(A)</text>
+<text x="690" y="65">captured messenger RNA</text>
+<text x="50" y="205">surface</text>
+<text x="265" y="180">where?</text>
+<text x="400" y="180">which molecule?</text>
+<text x="690" y="180">which gene?</text>
+</g>
+</svg>
+<figcaption>Schematic of poly(A) capture, not any particular product. Order and lengths of the parts differ between methods.</figcaption>
+</figure>
+<p>A typical captured molecule therefore carries three pieces of information. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Answers</th>
+<th>How it is known</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spatial barcode</td>
+<td>Where?</td>
+<td>Looked up in a table of barcode to coordinates</td>
+</tr>
+<tr>
+<td>UMI</td>
+<td>Which original molecule?</td>
+<td>Random; only compared with other UMIs</td>
+</tr>
+<tr>
+<td>Insert (cDNA)</td>
+<td>Which gene?</td>
+<td>Matched to a reference genome or transcriptome</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read layouts differ between methods and versions, so always take positions and lengths from the documentation of the kit you used. <span class="tag general">general knowledge</span></p>
+<p>Note what the barcode locates: the place where the RNA was <strong>captured</strong>. RNA can drift sideways before capture, and one capture spot may collect material from several cells. <span class="tag general">general knowledge</span> The Slide-seq authors reported no detectable difference in the dimensions of brain structures compared with in situ hybridization, suggesting little drift in their setting. In their cerebellum data, about two thirds of beads could be assigned to a single cell type and about one third showed two<sup class="cite"><a href="#ref-rodriques2019slideseq" aria-label="Reference 8">8</a></sup>. <a href="18-spot-arrays.html">Chapter 18</a> and <a href="19-high-resolution.html">chapter 19</a> compare array designs.</p>
+<p>Barcodes also appear in imaging methods, where they are read under the microscope instead of by a sequencer. <a href="14-merfish.html">Chapter 14</a> and <a href="15-in-situ-sequencing.html">chapter 15</a> cover those.</p>
+<h2 id="from-fastq-to-a-count-matrix">From FASTQ to a count matrix</h2>
+<p>The sequencer's images and base calls end up as text files in <button type="button" class="term" data-def="A text format holding sequencing reads and a quality score for every base.">FASTQ</button> format, which stores each read's sequence together with a quality score for every base<sup class="cite"><a href="#ref-cock2010" aria-label="Reference 10">10</a></sup>. Each read takes four lines. The example is invented <span class="tag teach">teaching example</span>:</p>
+<pre><code>@read_001
+ACGTTGCAAGGCTTACGGAT
++
+IIIIIIIIIIIIIIFFFF:#
+</code></pre>
+<p>The lines are an identifier, the bases, a separator and the qualities. Each quality character encodes a number: in the common Sanger style, the character's ASCII code minus 33. <span class="tag general">general knowledge</span> So <code>I</code> is Q40 and <code>#</code> is Q2. The format has existed in at least three incompatible variants, so check which one old files use<sup class="cite"><a href="#ref-cock2010" aria-label="Reference 10">10</a></sup>.</p>
+<p>The usual processing steps are: <span class="tag general">general knowledge</span></p>
+<ol>
+<li><strong>Demultiplex</strong> by sample index.</li>
+<li><strong>Extract</strong> the spatial barcode and UMI from their positions in the read.</li>
+<li><strong>Correct barcodes.</strong> Match each to the list of valid ones, perhaps allowing one error.</li>
+<li><strong>Trim</strong> adapter and other unwanted sequence.</li>
+<li><strong>Align</strong> the insert to a reference. <button type="button" class="term" data-def="Finding where in a reference sequence a read matches.">Alignment</button> finds where in the genome or transcriptome a read came from.</li>
+<li><strong>Assign</strong> the read to a gene using an annotation file that records where genes lie.</li>
+<li><strong>Collapse UMIs</strong> so that each molecule counts once.</li>
+<li><strong>Write the matrix.</strong></li>
+</ol>
+<p>Alignment of RNA reads to a genome has a twist: introns have been removed, so one read can match two stretches that are far apart. Aligners must handle such <strong>spliced</strong> matches; STAR is a widely cited example<sup class="cite"><a href="#ref-dobin2013" aria-label="Reference 11">11</a></sup>.</p>
+<p>A read may match several places, for instance in gene families, and pipelines differ in whether they discard or share such reads. <span class="tag general">general knowledge</span> The reference and annotation versions change the results, so record them. <span class="tag general">general knowledge</span></p>
+<p>The <button type="button" class="term" data-def="A table of the number of molecules of each gene in each cell or location.">count matrix</button> is a table with one row per gene and one column per location (or the reverse), each entry being a number of UMIs. A separate table gives each location's coordinates, and usually an image of the tissue goes with it. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>spot 1</th>
+<th>spot 2</th>
+<th>spot 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gene A</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Gene B</td>
+<td>0</td>
+<td>12</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Gene C</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>The numbers are invented <span class="tag teach">teaching example</span>. Real matrices are very large and mostly zeros, so they are stored in <strong>sparse</strong> formats that record only the non-zero entries. <span class="tag general">general knowledge</span> <a href="29-computing.html">Chapter 29</a> covers file formats.</p>
+<details class="deeper"><summary>Go deeper: when do two molecules get the same UMI?</summary>
+<p>If <code>n</code> molecules of one gene at one location each draw a UMI at random from <code>m</code> possibilities, the expected number of distinct UMIs is <code>m x (1 - (1 - 1/m)^n)</code>. <span class="tag general">general knowledge</span> It assumes all UMIs are equally likely, which real mixtures only approximate.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>UMI length <span class="tag teach">teaching example</span></th>
+<th>m</th>
+<th>Molecules n</th>
+<th>Expected distinct</th>
+<th>Lost to collisions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>1,024</td>
+<td>100</td>
+<td>about 95</td>
+<td>about 5%</td>
+</tr>
+<tr>
+<td>10</td>
+<td>1,048,576</td>
+<td>100</td>
+<td>about 100</td>
+<td>under 0.01%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>1,024</td>
+<td>1,000</td>
+<td>about 639</td>
+<td>about 36%</td>
+</tr>
+</tbody>
+</table></div>
+<p>So a short UMI undercounts the most abundant genes most, which compresses differences between genes. Longer UMIs or a correction formula address this, while adding more places for sequencing errors to occur. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Reads are not molecules.</strong> Without UMIs, amplification inflates and distorts counts.</li>
+<li><strong>UMI counts are not the number of molecules in the cell.</strong> Capture is incomplete.</li>
+<li><strong>A spot is not a cell.</strong> Depending on the method it may hold several cells or a fragment of one.</li>
+<li><strong>More depth is not more sensitivity without limit.</strong> Once a library is saturated, extra reads mostly repeat what you have.</li>
+<li><strong>A spatial barcode and a UMI do different jobs.</strong> One is looked up for position; the other only separates molecules.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. A base has Q20. What does that mean?</summary>
+<p>The estimated chance that it is wrong is 1 in 100.</p>
+</details>
+<details class="answer"><summary>2. You see 500 reads for a gene at one spot, all with the same UMI. How many molecules do you count?</summary>
+<p>One. The reads are copies from amplification.</p>
+</details>
+<details class="answer"><summary>3. Why must the UMI be added before PCR?</summary>
+<p>Only then do all copies of one original molecule share it. Added afterwards, copies would receive different tags and be counted separately.</p>
+</details>
+<details class="answer"><summary>4. Half of your reads have spatial barcodes that match nothing in the list. Name two possible causes.</summary>
+<p>Poor base quality in the barcode cycles, or the wrong barcode list or read positions for this kit or slide. Damaged or incomplete barcodes are another possibility.</p>
+</details>
+<details class="answer"><summary>5. Why can a poly(A) capture method struggle with degraded FFPE RNA?</summary>
+<p>Fragments that have been separated from the tail cannot be captured by an oligo(dT) primer. Probe-based chemistry can target them directly.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Sources were checked at abstract level, except Slide-seq, checked in the full text; the reference list says so for each.</li>
+<li>The chemistry cycle details, quality score formula, library structure and pipeline steps are standard background not checked against a source here.</li>
+<li>Read layouts, barcode and UMI lengths of commercial kits, and instrument specifications are deliberately left out.</li>
+<li>Long-read sequencing, sequencing chemistries other than reversible terminators, and variant calling are not covered.</li>
+<li>All example reads, UMIs and counts are invented.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-goodwin2016">Goodwin S, McPherson JD, McCombie WR (2016). Coming of age: ten years of next-generation sequencing technologies. <i>Nature Reviews Genetics 17:333</i>. <a href="https://doi.org/10.1038/nrg.2016.49">10.1038/nrg.2016.49</a><span class="how">Peer-reviewed review. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-bentley2008">Bentley DR, Balasubramanian S, Swerdlow HP, et al., Smith AJ (2008). Accurate whole human genome sequencing using reversible terminator chemistry. <i>Nature 456:53</i>. <a href="https://doi.org/10.1038/nature07517">10.1038/nature07517</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-ewing1998">Ewing B, Green P (1998). Base-calling of automated sequencer traces using phred. II. Error probabilities. <i>Genome Research 8:186</i>. <a href="https://pubmed.ncbi.nlm.nih.gov/9521922/">https://pubmed.ncbi.nlm.nih.gov/9521922/</a><span class="how">Peer-reviewed. Checked against the PubMed abstract, accessed 25 November 2026.</span></li>
+<li id="ref-aird2011">Aird D, Ross MG, Chen WS, et al., Gnirke A (2011). Analyzing and minimizing PCR amplification bias in Illumina sequencing libraries. <i>Genome Biology 12:R18</i>. <a href="https://doi.org/10.1186/gb-2011-12-2-r18">10.1186/gb-2011-12-2-r18</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-kivioja2012">Kivioja T, Vähärautio A, Karlsson K, Bonke M, Enge M, Linnarsson S, Taipale J (2011). Counting absolute numbers of molecules using unique molecular identifiers. <i>Nature Methods 9:72</i>. <a href="https://doi.org/10.1038/nmeth.1778">10.1038/nmeth.1778</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract. Published online 2011; journal volume 9, 2012.</span></li>
+<li id="ref-smith2017">Smith T, Heger A, Sudbery I (2017). UMI-tools: modeling sequencing errors in Unique Molecular Identifiers to improve quantification accuracy. <i>Genome Research 27:491</i>. <a href="https://doi.org/10.1101/gr.209601.116">10.1101/gr.209601.116</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-stahl2016">Ståhl PL, Salmén F, Vickovic S, et al., Frisén J (2016). Visualization and analysis of gene expression in tissue sections by spatial transcriptomics. <i>Science 353:78</i>. <a href="https://doi.org/10.1126/science.aaf2403">10.1126/science.aaf2403</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-rodriques2019slideseq">Rodriques SG, Stickels RR, Goeva A, et al., Chen F, Macosko EZ (2019). Slide-seq: a scalable technology for measuring genome-wide expression at high spatial resolution. <i>Science 363:1463</i>. <a href="https://doi.org/10.1126/science.aaw1219">10.1126/science.aaw1219</a><span class="how">Peer-reviewed. Numbers checked against the PubMed Central full text.</span></li>
+<li id="ref-macosko2015">Macosko EZ, Basu A, Satija R, et al., McCarroll SA (2015). Highly parallel genome-wide expression profiling of individual cells using nanoliter droplets. <i>Cell 161:1202</i>. <a href="https://doi.org/10.1016/j.cell.2015.05.002">10.1016/j.cell.2015.05.002</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-cock2010">Cock PJA, Fields CJ, Goto N, Heuer ML, Rice PM (2010). The Sanger FASTQ file format for sequences with quality scores, and the Solexa/Illumina FASTQ variants. <i>Nucleic Acids Research 38:1767</i>. <a href="https://doi.org/10.1093/nar/gkp1137">10.1093/nar/gkp1137</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-dobin2013">Dobin A, Davis CA, Schlesinger F, et al., Gingeras TR (2013). STAR: ultrafast universal RNA-seq aligner. <i>Bioinformatics 29:15</i>. <a href="https://doi.org/10.1093/bioinformatics/bts635">10.1093/bioinformatics/bts635</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+</ol>
+
+<div class="pager"><a href="05-microscopy.html">Previous: 5. Microscopy and fluorescence</a><a href="07-single-cell.html">Next: 7. Single-cell omics</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

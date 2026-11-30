@@ -1,0 +1,6 @@
+{
+ "batch effect": "A difference between measurements caused by how they were processed, such as day or reagent lot.",
+ "normalisation": "Adjusting counts so that cells measured with different total numbers of molecules can be compared.",
+ "principal component analysis": "A method that replaces many correlated measurements with a few new axes that keep as much of the variation as possible.",
+ "quality control": "Checks that find and remove poor measurements before analysis."
+}

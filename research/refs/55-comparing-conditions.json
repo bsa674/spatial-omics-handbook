@@ -1,0 +1,122 @@
+{
+ "lazic2010": {
+  "authors": "Lazic SE",
+  "year": 2010,
+  "title": "The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?",
+  "venue": "BMC Neuroscience 11:5",
+  "doi": "10.1186/1471-2202-11-5",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "squair2021": {
+  "authors": "Squair JW, Gautier M, Kathe C, et al., Courtine G",
+  "year": 2021,
+  "title": "Confronting false discoveries in single-cell differential expression",
+  "venue": "Nature Communications 12:5692",
+  "doi": "10.1038/s41467-021-25960-2",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "zimmerman2021": {
+  "authors": "Zimmerman KD, Espeland MA, Langefeld CD",
+  "year": 2021,
+  "title": "A practical solution to pseudoreplication bias in single-cell studies",
+  "venue": "Nature Communications 12:738",
+  "doi": "10.1038/s41467-021-21038-1",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "love2014": {
+  "authors": "Love MI, Huber W, Anders S",
+  "year": 2014,
+  "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+  "venue": "Genome Biol 15:550",
+  "doi": "10.1186/s13059-014-0550-8",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "robinson2010": {
+  "authors": "Robinson MD, McCarthy DJ, Smyth GK",
+  "year": 2010,
+  "title": "edgeR: a Bioconductor package for differential expression analysis of digital gene expression data",
+  "venue": "Bioinformatics 26:139",
+  "doi": "10.1093/bioinformatics/btp616",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "ritchie2015": {
+  "authors": "Ritchie ME, Phipson B, Wu D, et al., Smyth GK",
+  "year": 2015,
+  "title": "limma powers differential expression analyses for RNA-sequencing and microarray studies",
+  "venue": "Nucleic Acids Res 43:e47",
+  "doi": "10.1093/nar/gkv007",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "crowell2020": {
+  "authors": "Crowell HL, Soneson C, Germain PL, et al., Robinson MD",
+  "year": 2020,
+  "title": "muscat detects subpopulation-specific state transitions from multi-sample multi-condition single-cell transcriptomics data",
+  "venue": "Nat Commun 11:6077",
+  "doi": "10.1038/s41467-020-19894-4",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "cable2022cside": {
+  "authors": "Cable DM, Murray E, Shanmugam V, et al., Chen F",
+  "year": 2022,
+  "title": "Cell type-specific inference of differential expression in spatial transcriptomics",
+  "venue": "Nat Methods 19:1076",
+  "doi": "10.1038/s41592-022-01575-3",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "buttner2021": {
+  "authors": "Büttner M, Ostner J, Müller CL, Theis FJ, Schubert B",
+  "year": 2021,
+  "title": "scCODA is a Bayesian model for compositional single-cell data analysis",
+  "venue": "Nat Commun 12:6876",
+  "doi": "10.1038/s41467-021-27150-6",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "phipson2022": {
+  "authors": "Phipson B, Sim CB, Porrello ER, Hewitt AW, Powell J, Oshlack A",
+  "year": 2022,
+  "title": "propeller: testing for differences in cell type proportions in single cell data",
+  "venue": "Bioinformatics 38:4720",
+  "doi": "10.1093/bioinformatics/btac582",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "dann2022": {
+  "authors": "Dann E, Henderson NC, Teichmann SA, Morgan MD, Marioni JC",
+  "year": 2022,
+  "title": "Differential abundance testing on single-cell data using k-nearest neighbor graphs",
+  "venue": "Nat Biotechnol 40:245",
+  "doi": "10.1038/s41587-021-01033-z",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "subramanian2005": {
+  "authors": "Subramanian A, Tamayo P, Mootha VK, et al., Mesirov JP",
+  "year": 2005,
+  "title": "Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles",
+  "venue": "Proc Natl Acad Sci U S A 102:15545",
+  "doi": "10.1073/pnas.0506580102",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "badia2022": {
+  "authors": "Badia-I-Mompel P, Vélez Santiago J, Braunger J, et al., Saez-Rodriguez J",
+  "year": 2022,
+  "title": "decoupleR: ensemble of computational methods to infer biological activities from omics data",
+  "venue": "Bioinform Adv 2:vbac016",
+  "doi": "10.1093/bioadv/vbac016",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "aibar2017": {
+  "authors": "Aibar S, González-Blas CB, Moerman T, et al., Aerts S",
+  "year": 2017,
+  "title": "SCENIC: single-cell regulatory network inference and clustering",
+  "venue": "Nat Methods 14:1083",
+  "doi": "10.1038/nmeth.4463",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "maynard2021": {
+  "authors": "Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE",
+  "year": 2021,
+  "title": "Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex",
+  "venue": "Nature Neuroscience 24:425",
+  "doi": "10.1038/s41593-020-00787-0",
+  "how": "Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text."
+ }
+}

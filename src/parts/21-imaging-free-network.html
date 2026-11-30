@@ -1,0 +1,13 @@
+<figure class="diagram">
+<svg viewBox="0 0 900 320" role="img" aria-labelledby="if-t">
+<title id="if-t">Position from neighbourliness. Barcoded points swap tags with near neighbours, sequencing counts how often each pair met, and an algorithm lays the points out so that frequent partners sit close together.</title>
+<g stroke="#47d7ff" fill="none"><path d="M60 100L120 80M60 100L110 160M120 80L110 160" stroke-width="5"/><path d="M120 80L190 120M110 160L190 120" stroke-width="3"/><path d="M190 120L230 190M110 160L230 190" stroke-width="1" stroke-dasharray="5 4"/></g>
+<g fill="#ffd84a"><circle cx="60" cy="100" r="12"/><circle cx="120" cy="80" r="12"/><circle cx="110" cy="160" r="12"/><circle cx="190" cy="120" r="12"/><circle cx="230" cy="190" r="12"/></g>
+<g stroke="#93a0b3" stroke-width="2" fill="none"><path d="M272 130h58m-9-6l9 6-9 6M570 130h58m-9-6l9 6-9 6"/></g>
+<rect x="350" y="60" width="200" height="150" fill="#121822" stroke="#93a0b3"/>
+<g font-size="15"><text x="370" y="90">pair     reads</text><text x="370" y="120">A with B   90</text><text x="370" y="145">B with C   40</text><text x="370" y="170">C with D    6</text><text x="370" y="195">A with D    0</text></g>
+<g fill="#6ee7a0"><circle cx="680" cy="150" r="12"/><circle cx="725" cy="100" r="12"/><circle cx="780" cy="145" r="12"/><circle cx="855" cy="190" r="12"/></g>
+<g font-size="15" text-anchor="middle"><text x="680" y="185">A</text><text x="725" y="85">B</text><text x="780" y="180">C</text><text x="855" y="225">D</text><text x="145" y="40">1. neighbours swap tags</text><text x="450" y="40">2. sequence and count</text><text x="760" y="40">3. infer a layout</text><text x="145" y="250">thick lines: close pairs</text><text x="450" y="250">invented counts</text><text x="760" y="260">shape, not orientation</text><text x="450" y="300">No lens is involved: only which tags were found joined together.</text></g>
+</svg>
+<figcaption>The logic of reconstruction from proximity. The counts are invented; real data involve very many points and noisy links.</figcaption>
+</figure>

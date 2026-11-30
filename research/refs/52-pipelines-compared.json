@@ -1,0 +1,210 @@
+{
+ "atacrepo": {
+  "authors": "dyxmvp",
+  "year": 2026,
+  "title": "Spatial_ATAC-seq: README and Snakefile",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/dyxmvp/Spatial_ATAC-seq"
+ },
+ "axelrod2021": {
+  "authors": "Axelrod S, Cai M, Carr AJ, Freeman J, Ganguli D, Kiggins JT, Long B, Tung T, Yamauchi KA",
+  "year": 2021,
+  "title": "starfish: scalable pipelines for image-based transcriptomics",
+  "venue": "Journal of Open Source Software 6:2440",
+  "doi": "10.21105/joss.02440",
+  "how": "Peer-reviewed software paper. Record checked on Crossref; the data loader and example pipeline were read in the project repository, accessed 2026-11-26."
+ },
+ "blampey2024": {
+  "authors": "Blampey Q, Mulder K, Gardet M, et al., Cournède PH",
+  "year": 2024,
+  "title": "Sopa: a technology-invariant pipeline for analyses of image-based spatial omics",
+  "venue": "Nature Communications 15:4981",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1038/s41467-024-48981-z"
+ },
+ "cisar2023pipe": {
+  "authors": "Cisar C, Keener N, Ruffalo M, Paten B",
+  "year": 2023,
+  "title": "A unified pipeline for FISH spatial transcriptomics",
+  "venue": "Cell Genomics 3:100384",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1016/j.xgen.2023.100384"
+ },
+ "farzad2024pipe": {
+  "authors": "Farzad N, Enninful A, Bao S, et al., Fan R",
+  "year": 2024,
+  "title": "Spatially resolved epigenome sequencing via Tn5 transposition and deterministic DNA barcoding in tissue",
+  "venue": "Nature Protocols 19:3389",
+  "how": "Peer-reviewed protocol. Abstract read; computational and quality guidance searched in the PubMed Central full text.",
+  "doi": "10.1038/s41596-024-01013-y"
+ },
+ "iss2025": {
+  "authors": "Moldia (Nilsson laboratory)",
+  "year": 2026,
+  "title": "ISS2025: README and installation page",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/Moldia/ISS2025"
+ },
+ "issnfrepo": {
+  "authors": "BioImageTools",
+  "year": 2026,
+  "title": "iss-nf: README, nextflow.config, workflow and resource files",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/BioImageTools/iss-nf"
+ },
+ "magpierepo": {
+  "authors": "core-bioinformatics",
+  "year": 2026,
+  "title": "MAGPIE: README and environment file",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/core-bioinformatics/magpie"
+ },
+ "mcmicrorepo": {
+  "authors": "labsyspharm",
+  "year": 2026,
+  "title": "MCMICRO: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/labsyspharm/mcmicro"
+ },
+ "mcmicrotut": {
+  "authors": "MCMICRO",
+  "year": 2026,
+  "title": "Tutorial",
+  "venue": "Documentation",
+  "how": "Documentation page read, accessed 2026-11-26.",
+  "url": "https://mcmicro.org/tutorial/tutorial.html"
+ },
+ "msiflowrepo": {
+  "authors": "Immunodynamics-Engel-Lab",
+  "year": 2026,
+  "title": "msiFlow: README and demo configuration files",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/Immunodynamics-Engel-Lab/msiflow"
+ },
+ "nfmcmicro": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/mcmicro: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/nf-core/mcmicro"
+ },
+ "nimo2026": {
+  "authors": "Nimo J, Fritzsche S, Valdes DS, et al., Coscia F",
+  "year": 2026,
+  "title": "OpenDVP: an experimental and computational framework for community-empowered deep visual proteomics",
+  "venue": "Nature Methods 23:2250",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1038/s41592-026-03262-z"
+ },
+ "opendvprepo": {
+  "authors": "CosciaLab",
+  "year": 2026,
+  "title": "openDVP: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/CosciaLab/openDVP"
+ },
+ "pipefishrepo": {
+  "authors": "HuBMAP Consortium",
+  "year": 2026,
+  "title": "PIPEFISH, the HuBMAP spatial transcriptomics pipeline: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/hubmapconsortium/spatial-transcriptomics-pipeline"
+ },
+ "schapiro2022mcmicro": {
+  "authors": "Schapiro D, Sokolov A, Yapp C, et al., Sorger PK",
+  "year": 2022,
+  "title": "MCMICRO: a scalable, modular image-processing pipeline for multiplexed tissue imaging",
+  "venue": "Nature Methods 19:311",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1038/s41592-021-01308-y"
+ },
+ "sopalib": {
+  "authors": "prism-oncology",
+  "year": 2026,
+  "title": "Sopa Python package: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/prism-oncology/sopa"
+ },
+ "sopanf": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/sopa: README",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/nf-core/sopa"
+ },
+ "spacemakedoc": {
+  "authors": "Rajewsky laboratory",
+  "year": 2026,
+  "title": "spacemake documentation: installation, initialisation, quick start and running",
+  "venue": "Documentation",
+  "how": "Documentation page read, accessed 2026-11-26.",
+  "url": "https://spacemake.readthedocs.io/"
+ },
+ "spacemakerepo": {
+  "authors": "rajewsky-lab",
+  "year": 2026,
+  "title": "spacemake",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/rajewsky-lab/spacemake"
+ },
+ "spangenberg2025": {
+  "authors": "Spangenberg P, Bessler S, Widera L, et al., Engel DR",
+  "year": 2025,
+  "title": "msiFlow: automated workflows for reproducible and scalable multimodal mass spectrometry imaging and microscopy data analysis",
+  "venue": "Nature Communications 16:1065",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1038/s41467-024-55306-7"
+ },
+ "spatialvi": {
+  "authors": "nf-core",
+  "year": 2026,
+  "title": "nf-core/spatialvi, development branch: README and usage",
+  "venue": "Software repository",
+  "how": "Repository files and release feed read, accessed 2026-11-26. Nothing was installed or run.",
+  "url": "https://github.com/nf-core/spatialvi/tree/dev"
+ },
+ "sztanka2022": {
+  "authors": "Sztanka-Toth TR, Jens M, Karaiskos N, Rajewsky N",
+  "year": 2022,
+  "title": "Spacemake: processing and analysis of large-scale spatial transcriptomics data",
+  "venue": "GigaScience 11:giac064",
+  "how": "Peer-reviewed. Abstract read; particular points searched in the PubMed Central full text.",
+  "doi": "10.1093/gigascience/giac064"
+ },
+ "vakili2025": {
+  "authors": "Vakili N, González-Tirado S, Kurzawa N, et al., Vale-Silva LA",
+  "year": 2025,
+  "title": "iss-nf: a Nextflow-based end-to-end in situ sequencing decoding workflow",
+  "venue": "bioRxiv (preprint)",
+  "how": "Preprint, not peer reviewed. Full text read on bioRxiv.",
+  "doi": "10.1101/2025.10.16.682795"
+ },
+ "williams2026": {
+  "authors": "Williams EC, Franzén L, Olsson Lindvall M, Hamm G, Oag S, Majumder MM, et al.",
+  "year": 2026,
+  "title": "Spatially resolved integrative analysis of transcriptomic and metabolomic changes in tissue injury studies",
+  "venue": "Nature Communications 17:205",
+  "doi": "10.1038/s41467-025-68003-w",
+  "how": "Peer-reviewed. Abstract read; method and alignment tests searched in the PubMed Central full text."
+ },
+ "windhager2023": {
+  "authors": "Windhager J, Zanotelli VRT, Schulz D, Meyer L, Daniel M, Bodenmiller B, Eling N",
+  "year": 2023,
+  "title": "An end-to-end workflow for multiplexed image processing and analysis",
+  "venue": "Nature Protocols 18:3565",
+  "doi": "10.1038/s41596-023-00881-0",
+  "how": "Peer-reviewed protocol. Abstract only checked."
+ }
+}

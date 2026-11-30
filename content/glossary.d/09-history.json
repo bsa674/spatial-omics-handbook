@@ -1,0 +1,13 @@
+{
+"in situ": "Latin for \"in place\": measured where the molecule sits, without taking it out of the cell or tissue.",
+"in situ hybridization": "Finding a chosen sequence inside fixed cells or tissue by letting a labelled complementary strand pair with it.",
+"autoradiography": "Detecting a radioactive label by the mark it leaves on photographic film or emulsion.",
+"laser capture microdissection": "Using a laser under a microscope to lift chosen cells or regions out of a tissue section.",
+"mass spectrometry imaging": "Measuring the masses of molecules point by point across a sample to build an image for each mass.",
+"in situ sequencing": "Reading a nucleic acid sequence, or a barcode, directly inside cells or tissue.",
+"imaging mass cytometry": "Imaging tissue stained with metal-tagged antibodies by ablating it spot by spot with a laser and weighing the metals.",
+"single-cell rna sequencing": "Measuring the RNA of many cells while keeping track of which cell each molecule came from; often written scRNA-seq.",
+"spatial barcode": "A DNA sequence whose position on a surface or grid is known, so that sequencing it reveals where a molecule was caught.",
+"chromatin accessibility": "How open a stretch of DNA is to proteins, which hints at whether it is being used.",
+"antibody": "A protein that binds one particular target, used here as a detector for another protein."
+}

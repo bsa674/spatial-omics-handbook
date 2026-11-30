@@ -1,0 +1,6 @@
+{
+ "pseudoreplication": "Treating measurements from the same individual as if they were independent individuals.",
+ "pseudobulk": "Adding up counts from many cells of one individual, so that each individual gives one profile.",
+ "multiple testing": "Carrying out many tests at once, which makes some small p-values appear by chance alone.",
+ "compositional data": "Values that are parts of a whole, so that one rising forces others to fall."
+}

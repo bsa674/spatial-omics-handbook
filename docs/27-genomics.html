@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Spatial genomics · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li aria-current="page"><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Spatial genomics</h1>
+<p class="lede">Tissues are patchworks of cell families whose DNA differs: whole chromosome pieces gained or lost, single letters changed. Spatial genomics asks where each family sits, and, in a second sense of the term, how the DNA is arranged inside each nucleus.</p>
+<p class="meta">Chapter 27. Reading time about 11 minutes. Helpful first: <a href="04-molecules.html">the molecules</a>, <a href="06-sequencing.html">sequencing and barcodes</a> and <a href="15-in-situ-sequencing.html">in situ sequencing</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Say what a somatic mutation, a clone and a copy number alteration are.</li>
+<li>Compare cutting out, array capture, in situ detection and inference from RNA.</li>
+<li>Explain why DNA readout needs pooling over many cells or beads.</li>
+<li>State what each method cannot see.</li>
+<li>Tell clone mapping apart from imaging of genome folding.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="two-meanings-of-quot-spatial-genomics-quot">Two meanings of &quot;spatial genomics&quot;</h2>
+<p>The phrase is used for different things, and some writers use it for all of spatial omics. <span class="tag general">general knowledge</span> Here it means measuring DNA itself, with two questions:</p>
+<ol>
+<li><strong>Which cells in the tissue carry which genetic changes?</strong> The scale is micrometres to centimetres.</li>
+<li><strong>Where inside a nucleus is each stretch of DNA?</strong> The scale is nanometres to micrometres.</li>
+</ol>
+<h2 id="the-changes-being-mapped">The changes being mapped</h2>
+<p>A <button type="button" class="term" data-def="A change in DNA that arose in a body cell during life and is passed to that cell's descendants.">somatic mutation</button> is a change in DNA that arose during life in one cell and is passed to its descendants, as opposed to an inherited variant present in all cells. The cells descending from one ancestor form a <button type="button" class="term" data-def="A group of cells descended from one ancestor cell and sharing its genetic changes.">clone</button>. <span class="tag general">general knowledge</span> Tumours often contain several related subclones<sup class="cite"><a href="#ref-lomakin2022" aria-label="Reference 1">1</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Kind of change</th>
+<th>Plain meaning</th>
+<th>How sequencing sees it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Point mutation</td>
+<td>One DNA letter differs</td>
+<td>Some reads at that position carry the new letter</td>
+</tr>
+<tr>
+<td><button type="button" class="term" data-def="A gain or loss of copies of a segment of DNA compared with the usual number.">copy number alteration</button></td>
+<td>A segment is gained or lost</td>
+<td>More or fewer reads than expected across the segment</td>
+</tr>
+<tr>
+<td>Structural rearrangement</td>
+<td>Pieces joined in a new order</td>
+<td>Reads that span the new junction</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="tag general">general knowledge</span></p>
+<figure class="diagram">
+<svg viewBox="0 0 900 360" role="img" aria-labelledby="gen-t">
+<title id="gen-t">Top: read counts in windows along a chromosome, higher where a segment is gained and lower where one is lost. Bottom: reads stacked over one position, some carrying a changed letter.</title>
+<text x="20" y="28" font-size="16">Copy number: count reads in long windows</text>
+<path d="M40 170H860" stroke="#222b38" stroke-width="2" fill="none"/>
+<path d="M40 110H860" stroke="#93a0b3" stroke-width="1" stroke-dasharray="5 5" fill="none"/>
+<g fill="#93a0b3"><rect x="50" y="112" width="34" height="58"/><rect x="94" y="107" width="34" height="63"/><rect x="138" y="114" width="34" height="56"/><rect x="182" y="109" width="34" height="61"/><rect x="226" y="111" width="34" height="59"/><rect x="578" y="108" width="34" height="62"/><rect x="622" y="113" width="34" height="57"/></g>
+<g fill="#ffd84a"><rect x="270" y="78" width="34" height="92"/><rect x="314" y="84" width="34" height="86"/><rect x="358" y="75" width="34" height="95"/><rect x="402" y="81" width="34" height="89"/></g>
+<g fill="#47d7ff"><rect x="666" y="140" width="34" height="30"/><rect x="710" y="144" width="34" height="26"/><rect x="754" y="137" width="34" height="33"/><rect x="798" y="142" width="34" height="28"/></g>
+<g font-size="15" text-anchor="middle"><text x="355" y="62">gain (taller)</text><text x="750" y="126">loss (shorter)</text><text x="150" y="195">normal (two copies)</text></g>
+<text x="20" y="240" font-size="16">Point mutation: only reads over one position count</text>
+<g stroke="#93a0b3" stroke-width="7" fill="none"><path d="M180 270H470"/><path d="M270 290H560"/><path d="M220 310H510"/><path d="M330 330H620"/></g>
+<g fill="#ff6bd0"><path d="M400 261l9 9-9 9-9-9z"/><path d="M400 301l9 9-9 9-9-9z"/></g>
+<path d="M400 252V340" stroke="#6ee7a0" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+<g font-size="15"><text x="640" y="285">2 of 4 reads carry the</text><text x="640" y="310">new letter (diamonds)</text><text x="40" y="305">reads</text></g>
+</svg>
+<figcaption>A gain or loss shows in the number of reads across a long segment. A point mutation shows only in reads that cover its position. Invented example.</figcaption>
+</figure>
+<p>The two main signals behave very differently. A copy number change spans millions of letters, so many reads add up to it. A point mutation occupies one position, and a read must happen to cover exactly that spot. <span class="tag general">general knowledge</span></p>
+<h2 id="route-1-cut-out-pieces-and-sequence-them">Route 1: cut out pieces and sequence them</h2>
+<p><button type="button" class="term" data-def="Using a laser under a microscope to lift chosen cells or regions out of a tissue section.">Laser microdissection</button> removes chosen areas of a section, as in <a href="25-ms-proteomics.html">spatial proteomics</a>. A published workflow pairs it with low-input genome sequencing of typically 100 to 1,000 cells per piece, without first amplifying the whole genome, and includes filtering for errors introduced during library preparation<sup class="cite"><a href="#ref-ellis2021" aria-label="Reference 2">2</a></sup>.</p>
+<p><strong>Topographic single cell sequencing</strong> takes the idea down to single tumour cells cut from sections, recording where each came from, and measures their copy number profiles. Applied to 1,293 cells from 10 patients with both pre-invasive and invasive breast cancer, the authors concluded that most mutations and copy number changes arose inside the ducts before invasion, and that more than one clone could escape them<sup class="cite"><a href="#ref-casasent2018" aria-label="Reference 3">3</a></sup>.</p>
+<p>Cutting is direct: the DNA is the cell's own and any kind of change can be searched for, given enough material. But only chosen places are measured. <span class="tag general">general knowledge</span></p>
+<h2 id="route-2-barcoded-bead-arrays">Route 2: barcoded bead arrays</h2>
+<p><strong>slide-DNA-seq</strong> places a 10 µm fresh-frozen section on an array of beads, each carrying a DNA barcode whose position was read beforehand (see <a href="18-spot-arrays.html">spot and bead arrays</a>). The section is treated with acid to remove histones, so that the whole genome is reachable, tagged by <button type="button" class="term" data-def="Cutting DNA and attaching a short DNA handle to the cut ends in one step, done by a transposase enzyme.">Tn5</button>, and the bead barcodes are released and joined to nearby DNA fragments<sup class="cite"><a href="#ref-zhao2022slidedna" aria-label="Reference 4">4</a></sup>.</p>
+<p>What comes out, in the authors' tumour tissues<sup class="cite"><a href="#ref-zhao2022slidedna" aria-label="Reference 4">4</a></sup>:</p>
+<ul>
+<li>20,000 to 40,000 beads per array, with a median of only 165 to 421 DNA fragments per bead.</li>
+<li>A lateral spread of DNA estimated at about 25 µm.</li>
+<li>To find clones, each bead is averaged with its 50 nearest neighbours (about 110 µm across), giving a median of about 18,600 fragments, and beads are then grouped by their coverage patterns.</li>
+<li>Copy number is profiled at roughly 1 <button type="button" class="term" data-def="One million DNA letters.">megabase</button> resolution, after pooling hundreds to thousands of beads of one group.</li>
+</ul>
+<p>They used it on mouse metastases and a human colorectal cancer, found that clones occupied distinct regions, and combined it with RNA measurements from neighbouring sections<sup class="cite"><a href="#ref-zhao2022slidedna" aria-label="Reference 4">4</a></sup>.</p>
+<h3 id="why-the-pooling-is-needed">Why the pooling is needed</h3>
+<p>Take a genome of about 2.7 billion letters cut into windows of 1 megabase: about 2,700 windows. <span class="tag general">general knowledge</span> A pooled neighbourhood of 18,600 fragments then holds about <code>18,600 / 2,700 = 7</code> fragments per window. A single bead with 300 holds about 0.1.</p>
+<p>Counts fluctuate by chance by roughly their square root. <span class="tag general">general knowledge</span> With 7 fragments the noise is about 2.6, or 38%, so one extra copy on top of two (a 50% rise) is barely visible in one window. Over a 50 megabase arm there are about 350 fragments, noise falls to about 5%, and the same gain is obvious. <span class="tag teach">teaching example</span> This is why such methods see <strong>large</strong> changes and miss small ones.</p>
+<h2 id="route-3-detect-known-mutations-in-place">Route 3: detect known mutations in place</h2>
+<p>If the mutations are already known, probes can look for them directly in the section. <strong>BaSISS</strong> (base-specific in situ sequencing) works in this order<sup class="cite"><a href="#ref-lomakin2022" aria-label="Reference 1">1</a></sup>:</p>
+<ol>
+<li>Sequence bulk tumour DNA to find mutations and group them into subclones.</li>
+<li>Design <a href="15-in-situ-sequencing.html">padlock probes</a> for both the mutant and the normal version of chosen sites, each with its own barcode.</li>
+<li>Let the probes close on the tissue's RNA copy, amplify them and read the barcodes over imaging rounds.</li>
+<li>Use a statistical model, with cell counts and the bulk data, to turn noisy spots into a continuous map of clones.</li>
+</ol>
+<p>It was applied to eight tissue blocks from two people with breast cancer; for the first, probes targeted 51 alleles. It detected about 0.82 signals per nucleus, so the authors pooled areas of about 100 × 100 µm rather than genotyping single cells<sup class="cite"><a href="#ref-lomakin2022" aria-label="Reference 1">1</a></sup>. The share of reads showing each mutation was checked against microdissection with low-input sequencing of the matching places. The raw spot counts agreed modestly (mean per-gene correlation about 0.41) and the model's estimates much better (about 0.90)<sup class="cite"><a href="#ref-lomakin2022" aria-label="Reference 1">1</a></sup>.</p>
+<p>The authors name three limits: low sensitivity, dependence on RNA, whose amount varies between genes, and the need to find the mutations first by another assay<sup class="cite"><a href="#ref-lomakin2022" aria-label="Reference 1">1</a></sup>.</p>
+<h2 id="route-4-infer-copy-number-from-rna">Route 4: infer copy number from RNA</h2>
+<p>If a segment of a chromosome is gained, the genes on it tend to be expressed more, taken together. Software such as inferCNV looks for such blocks along the chromosomes, comparing each spot with reference spots assumed to be normal. <span class="tag general">general knowledge</span></p>
+<p>Erickson and colleagues applied this to more than 120,000 regions of spatial transcriptomics data from several organs, with a focus on prostate. They reported distinct clones within tumours and also in nearby tissue that looked benign under the microscope<sup class="cite"><a href="#ref-erickson2022" aria-label="Reference 5">5</a></sup>. Two of the inferred changes, involving the genes MYC and PTEN, were checked by fluorescence in situ hybridisation, and the authors note that the approach cannot capture point mutations or other changes that leave copy number unchanged<sup class="cite"><a href="#ref-erickson2022" aria-label="Reference 5">5</a></sup>.</p>
+<p>It is attractive because existing data can be reused. But it is an <strong>inference</strong>: gene expression changes for many reasons besides copy number, and the result depends on which spots are declared normal. <span class="tag general">general knowledge</span> The authors refined their reference set after finding copy changes among spots that looked benign<sup class="cite"><a href="#ref-erickson2022" aria-label="Reference 5">5</a></sup>.</p>
+<h2 id="comparing-the-routes">Comparing the routes</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Microdissection</th>
+<th>slide-DNA-seq</th>
+<th>BaSISS</th>
+<th>Inference from RNA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reads DNA directly</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No, an RNA copy of the site</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Finds unknown changes</td>
+<td>Yes</td>
+<td>Large copy changes</td>
+<td>No</td>
+<td>Large copy changes</td>
+</tr>
+<tr>
+<td>Point mutations</td>
+<td>Yes</td>
+<td>Not at this depth <span class="tag general">general knowledge</span></td>
+<td>Chosen ones</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Coverage of the section</td>
+<td>Chosen pieces</td>
+<td>Whole array, 3 mm across</td>
+<td>Whole section</td>
+<td>Wherever RNA was measured</td>
+</tr>
+<tr>
+<td>Smallest unit reported</td>
+<td>Single cells to hundreds</td>
+<td>Pooled neighbourhoods</td>
+<td>About 100 µm areas</td>
+<td>A spot</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources are those cited in the sections above; entries describe the published uses, not hard limits of each idea.</p>
+<p>A newer route reports 3D folding together with accessibility on brain tumour sections, and from it also copy number and structural changes across tumour regions<sup class="cite"><a href="#ref-wang2026hic" aria-label="Reference 6">6</a></sup>.</p>
+<h2 id="imaging-the-genome-inside-nuclei">Imaging the genome inside nuclei</h2>
+<p>The second meaning of spatial genomics works at a finer scale. Probes against many known stretches of DNA are imaged over many rounds, much as for RNA (see <a href="14-merfish.html">MERFISH</a>), and each stretch gets a position inside the nucleus. <span class="tag general">general knowledge</span></p>
+<ul>
+<li>One study traced chromosomes by sequential hybridisation, and with a MERFISH-based version imaged more than 1,000 genomic sites together with newly made RNA from more than 1,000 genes in single cells<sup class="cite"><a href="#ref-su2020" aria-label="Reference 7">7</a></sup>.</li>
+<li><strong>DNA seqFISH+</strong> imaged 3,660 sites in mouse embryonic stem cells, with 17 chromatin marks and structures and 70 RNAs in the same cells<sup class="cite"><a href="#ref-takei2021" aria-label="Reference 8">8</a></sup>.</li>
+<li><strong>In situ genome sequencing</strong> reads short stretches of DNA inside intact samples and places thousands of sites in single nuclei, shown in human fibroblasts and early mouse embryos<sup class="cite"><a href="#ref-payne2021" aria-label="Reference 9">9</a></sup>.</li>
+</ul>
+<p>These show how a genome is arranged. They are not designed to find which clones occupy a tumour. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: allele fraction, purity and copy number together</summary>
+<p>The <strong>variant allele fraction</strong> is the share of reads at a site that carry the new letter. For a mutation on one of two copies, in a sample where a fraction <code>p</code> of cells carry it and copy number is normal, the expected fraction is <code>p / 2</code>. <span class="tag general">general knowledge</span></p>
+<p>If 60% of cells in a spot carry such a mutation, expect 30% of reads to show it. With 8 reads, the chance of seeing no mutant read at all is <code>0.7^8</code>, about 6%. With 2 reads it is <code>0.7^2 = 49%</code>. <span class="tag teach">teaching example</span> So an absent mutation in a shallow sample says very little.</p>
+<p>A gain or loss at the same place changes the expected fraction, which is why clone-calling methods model copy number and mixture together. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="pitfalls">Pitfalls</h2>
+<ul>
+<li><strong>Calling a clone from one signal.</strong> Require several changes, or an independent check. <span class="tag general">general knowledge</span></li>
+<li><strong>Reference choice</strong> in inference from RNA: if &quot;normal&quot; spots carry changes, they cancel out. <span class="tag general">general knowledge</span></li>
+<li><strong>Spread of molecules</strong> blurs sharp borders between clones. <span class="tag general">general knowledge</span></li>
+<li><strong>Library errors</strong> in tiny samples look like mutations; they need explicit filtering<sup class="cite"><a href="#ref-ellis2021" aria-label="Reference 2">2</a></sup>.</li>
+<li><strong>Cycling cells</strong> have partly doubled genomes, which disturbs coverage. <span class="tag general">general knowledge</span></li>
+<li><strong>Privacy.</strong> DNA sequence from people can identify them, so human data are often under controlled access. <span class="tag general">general knowledge</span></li>
+</ul>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;Clone maps from RNA are DNA measurements.&quot;</strong> They are inferred from expression.</li>
+<li><strong>&quot;Bead resolution is 10 µm, so clones are mapped at 10 µm.&quot;</strong> Clone calls used pooled neighbourhoods.</li>
+<li><strong>&quot;No mutation detected means the cells are normal.&quot;</strong> Detection may simply be too sparse.</li>
+<li><strong>&quot;A different expression pattern means a different clone.&quot;</strong> Cells of one clone can differ in state, and different clones can look alike.</li>
+<li><strong>&quot;DNA FISH maps and clone maps answer the same question.&quot;</strong> One is about nuclear architecture, the other about cell ancestry.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>Why is a copy number change easier to detect than a point mutation in sparse data?</summary>
+<p>It spans a very long stretch, so many reads contribute. A point mutation needs reads covering one exact position.</p>
+</details>
+<details class="answer"><summary>Why does slide-DNA-seq average neighbouring beads?</summary>
+<p>One bead has only a few hundred fragments, far too few per genomic window. Pooling trades spatial detail for signal.</p>
+</details>
+<details class="answer"><summary>What must be done before BaSISS can be run on a tumour?</summary>
+<p>Its mutations must be found by sequencing, so probes can be designed for them.</p>
+</details>
+<details class="answer"><summary>Name a change that inference from RNA cannot see.</summary>
+<p>A point mutation, or any rearrangement that leaves copy number unchanged.</p>
+</details>
+<details class="answer"><summary>A mutation is on one of two copies in 40% of cells in a region. What read fraction is expected?</summary>
+<p>20%, assuming normal copy number and equal detection of both versions.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Background on mutations, coverage statistics, inference software and the pitfalls was not checked against a source.</li>
+<li>The microdissection protocol, topographic single cell sequencing, the genome imaging studies and the 2026 chromatin-folding method were checked by abstract only.</li>
+<li>No packaged pipeline for sequencing-based spatial genomics was found, and no worked example was run for this chapter.</li>
+<li>Mitochondrial variants, long-read approaches, lineage tracing with engineered barcodes and spatial analysis of immune receptor sequences are not covered.</li>
+<li>No head-to-head benchmark of clone-mapping methods on the same tissue is cited.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-lomakin2022">Lomakin A, Svedlund J, Strell C, Gataric M, Shmatko A, Rukhovich G, et al. (2022). Spatial genomics maps the structure, nature and evolution of cancer clones. <i>Nature 611:594</i>. <a href="https://doi.org/10.1038/s41586-022-05425-2">10.1038/s41586-022-05425-2</a><span class="how">Peer-reviewed. Full text read on PubMed Central.</span></li>
+<li id="ref-ellis2021">Ellis P, Moore L, Sanders MA, Butler TM, Brunner SF, Lee-Six H, et al. (2021). Reliable detection of somatic mutations in solid tissues by laser-capture microdissection and low-input DNA sequencing. <i>Nature Protocols 16:841</i>. <a href="https://doi.org/10.1038/s41596-020-00437-6">10.1038/s41596-020-00437-6</a><span class="how">Peer-reviewed protocol. Abstract only checked.</span></li>
+<li id="ref-casasent2018">Casasent AK, Schalck A, Gao R, Sei E, Long A, Pangburn W, et al. (2018). Multiclonal invasion in breast tumors identified by topographic single cell sequencing. <i>Cell 172:205</i>. <a href="https://doi.org/10.1016/j.cell.2017.12.007">10.1016/j.cell.2017.12.007</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-zhao2022slidedna">Zhao T, Chiang ZD, Morriss JW, LaFave LM, Murray EM, Del Priore I, et al. (2022). Spatial genomics enables multi-modal study of clonal heterogeneity in tissues. <i>Nature 601:85</i>. <a href="https://doi.org/10.1038/s41586-021-04217-4">10.1038/s41586-021-04217-4</a><span class="how">Peer-reviewed. Full text read on PubMed Central.</span></li>
+<li id="ref-erickson2022">Erickson A, He M, Berglund E, Marklund M, Mirzazadeh R, Schultz N, et al. (2022). Spatially resolved clonal copy number alterations in benign and malignant tissue. <i>Nature 608:360</i>. <a href="https://doi.org/10.1038/s41586-022-05023-2">10.1038/s41586-022-05023-2</a><span class="how">Peer-reviewed. Abstract read; validation, reference choice and limitation found in the PubMed Central full text.</span></li>
+<li id="ref-wang2026hic">Wang P, Wang J, Wang Q, Youngblood MW, Cheng Y, Tao B, et al. (2026). Spatial chromatin architecture and accessibility co-profiling of mammalian tissues. <i>Nature Methods 23:2015</i>. <a href="https://doi.org/10.1038/s41592-026-03217-4">10.1038/s41592-026-03217-4</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-su2020">Su JH, Zheng P, Kinrot SS, Bintu B, Zhuang X (2020). Genome-scale imaging of the 3D organization and transcriptional activity of chromatin. <i>Cell 182:1641</i>. <a href="https://doi.org/10.1016/j.cell.2020.07.032">10.1016/j.cell.2020.07.032</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-takei2021">Takei Y, Yun J, Zheng S, Ollikainen N, Pierson N, White J, et al. (2021). Integrated spatial genomics reveals global architecture of single nuclei. <i>Nature 590:344</i>. <a href="https://doi.org/10.1038/s41586-020-03126-2">10.1038/s41586-020-03126-2</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-payne2021">Payne AC, Chiang ZD, Reginato PL, Mangiameli SM, Murray EM, Yao CC, et al. (2021). In situ genome sequencing resolves DNA sequence and structure in intact biological samples. <i>Science 371:eaay3446</i>. <a href="https://doi.org/10.1126/science.aay3446">10.1126/science.aay3446</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+</ol>
+
+<div class="pager"><a href="26-epigenomics.html">Previous: 26. Spatial epigenomics</a><a href="28-multi-omics.html">Next: 28. Multi-omics</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

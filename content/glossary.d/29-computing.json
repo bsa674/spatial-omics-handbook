@@ -1,0 +1,13 @@
+{
+ "coordinate transformation": "A rule, such as a shift, rotation or scaling, that converts positions in one image or data set into positions in another frame.",
+ "file format": "The agreed layout of information inside a file, so that programs can read it.",
+ "metadata": "Data about the data, such as pixel size, channel names, units, sample identity and software versions.",
+ "chunk": "A small block of a large array that is stored and read on its own.",
+ "image pyramid": "A stack of progressively smaller copies of an image, used to show large pictures quickly.",
+ "lazy loading": "Opening a data set without reading it all, and fetching values only when they are needed.",
+ "sparse matrix": "A way of storing a table that records only the non-zero values and their positions.",
+ "software environment": "A recorded set of programs and package versions used to run an analysis.",
+ "container": "A package holding a program together with the system software it needs, so that it runs the same way on different computers.",
+ "workflow manager": "A program that runs the steps of an analysis in the right order, in parallel where possible, and can resume after a failure.",
+ "checksum": "A short code computed from a file's contents, used to confirm that a copy is identical."
+}

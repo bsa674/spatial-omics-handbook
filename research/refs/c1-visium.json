@@ -1,0 +1,34 @@
+{
+ "tenx2024hd": {
+  "authors": "10x Genomics",
+  "year": 2024,
+  "title": "10x Genomics commercially launches Visium HD spatial gene expression assay",
+  "venue": "PR Newswire, 26 March 2024",
+  "url": "https://www.prnewswire.com/news-releases/10x-genomics-commercially-launches-visium-hd-spatial-gene-expression-assay-302099533.html",
+  "how": "Vendor press release, read through a summarising fetch tool. Accessed 25 November 2026."
+ },
+ "tenx2023protein": {
+  "authors": "10x Genomics",
+  "year": 2023,
+  "title": "10x Genomics launches Visium CytAssist gene and protein expression assay",
+  "venue": "PR Newswire, 24 May 2023",
+  "url": "https://www.prnewswire.com/news-releases/10x-genomics-launches-visium-cytassist-gene-and-protein-expression-assay-301833960.html",
+  "how": "Vendor press release, read through a summarising fetch tool. Accessed 25 November 2026."
+ },
+ "tenx2025q2": {
+  "authors": "10x Genomics",
+  "year": 2025,
+  "title": "10x Genomics reports second quarter 2025 financial results",
+  "venue": "PR Newswire, 7 August 2025",
+  "url": "https://www.prnewswire.com/news-releases/10x-genomics-reports-second-quarter-2025-financial-results-302524722.html",
+  "how": "Vendor press release, read through a summarising fetch tool. Accessed 25 November 2026."
+ },
+ "tenx2025roadmap": {
+  "authors": "10x Genomics",
+  "year": 2025,
+  "title": "10x Genomics unveils innovation roadmap at AGBT General Meeting",
+  "venue": "PR Newswire, 23 February 2025",
+  "url": "https://www.prnewswire.com/news-releases/10x-genomics-unveils-innovation-roadmap-at-agbt-general-meeting-advancing-leadership-in-large-scale-single-cell-and-spatial-analysis-302382827.html",
+  "how": "Vendor press release, read through a summarising fetch tool. Accessed 25 November 2026."
+ }
+}

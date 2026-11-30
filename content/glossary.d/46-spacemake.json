@@ -1,0 +1,4 @@
+{
+ "fastq": "A text format holding sequencing reads and a quality score for every base.",
+ "umi": "Unique molecular identifier: a short, usually random, tag added before amplification so that copies of one molecule can be recognised."
+}

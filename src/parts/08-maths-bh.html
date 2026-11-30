@@ -1,0 +1,19 @@
+<figure class="diagram">
+<svg viewBox="0 0 900 400" role="img" aria-labelledby="bh-t">
+<title id="bh-t">Benjamini-Hochberg procedure on ten sorted p-values. The four smallest lie on or below the rising threshold line and are called discoveries; the fifth and sixth are above it.</title>
+<path d="M80 40V340H860" fill="none" stroke="#93a0b3" stroke-width="1.5"/>
+<path d="M80 340L780 40" fill="none" stroke="#ffd84a" stroke-width="2"/>
+<g fill="#47d7ff"><circle cx="150" cy="334" r="8"/><circle cx="220" cy="316" r="8"/><circle cx="290" cy="268" r="8"/><circle cx="360" cy="232" r="8"/></g>
+<g fill="none" stroke="#ff6bd0" stroke-width="2.5"><path d="M413 147l14 14m0-14l-14 14M483 93l14 14m0-14l-14 14"/></g>
+<g text-anchor="middle" font-size="14">
+<text x="150" y="362">1</text><text x="220" y="362">2</text><text x="290" y="362">3</text><text x="360" y="362">4</text><text x="420" y="362">5</text><text x="490" y="362">6</text>
+<text x="150" y="318">.001</text><text x="220" y="300">.004</text><text x="290" y="252">.012</text><text x="360" y="216">.018</text><text x="420" y="135">.031</text><text x="490" y="81">.040</text>
+</g>
+<text x="470" y="390" text-anchor="middle" font-size="15">rank i of the p-value (smallest first)</text>
+<text x="95" y="30" font-size="15">p-value (0 at the bottom, 0.05 at the top)</text>
+<text x="660" y="130" font-size="15">line: i/10 × 0.05</text>
+<g font-size="15"><circle cx="600" cy="250" r="8" fill="#47d7ff"/><text x="618" y="255">circle: discovery</text><path d="M593 273l14 14m0-14l-14 14" stroke="#ff6bd0" stroke-width="2.5"/><text x="618" y="285">cross: not a discovery</text></g>
+<text x="620" y="320" font-size="14">ranks 7 to 10 are off the chart</text>
+</svg>
+<figcaption>The Benjamini-Hochberg rule on the ten invented p-values of the worked example. Find the largest rank whose point is on or below the line; it and every smaller p-value are accepted.</figcaption>
+</figure>

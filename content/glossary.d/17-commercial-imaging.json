@@ -1,0 +1,13 @@
+{
+ "gene panel": "The list of genes a targeted experiment has probes for.",
+ "negative control probe": "A probe against a sequence that should not be present, used to measure false signal.",
+ "negative control code": "A valid barcode that no probe carries, used to measure decoding errors.",
+ "false discovery rate": "The estimated share of reported detections that are false.",
+ "sensitivity": "How much of what is truly present a method detects.",
+ "specificity": "How rarely a method reports something that is not there.",
+ "tissue microarray": "One slide carrying many small tissue cores from different samples.",
+ "dv200": "The percentage of RNA fragments longer than 200 nucleotides, used as a measure of RNA quality.",
+ "transcript spillover": "Transcripts from one cell being counted as belonging to a neighbouring cell.",
+ "padlock probe": "A single DNA strand whose two ends pair with neighbouring stretches of a target, so that they can be joined into a circle.",
+ "rolling circle amplification": "Copying a circular template again and again with a polymerase, giving one long strand made of repeats."
+}

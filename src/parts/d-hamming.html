@@ -1,0 +1,13 @@
+<figure class="diagram">
+<svg viewBox="0 0 900 230" role="img" aria-labelledby="hd-t">
+<title id="hd-t">Two barcodes four bit-flips apart. One flip from a barcode is correctable; two flips lands halfway and is rejected.</title>
+<path d="M90 100H810" stroke="#93a0b3" stroke-width="1.5"/>
+<ellipse cx="180" cy="100" rx="135" ry="56" fill="none" stroke="#47d7ff" stroke-dasharray="4 5"/>
+<ellipse cx="720" cy="100" rx="135" ry="56" fill="none" stroke="#47d7ff" stroke-dasharray="4 5"/>
+<g fill="#47d7ff"><circle cx="90" cy="100" r="13"/><circle cx="810" cy="100" r="13"/></g>
+<g fill="#ffd84a"><rect x="261" y="91" width="18" height="18"/><rect x="621" y="91" width="18" height="18"/></g>
+<path d="M450 86l14 14-14 14-14-14z" fill="#ff6bd0"/>
+<g text-anchor="middle" font-size="15"><text x="90" y="135">barcode A</text><text x="810" y="135">barcode B</text><text x="270" y="135">1 flip</text><text x="450" y="135">2 flips</text><text x="630" y="135">1 flip</text><text x="180" y="188">correct to A</text><text x="450" y="188" style="fill:#ff6bd0">equally far: reject</text><text x="720" y="188">correct to B</text><text x="450" y="35">Hamming distance 4: four flips turn A into B</text></g>
+</svg>
+<figcaption>Why distance 4 corrects one error and detects two.</figcaption>
+</figure>

@@ -1,0 +1,74 @@
+{
+ "lichtman2005": {
+  "authors": "Lichtman JW, Conchello JA",
+  "year": 2005,
+  "title": "Fluorescence microscopy",
+  "venue": "Nature Methods 2:910",
+  "doi": "10.1038/nmeth817",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract."
+ },
+ "conchello2005": {
+  "authors": "Conchello JA, Lichtman JW",
+  "year": 2005,
+  "title": "Optical sectioning microscopy",
+  "venue": "Nature Methods 2:920",
+  "doi": "10.1038/nmeth815",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract."
+ },
+ "huang2010": {
+  "authors": "Huang B, Babcock H, Zhuang X",
+  "year": 2010,
+  "title": "Breaking the diffraction barrier: super-resolution imaging of cells",
+  "venue": "Cell 143:1047",
+  "doi": "10.1016/j.cell.2010.12.002",
+  "how": "Peer-reviewed primer. Checked against the PubMed record and abstract."
+ },
+ "zimmermann2003": {
+  "authors": "Zimmermann T, Rietdorf J, Pepperkok R",
+  "year": 2003,
+  "title": "Spectral imaging and its applications in live cell microscopy",
+  "venue": "FEBS Letters 546:87",
+  "doi": "10.1016/s0014-5793(03)00521-0",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract."
+ },
+ "huisken2004": {
+  "authors": "Huisken J, Swoger J, Del Bene F, Wittbrodt J, Stelzer EHK",
+  "year": 2004,
+  "title": "Optical sectioning deep inside live embryos by selective plane illumination microscopy",
+  "venue": "Science 305:1007",
+  "doi": "10.1126/science.1100035",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "croce2014": {
+  "authors": "Croce AC, Bottiroli G",
+  "year": 2014,
+  "title": "Autofluorescence spectroscopy and imaging: a tool for biomedical research and diagnosis",
+  "venue": "European Journal of Histochemistry 58:2461",
+  "doi": "10.4081/ejh.2014.2461",
+  "how": "Peer-reviewed review. Relevant passages checked in the PubMed Central full text."
+ },
+ "waters2009": {
+  "authors": "Waters JC",
+  "year": 2009,
+  "title": "Accuracy and precision in quantitative fluorescence microscopy",
+  "venue": "Journal of Cell Biology 185:1135",
+  "doi": "10.1083/jcb.200903097",
+  "how": "Peer-reviewed. Checked against the PubMed record and abstract."
+ },
+ "north2006": {
+  "authors": "North AJ",
+  "year": 2006,
+  "title": "Seeing is believing? A beginners' guide to practical pitfalls in image acquisition",
+  "venue": "Journal of Cell Biology 172:9",
+  "doi": "10.1083/jcb.200507103",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract. Cited as further reading."
+ },
+ "jonkman2020": {
+  "authors": "Jonkman J, Brown CM, Wright GD, Anderson KI, North AJ",
+  "year": 2020,
+  "title": "Tutorial: guidance for quantitative confocal microscopy",
+  "venue": "Nature Protocols 15:1585",
+  "doi": "10.1038/s41596-020-0313-9",
+  "how": "Peer-reviewed tutorial. Checked against the PubMed record and abstract. Cited as further reading."
+ }
+}

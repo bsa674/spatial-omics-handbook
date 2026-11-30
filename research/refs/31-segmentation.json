@@ -1,0 +1,98 @@
+{
+ "stringer2021": {
+  "authors": "Stringer C, Wang T, Michaelos M, Pachitariu M",
+  "year": 2021,
+  "title": "Cellpose: a generalist algorithm for cellular segmentation",
+  "venue": "Nature Methods 18:100",
+  "doi": "10.1038/s41592-020-01018-x",
+  "how": "Peer-reviewed. Abstract checked; the passage listing the nucleus model's training data was read in a copy of the article found on a university course site."
+ },
+ "greenwald2022": {
+  "authors": "Greenwald NF, Miller G, Moen E, et al., Van Valen D",
+  "year": 2022,
+  "title": "Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning",
+  "venue": "Nature Biotechnology 40:555",
+  "doi": "10.1038/s41587-021-01094-0",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "caicedo2019": {
+  "authors": "Caicedo JC, Goodman A, Karhohs KW, et al., Carpenter AE",
+  "year": 2019,
+  "title": "Nucleus segmentation across imaging experiments: the 2018 Data Science Bowl",
+  "venue": "Nature Methods 16:1247",
+  "doi": "10.1038/s41592-019-0612-7",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "pachitariu2022": {
+  "authors": "Pachitariu M, Stringer C",
+  "year": 2022,
+  "title": "Cellpose 2.0: how to train your own model",
+  "venue": "Nature Methods 19:1634",
+  "doi": "10.1038/s41592-022-01663-4",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "petukhov2022": {
+  "authors": "Petukhov V, Xu RJ, Soldatov RA, Cadinu P, Khodosevich K, Moffitt JR, Kharchenko PV",
+  "year": 2022,
+  "title": "Cell segmentation in imaging-based spatial transcriptomics",
+  "venue": "Nature Biotechnology 40:345",
+  "doi": "10.1038/s41587-021-01044-w",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "jones2025": {
+  "authors": "Jones DC, Elz AE, Hadadianpour A, Ryu H, Glass DR, Newell EW",
+  "year": 2025,
+  "title": "Cell simulation as cell segmentation",
+  "venue": "Nature Methods 22:1331",
+  "doi": "10.1038/s41592-025-02697-0",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "park2021": {
+  "authors": "Park J, Choi W, Tiesmeyer S, et al., Ishaque N",
+  "year": 2021,
+  "title": "Cell segmentation-free inference of cell types from in situ transcriptomics data",
+  "venue": "Nature Communications 12:3545",
+  "doi": "10.1038/s41467-021-23807-4",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "si2024": {
+  "authors": "Si Y, Lee C, Hwang Y, et al., Kang HM",
+  "year": 2024,
+  "title": "FICTURE: scalable segmentation-free analysis of submicron-resolution spatial transcriptomics",
+  "venue": "Nature Methods 21:1843",
+  "doi": "10.1038/s41592-024-02415-2",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "mitchel2026": {
+  "authors": "Mitchel J, Gao T, Petukhov V, Cole E, Kharchenko PV",
+  "year": 2026,
+  "title": "Impact and correction of segmentation errors in spatial transcriptomics",
+  "venue": "Nature Genetics 58:434",
+  "doi": "10.1038/s41588-025-02497-4",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "maierhein2024": {
+  "authors": "Maier-Hein L, Reinke A, Godau P, et al., Jäger PF",
+  "year": 2024,
+  "title": "Metrics reloaded: recommendations for image analysis validation",
+  "venue": "Nature Methods 21:195",
+  "doi": "10.1038/s41592-023-02151-z",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "kromp2020": {
+  "authors": "Kromp F, Bozsaky E, Rifatbegovic F, et al., Taschner-Mandl S",
+  "year": 2020,
+  "title": "An annotated fluorescence image dataset for training nuclear segmentation methods",
+  "venue": "Scientific Data 7:262",
+  "doi": "10.1038/s41597-020-00608-w",
+  "how": "Peer-reviewed. Full text read on PubMed Central; data from BioStudies S-BSST265 (CC0)."
+ },
+ "ke2013": {
+  "authors": "Ke R, Mignardi M, Pacureanu A, Svedlund J, Botling J, Wählby C, Nilsson M",
+  "year": 2013,
+  "title": "In situ sequencing for RNA analysis in preserved tissue and cells",
+  "venue": "Nature Methods 10:857",
+  "doi": "10.1038/nmeth.2563",
+  "how": "Peer-reviewed. Abstract only checked. That the example images come from this study is stated in the source code of the starfish data loader."
+ }
+}

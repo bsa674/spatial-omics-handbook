@@ -1,0 +1,122 @@
+{
+ "dirks2004": {
+  "authors": "Dirks RM, Pierce NA",
+  "year": 2004,
+  "title": "Triggered amplification by hybridization chain reaction",
+  "venue": "PNAS 101:15275",
+  "doi": "10.1073/pnas.0407024101",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "choi2010": {
+  "authors": "Choi HMT, Chang JY, Trinh LA, Padilla JE, Fraser SE, Pierce NA",
+  "year": 2010,
+  "title": "Programmable in situ amplification for multiplexed imaging of mRNA expression",
+  "venue": "Nature Biotechnology 28:1208",
+  "doi": "10.1038/nbt.1692",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "choi2018hcr": {
+  "authors": "Choi HMT, Schwarzkopf M, Fornace ME, Acharya A, Artavanis G, Stegmaier J, Cunha A, Pierce NA",
+  "year": 2018,
+  "title": "Third-generation in situ hybridization chain reaction: multiplexed, quantitative, sensitive, versatile, robust",
+  "venue": "Development 145:dev165753",
+  "doi": "10.1242/dev.165753",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "shah2016hcr": {
+  "authors": "Shah S, Lubeck E, Schwarzkopf M, He TF, Greenbaum A, Sohn CH, et al., Cai L",
+  "year": 2016,
+  "title": "Single-molecule RNA detection at depth by hybridization chain reaction and tissue hydrogel embedding and clearing",
+  "venue": "Development 143:2862",
+  "doi": "10.1242/dev.138560",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "wang2012rnascope": {
+  "authors": "Wang F, Flanagan J, Su N, Wang LC, Bui S, Nielson A, Wu X, Vo HT, Ma XJ, Luo Y",
+  "year": 2012,
+  "title": "RNAscope: a novel in situ RNA analysis platform for formalin-fixed, paraffin-embedded tissues",
+  "venue": "Journal of Molecular Diagnostics 14:22",
+  "doi": "10.1016/j.jmoldx.2011.08.002",
+  "how": "Peer-reviewed. PubMed abstract only. Authors include company staff."
+ },
+ "kishi2019": {
+  "authors": "Kishi JY, Lapan SW, Beliveau BJ, West ER, Zhu A, Sasaki HM, Saka SK, Wang Y, Cepko CL, Yin P",
+  "year": 2019,
+  "title": "SABER amplifies FISH: enhanced multiplexed imaging of RNA and DNA in cells and tissues",
+  "venue": "Nature Methods 16:533",
+  "doi": "10.1038/s41592-019-0404-0",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "rouhanifard2018": {
+  "authors": "Rouhanifard SH, Mellis IA, Dunagin M, Bayatpour S, Jiang CL, Dardani I, et al., Raj A",
+  "year": 2018,
+  "title": "ClampFISH detects individual nucleic acid molecules using click chemistry-based amplification",
+  "venue": "Nature Biotechnology (online 12 November 2018)",
+  "doi": "10.1038/nbt.4286",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "chen2015exm": {
+  "authors": "Chen F, Tillberg PW, Boyden ES",
+  "year": 2015,
+  "title": "Optical imaging. Expansion microscopy",
+  "venue": "Science 347:543",
+  "doi": "10.1126/science.1260088",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "chen2016exfish": {
+  "authors": "Chen F, Wassie AT, Cote AJ, Sinha A, Alon S, Asano S, et al., Boyden ES",
+  "year": 2016,
+  "title": "Nanoscale imaging of RNA with expansion microscopy",
+  "venue": "Nature Methods 13:679",
+  "doi": "10.1038/nmeth.3899",
+  "how": "Peer-reviewed. Checked against the PubMed Central full text."
+ },
+ "chung2013": {
+  "authors": "Chung K, Wallace J, Kim SY, Kalyanasundaram S, Andalman AS, Davidson TJ, et al., Deisseroth K",
+  "year": 2013,
+  "title": "Structural and molecular interrogation of intact biological systems",
+  "venue": "Nature 497:332",
+  "doi": "10.1038/nature12107",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "wang2021easi": {
+  "authors": "Wang Y, Eddison M, Fleishman G, Weigert M, Xu S, Wang T, et al., Sternson SM, Tillberg PW",
+  "year": 2021,
+  "title": "EASI-FISH for thick tissue defines lateral hypothalamus spatio-molecular organization",
+  "venue": "Cell 184:6361",
+  "doi": "10.1016/j.cell.2021.11.024",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "sui2025": {
+  "authors": "Sui X, Lo JA, Luo S, He Y, Tang Z, Lin Z, et al., Wang X",
+  "year": 2025,
+  "title": "Scalable spatial single-cell transcriptomics and translatomics in 3D thick tissue blocks",
+  "venue": "Nature Methods 22:2574",
+  "doi": "10.1038/s41592-025-02867-0",
+  "how": "Peer-reviewed. PubMed abstract only."
+ },
+ "sui2024preprint": {
+  "authors": "Sui X, Lo JA, Luo S, He Y, Tang Z, Lin Z, et al., Wang X",
+  "year": 2024,
+  "title": "Scalable spatial single-cell transcriptomics and translatomics in 3D thick tissue blocks (preprint)",
+  "venue": "bioRxiv",
+  "doi": "10.1101/2024.08.05.606553",
+  "how": "Preprint, not peer reviewed in this form. Selected passages of the PubMed Central full text."
+ },
+ "stellaromics2026": {
+  "authors": "Stellaromics",
+  "year": 2026,
+  "title": "Stellaromics launches Pyxa at AGBT, the first commercial platform for 3D spatial multi-omics in intact tissue",
+  "venue": "PR Newswire press release, 19 February 2026",
+  "url": "https://www.prnewswire.com/news-releases/stellaromics-launches-pyxa-at-agbt-the-first-commercial-platform-for-3d-spatial-multi-omics-in-intact-tissue-302692218.html",
+  "how": "Vendor press release. Accessed 25 November 2026."
+ },
+ "wang2018starmap": {
+  "authors": "Wang X, Allen WE, Wright MA, Sylwestrak EL, Samusik N, Vesuna S, et al., Deisseroth K",
+  "year": 2018,
+  "title": "Three-dimensional intact-tissue sequencing of single-cell transcriptional states",
+  "venue": "Science 361:eaat5691",
+  "doi": "10.1126/science.aat5691",
+  "how": "Peer-reviewed. Checked against the PubMed Central full text; supplement not retrieved."
+ }
+}

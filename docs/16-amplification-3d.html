@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Amplification and thick tissue · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li aria-current="page"><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Amplification and thick tissue</h1>
+<p class="lede">A single RNA gives a faint signal, and a thick piece of tissue buries it in glow and blur. This chapter covers the three tools used against these problems: making signals brighter, swelling or clearing the sample, and imaging it in three dimensions.</p>
+<p class="meta">Chapter 16. Reading time about 12 minutes. Helpful first: <a href="14-merfish.html">chapter 14</a> and <a href="15-in-situ-sequencing.html">chapter 15</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Explain how HCR, branched DNA and rolling circle amplification differ.</li>
+<li>Say what expansion microscopy and clearing each do, and what they do not.</li>
+<li>Work out how expansion and thickness change imaging time.</li>
+<li>Compare four routes to 3D: STARmap, Deep-STARmap, EASI-FISH and 3D MERFISH.</li>
+<li>Ask the right questions of a &quot;3D spatial transcriptomics&quot; claim.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="why-signal-is-the-problem">Why signal is the problem</h2>
+<p>In single-molecule FISH, many short probes, each with a dye, sit along one RNA, and the spot they make can be picked out under a good microscope. In tissue, two things work against this. The tissue gives off light of its own, called <button type="button" class="term" data-def="Light emitted by the sample itself without any added label.">autofluorescence</button>. And light from planes above and below the focus adds haze. What matters is the <button type="button" class="term" data-def="How bright the wanted signal is compared with the glow around it.">signal-to-background ratio</button>, and it falls as samples get thicker <span class="tag general">general knowledge</span>. Without amplification, single-molecule signals can be too dim to see in intact brain tissue with confocal imaging<sup class="cite"><a href="#ref-chen2016exfish" aria-label="Reference 1">1</a></sup>.</p>
+<p><button type="button" class="term" data-def="Chemistry that places many more dye molecules on a target than the first probe could carry.">Signal amplification</button> answers by attaching far more dyes to each bound probe.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 330" role="img" aria-labelledby="am-t">
+<title id="am-t">Three ways to put many dyes on one RNA: hybridisation chain reaction builds a long polymer from hairpins, branched DNA builds a tree of strands, and rolling circle amplification copies a circle into a long repeated strand.</title>
+<g font-size="15">
+<text x="20" y="30">HCR: hairpins add one by one</text>
+<text x="330" y="30">Branched DNA: a tree</text>
+<text x="640" y="30">RCA: copies of a circle</text>
+<g stroke="#93a0b3" stroke-width="5" fill="none"><path d="M20 270H270"/><path d="M330 270H580"/><path d="M640 270H880"/></g>
+<path d="M60 262H110L130 230" stroke="#47d7ff" stroke-width="4" fill="none"/>
+<path d="M130 230L150 200L170 220L190 175L210 195L230 140L250 160" stroke="#ff6bd0" stroke-width="4" fill="none"/>
+<g fill="#6ee7a0"><circle cx="150" cy="200" r="8"/><circle cx="170" cy="220" r="8"/><circle cx="190" cy="175" r="8"/><circle cx="210" cy="195" r="8"/><circle cx="230" cy="140" r="8"/><circle cx="250" cy="160" r="8"/></g>
+<g stroke="#47d7ff" stroke-width="4" fill="none"><path d="M390 262H430L455 225"/><path d="M510 262H470L455 225"/></g>
+<path d="M455 225V90" stroke="#ffd84a" stroke-width="4"/>
+<path d="M455 200L400 175M455 170L510 145M455 140L400 115M455 110L510 85" stroke="#ff6bd0" stroke-width="4"/>
+<g fill="#6ee7a0"><circle cx="400" cy="175" r="8"/><circle cx="425" cy="187" r="8"/><circle cx="510" cy="145" r="8"/><circle cx="485" cy="157" r="8"/><circle cx="400" cy="115" r="8"/><circle cx="425" cy="127" r="8"/><circle cx="510" cy="85" r="8"/><circle cx="485" cy="97" r="8"/></g>
+<circle cx="690" cy="240" r="24" stroke="#47d7ff" stroke-width="4" fill="none"/>
+<path d="M714 240C730 150 750 260 775 180S815 230 825 140S865 170 860 95" stroke="#ff6bd0" stroke-width="4" fill="none"/>
+<g fill="#6ee7a0"><circle cx="731" cy="200" r="8"/><circle cx="764" cy="208" r="8"/><circle cx="790" cy="185" r="8"/><circle cx="818" cy="188" r="8"/><circle cx="832" cy="140" r="8"/><circle cx="853" cy="140" r="8"/></g>
+<text x="20" y="300">target RNA</text>
+<text x="330" y="300">two probes must meet</text>
+<text x="640" y="300">enzyme needed</text>
+<text x="20" y="322">no enzyme</text>
+<text x="330" y="322">no enzyme</text>
+<text x="640" y="322">green dots are dyes</text>
+</g>
+</svg>
+<figcaption>Three amplification schemes, drawn very simply. Real designs differ in detail and are not to scale.</figcaption>
+</figure>
+<h2 id="three-families-of-amplification">Three families of amplification</h2>
+<h3 id="hybridisation-chain-reaction-hcr">Hybridisation chain reaction (HCR)</h3>
+<p>HCR uses two kinds of DNA <button type="button" class="term" data-def="A DNA strand folded back and paired with itself, forming a stem and a loop.">hairpin</button>. Each is stable on its own. A short &quot;initiator&quot; strand opens the first, which exposes a sequence that opens the second, which exposes a sequence that opens the first kind again. The result is a long double-stranded polymer growing from the initiator, with no enzyme<sup class="cite"><a href="#ref-dirks2004" aria-label="Reference 2">2</a></sup>. Put the initiator on a FISH probe and the polymer, built from dye-labelled hairpins, grows where the RNA is. The <button type="button" class="term" data-def="A way of amplifying signal in which an initiator strand triggers DNA hairpins to join into a long chain.">hybridization chain reaction</button> was adapted to image five mRNAs at once in zebrafish embryos by giving each target its own non-interfering hairpin pair<sup class="cite"><a href="#ref-choi2010" aria-label="Reference 3">3</a></sup>.</p>
+<p>The weakness of any amplifier is that it also amplifies mistakes: a probe stuck in the wrong place starts a polymer too. The third-generation design splits the initiator between two probes, so that the reaction starts only when both bind next to each other. The authors call this automatic background suppression<sup class="cite"><a href="#ref-choi2018hcr" aria-label="Reference 4">4</a></sup>.</p>
+<p>HCR works at depth. Combined with hydrogel embedding, clearing and light-sheet imaging, single-molecule HCR detected individual mRNAs in mouse brain slices 0.5 mm thick, with about 20-fold amplification<sup class="cite"><a href="#ref-shah2016hcr" aria-label="Reference 5">5</a></sup>.</p>
+<h3 id="branched-dna-rnascope">Branched DNA (RNAscope)</h3>
+<p><button type="button" class="term" data-def="Amplification by building a tree of DNA strands on a bound probe, each branch offering places for dyes.">Branched DNA</button> amplification builds a tree. A first probe binds the RNA, a second strand binds that probe and offers several sites, further strands bind each of those, and dyes or enzymes bind the ends <span class="tag general">general knowledge</span>. RNAscope is a widely known commercial form. Its 2012 paper, written with company authors, reports a probe design that amplifies signal and suppresses background at the same time, giving single-molecule visualisation in formalin-fixed, paraffin-embedded (<button type="button" class="term" data-def="Formalin-fixed, paraffin-embedded: the usual way hospitals store tissue.">FFPE</button>) tissue, with either chromogenic dyes for ordinary light microscopy or fluorescent dyes<sup class="cite"><a href="#ref-wang2012rnascope" aria-label="Reference 6">6</a></sup>. The background suppression comes from needing two neighbouring probes before the tree can be built <span class="tag general">general knowledge</span>.</p>
+<h3 id="rolling-circle-amplification-rca">Rolling circle amplification (RCA)</h3>
+<p>Here an enzyme copies a circular DNA over and over, as explained in <a href="15-in-situ-sequencing.html">chapter 15</a>. <button type="button" class="term" data-def="Copying a circular template again and again with a polymerase, giving one long strand made of repeats.">Rolling circle amplification</button> is the amplifier in padlock-based in situ sequencing and in STARmap<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup>. It needs a polymerase to reach the circle, which in thick tissue is a matter of diffusion and time <span class="tag general">general knowledge</span>.</p>
+<h3 id="other-designs">Other designs</h3>
+<p>SABER first makes long single-stranded tails on FISH probes, repeats of a short sequence, to which many short fluorescent strands bind. The authors reported 5- to 450-fold amplification in fixed cells and tissues<sup class="cite"><a href="#ref-kishi2019" aria-label="Reference 8">8</a></sup>. ClampFISH locks probes around their target using &quot;click&quot; chemistry and repeats rounds of binding, reporting more than 400-fold gain<sup class="cite"><a href="#ref-rouhanifard2018" aria-label="Reference 9">9</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Scheme</th>
+<th>Enzyme at the amplification step</th>
+<th>Where specificity comes from</th>
+<th>Product</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HCR (third generation)<sup class="cite"><a href="#ref-choi2018hcr" aria-label="Reference 4">4</a></sup></td>
+<td>None</td>
+<td>Two probes must jointly form the initiator</td>
+<td>Linear polymer</td>
+</tr>
+<tr>
+<td>Branched DNA<sup class="cite"><a href="#ref-wang2012rnascope" aria-label="Reference 6">6</a></sup></td>
+<td>None for building the tree <span class="tag general">general knowledge</span></td>
+<td>Paired probes <span class="tag general">general knowledge</span></td>
+<td>Branched assembly</td>
+</tr>
+<tr>
+<td>RCA with padlocks<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup></td>
+<td>Ligase, then polymerase</td>
+<td>Ligation; in STARmap also a second probe</td>
+<td>Repeated single strand</td>
+</tr>
+<tr>
+<td>SABER<sup class="cite"><a href="#ref-kishi2019" aria-label="Reference 8">8</a></sup></td>
+<td>Tails are made beforehand <span class="tag general">general knowledge</span></td>
+<td>Probe binding</td>
+<td>Long tail with many dyes</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fold figures come from different experiments with different baselines and cannot be compared with each other. A brighter spot also takes up more room, which worsens <button type="button" class="term" data-def="Spots so close together that the microscope cannot separate them.">optical crowding</button> (<a href="15-in-situ-sequencing.html">chapter 15</a>).</p>
+<h2 id="making-room-expansion-microscopy">Making room: expansion microscopy</h2>
+<p><button type="button" class="term" data-def="Embedding a sample in a gel that swells, which physically moves molecules apart.">Expansion microscopy</button> (ExM) does not improve the microscope. It enlarges the sample. A swellable polymer is formed throughout the specimen, labels are chemically tied to it, the tissue is digested so it can stretch, and water makes the gel swell. Points closer than the <button type="button" class="term" data-def="The smallest separation a light microscope can resolve, a few hundred nanometres for visible light.">diffraction limit</button> move far enough apart to be resolved. The first paper reached an apparent lateral resolution of about 70 nm in cultured cells and brain tissue<sup class="cite"><a href="#ref-chen2015exm" aria-label="Reference 10">10</a></sup>.</p>
+<p>For RNA, the molecules themselves must be anchored. ExFISH did this with a small linker and found no loss of transcript detectability for seven mRNAs checked in cultured cells before and after expansion; for very abundant ones, more molecules were counted afterwards because merged spots separated. The linear expansion factor was about 3.3, a little lower than the roughly 4 of the protein protocol, because the salt needed for probe binding limits swelling. In mouse brain, using two differently coloured probe sets on the same transcript, the authors estimated detection efficiency of roughly 70 to 80%<sup class="cite"><a href="#ref-chen2016exfish" aria-label="Reference 1">1</a></sup>.</p>
+<p>Expansion also helps combinatorial methods: a 2.3-fold expansion raised MERFISH detection of an abundant library from about a fifth of the smFISH count to about all of it<sup class="cite"><a href="#ref-wang2018" aria-label="Reference 11">11</a></sup>.</p>
+<div class="stagebox hero" data-scene="expansion" data-label="A specimen swelling inside a gel so that two close molecules move far enough apart to be resolved">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Illustration, not to scale. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">How expansion separates molecules that the lens could not.</p>
+</div>
+<h3 id="worked-numbers">Worked numbers</h3>
+<p>These are simple calculations with an assumed lens resolution of 300 nm. <span class="tag teach">teaching example</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Linear expansion</th>
+<th>Effective resolution in original units</th>
+<th>Area to image</th>
+<th>Volume to image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>300 nm</td>
+<td>1 times</td>
+<td>1 times</td>
+</tr>
+<tr>
+<td>2</td>
+<td>300 / 2 = 150 nm</td>
+<td>4 times</td>
+<td>8 times</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td>300 / 3.3 = about 91 nm</td>
+<td>about 11 times</td>
+<td>about 36 times</td>
+</tr>
+<tr>
+<td>4</td>
+<td>300 / 4 = 75 nm</td>
+<td>16 times</td>
+<td>64 times</td>
+</tr>
+</tbody>
+</table></div>
+<p>Resolution improves in step with the expansion factor. Imaging volume grows with its cube. If one round on an unexpanded piece takes 1 hour, the same piece expanded 3.3-fold needs about 36 hours with the same optics. This is why expansion is often paired with fast methods such as <button type="button" class="term" data-def="Illuminating a thin sheet from the side and imaging it at right angles.">light-sheet microscopy</button>. ExFISH imaged a volume of about 575 by 575 by 160 µm in three colours in 3 hours that way<sup class="cite"><a href="#ref-chen2016exfish" aria-label="Reference 1">1</a></sup>.</p>
+<p>Expansion also assumes the swelling is <button type="button" class="term" data-def="The same in every direction.">isotropic</button>. Distortion has to be checked, particularly in tissues that digest unevenly <span class="tag general">general knowledge</span>.</p>
+<h2 id="making-tissue-clear">Making tissue clear</h2>
+<p><button type="button" class="term" data-def="Removing proteins and lipids so tissue becomes transparent and less autofluorescent.">Clearing</button> removes what scatters light, mainly lipids, and often proteins. CLARITY turned intact tissue into a <button type="button" class="term" data-def="A mesh of polymer chains holding a large amount of water.">hydrogel</button>-linked form that is transparent and lets large molecules in, and used it for in situ hybridisation and antibody staining in unsectioned mouse brain<sup class="cite"><a href="#ref-chung2013" aria-label="Reference 12">12</a></sup>. The key idea is to tie the molecules you care about to a mesh first, then wash away the rest. MERFISH uses the same logic on thin sections to lower background<sup class="cite"><a href="#ref-moffitt2016c" aria-label="Reference 13">13</a></sup>.</p>
+<p>Clearing and expansion are different. Clearing changes how light passes through; expansion changes the distances between molecules. Expanded samples are also largely transparent<sup class="cite"><a href="#ref-chen2016exfish" aria-label="Reference 1">1</a></sup>. Both cost something: whatever is not anchored is lost, so protein staining and later reimaging may be limited <span class="tag general">general knowledge</span>.</p>
+<h2 id="thick-tissue-and-3d">Thick tissue and 3D</h2>
+<p>A section 10 µm thick is about one cell deep, so many cells are cut in two and most neighbours above and below are missing <span class="tag general">general knowledge</span>. A thick block keeps them. Two new difficulties appear: reagents must diffuse in and out in every round, and the microscope needs <button type="button" class="term" data-def="Recording light from one focal plane while suppressing light from other depths.">optical sectioning</button>, for example with a <button type="button" class="term" data-def="A microscope that uses pinholes to reject out-of-focus light, giving optical sectioning.">confocal microscope</button> or a light sheet, so that each plane can be told from the next <span class="tag general">general knowledge</span>.</p>
+<p>A quick count shows the scale. A 200 µm block holds <code>200 / 10 = 20</code> times the tissue of a 10 µm section of the same area. At one image plane every 1.5 µm, it needs about <code>200 / 1.5 = 133</code> planes, for each field of view, colour and round. <span class="tag teach">teaching example</span></p>
+<h3 id="four-approaches">Four approaches</h3>
+<p><strong>STARmap.</strong> In situ sequencing inside a cleared hydrogel<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup>. In thick tissue the authors changed strategy: instead of combinatorial barcodes, genes were read one after another, a few per cycle, so that each amplicon did not have to be tracked across rounds. They detected a transcript through 150 µm of tissue, and mapped 28 genes (23 cell type markers and five activity-regulated genes) in more than 30,000 cells of mouse visual cortex. In that volume they saw that inhibitory neurons tended to have a neighbour of their own subtype close by, a pattern they say could only be measured accurately in 3D<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup>.</p>
+<p><strong>Deep-STARmap and Deep-RIBOmap.</strong> These extend STARmap to thousands of transcripts in blocks 60 to 200 µm thick, through scalable probe synthesis, better anchoring of probes in the hydrogel and cross-linking of the cDNA products. The second method measures RNAs being translated<sup class="cite"><a href="#ref-sui2025" aria-label="Reference 14">14</a></sup>. The preprint version describes 1,017 genes in mouse brain sections 150 µm thick and 254 genes in a 60 µm sample of human skin cancer <span class="tag vendor">preprint</span><sup class="cite"><a href="#ref-sui2024preprint" aria-label="Reference 15">15</a></sup>.</p>
+<p><strong>EASI-FISH</strong> (expansion-assisted iterative FISH) combines expansion with repeated rounds of FISH on brain sections 300 µm thick, with an analysis pipeline for the large images. It was used to map dozens of cell types in the lateral hypothalamus and define nine subregions<sup class="cite"><a href="#ref-wang2021easi" aria-label="Reference 16">16</a></sup>.</p>
+<p><strong>3D MERFISH.</strong> This keeps MERFISH barcodes and adds confocal sectioning, deep learning to speed up and clean the imaging, and sample preparation suited to thick pieces. It was demonstrated on mouse brain sections up to 200 µm thick, with high detection efficiency and accuracy reported by its authors<sup class="cite"><a href="#ref-fang2024" aria-label="Reference 17">17</a></sup>.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Gene readout</th>
+<th>Demonstrated thickness</th>
+<th>Genes in the cited demonstration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>STARmap, thick<sup class="cite"><a href="#ref-wang2018starmap" aria-label="Reference 7">7</a></sup></td>
+<td>A few genes per cycle</td>
+<td>150 µm (single transcript test)</td>
+<td>28 in the large volume</td>
+</tr>
+<tr>
+<td>Deep-STARmap<sup class="cite"><a href="#ref-sui2025" aria-label="Reference 14">14</a></sup></td>
+<td>Combinatorial in situ sequencing <span class="tag general">general knowledge</span></td>
+<td>60 to 200 µm</td>
+<td>Thousands (abstract); 1,017 in the preprint<sup class="cite"><a href="#ref-sui2024preprint" aria-label="Reference 15">15</a></sup></td>
+</tr>
+<tr>
+<td>EASI-FISH<sup class="cite"><a href="#ref-wang2021easi" aria-label="Reference 16">16</a></sup></td>
+<td>Iterative FISH with expansion</td>
+<td>300 µm</td>
+<td>Not stated in the abstract</td>
+</tr>
+<tr>
+<td>3D MERFISH<sup class="cite"><a href="#ref-fang2024" aria-label="Reference 17">17</a></sup></td>
+<td>Error-robust barcodes</td>
+<td>Up to 200 µm</td>
+<td>Not stated in the abstract</td>
+</tr>
+</tbody>
+</table></div>
+<p>This table is not a ranking. The studies used different tissues, panels and checks, and none compared all four.</p>
+<p>A commercial 3D instrument also appeared in 2026: Stellaromics announced Pyxa in February 2026 for intact tissue up to 100 µm thick (company press release, accessed 25 November 2026) <span class="tag vendor">vendor claim</span><sup class="cite"><a href="#ref-stellaromics2026" aria-label="Reference 18">18</a></sup>. <a href="17-commercial-imaging.html">Chapter 17</a> covers commercial platforms.</p>
+<h3 id="real-3d-and-stacked-2d">Real 3D and stacked 2D</h3>
+<p>Two things get called 3D. One is an intact block imaged through its depth, as above. The other is a series of thin sections, each measured separately and then aligned by software; the whole mouse brain map shown in <a href="14-merfish.html">chapter 14</a> is of this kind. The first keeps true neighbourhoods within the block. The second can cover a whole organ but has gaps, and positions across sections depend on registration <span class="tag general">general knowledge</span>.</p>
+<details class="deeper"><summary>Go deeper: why depth hurts each round differently</summary>
+<p>In a cyclic method every round needs probes to enter, bind, be washed out and be removed. Diffusion time rises roughly with the square of distance, so a block twice as thick may need about four times as long for a small molecule to reach its middle <span class="tag general">general knowledge</span>. Large reagents such as enzymes move more slowly. If a round is incomplete in deep layers, genes read in that round look rarer at depth. A useful check is to plot detected molecules against depth for each round and each gene, and to compare with the same genes in thin sections from neighbouring tissue.</p>
+</details>
+<h2 id="questions-to-ask-of-a-3d-study">Questions to ask of a 3D study</h2>
+<ol>
+<li>Was detection measured at the bottom of the block as well as the surface?</li>
+<li>Is depth an intact volume or a stack of sections?</li>
+<li>If the sample was expanded, how was distortion checked, and are distances reported before or after expansion?</li>
+<li>How were cells outlined in 3D?</li>
+<li>How many animals or donors, as distinct from how many cells?</li>
+</ol>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;Amplification increases sensitivity.&quot;</strong> It makes captured molecules easier to see. It cannot add molecules the first probe missed.</li>
+<li><strong>&quot;Expansion microscopy is a new microscope.&quot;</strong> It is a sample preparation; the optics stay the same.</li>
+<li><strong>&quot;Cleared means expanded.&quot;</strong> A sample can be cleared without growing.</li>
+<li><strong>&quot;A fold-amplification number tells me which is brighter.&quot;</strong> Only if both were measured against the same baseline in the same sample.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. Why does HCR need no enzyme?</summary>
+<p>The hairpins store energy in their folded form. Each opening exposes the sequence that opens the next, so the chain assembles by pairing alone.</p>
+</details>
+<details class="answer"><summary>2. Why require two probes to start an amplifier?</summary>
+<p>A single probe stuck in the wrong place then gives no amplified signal, because the chance of both landing side by side by accident is much lower.</p>
+</details>
+<details class="answer"><summary>3. A sample is expanded 4-fold in each direction. How much more volume is there?</summary>
+<p><code>4 x 4 x 4 = 64</code> times.</p>
+</details>
+<details class="answer"><summary>4. Why did thick-tissue STARmap read genes a few at a time?</summary>
+<p>It avoided having to follow each amplicon across many combinatorial rounds, so large volumes could be imaged without oversampling every spot. The cost is that gene number grows only in step with the number of cycles.</p>
+</details>
+<details class="answer"><summary>5. Name one thing a stack of thin sections cannot give that an intact block can.</summary>
+<p>Unbroken neighbourhoods through depth: in a stack, cells are cut and the alignment between sections is estimated.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>HCR, RNAscope, SABER, clampFISH, ExM, CLARITY, EASI-FISH, 3D MERFISH and the journal version of Deep-STARmap were checked at abstract level only.</li>
+<li>The internal design of branched DNA amplification is described from general knowledge.</li>
+<li>The preprint figures for Deep-STARmap may differ from the journal version.</li>
+<li>The Pyxa statement is a company claim; no independent test was found or looked for in detail.</li>
+<li>Protein-focused expansion and clearing methods are not covered.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-chen2016exfish">Chen F, Wassie AT, Cote AJ, Sinha A, Alon S, Asano S, et al., Boyden ES (2016). Nanoscale imaging of RNA with expansion microscopy. <i>Nature Methods 13:679</i>. <a href="https://doi.org/10.1038/nmeth.3899">10.1038/nmeth.3899</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text.</span></li>
+<li id="ref-dirks2004">Dirks RM, Pierce NA (2004). Triggered amplification by hybridization chain reaction. <i>PNAS 101:15275</i>. <a href="https://doi.org/10.1073/pnas.0407024101">10.1073/pnas.0407024101</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-choi2010">Choi HMT, Chang JY, Trinh LA, Padilla JE, Fraser SE, Pierce NA (2010). Programmable in situ amplification for multiplexed imaging of mRNA expression. <i>Nature Biotechnology 28:1208</i>. <a href="https://doi.org/10.1038/nbt.1692">10.1038/nbt.1692</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-choi2018hcr">Choi HMT, Schwarzkopf M, Fornace ME, Acharya A, Artavanis G, Stegmaier J, Cunha A, Pierce NA (2018). Third-generation in situ hybridization chain reaction: multiplexed, quantitative, sensitive, versatile, robust. <i>Development 145:dev165753</i>. <a href="https://doi.org/10.1242/dev.165753">10.1242/dev.165753</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-shah2016hcr">Shah S, Lubeck E, Schwarzkopf M, et al., Cai L (2016). Single-molecule RNA detection at depth by hybridization chain reaction and tissue hydrogel embedding and clearing. <i>Development 143:2862</i>. <a href="https://doi.org/10.1242/dev.138560">10.1242/dev.138560</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-wang2012rnascope">Wang F, Flanagan J, Su N, Wang LC, Bui S, Nielson A, Wu X, Vo HT, Ma XJ, Luo Y (2012). RNAscope: a novel in situ RNA analysis platform for formalin-fixed, paraffin-embedded tissues. <i>Journal of Molecular Diagnostics 14:22</i>. <a href="https://doi.org/10.1016/j.jmoldx.2011.08.002">10.1016/j.jmoldx.2011.08.002</a><span class="how">Peer-reviewed. PubMed abstract only. Authors include company staff.</span></li>
+<li id="ref-wang2018starmap">Wang X, Allen WE, Wright MA, Sylwestrak EL, Samusik N, Vesuna S, et al., Deisseroth K (2018). Three-dimensional intact-tissue sequencing of single-cell transcriptional states. <i>Science 361:eaat5691</i>. <a href="https://doi.org/10.1126/science.aat5691">10.1126/science.aat5691</a><span class="how">Peer-reviewed. Checked against the PubMed Central full text; supplement not retrieved.</span></li>
+<li id="ref-kishi2019">Kishi JY, Lapan SW, Beliveau BJ, West ER, Zhu A, Sasaki HM, Saka SK, Wang Y, Cepko CL, Yin P (2019). SABER amplifies FISH: enhanced multiplexed imaging of RNA and DNA in cells and tissues. <i>Nature Methods 16:533</i>. <a href="https://doi.org/10.1038/s41592-019-0404-0">10.1038/s41592-019-0404-0</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-rouhanifard2018">Rouhanifard SH, Mellis IA, Dunagin M, Bayatpour S, Jiang CL, Dardani I, et al., Raj A (2018). ClampFISH detects individual nucleic acid molecules using click chemistry-based amplification. <i>Nature Biotechnology (online 12 November 2018)</i>. <a href="https://doi.org/10.1038/nbt.4286">10.1038/nbt.4286</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-chen2015exm">Chen F, Tillberg PW, Boyden ES (2015). Optical imaging. Expansion microscopy. <i>Science 347:543</i>. <a href="https://doi.org/10.1126/science.1260088">10.1126/science.1260088</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-wang2018">Wang G, Moffitt JR, Zhuang X (2018). Multiplexed imaging of high-density libraries of RNAs with MERFISH and expansion microscopy. <i>Scientific Reports 8:4847</i>. <a href="https://doi.org/10.1038/s41598-018-22297-7">10.1038/s41598-018-22297-7</a><span class="how">Peer-reviewed. Numbers checked against the full text.</span></li>
+<li id="ref-chung2013">Chung K, Wallace J, Kim SY, Kalyanasundaram S, Andalman AS, Davidson TJ, et al., Deisseroth K (2013). Structural and molecular interrogation of intact biological systems. <i>Nature 497:332</i>. <a href="https://doi.org/10.1038/nature12107">10.1038/nature12107</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-moffitt2016c">Moffitt JR, Hao J, Bambah-Mukku D, Lu T, Dulac C, Zhuang X (2016). High-performance multiplexed FISH in culture and tissue with matrix imprinting and clearing. <i>PNAS 113:14456</i>. <a href="https://doi.org/10.1073/pnas.1617699113">10.1073/pnas.1617699113</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-sui2025">Sui X, Lo JA, Luo S, He Y, Tang Z, Lin Z, et al., Wang X (2025). Scalable spatial single-cell transcriptomics and translatomics in 3D thick tissue blocks. <i>Nature Methods 22:2574</i>. <a href="https://doi.org/10.1038/s41592-025-02867-0">10.1038/s41592-025-02867-0</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-sui2024preprint">Sui X, Lo JA, Luo S, He Y, Tang Z, Lin Z, et al., Wang X (2024). Scalable spatial single-cell transcriptomics and translatomics in 3D thick tissue blocks (preprint). <i>bioRxiv</i>. <a href="https://doi.org/10.1101/2024.08.05.606553">10.1101/2024.08.05.606553</a><span class="how">Preprint, not peer reviewed in this form. Selected passages of the PubMed Central full text.</span></li>
+<li id="ref-wang2021easi">Wang Y, Eddison M, Fleishman G, Weigert M, Xu S, Wang T, et al., Sternson SM, Tillberg PW (2021). EASI-FISH for thick tissue defines lateral hypothalamus spatio-molecular organization. <i>Cell 184:6361</i>. <a href="https://doi.org/10.1016/j.cell.2021.11.024">10.1016/j.cell.2021.11.024</a><span class="how">Peer-reviewed. PubMed abstract only.</span></li>
+<li id="ref-fang2024">Fang R, Halpern A, Rahman MM, et al., Zhuang X (2024). Three-dimensional single-cell transcriptome imaging of thick tissues. <i>eLife 12:RP90029</i>. <a href="https://doi.org/10.7554/eLife.90029">10.7554/eLife.90029</a><span class="how">Peer-reviewed. Numbers checked against the full text.</span></li>
+<li id="ref-stellaromics2026">Stellaromics (2026). Stellaromics launches Pyxa at AGBT, the first commercial platform for 3D spatial multi-omics in intact tissue. <i>PR Newswire press release, 19 February 2026</i>. <a href="https://www.prnewswire.com/news-releases/stellaromics-launches-pyxa-at-agbt-the-first-commercial-platform-for-3d-spatial-multi-omics-in-intact-tissue-302692218.html">https://www.prnewswire.com/news-releases/stellaromics-launches-pyxa-at-agbt-the-first-commercial-platform-for-3d-spatial-multi-omics-in-intact-tissue-302692218.html</a><span class="how">Vendor press release. Accessed 25 November 2026.</span></li>
+</ol>
+
+<div class="pager"><a href="15-in-situ-sequencing.html">Previous: 15. In situ sequencing</a><a href="17-commercial-imaging.html">Next: 17. Commercial in situ platforms</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

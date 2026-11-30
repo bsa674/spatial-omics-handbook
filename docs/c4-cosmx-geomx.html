@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>CosMx and GeoMx · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li aria-current="page"><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>CosMx and GeoMx</h1>
+<p class="lede">Bruker Spatial Biology sells two quite different instruments that came from NanoString. CosMx images molecules cell by cell. GeoMx collects and counts tags from regions you choose.</p>
+<p class="meta">Chapter C4. Reading time about 8 minutes. Helpful first: <a href="17-commercial-imaging.html">commercial imaging platforms</a> or <a href="20-roi-methods.html">region-of-interest methods</a>.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 170" role="img">
+<title>GeoMx workflow: stain, choose regions, release tags with light, collect, count</title>
+<rect x="20" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#ff6bd0" stroke-width="2"/>
+<text x="92" y="80" font-size="14" fill="currentColor" text-anchor="middle">stain the</text>
+<text x="92" y="100" font-size="14" fill="currentColor" text-anchor="middle">section</text>
+<path d="M169 85 H195 M187 79 L195 85 L187 91" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<rect x="199" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#ff6bd0" stroke-width="2"/>
+<text x="271" y="80" font-size="14" fill="currentColor" text-anchor="middle">draw a</text>
+<text x="271" y="100" font-size="14" fill="currentColor" text-anchor="middle">region</text>
+<path d="M348 85 H374 M366 79 L374 85 L366 91" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<rect x="378" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#ff6bd0" stroke-width="2"/>
+<text x="450" y="80" font-size="14" fill="currentColor" text-anchor="middle">light releases</text>
+<text x="450" y="100" font-size="14" fill="currentColor" text-anchor="middle">the tags</text>
+<path d="M526 85 H552 M544 79 L552 85 L544 91" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<rect x="556" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#ff6bd0" stroke-width="2"/>
+<text x="629" y="80" font-size="14" fill="currentColor" text-anchor="middle">collect</text>
+<text x="629" y="100" font-size="14" fill="currentColor" text-anchor="middle">them</text>
+<path d="M705 85 H731 M723 79 L731 85 L723 91" stroke="#93a0b3" stroke-width="2" fill="none"/>
+<rect x="735" y="40" width="145" height="90" rx="8" fill="#121822" stroke="#ff6bd0" stroke-width="2"/>
+<text x="808" y="80" font-size="14" fill="currentColor" text-anchor="middle">count by</text>
+<text x="808" y="100" font-size="14" fill="currentColor" text-anchor="middle">sequencing</text>
+</svg>
+<figcaption>The GeoMx cycle, repeated region by region. CosMx instead images the whole field molecule by molecule.</figcaption>
+</figure>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Say how CosMx and GeoMx differ in what one data point is.</li>
+<li>Choose between them for a given question.</li>
+<li>Read the company specifications and the published evidence.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag vendor">vendor claim</span> marks company statements, read on 25 November 2026. <span class="tag general">general knowledge</span> marks background not checked against a source here. Products change quickly: treat every specification as a snapshot.</p>
+<h2 id="cosmx-molecules-in-cells">CosMx: molecules in cells</h2>
+<p>CosMx identifies RNAs by cycles of hybridisation with fluorescent barcodes and outlines cells using antibody stains. The company's first paper reported 980 RNAs and 108 proteins in FFPE tissue<sup class="cite"><a href="#ref-he2022" aria-label="Reference 1">1</a></sup>.</p>
+<p>The current product page states<sup class="cite"><a href="#ref-cosmxpage" aria-label="Reference 2">2</a></sup> <span class="tag vendor">vendor claim</span>:</p>
+<ul>
+<li>more than 19,000 RNA targets, and targeted assays of up to 6,000;</li>
+<li>up to 64 proteins, which it says can be read with the RNA on the same FFPE section;</li>
+<li>FFPE, fresh frozen, organoids and cultured cells;</li>
+<li>a mouse whole-transcriptome assay now shipping.</li>
+</ul>
+<h3 id="published-comparisons">Published comparisons</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Finding about CosMx</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colon, liver and ovarian tumours<sup class="cite"><a href="#ref-ren2025" aria-label="Reference 3">3</a></sup></td>
+<td>The 6,175-gene panel agreed less with protein imaging on neighbouring sections than Xenium 5K did</td>
+</tr>
+<tr>
+<td>Inflammatory bowel disease, FFPE intestine<sup class="cite"><a href="#ref-li2026ibd" aria-label="Reference 4">4</a></sup></td>
+<td>Tended to detect more efficiently than Xenium on commercial panels, and stayed stable across fixation and sectioning variation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two point in different directions on different measures and tissues. Neither is a general ranking.</p>
+<h2 id="geomx-regions-you-choose">GeoMx: regions you choose</h2>
+<p><button type="button" class="term" data-def="A method that frees DNA tags from antibodies or probes by shining light on chosen areas, then counts the tags.">Digital Spatial Profiling</button> joins each antibody or RNA probe to a DNA tag by a link that light breaks. You draw a region on a stained section; ultraviolet light releases the tags there; they are collected and counted. <span class="tag general">general knowledge</span></p>
+<p>The first paper, from the company, used it on FFPE tissue<sup class="cite"><a href="#ref-merritt2020" aria-label="Reference 5">5</a></sup>:</p>
+<ul>
+<li>regions covering 1 to about 5,000 cells;</li>
+<li>up to 44 proteins and 96 genes read with a barcode counter, or 1,412 genes by sequencing;</li>
+<li>RNA detection feasible down to about 600 transcripts in a region.</li>
+</ul>
+<p>A later company paper extended the probes to the protein-coding genes of human and mouse, reporting robust detection down to about 100 transcripts per region in cell line tests<sup class="cite"><a href="#ref-zimmerman2022" aria-label="Reference 6">6</a></sup>.</p>
+<p>The current product page states<sup class="cite"><a href="#ref-geomxpage" aria-label="Reference 7">7</a></sup> <span class="tag vendor">vendor claim</span>: whole-transcriptome RNA assays; FFPE and fresh frozen; readout by sequencing or the nCounter instrument; resolution that is &quot;multicellular&quot; for RNA and &quot;single-cell&quot; for protein. The same page gives protein capacity both as &quot;96+&quot; and as &quot;up to 1200&quot;, so ask which applies to the panel you want.</p>
+<h2 id="side-by-side">Side by side</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>CosMx</th>
+<th>GeoMx</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One data point</td>
+<td>A molecule, then a cell</td>
+<td>A region you drew</td>
+</tr>
+<tr>
+<td>Position</td>
+<td>Imaged</td>
+<td>Known because you chose it</td>
+</tr>
+<tr>
+<td>Read by</td>
+<td>The instrument's own imaging</td>
+<td>Sequencing or nCounter</td>
+</tr>
+<tr>
+<td>Good for</td>
+<td>Which cells are where</td>
+<td>Comparing defined regions across many samples</td>
+</tr>
+<tr>
+<td>Main risk</td>
+<td>Segmentation and background</td>
+<td>Mixed cells; unchosen areas unseen</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last two rows are general guidance. <span class="tag general">general knowledge</span></p>
+<h2 id="worked-numbers-region-size-and-cell-number">Worked numbers: region size and cell number</h2>
+<p>A circular region 200 µm across has an area of about 31,400 µm². If each cell takes about 100 µm² of the section <span class="tag teach">teaching example</span>, that is about 310 cells. A 50 µm region holds about 20, so a rare transcript is far more likely to be missed.</p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>GeoMx is not a single-cell method for RNA.</strong></li>
+<li><strong>Light-selected is not cell-pure.</strong> Cells overlap in a section.</li>
+<li><strong>&quot;More than 19,000 targets&quot; describes breadth, not sensitivity.</strong></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>1. You want to compare tumour centre with tumour edge in 60 patients. Which instrument is the natural first thought, and why?</summary>
+<p>GeoMx: you can pick the same two kinds of region in every sample. The cost is that you learn nothing about single cells.</p>
+</details>
+<details class="answer"><summary>2. Two studies disagree about CosMx and Xenium. What do you compare before choosing?</summary>
+<p>Tissue, preservation, panel, software versions and the metric. Then run a pilot on your own blocks.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>Vendor statements were not tested.</li>
+<li>Capture area, throughput, run time and price were not stated on the pages read.</li>
+<li>Other Bruker spatial products are not covered.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-he2022">He S, Bhatt R, Brown C, et al., Beechem JM (2022). High-plex imaging of RNA and proteins at subcellular resolution in fixed tissue by spatial molecular imaging. <i>Nature Biotechnology 40:1794</i>. <a href="https://doi.org/10.1038/s41587-022-01483-z">10.1038/s41587-022-01483-z</a><span class="how">Peer-reviewed. Written mainly by NanoString staff. PubMed abstract only.</span></li>
+<li id="ref-cosmxpage">Bruker Spatial Biology (2026). CosMx Spatial Molecular Imager (product page). <i>Company website</i>. <a href="https://brukerspatialbiology.com/products/cosmx-spatial-molecular-imager/">https://brukerspatialbiology.com/products/cosmx-spatial-molecular-imager/</a><span class="how">Vendor page. Accessed 25 November 2026.</span></li>
+<li id="ref-ren2025">Ren P, Zhang R, Wang Y, et al., Zeng Z (2025). Systematic benchmarking of high-throughput subcellular spatial transcriptomics platforms across human tumors. <i>Nature Communications 16:9232</i>. <a href="https://doi.org/10.1038/s41467-025-64292-3">10.1038/s41467-025-64292-3</a><span class="how">Peer-reviewed. Abstract checked; sample preparation, negative control and diffusion statements checked in the full text.</span></li>
+<li id="ref-li2026ibd">Li Y, Wei C, Yang W, et al., Dulai PS (2026). Spatial transcriptomics atlas of inflammatory bowel disease to guide implementation in research consortiums and clinical trials. <i>Nature Communications 17 (online 2026)</i>. <a href="https://doi.org/10.1038/s41467-026-72482-w">10.1038/s41467-026-72482-w</a><span class="how">Peer-reviewed. Platform comparison results, discussion and competing interests checked in the full text.</span></li>
+<li id="ref-merritt2020">Merritt CR, Ong GT, Church SE, et al., Beechem JM (2020). Multiplex digital spatial profiling of proteins and RNA in fixed tissue. <i>Nature Biotechnology 38:586</i>. <a href="https://doi.org/10.1038/s41587-020-0472-9">10.1038/s41587-020-0472-9</a><span class="how">Peer-reviewed. Checked against the PubMed abstract. Most authors are at the company selling the method.</span></li>
+<li id="ref-zimmerman2022">Zimmerman SM, Fropf R, Kulasekara BR, et al., Beechem JM (2022). Spatially resolved whole transcriptome profiling in human and mouse tissue using Digital Spatial Profiling. <i>Genome Research 32:1892</i>. <a href="https://doi.org/10.1101/gr.276206.121">10.1101/gr.276206.121</a><span class="how">Peer-reviewed. Company authors. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+<li id="ref-geomxpage">Bruker Spatial Biology (2026). GeoMx Digital Spatial Profiler (product page). <i>Company website</i>. <a href="https://brukerspatialbiology.com/products/geomx-digital-spatial-profiler/">https://brukerspatialbiology.com/products/geomx-digital-spatial-profiler/</a><span class="how">Vendor page, read through an automated fetch tool. Accessed 25 November 2026.</span></li>
+</ol>
+
+<div class="pager"><a href="c3-atera.html">Previous: C3. Atera</a><a href="c5-more-platforms.html">Next: C5. More platforms and newcomers</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

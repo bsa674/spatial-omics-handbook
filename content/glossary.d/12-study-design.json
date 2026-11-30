@@ -1,0 +1,22 @@
+{
+ "tissue microarray": "A single block holding many small cores of tissue from different specimens.",
+ "t cell": "A type of white blood cell of the adaptive immune system.",
+ "replicate": "A repeated measurement of the same kind.",
+ "biological replicate": "A measurement from a different independent individual or specimen, showing how much individuals differ.",
+ "technical replicate": "A repeated measurement of the same biological material, showing how much the method varies.",
+ "experimental unit": "The smallest thing that independently receives the condition being studied.",
+ "pseudoreplication": "Treating measurements that are not independent as if they were independent.",
+ "pseudobulk": "Adding up counts from many cells of one individual, so that each individual gives one profile.",
+ "mixed model": "A statistical model with terms for both the effects of interest and the grouping of observations, such as by individual.",
+ "spatial autocorrelation": "The tendency of nearby places to have similar (or systematically different) values.",
+ "intraclass correlation": "A number describing how alike observations from the same group are, compared with observations from different groups.",
+ "field of view": "The area the microscope captures in one image.",
+ "selection bias": "A distortion caused by how samples or regions were chosen.",
+ "batch effect": "A difference between measurements caused by how they were processed, such as day or reagent lot.",
+ "confounding": "Two factors changing together so that their effects cannot be told apart.",
+ "randomisation": "Assigning samples to slides, positions or order by chance.",
+ "blocking": "Arranging each batch to contain all the groups being compared.",
+ "covariate": "A recorded variable, such as age or delay time, included in an analysis to account for its effect.",
+ "control": "A sample or probe with a known expected result, used to detect failure or provide a comparison.",
+ "statistical power": "The probability that a study detects an effect of a given size when the effect is real."
+}

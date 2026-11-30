@@ -1,0 +1,170 @@
+{
+ "chen2022mosta": {
+  "authors": "Chen A, Liao S, Cheng M, et al., Wang J",
+  "year": 2022,
+  "title": "Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays",
+  "venue": "Cell 185:1777",
+  "doi": "10.1016/j.cell.2022.04.003",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "edgar2002": {
+  "authors": "Edgar R, Domrachev M, Lash AE",
+  "year": 2002,
+  "title": "Gene Expression Omnibus: NCBI gene expression and hybridization array data repository",
+  "venue": "Nucleic Acids Research 30:207",
+  "doi": "10.1093/nar/30.1.207",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "hubmap2019": {
+  "authors": "HuBMAP Consortium",
+  "year": 2019,
+  "title": "The human body at cellular resolution: the NIH Human Biomolecular Atlas Program",
+  "venue": "Nature 574:187",
+  "doi": "10.1038/s41586-019-1629-x",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "lake2023": {
+  "authors": "Lake BB, Menon R, Winfree S, et al., Jain S",
+  "year": 2023,
+  "title": "An atlas of healthy and injured cell states and niches in the human kidney",
+  "venue": "Nature 619:585",
+  "doi": "10.1038/s41586-023-05769-3",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "maynard2021": {
+  "authors": "Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE",
+  "year": 2021,
+  "title": "Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex",
+  "venue": "Nature Neuroscience 24:425",
+  "doi": "10.1038/s41593-020-00787-0",
+  "how": "Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text."
+ },
+ "moffitt2018": {
+  "authors": "Moffitt JR, Bambah-Mukku D, Eichhorn SW, et al., Zhuang X",
+  "year": 2018,
+  "title": "Molecular, spatial, and functional single-cell profiling of the hypothalamic preoptic region",
+  "venue": "Science 362:eaau5324",
+  "doi": "10.1126/science.aau5324",
+  "how": "Peer-reviewed. Checked against the main text; supplement not retrieved."
+ },
+ "moses2022": {
+  "authors": "Moses L, Pachter L",
+  "year": 2022,
+  "title": "Museum of spatial transcriptomics",
+  "venue": "Nature Methods 19:534",
+  "doi": "10.1038/s41592-022-01409-2",
+  "how": "Peer-reviewed review. Checked against the PubMed record and abstract."
+ },
+ "nagy2020": {
+  "authors": "Nagy C, Maitra M, Tanti A, et al., Turecki G",
+  "year": 2020,
+  "title": "Single-nucleus transcriptomics of the prefrontal cortex in major depressive disorder implicates oligodendrocyte precursor cells and excitatory neurons",
+  "venue": "Nature Neuroscience 23:771",
+  "doi": "10.1038/s41593-020-0621-y",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "palmer2017": {
+  "authors": "Palmer A, Phapale P, Chernyavsky I, Lavigne R, Fay D, Tarasov A, et al.",
+  "year": 2017,
+  "title": "FDR-controlled metabolite annotation for high-resolution imaging mass spectrometry",
+  "venue": "Nature Methods 14:57",
+  "doi": "10.1038/nmeth.4072",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "pardo2022": {
+  "authors": "Pardo B, Spangler A, Weber LM, et al., Collado-Torres L",
+  "year": 2022,
+  "title": "spatialLIBD: an R/Bioconductor package to visualize spatially-resolved transcriptomics data",
+  "venue": "BMC Genomics 23:434",
+  "doi": "10.1186/s12864-022-08601-w",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "regev2017": {
+  "authors": "Regev A, Teichmann SA, Lander ES, et al., Human Cell Atlas Meeting Participants",
+  "year": 2017,
+  "title": "The Human Cell Atlas",
+  "venue": "eLife 6:e27041",
+  "doi": "10.7554/eLife.27041",
+  "how": "Published position article. Checked against the PubMed abstract."
+ },
+ "rozenblatt2020": {
+  "authors": "Rozenblatt-Rosen O, Regev A, Oberdoerffer P, et al., Human Tumor Atlas Network",
+  "year": 2020,
+  "title": "The Human Tumor Atlas Network: charting tumor transitions across space and time at single-cell resolution",
+  "venue": "Cell 181:236",
+  "doi": "10.1016/j.cell.2020.03.053",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "sarkans2018": {
+  "authors": "Sarkans U, Gostev M, Athar A, et al.",
+  "year": 2018,
+  "title": "The BioStudies database: one stop shop for all data supporting a life sciences study",
+  "venue": "Nucleic Acids Research 46:D1266",
+  "doi": "10.1093/nar/gkx965",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "uhlen2015": {
+  "authors": "Uhlén M, Fagerberg L, Hallström BM, et al., Pontén F",
+  "year": 2015,
+  "title": "Tissue-based map of the human proteome",
+  "venue": "Science 347:1260419",
+  "doi": "10.1126/science.1260419",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "wang2020ccf": {
+  "authors": "Wang Q, Ding SL, Li Y, et al., Ng L",
+  "year": 2020,
+  "title": "The Allen Mouse Brain Common Coordinate Framework: a 3D reference atlas",
+  "venue": "Cell 181:936",
+  "doi": "10.1016/j.cell.2020.04.007",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "wilkinson2016": {
+  "authors": "Wilkinson MD, Dumontier M, Aalbersberg IJ, Appleton G, Axton M, Baak A, et al.",
+  "year": 2016,
+  "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+  "venue": "Scientific Data 3:160018",
+  "doi": "10.1038/sdata.2016.18",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "williams2017idr": {
+  "authors": "Williams E, Moore J, Li SW, et al., Swedlow JR",
+  "year": 2017,
+  "title": "The Image Data Resource: a bioimage data integration and publication platform",
+  "venue": "Nature Methods 14:775",
+  "doi": "10.1038/nmeth.4326",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "xu2024stomics": {
+  "authors": "Xu Z, Wang W, Yang T, et al., Wei X",
+  "year": 2024,
+  "title": "STOmicsDB: a comprehensive database for spatial transcriptomics data sharing, analysis and visualization",
+  "venue": "Nucleic Acids Research 52:D1053",
+  "doi": "10.1093/nar/gkad933",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "yao2023": {
+  "authors": "Yao Z, van Velthoven CTJ, Kunst M, et al., Zeng H",
+  "year": 2023,
+  "title": "A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain",
+  "venue": "Nature 624:317",
+  "doi": "10.1038/s41586-023-06812-z",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "yuan2023sodb": {
+  "authors": "Yuan Z, Pan W, Zhao X, et al., Yao J",
+  "year": 2023,
+  "title": "SODB facilitates comprehensive exploration of spatial omics data",
+  "venue": "Nature Methods 20:387",
+  "doi": "10.1038/s41592-023-01773-7",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "zhang2023": {
+  "authors": "Zhang M, Pan X, Jung W, Halpern AR, Eichhorn SW, Lei Z, et al., Zhuang X",
+  "year": 2023,
+  "title": "Molecularly defined and spatially resolved cell atlas of the whole mouse brain",
+  "venue": "Nature 624:343",
+  "doi": "10.1038/s41586-023-06808-9",
+  "how": "Peer-reviewed. Numbers checked against the full text. Data used under CC BY 4.0."
+ }
+}

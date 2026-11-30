@@ -1,0 +1,8 @@
+{
+ "dna microscopy": "Inferring where molecules were from how often their DNA tags became joined, without optics.",
+ "slide-tags": "A method that releases bead-borne spatial barcodes into a tissue section so that nuclei carry an address into single-nucleus sequencing.",
+ "optimal transport": "Mathematics for finding the least costly way to match one distribution of things to another.",
+ "diffusion": "Spreading of molecules away from where they came from before they are captured.",
+ "spatial barcode": "A known DNA sequence that stands for a position in the sample.",
+ "in situ hybridization": "Finding a chosen sequence inside fixed cells or tissue by letting a labelled complementary strand pair with it."
+}

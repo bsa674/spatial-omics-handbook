@@ -1,0 +1,20 @@
+{
+ "autolysis": "The digestion of a tissue by its own enzymes after it loses its blood supply.",
+ "rnase": "An enzyme that cuts RNA; such enzymes are common and hard to destroy.",
+ "ischaemia": "Loss of blood supply; in handling, the time a tissue spends without it before preservation.",
+ "oct": "Optimal cutting temperature compound: a water-soluble medium that supports tissue while it is frozen and cut.",
+ "ice crystal": "A crystal of frozen water; large ones formed by slow freezing damage cells.",
+ "formalin": "A solution of formaldehyde in water, used to preserve tissue.",
+ "crosslink": "A chemical bridge joining two molecules or two parts of one molecule.",
+ "fixation": "Chemical or physical treatment that stops decay and holds tissue structure in place.",
+ "microtome": "An instrument that cuts very thin slices from a block of tissue.",
+ "cryostat": "A microtome inside a freezer chamber, for cutting frozen blocks.",
+ "rin": "RNA integrity number: a score from 1 (degraded) to 10 (intact) calculated from the size profile of extracted RNA.",
+ "dv200": "The percentage of RNA fragments longer than 200 nucleotides.",
+ "poly(a) tail": "A run of A bases at the end of most messenger RNAs.",
+ "permeabilisation": "Making membranes and protein mesh porous so that molecules can move in or out.",
+ "decalcification": "Removing calcium from bone or calcified tissue so that it can be cut.",
+ "tissue microarray": "A single block holding many small cores of tissue from different specimens.",
+ "artefact": "A feature of an image or dataset caused by handling or measurement, not by biology.",
+ "h&e": "Haematoxylin and eosin: the standard two-colour tissue stain, showing nuclei in blue-purple and most other material in pink."
+}

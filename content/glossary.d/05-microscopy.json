@@ -1,0 +1,19 @@
+{
+ "numerical aperture": "A number describing how wide a cone of light a lens collects; higher gives finer detail and more light.",
+ "refractive index": "How strongly a material slows light compared with a vacuum.",
+ "point spread function": "The blurred shape a microscope records for a single point of light.",
+ "resolution": "The smallest separation at which two objects can still be told apart.",
+ "super-resolution": "Light microscopy methods that resolve detail finer than the classical diffraction limit.",
+ "stokes shift": "The difference in wavelength between a fluorophore's absorption peak and emission peak.",
+ "photobleaching": "Permanent loss of fluorescence caused by repeated excitation.",
+ "spectral overlap": "Overlap between the colour ranges of dyes, which lets signal from one appear in another's channel.",
+ "optical sectioning": "Recording light from one focal plane while suppressing light from other depths.",
+ "confocal microscopy": "Scanning a focused spot and using a pinhole to reject out-of-focus light.",
+ "light-sheet microscopy": "Illuminating a thin sheet from the side and imaging it at right angles.",
+ "pixel size": "In microscopy, the distance in the sample covered by one image pixel.",
+ "nyquist sampling": "Sampling finely enough, about twice or more per resolvable distance, to keep the detail the optics deliver.",
+ "autofluorescence": "Light emitted by the sample itself without any added label.",
+ "signal-to-noise ratio": "The size of the wanted signal compared with the size of its random fluctuation.",
+ "saturation": "Pixels reaching the maximum recordable value, so brighter detail is lost.",
+ "z-stack": "A series of images taken at successive focus depths."
+}

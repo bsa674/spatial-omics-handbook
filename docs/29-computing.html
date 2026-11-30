@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Computing and file formats · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li aria-current="page"><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Computing and file formats</h1>
+<p class="lede">A spatial experiment ends as files: very large pictures, long lists of molecules, tables of counts and a record of how they fit together. This chapter explains those files, what they cost to store and open, and how to run an analysis so that someone else can run it again.</p>
+<p class="meta">Chapter 29. Reading time about 12 minutes. Helpful first: <a href="05-microscopy.html">microscopy</a>, <a href="06-sequencing.html">sequencing and barcodes</a> and <a href="08-maths.html">the maths you need</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Name the kinds of data in a spatial data set and the files that usually hold them.</li>
+<li>Estimate how large an image or a count table will be.</li>
+<li>Explain sparse storage, chunks and image pyramids.</li>
+<li>Say what a workflow manager and a container are for.</li>
+<li>Avoid common ways of loading data wrongly without noticing.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="five-kinds-of-thing-to-keep">Five kinds of thing to keep</h2>
+<p>Whatever the instrument, a spatial data set is usually made of a few kinds of object. The SpatialData framework names five<sup class="cite"><a href="#ref-marconato2025" aria-label="Reference 1">1</a></sup>:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Element</th>
+<th>What it is</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Images</td>
+<td>Pictures made of pixels</td>
+<td>A stained section, fluorescence channels</td>
+</tr>
+<tr>
+<td>Labels</td>
+<td>Pictures whose pixel values are object numbers</td>
+<td>A mask saying which pixel belongs to which cell</td>
+</tr>
+<tr>
+<td>Points</td>
+<td>Single positions</td>
+<td>Each detected RNA molecule with its gene</td>
+</tr>
+<tr>
+<td>Shapes</td>
+<td>Outlines or circles</td>
+<td>Cell borders, capture spots, drawn regions</td>
+</tr>
+<tr>
+<td>Tables</td>
+<td>Measurements and annotations</td>
+<td>Counts of each gene in each cell or spot</td>
+</tr>
+</tbody>
+</table></div>
+<p>What ties them together is a <button type="button" class="term" data-def="A rule, such as a shift, rotation or scaling, that converts positions in one image or data set into positions in another frame.">coordinate transformation</button>: the shift, rotation and scaling that places each object in one shared frame. The framework stores these with the data<sup class="cite"><a href="#ref-marconato2025" aria-label="Reference 1">1</a></sup>.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 330" role="img" aria-labelledby="ce-t">
+<title id="ce-t">Images, labels, points and shapes each have their own coordinates. A coordinate transformation places each into one shared frame. A table of counts refers to the shapes or labels.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><rect x="30" y="20" width="170" height="56" rx="6"/><rect x="30" y="96" width="170" height="56" rx="6"/><rect x="30" y="172" width="170" height="56" rx="6"/><rect x="30" y="248" width="170" height="56" rx="6"/></g>
+<rect x="420" y="96" width="200" height="132" rx="8" fill="#0b0f15" stroke="#47d7ff" stroke-width="2"/>
+<rect x="710" y="134" width="160" height="56" rx="6" fill="#121822" stroke="#ffd84a" stroke-width="1.5"/>
+<g stroke="#93a0b3" stroke-width="1.5" fill="none"><path d="M200 48L416 120"/><path d="M200 124L416 150"/><path d="M200 200L416 174"/><path d="M200 276L416 204"/></g>
+<g fill="#47d7ff"><path d="M418 121l-12 1 4-9z"/><path d="M418 150l-11 5v-10z"/><path d="M418 174l-10 6-1-10z"/><path d="M418 203l-8 9-4-9z"/></g>
+<path d="M708 162H624" stroke="#ffd84a" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+<g font-size="15" text-anchor="middle"><text x="115" y="53">images</text><text x="115" y="129">labels (masks)</text><text x="115" y="205">points (molecules)</text><text x="115" y="281">shapes (outlines)</text><text x="520" y="156">one shared</text><text x="520" y="180">coordinate frame</text><text x="790" y="167">table of counts</text></g>
+<g font-size="14" text-anchor="middle"><text x="320" y="55">each arrow is a transformation</text><text x="665" y="148">refers to</text></g>
+</svg>
+<figcaption>The parts of a spatial data set. Following the element types of the SpatialData framework (Marconato and colleagues), drawn for this handbook.</figcaption>
+</figure>
+<p>If the transformations are lost, the parts still open, but they no longer say where anything is relative to anything else. Treat them as data. <span class="tag general">general knowledge</span></p>
+<h2 id="files-you-will-meet">Files you will meet</h2>
+<p>A <button type="button" class="term" data-def="The agreed layout of information inside a file, so that programs can read it.">file format</button> is the agreed layout of bytes in a file. <button type="button" class="term" data-def="Data about the data, such as pixel size, channel names, units, sample identity and software versions.">metadata</button> is data about the data: pixel size in micrometres, channel names, units, which sample, which software version. <span class="tag general">general knowledge</span></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Content</th>
+<th>Common formats</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raw sequencing reads</td>
+<td>FASTQ, usually gzip compressed</td>
+<td>Text: sequence and quality per read <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Images</td>
+<td>TIFF, OME-TIFF, OME-Zarr, vendor formats</td>
+<td>See below</td>
+</tr>
+<tr>
+<td>Molecule lists</td>
+<td>CSV, Parquet</td>
+<td>Parquet stores columns separately and compressed <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Count tables</td>
+<td>Matrix Market, HDF5, <code>.h5ad</code></td>
+<td>Usually sparse <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>R objects</td>
+<td>RDS</td>
+<td>Tied to R and package versions <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Cell outlines and regions</td>
+<td>GeoJSON, polygon tables</td>
+<td><span class="tag general">general knowledge</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Images.</strong> TIFF is a long-established container for pictures. The Open Microscopy Environment (OME) defined a shared model for microscopy metadata<sup class="cite"><a href="#ref-goldberg2005" aria-label="Reference 2">2</a></sup>, and <strong>OME-TIFF</strong> carries it inside TIFF. <strong>OME-Zarr</strong> is a newer layout built for very large images<sup class="cite"><a href="#ref-moore2023" aria-label="Reference 3">3</a></sup>. The group developing it presents it as a complement to OME-TIFF and HDF5, not a replacement, and notes that OME-TIFF remains a safe choice where people rely on proprietary viewing software<sup class="cite"><a href="#ref-moore2021" aria-label="Reference 4">4</a></sup>.</p>
+<p><strong>Tables.</strong> In Python, <strong>AnnData</strong> holds a matrix of observations by variables together with annotations of both<sup class="cite"><a href="#ref-wolf2018" aria-label="Reference 5">5</a></sup>, saved as <code>.h5ad</code>. In R, <strong>SpatialExperiment</strong> is the Bioconductor container for spatial transcriptomics data<sup class="cite"><a href="#ref-righelli2022" aria-label="Reference 6">6</a></sup>, and Seurat has its own object<sup class="cite"><a href="#ref-hao2024" aria-label="Reference 7">7</a></sup>. Converting between them can drop fields, so check what arrived. <span class="tag general">general knowledge</span></p>
+<h2 id="how-big-is-it">How big is it?</h2>
+<p>An uncompressed image takes <code>width × height × channels × focal planes × bytes per pixel</code>. A 16-bit pixel is 2 bytes. <span class="tag general">general knowledge</span></p>
+<p>The OME-NGFF authors built a test image typical of cyclic immunofluorescence: 64,000 by 64,000 pixels with 8 channels, 86 GB in their files<sup class="cite"><a href="#ref-moore2021" aria-label="Reference 4">4</a></sup>. The arithmetic shows where that comes from: <code>64,000 × 64,000 × 8 × 2 bytes</code> is about 66 GB, and storing smaller copies for zooming (below) adds about a third.</p>
+<p>Now multiply by rounds and focal planes in an imaging experiment. Raw data can run to terabytes, which is why instruments often process images and discard some raw files. Find out what is discarded before the experiment, not after. <span class="tag general">general knowledge</span></p>
+<h3 id="chunks-and-pyramids">Chunks and pyramids</h3>
+<p>You rarely need a whole image at once. Two ideas make that possible. <span class="tag general">general knowledge</span></p>
+<ul>
+<li>A <button type="button" class="term" data-def="A small block of a large array that is stored and read on its own.">chunk</button> is a small tile stored and read on its own. Opening a region reads only the chunks that touch it.</li>
+<li>An <button type="button" class="term" data-def="A stack of progressively smaller copies of an image, used to show large pictures quickly.">image pyramid</button> stores the picture again at half the width and height, then half again, so that a zoomed-out view reads a small copy. Each level has a quarter of the pixels of the one before, so all the extras together add about a third.</li>
+</ul>
+<figure class="diagram">
+<svg viewBox="0 0 900 330" role="img" aria-labelledby="cc-t">
+<title id="cc-t">A large image split into square chunks, with a window that touches four of them highlighted. Beside it, smaller copies of the whole image form a pyramid.</title>
+<rect x="40" y="50" width="240" height="240" fill="#0b0f15" stroke="#93a0b3"/>
+<path d="M100 50V290M160 50V290M220 50V290M40 110H280M40 170H280M40 230H280" stroke="#222b38" stroke-width="2" fill="none"/>
+<g fill="#121822" stroke="#47d7ff" stroke-width="2"><rect x="100" y="110" width="60" height="60"/><rect x="160" y="110" width="60" height="60"/><rect x="100" y="170" width="60" height="60"/><rect x="160" y="170" width="60" height="60"/></g>
+<rect x="125" y="135" width="70" height="70" fill="none" stroke="#ffd84a" stroke-width="3" stroke-dasharray="8 5"/>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><rect x="460" y="50" width="240" height="240"/><rect x="730" y="50" width="120" height="120"/><rect x="730" y="200" width="60" height="60"/></g>
+<g font-size="15" text-anchor="middle"><text x="160" y="28">chunks</text><text x="160" y="315">window: dashed</text><text x="580" y="28">full resolution</text><text x="580" y="175">level 0</text><text x="790" y="28">half size</text><text x="790" y="115">level 1</text><text x="830" y="235">level 2</text></g>
+<g font-size="15"><text x="300" y="150">only the four</text><text x="300" y="175">touched tiles</text><text x="300" y="200">are read</text></g>
+</svg>
+<figcaption>Chunks let a program read part of a picture. A pyramid lets it show the whole picture without reading every pixel.</figcaption>
+</figure>
+<p>With chunks of 256 by 256 pixels, as in that benchmark<sup class="cite"><a href="#ref-moore2021" aria-label="Reference 4">4</a></sup>, a window of 1,024 by 1,024 pixels in one channel needs 16 chunks, about 2 MB, if it lines up with the tile edges. One whole channel of the test image is about 8 GB. <span class="tag teach">teaching example</span></p>
+<p>In the authors' benchmark, reading chunks from local disk was similar for Zarr and HDF5 and much faster than for plain TIFF. On cloud storage, Zarr was at least ten times faster than HDF5. The cost: their Zarr copy of this image consisted of about 700,000 small files, which are slow to copy from place to place<sup class="cite"><a href="#ref-moore2021" aria-label="Reference 4">4</a></sup>. The benchmark used uncompressed synthetic data and one Python setup<sup class="cite"><a href="#ref-moore2021" aria-label="Reference 4">4</a></sup>.</p>
+<p><button type="button" class="term" data-def="Opening a data set without reading it all, and fetching values only when they are needed.">Lazy loading</button> means opening a data set without reading it all: values are fetched when a calculation asks for them. SpatialData uses it for data larger than memory<sup class="cite"><a href="#ref-marconato2025" aria-label="Reference 1">1</a></sup>.</p>
+<h2 id="count-tables-are-mostly-zeros">Count tables are mostly zeros</h2>
+<p>Most genes are not detected in most cells or spots. A <button type="button" class="term" data-def="A way of storing a table that records only the non-zero values and their positions.">sparse matrix</button> stores only the non-zero values with their positions. <span class="tag general">general knowledge</span></p>
+<p>Suppose 500,000 cells and 5,000 genes, with 5% of entries not zero. Written out in full with 4 bytes each, the table takes <code>500,000 × 5,000 × 4 = 10 GB</code>. Stored sparsely with 4 bytes for a value and 4 for its position, it takes <code>125 million × 8 = 1 GB</code>. <span class="tag teach">teaching example</span></p>
+<p>Some operations destroy sparsity. Subtracting each gene's mean turns nearly every zero into a non-zero number, and a table that fitted in memory no longer does. <span class="tag general">general knowledge</span></p>
+<h2 id="worked-example-sizes-and-two-traps">Worked example: sizes and two traps</h2>
+<p>This uses one real <a href="18-spot-arrays.html">capture array</a> section, number 151673 of a human cortex study<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 8">8</a></sup>. The script is <code>examples/08_formats_and_sizes.py</code>. The sizes below were measured on this table; yours will differ.</p>
+<p><strong>1. The table.</strong> 3,639 spots by 33,538 genes is 122,044,782 possible entries, of which 8,021,506 are not zero: 6.6%.</p>
+<p><strong>2. In memory.</strong> Held with every value written out, as 32-bit numbers, it takes 488.2 MB. Held as a <button type="button" class="term" data-def="A way of storing a table that records only the non-zero values and their positions.">sparse matrix</button>, which records only the non-zero values and where they are, it takes 64.2 MB.</p>
+<p><strong>3. On disk.</strong> The same counts, written in several ways:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>How it was written</th>
+<th>File size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Every value written out (dense, 32-bit)</td>
+<td>488.2 MB</td>
+</tr>
+<tr>
+<td>Text list of non-zero values (Matrix Market)</td>
+<td>99.2 MB</td>
+</tr>
+<tr>
+<td>The same text, gzip compressed</td>
+<td>24.0 MB</td>
+</tr>
+<tr>
+<td>AnnData <code>.h5ad</code>, sparse</td>
+<td>66.0 MB</td>
+</tr>
+<tr>
+<td>AnnData <code>.h5ad</code>, sparse, gzip</td>
+<td>19.3 MB</td>
+</tr>
+</tbody>
+</table></div>
+<p>The largest is 25 times the smallest. The script reads the compressed <code>.h5ad</code> back and checks that every count and every barcode is unchanged.</p>
+<p><strong>4. Trap one: matching by order.</strong> The positions of the spots come in a separate file. Both files describe the same 3,639 spots under tissue, but in different orders: matched line by line, 3,639 of 3,639 spots would be given another spot's position. Nothing would raise an error, and the maps would look like noise. Always join on the barcode.</p>
+<pre><code class="language-python">pos = pos.set_index(&quot;barcode&quot;).loc[adata.obs_names]   # reorder to match the counts
+</code></pre>
+<p><strong>5. Trap two: gene names are not unique.</strong> 24 entries in this table share a gene symbol with an earlier entry. Code that looks a gene up by symbol may take one of them silently, or fail. Keep the stable gene identifier, and make symbols unique before indexing by them.</p>
+<pre><code class="language-python">adata.var_names_make_unique()      # appends -1, -2 to repeats
+</code></pre>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<p>In PowerShell, from the project folder:</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/08_formats_and_sizes.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<p>Running the script replaces the results shown above with yours after the rebuild. The results as first published are saved in <code>examples/output_original/</code>. Some sentences in the results and elsewhere in the chapter quote the original numbers or settings and will not change by themselves.</p>
+<ul>
+<li>Edit <code>examples/08_formats_and_sizes.py</code>.</li>
+<li>This one measures sizes and has no analysis settings. Try pointing it at another table, or adding another file format to compare.</li>
+</ul>
+<h2 id="software-families">Software families</h2>
+<ul>
+<li><strong>Python.</strong> The scverse project is a community ecosystem for single-cell data analysis<sup class="cite"><a href="#ref-virshup2023" aria-label="Reference 9">9</a></sup>. It includes AnnData, Scanpy for single-cell style analysis<sup class="cite"><a href="#ref-wolf2018" aria-label="Reference 5">5</a></sup>, Squidpy for spatial analysis and images<sup class="cite"><a href="#ref-palla2022squidpy" aria-label="Reference 10">10</a></sup> and SpatialData<sup class="cite"><a href="#ref-marconato2025" aria-label="Reference 1">1</a></sup>.</li>
+<li><strong>R.</strong> Bioconductor, with SpatialExperiment as a shared container<sup class="cite"><a href="#ref-righelli2022" aria-label="Reference 6">6</a></sup>, and Seurat<sup class="cite"><a href="#ref-hao2024" aria-label="Reference 7">7</a></sup>.</li>
+<li><strong>Viewers.</strong> napari, QuPath, Fiji and vendor viewers show images with data on top. <span class="tag general">general knowledge</span></li>
+</ul>
+<p><a href="40-software-atlas.html">Chapter 40</a> lists tools by task. Pick the family your colleagues use unless a method you need exists only in the other. <span class="tag general">general knowledge</span></p>
+<h2 id="making-an-analysis-repeatable">Making an analysis repeatable</h2>
+<h3 id="scripts-not-clicks">Scripts, not clicks</h3>
+<p>Write every step as code, keep it under version control, and record random seeds. Manual steps, such as drawing a region or choosing landmarks, should be saved as files and included. <span class="tag general">general knowledge</span></p>
+<h3 id="environments-and-containers">Environments and containers</h3>
+<p>A <button type="button" class="term" data-def="A recorded set of programs and package versions used to run an analysis.">software environment</button> is a recorded set of package versions, made for example with conda. A <button type="button" class="term" data-def="A package holding a program together with the system software it needs, so that it runs the same way on different computers.">container</button> goes further and packages the program together with the system libraries it needs, so it runs the same way elsewhere. Docker is widely used on personal machines <span class="tag general">general knowledge</span>; Singularity was designed to bring containers to shared scientific computing systems<sup class="cite"><a href="#ref-kurtzer2017" aria-label="Reference 11">11</a></sup>.</p>
+<h3 id="workflow-managers">Workflow managers</h3>
+<p>A pipeline has many steps, each reading the output of earlier ones, often repeated over many fields of view. A <button type="button" class="term" data-def="A program that runs the steps of an analysis in the right order, in parallel where possible, and can resume after a failure.">workflow manager</button> works out what depends on what, runs independent steps in parallel, and can restart where it failed. <span class="tag general">general knowledge</span> Two common ones:</p>
+<ul>
+<li><strong>Nextflow</strong>, built around processes connected by streams of data, with containers<sup class="cite"><a href="#ref-ditommaso2017" aria-label="Reference 12">12</a></sup>.</li>
+<li><strong>Snakemake</strong>, built around rules that say which files are made from which, written in a Python-like language<sup class="cite"><a href="#ref-molder2021" aria-label="Reference 13">13</a></sup>.</li>
+</ul>
+<p><strong>nf-core</strong> is a community collection of Nextflow pipelines with shared standards and review<sup class="cite"><a href="#ref-ewels2020" aria-label="Reference 14">14</a></sup>. Several <a href="43-iss-nf.html">case studies</a> in this handbook use these tools.</p>
+<p>A workflow manager makes a run repeatable. It does not make the analysis correct. <span class="tag general">general knowledge</span></p>
+<h2 id="where-the-computing-happens">Where the computing happens</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Suits</th>
+<th>Watch for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Laptop or workstation</td>
+<td>Processed tables, one or a few samples</td>
+<td>Memory; large images need chunked reading</td>
+</tr>
+<tr>
+<td>Shared cluster</td>
+<td>Image processing, alignment of reads, many samples</td>
+<td>Queues, storage quotas, no administrator rights</td>
+</tr>
+<tr>
+<td>Cloud</td>
+<td>Bursts of work, shared public data</td>
+<td>Cost of storage and downloads; rules on human data</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="tag general">general knowledge</span></p>
+<p>Before starting, estimate: size of raw data, size of intermediate files (often larger than the raw), peak memory of the hungriest step, and time for one sample multiplied by the number of samples. Test on a small crop first. <span class="tag teach">teaching example</span></p>
+<h2 id="keeping-and-sharing-data">Keeping and sharing data</h2>
+<p>The <strong>FAIR</strong> principles ask that data be findable, accessible, interoperable and reusable, by machines as well as people<sup class="cite"><a href="#ref-wilkinson2016" aria-label="Reference 15">15</a></sup>. In practice: deposit data in a public archive, with metadata, processed files and code. <span class="tag general">general knowledge</span> Sequencing data commonly go to archives such as GEO, and images can go to the BioImage Archive, which accepts bioimaging data linked to publications in any format<sup class="cite"><a href="#ref-hartley2022" aria-label="Reference 16">16</a></sup>. Human data may need controlled access. <span class="tag general">general knowledge</span> See <a href="41-atlases-datasets.html">atlases and datasets</a>.</p>
+<p>A <button type="button" class="term" data-def="A short code computed from a file's contents, used to confirm that a copy is identical.">checksum</button> is a short fingerprint of a file. Compare it after every transfer, so that a half-copied file does not enter the analysis. <span class="tag general">general knowledge</span></p>
+<details class="deeper"><summary>Go deeper: rows, columns and why access speed differs</summary>
+<p>A sparse table can be stored row by row (CSR) or column by column (CSC). With cells as rows, CSR gets one cell quickly, but getting one gene means scanning everything. CSC is the reverse. Plotting many genes from a large CSR table can be slow for this reason alone. <span class="tag general">general knowledge</span></p>
+<p>Chunk shape is the same trade for images. Flat tiles suit viewing one plane; cube-shaped chunks suit looking along depth or time. The benchmark above used square tiles for the large flat image and cubes for the volume<sup class="cite"><a href="#ref-moore2021" aria-label="Reference 4">4</a></sup>.</p>
+<p>Number type matters too. Raw counts are whole numbers. Normalised values are not, and storing them over the raw counts loses information that many later methods need. Keep both. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;The file opened, so it is right.&quot;</strong> Order, units and coordinate direction can be wrong with no error.</li>
+<li><strong>&quot;Compressed size is memory needed.&quot;</strong> A small file can expand many times when loaded.</li>
+<li><strong>&quot;Coordinates are in micrometres.&quot;</strong> They may be in pixels of one of several images, or the y axis may point downwards.</li>
+<li><strong>&quot;Converting formats is harmless.&quot;</strong> Channel names, pixel size or annotations can be dropped.</li>
+<li><strong>&quot;A container makes results correct.&quot;</strong> It makes them repeatable.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>How large is one 16-bit channel of 20,000 by 20,000 pixels, uncompressed?</summary>
+<p><code>20,000 × 20,000 × 2 bytes = 800 MB</code>. Four channels take 3.2 GB.</p>
+</details>
+<details class="answer"><summary>Why does an image pyramid add only about a third to the size?</summary>
+<p>Each level has a quarter of the pixels of the one before: 1/4 + 1/16 + 1/64 and so on adds up to 1/3.</p>
+</details>
+<details class="answer"><summary>When is a sparse matrix a poor choice?</summary>
+<p>When few entries are zero. Storing positions as well as values then takes more space than writing everything out.</p>
+</details>
+<details class="answer"><summary>Two files list the same spots. Is it safe to paste their columns side by side?</summary>
+<p>No. The order may differ. Join them on the spot barcode and check that every barcode matched.</p>
+</details>
+<details class="answer"><summary>What does a workflow manager add over running scripts by hand?</summary>
+<p>It tracks dependencies, parallelises independent steps, records what ran and can resume after a failure.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Cortex Visium sections (DLPFC)</td><td>data</td><td><a href="https://github.com/LieberInstitute/HumanPilot">github.com/LieberInstitute/HumanPilot</a><br><a href="https://bioconductor.org/packages/spatialLIBD">bioconductor.org/packages/spatialLIBD</a></td></tr>
+<tr><td>AnnData</td><td>package</td><td><a href="https://github.com/scverse/anndata">github.com/scverse/anndata</a></td></tr>
+<tr><td>h5py</td><td>package</td><td><a href="https://github.com/h5py/h5py">github.com/h5py/h5py</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>File descriptions, storage arithmetic, computing choices and most practical advice are standard knowledge not checked against a source.</li>
+<li>The Scanpy, Squidpy, SpatialExperiment, Seurat, scverse, Singularity, Snakemake, FAIR, BioImage Archive and OME-Zarr papers were checked by abstract only; the Nextflow and nf-core letters have no abstract and were checked by their title and record only.</li>
+<li>Vendor output formats are not described here; see the <a href="c1-visium.html">commercial platforms</a> chapters.</li>
+<li>No timing or memory benchmark of the analysis packages is cited, and the worked example measured one small table.</li>
+<li>Cloud providers, costs and graphics processors are not covered.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-marconato2025">Marconato L, Palla G, Yamauchi KA, Virshup I, Heidari E, Treis T, et al. (2025). SpatialData: an open and universal data framework for spatial omics. <i>Nature Methods 22:58</i>. <a href="https://doi.org/10.1038/s41592-024-02212-x">10.1038/s41592-024-02212-x</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-goldberg2005">Goldberg IG, Allan C, Burel JM, Creager D, Falconi A, Hochheiser H, et al. (2005). The Open Microscopy Environment (OME) Data Model and XML file: open tools for informatics and quantitative analysis in biological imaging. <i>Genome Biology 6:R47</i>. <a href="https://doi.org/10.1186/gb-2005-6-5-r47">10.1186/gb-2005-6-5-r47</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-moore2023">Moore J, Basurto-Lozada D, Besson S, Bogovic J, Bragantini J, Brown EM, et al. (2023). OME-Zarr: a cloud-optimized bioimaging file format with international community support. <i>Histochemistry and Cell Biology 160:223</i>. <a href="https://doi.org/10.1007/s00418-023-02209-1">10.1007/s00418-023-02209-1</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-moore2021">Moore J, Allan C, Besson S, Burel JM, Diel E, Gault D, et al. (2021). OME-NGFF: a next-generation file format for expanding bioimaging data-access strategies. <i>Nature Methods 18:1496</i>. <a href="https://doi.org/10.1038/s41592-021-01326-w">10.1038/s41592-021-01326-w</a><span class="how">Peer-reviewed. Full text read on PubMed Central.</span></li>
+<li id="ref-wolf2018">Wolf FA, Angerer P, Theis FJ (2018). SCANPY: large-scale single-cell gene expression data analysis. <i>Genome Biology 19:15</i>. <a href="https://doi.org/10.1186/s13059-017-1382-0">10.1186/s13059-017-1382-0</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-righelli2022">Righelli D, Weber LM, Crowell HL, Pardo B, Collado-Torres L, Ghazanfar S, Lun ATL, Hicks SC, Risso D (2022). SpatialExperiment: infrastructure for spatially-resolved transcriptomics data in R using Bioconductor. <i>Bioinformatics 38:3128</i>. <a href="https://doi.org/10.1093/bioinformatics/btac299">10.1093/bioinformatics/btac299</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-hao2024">Hao Y, Stuart T, Kowalski MH, Choudhary S, Hoffman P, Hartman A, et al. (2024). Dictionary learning for integrative, multimodal and scalable single-cell analysis. <i>Nature Biotechnology 42:293</i>. <a href="https://doi.org/10.1038/s41587-023-01767-y">10.1038/s41587-023-01767-y</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-maynard2021">Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE (2021). Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. <i>Nature Neuroscience 24:425</i>. <a href="https://doi.org/10.1038/s41593-020-00787-0">10.1038/s41593-020-00787-0</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+<li id="ref-virshup2023">Virshup I, Bredikhin D, Heumos L, Palla G, Sturm G, Gayoso A, et al. (2023). The scverse project provides a computational ecosystem for single-cell omics data analysis. <i>Nature Biotechnology 41:604</i>. <a href="https://doi.org/10.1038/s41587-023-01733-8">10.1038/s41587-023-01733-8</a><span class="how">Peer-reviewed letter without an abstract. Checked by title and PubMed record only.</span></li>
+<li id="ref-palla2022squidpy">Palla G, Spitzer H, Klein M, Fischer D, Schaar AC, Kuemmerle LB, et al. (2022). Squidpy: a scalable framework for spatial omics analysis. <i>Nature Methods 19:171</i>. <a href="https://doi.org/10.1038/s41592-021-01358-2">10.1038/s41592-021-01358-2</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-kurtzer2017">Kurtzer GM, Sochat V, Bauer MW (2017). Singularity: scientific containers for mobility of compute. <i>PLoS One 12:e0177459</i>. <a href="https://doi.org/10.1371/journal.pone.0177459">10.1371/journal.pone.0177459</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-ditommaso2017">Di Tommaso P, Chatzou M, Floden EW, Barja PP, Palumbo E, Notredame C (2017). Nextflow enables reproducible computational workflows. <i>Nature Biotechnology 35:316</i>. <a href="https://doi.org/10.1038/nbt.3820">10.1038/nbt.3820</a><span class="how">Peer-reviewed letter without an abstract. Checked by title and PubMed record only; the description of how it works is general knowledge.</span></li>
+<li id="ref-molder2021">Mölder F, Jablonski KP, Letcher B, Hall MB, van Dyken PC, Tomkins-Tinch CH, et al. (2021). Sustainable data analysis with Snakemake. <i>F1000Research 10:33</i>. <a href="https://doi.org/10.12688/f1000research.29032.3">10.12688/f1000research.29032.3</a><span class="how">Peer-reviewed. Abstract only checked; the description of rules is general knowledge.</span></li>
+<li id="ref-ewels2020">Ewels PA, Peltzer A, Fillinger S, Patel H, Alneberg J, Wilm A, Garcia MU, Di Tommaso P, Nahnsen S (2020). The nf-core framework for community-curated bioinformatics pipelines. <i>Nature Biotechnology 38:276</i>. <a href="https://doi.org/10.1038/s41587-020-0439-x">10.1038/s41587-020-0439-x</a><span class="how">Peer-reviewed letter without an abstract. Checked by title and PubMed record only.</span></li>
+<li id="ref-wilkinson2016">Wilkinson MD, Dumontier M, Aalbersberg IJ, Appleton G, Axton M, Baak A, et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. <i>Scientific Data 3:160018</i>. <a href="https://doi.org/10.1038/sdata.2016.18">10.1038/sdata.2016.18</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-hartley2022">Hartley M, Kleywegt GJ, Patwardhan A, Sarkans U, Swedlow JR, Brazma A (2022). The BioImage Archive: building a home for life-sciences microscopy data. <i>Journal of Molecular Biology 434:167505</i>. <a href="https://doi.org/10.1016/j.jmb.2022.167505">10.1016/j.jmb.2022.167505</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+</ol>
+
+<div class="pager"><a href="28-multi-omics.html">Previous: 28. Multi-omics</a><a href="30-decoding.html">Next: 30. Registration and decoding</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

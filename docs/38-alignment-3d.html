@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Alignment, 3D, trajectories · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li aria-current="page"><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Alignment, 3D, trajectories</h1>
+<p class="lede">A section is a thin slice of something with depth and history. Aligning slices rebuilds some of the depth. Ordering cells by similarity suggests some of the history. Both involve assumptions that the data alone cannot check.</p>
+<p class="meta">Chapter 38. Reading time about 6 minutes. Helpful first: <a href="03-cells-tissues.html">cells, tissues, histology</a>, <a href="16-amplification-3d.html">thick tissue</a> and <a href="30-decoding.html">registration</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Distinguish rigid, affine and deformable alignment.</li>
+<li>Say what an alignment method uses to find the match.</li>
+<li>Tell stacked sections from true 3D data.</li>
+<li>Explain what pseudotime and RNA velocity estimate.</li>
+<li>Name ways to check an alignment or a trajectory.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented or simulated numbers.</p>
+<h2 id="why-alignment-is-needed">Why alignment is needed</h2>
+<p>Each section is placed on its slide by hand, so it arrives turned and shifted, and often stretched, folded or torn. To compare two sections, or stack many, their coordinates must be brought into one frame. <span class="tag general">general knowledge</span></p>
+<div class="stagebox hero" data-scene="serial" data-label="A block cut into serial sections that are turned, shifted and aligned again to rebuild a slanting vessel">
+<div class="view"><div class="fallback">Loading 3D scene…</div></div>
+<div class="bar">
+<button type="button" class="ctl" data-act="prev">Previous step</button>
+<button type="button" class="ctl" data-act="play">Play</button>
+<button type="button" class="ctl" data-act="next">Next step</button>
+<span class="grow"></span><span class="scale" data-count></span><span class="scale">Invented block. Drag to rotate.</span>
+</div>
+<p class="caption" aria-live="polite">Cutting a block and putting it back together.</p>
+</div>
+<figure class="diagram">
+<svg viewBox="0 0 900 270" role="img" aria-labelledby="al-t">
+<title id="al-t">Three kinds of alignment. Rigid: turn and shift only. Affine: also stretch and shear evenly. Deformable: different parts may move by different amounts.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="2"><path d="M60 60h100v100H60z"/><path d="M360 60h100v100H360z"/><path d="M660 60h100v100H660z"/></g><g fill="none" stroke="#47d7ff" stroke-width="2.5"><path d="M150 85l92 38-38 92-92-38z"/><path d="M385 80h100l40 100h-100z"/><path d="M680 75q45-30 100 0q-30 55 20 100q-60 30-115-5q30-45-5-95z"/></g><g font-size="15" text-anchor="middle"><text x="150" y="35">rigid</text><text x="450" y="35">affine</text><text x="750" y="35">deformable</text><text x="150" y="245">turn and shift</text><text x="450" y="245">plus even stretch and shear</text><text x="750" y="245">local bending</text></g>
+</svg>
+<figcaption>More freedom fits real distortion better and can also invent a match that is not there.</figcaption>
+</figure>
+<p>The scene's last step shows a real hazard. Alignment that makes neighbouring slices look as similar as possible tends to straighten anything that truly slants or curves. Marks made before cutting, an image of the uncut block, or knowledge of anatomy can hold the shape. <span class="tag general">general knowledge</span></p>
+<h2 id="what-methods-use-to-find-the-match">What methods use to find the match</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Idea</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PASTE</td>
+<td>Optimal transport that weighs both similarity of expression and physical distances between spots<sup class="cite"><a href="#ref-zeira2022" aria-label="Reference 1">1</a></sup></td>
+</tr>
+<tr>
+<td>STalign</td>
+<td>Smooth, locally varying deformations that can handle partly matching tissue<sup class="cite"><a href="#ref-clifton2023" aria-label="Reference 2">2</a></sup></td>
+</tr>
+<tr>
+<td>GPSA</td>
+<td>A Gaussian process model that maps samples into a common coordinate system using the measured values<sup class="cite"><a href="#ref-jones2023" aria-label="Reference 3">3</a></sup></td>
+</tr>
+<tr>
+<td>SPACEL</td>
+<td>A deep learning toolkit whose alignment module stacks consecutive slices<sup class="cite"><a href="#ref-xu2023spacel" aria-label="Reference 4">4</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+<p>Images offer another route: landmarks or image registration on the stained section (<a href="30-decoding.html">chapter 30</a>). <span class="tag general">general knowledge</span></p>
+<h2 id="checking-an-alignment">Checking an alignment</h2>
+<ul>
+<li>Apply a known turn or distortion and see whether it is recovered. This tests the method on an easier problem than reality. <span class="tag general">general knowledge</span></li>
+<li>Hold back some landmarks and measure how close they land. <span class="tag general">general knowledge</span></li>
+<li>Check that labels made independently on each section agree where they overlap. Agreement within a layer cannot detect sliding along it. <span class="tag general">general knowledge</span></li>
+<li>Look at the overlay. <span class="tag general">general knowledge</span></li>
+</ul>
+<h2 id="stacked-sections-and-true-3d">Stacked sections and true 3D</h2>
+<p>A stack of thin sections samples a volume with gaps. Cells cut in two may be counted twice, and structure between sections is missing. True 3D methods measure through thick tissue (<a href="16-amplification-3d.html">chapter 16</a>). <span class="tag general">general knowledge</span> Serial sectioning can still go a long way: 3D imaging mass cytometry rebuilt breast cancer tissue from many sections and revealed organisation not visible in two dimensions<sup class="cite"><a href="#ref-kuett2022" aria-label="Reference 5">5</a></sup>.</p>
+<h2 id="trajectories">Trajectories</h2>
+<p>Cells in one sample are caught at different stages of a process. <strong>Pseudotime</strong> orders them by similarity, so that gene expression can be followed along the order; Monocle introduced this for single-cell RNA data<sup class="cite"><a href="#ref-trapnell2014" aria-label="Reference 6">6</a></sup>. A 2019 benchmark of 45 trajectory methods found them complementary, with the best choice depending mainly on the size of the data and the shape of the trajectory<sup class="cite"><a href="#ref-saelens2019" aria-label="Reference 7">7</a></sup>.</p>
+<p>Pseudotime has no clock. It does not say how long anything takes, and the algorithm does not know which end is the start unless told. <span class="tag general">general knowledge</span></p>
+<p><strong>RNA velocity</strong> uses the balance of unspliced and spliced RNA to estimate the direction in which a cell's expression is changing over hours<sup class="cite"><a href="#ref-lamanno2018" aria-label="Reference 8">8</a></sup>. A 2021 review sets out limitations and pitfalls of velocity modelling and how some may be addressed<sup class="cite"><a href="#ref-bergen2021" aria-label="Reference 9">9</a></sup>.</p>
+<p>In space, an order of cells can be compared with position: does a proposed differentiation path run from where precursors live to where mature cells live? Agreement is supportive, not proof, since cells may migrate and neighbours may be alike for other reasons. <span class="tag general">general knowledge</span></p>
+<h2 id="worked-example-two-neighbouring-sections">Worked example: two neighbouring sections</h2>
+<p>The script aligns two serial sections from one person<sup class="cite"><a href="#ref-maynard2021" aria-label="Reference 10">10</a></sup> using rigid moves only. First it makes a damaged, turned copy of one section, where the right answer is known. Then it aligns the real neighbour and checks whether overlapping spots carry the same hand-drawn layer. Three approaches written for this book are compared: outline axes, closest points on the spot positions, and a fit guided by expression.</p>
+<p><em>Run it yourself to see the results: follow the steps under &quot;Run it yourself&quot; above.</em></p>
+<h3 id="run-it-yourself">Run it yourself</h3>
+<p>Environments and data: see <a href="00-setup.html">Set up and download</a>.</p>
+<pre><code class="language-powershell">conda run --no-capture-output -n spatial-py python examples/18_alignment.py
+conda run --no-capture-output -n spatial-py node build.mjs
+</code></pre>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Setting (line)</th>
+<th>Now</th>
+<th>Try changing it to see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>FIXED, MOVING</code> (31)</td>
+<td>151673, 151674</td>
+<td>other pairs, including sections from different people</td>
+</tr>
+<tr>
+<td><code>ANGLE</code> (32)</td>
+<td>137</td>
+<td>whether any turn defeats a method</td>
+</tr>
+<tr>
+<td><code>KEEP_FRACTION</code> (33)</td>
+<td>0.5</td>
+<td>weaker data in the made-up copy</td>
+</tr>
+<tr>
+<td><code>CROP</code> (34)</td>
+<td>0.2</td>
+<td>how much missing tissue each method tolerates</td>
+</tr>
+<tr>
+<td><code>N_HVG, N_PCS</code> (35)</td>
+<td>2000, 20</td>
+<td>the expression description used for matching</td>
+</tr>
+<tr>
+<td><code>N_TRIES</code> (36)</td>
+<td>4000</td>
+<td>whether the fit is steady</td>
+</tr>
+<tr>
+<td><code>INLIER</code> (37)</td>
+<td>3.0 spot spacings</td>
+<td>how loose a match may be</td>
+</tr>
+</tbody>
+</table></div>
+<p>The script has been tested on made-up data only. No trajectory example is included.</p>
+<details class="deeper"><summary>Go deeper: why a few good matches can beat many poor ones</summary>
+<p>Most spots look like thousands of others, so matching each to its most similar partner gives many wrong pairs. A rigid move has only three numbers to find (one angle and two shifts). Random sampling picks two matches, computes the move they imply, and counts how many other matches agree. Wrong matches disagree with each other, while right ones agree, so the correct move can stand out even when most matches are wrong. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>Aligned does not mean the same cells.</strong> Neighbouring sections hold different cells.</li>
+<li><strong>A good overlay of outlines can hide an error inside.</strong></li>
+<li><strong>A stack of sections is not a continuous volume.</strong></li>
+<li><strong>Pseudotime is an order, not a time.</strong></li>
+<li><strong>An arrow on a plot is a model's estimate</strong>, not an observed movement.</li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>Why can aligning slices on a blood vessel be misleading?</summary>
+<p>It forces the vessel to line up, removing any true slant or curve and distorting everything else to match.</p>
+</details>
+<details class="answer"><summary>A method recovers a known rotation of a copied section perfectly. What has not been tested?</summary>
+<p>Real differences between neighbouring sections: different cells, stretching, folds and tears.</p>
+</details>
+<details class="answer"><summary>All overlapping spots share a layer after alignment. Is the alignment correct?</summary>
+<p>Not necessarily. Sliding along the layers would keep that agreement.</p>
+</details>
+<details class="answer"><summary>Pseudotime runs from cell A to cell B. Does A turn into B?</summary>
+<p>Not shown. It orders cells by similarity. Lineage tracing or time series are needed to show that one becomes the other.</p>
+</details>
+<h2 id="code-data-and-documentation">Code, data and documentation</h2>
+<div class="tablewrap"><table class="links">
+<tr><th>Name</th><th>What</th><th>Links</th></tr>
+<tr><td>Cortex Visium sections (DLPFC)</td><td>data</td><td><a href="https://github.com/LieberInstitute/HumanPilot">github.com/LieberInstitute/HumanPilot</a><br><a href="https://bioconductor.org/packages/spatialLIBD">bioconductor.org/packages/spatialLIBD</a></td></tr>
+</table></div>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The reasons for alignment, the hazards, the checks, the comparison of stacks with true 3D, and the notes on pseudotime in space are standard knowledge not checked against a source.</li>
+<li>All method, benchmark and review papers were checked by abstract only.</li>
+<li>None of the listed methods was run, and the example tries rigid alignment only.</li>
+<li>Common coordinate frameworks and atlases are covered in <a href="41-atlases-datasets.html">chapter 41</a>.</li>
+<li>The example's results are not reported in this text: the script is given for you to run.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-zeira2022">Zeira R, Land M, Strzalkowski A, Raphael BJ (2022). Alignment and integration of spatial transcriptomics data. <i>Nature Methods 19:567</i>. <a href="https://doi.org/10.1038/s41592-022-01459-6">10.1038/s41592-022-01459-6</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-clifton2023">Clifton K, Anant M, Aihara G, et al., Fan J (2023). STalign: alignment of spatial transcriptomics data using diffeomorphic metric mapping. <i>Nature Communications 14:8123</i>. <a href="https://doi.org/10.1038/s41467-023-43915-7">10.1038/s41467-023-43915-7</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-jones2023">Jones A, Townes FW, Li D, Engelhardt BE (2023). Alignment of spatial genomics data using deep Gaussian processes. <i>Nature Methods 20:1379</i>. <a href="https://doi.org/10.1038/s41592-023-01972-2">10.1038/s41592-023-01972-2</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-xu2023spacel">Xu H, Wang S, Fang M, et al., Qu K (2023). SPACEL: deep learning-based characterization of spatial transcriptome architectures. <i>Nature Communications 14:7603</i>. <a href="https://doi.org/10.1038/s41467-023-43220-3">10.1038/s41467-023-43220-3</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-kuett2022">Kuett L, Catena R, Özcan A, et al., Bodenmiller B (2022). Three-dimensional imaging mass cytometry for highly multiplexed molecular and cellular mapping of tissues and the tumor microenvironment. <i>Nature Cancer 3:122</i>. <a href="https://doi.org/10.1038/s43018-021-00301-w">10.1038/s43018-021-00301-w</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-trapnell2014">Trapnell C, Cacchiarelli D, Grimsby J, et al., Rinn JL (2014). The dynamics and regulators of cell fate decisions are revealed by pseudotemporal ordering of single cells. <i>Nature Biotechnology 32:381</i>. <a href="https://doi.org/10.1038/nbt.2859">10.1038/nbt.2859</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-saelens2019">Saelens W, Cannoodt R, Todorov H, Saeys Y (2019). A comparison of single-cell trajectory inference methods. <i>Nature Biotechnology 37:547</i>. <a href="https://doi.org/10.1038/s41587-019-0071-9">10.1038/s41587-019-0071-9</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-lamanno2018">La Manno G, Soldatov R, Zeisel A, et al., Kharchenko PV (2018). RNA velocity of single cells. <i>Nature 560:494</i>. <a href="https://doi.org/10.1038/s41586-018-0414-6">10.1038/s41586-018-0414-6</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-bergen2021">Bergen V, Soldatov RA, Kharchenko PV, Theis FJ (2021). RNA velocity: current challenges and future perspectives. <i>Molecular Systems Biology 17:e10282</i>. <a href="https://doi.org/10.15252/msb.202110282">10.15252/msb.202110282</a><span class="how">Peer-reviewed review. Abstract only checked.</span></li>
+<li id="ref-maynard2021">Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE (2021). Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. <i>Nature Neuroscience 24:425</i>. <a href="https://doi.org/10.1038/s41593-020-00787-0">10.1038/s41593-020-00787-0</a><span class="how">Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text.</span></li>
+</ol>
+
+<div class="pager"><a href="37-communication.html">Previous: 37. Cell-cell communication</a><a href="39-integration-histology.html">Next: 39. Integration and histology</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

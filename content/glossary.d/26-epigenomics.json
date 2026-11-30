@@ -1,0 +1,12 @@
+{
+ "chromatin": "The DNA of a cell together with the proteins that package it.",
+ "chromatin accessibility": "How easily proteins can reach a stretch of DNA; open stretches are accessible.",
+ "histone modification": "A chemical tag added to a histone, one of the proteins that DNA is wound around.",
+ "dna methylation": "A methyl group added to DNA, most often to the letter C, which can affect how genes are used.",
+ "tagmentation": "Cutting DNA and attaching a short DNA handle to the cut ends in one step, done by a transposase enzyme.",
+ "dbit-seq": "Deterministic barcoding in tissue: two sets of crossing microfluidic channels give each tissue pixel its own pair of DNA barcodes.",
+ "promoter": "The stretch of DNA at the start of a gene where copying into RNA begins.",
+ "enhancer": "A stretch of DNA, often far from its gene, that increases how strongly the gene is copied into RNA.",
+ "tss enrichment": "How much more often fragments fall at gene start sites than in the surrounding DNA; a quality measure for accessibility data.",
+ "peak calling": "Finding stretches of the genome where reads pile up more than expected from the background."
+}

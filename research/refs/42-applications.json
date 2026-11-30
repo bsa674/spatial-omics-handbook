@@ -1,0 +1,162 @@
+{
+ "asp2019": {
+  "authors": "Asp M, Giacomello S, Larsson L, et al., Lundeberg J",
+  "year": 2019,
+  "title": "A spatiotemporal organ-wide gene expression and cell atlas of the developing human heart",
+  "venue": "Cell 179:1647",
+  "doi": "10.1016/j.cell.2019.11.025",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "chen2022mosta": {
+  "authors": "Chen A, Liao S, Cheng M, et al., Wang J",
+  "year": 2022,
+  "title": "Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays",
+  "venue": "Cell 185:1777",
+  "doi": "10.1016/j.cell.2022.04.003",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "chenwt2020": {
+  "authors": "Chen WT, Lu A, Craessaerts K, et al., De Strooper B",
+  "year": 2020,
+  "title": "Spatial transcriptomics and in situ sequencing to study Alzheimer's disease",
+  "venue": "Cell 182:976",
+  "doi": "10.1016/j.cell.2020.06.038",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "greenwald2024": {
+  "authors": "Greenwald AC, Darnell NG, Hoefflin R, et al., Tirosh I",
+  "year": 2024,
+  "title": "Integrative spatial analysis reveals a multi-layered organization of glioblastoma",
+  "venue": "Cell 187:2485",
+  "doi": "10.1016/j.cell.2024.03.029",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "hahn2025": {
+  "authors": "Hahn K, Amberg B, Monné Rodriguez JM, et al., Jacobsen B",
+  "year": 2025,
+  "title": "Points to consider from the ESTP Pathology 2.0 Working Group: overview on spatial omics technologies supporting drug discovery and development",
+  "venue": "Toxicologic Pathology 53:107",
+  "doi": "10.1177/01926233241311258",
+  "how": "Peer-reviewed review. Abstract only checked."
+ },
+ "he2020": {
+  "authors": "He B, Bergenstråhle L, Stenbeck L, et al., Zou J",
+  "year": 2020,
+  "title": "Integrating spatial gene expression and breast tumour morphology via deep learning",
+  "venue": "Nature Biomedical Engineering 4:827",
+  "doi": "10.1038/s41551-020-0578-x",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "jackson2020": {
+  "authors": "Jackson HW, Fischer JR, Zanotelli VRT, Ali HR, Mechera R, Soysal SD, et al.",
+  "year": 2020,
+  "title": "The single-cell pathology landscape of breast cancer",
+  "venue": "Nature 578:615",
+  "doi": "10.1038/s41586-019-1876-x",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "ji2020": {
+  "authors": "Ji AL, Rubin AJ, Thrane K, et al., Khavari PA",
+  "year": 2020,
+  "title": "Multimodal analysis of composition and spatial architecture in human squamous cell carcinoma",
+  "venue": "Cell 182:497",
+  "doi": "10.1016/j.cell.2020.05.039",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "lake2023": {
+  "authors": "Lake BB, Menon R, Winfree S, et al., Jain S",
+  "year": 2023,
+  "title": "An atlas of healthy and injured cell states and niches in the human kidney",
+  "venue": "Nature 619:585",
+  "doi": "10.1038/s41586-023-05769-3",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "lohoff2022": {
+  "authors": "Lohoff T, Ghazanfar S, Missarova A, et al., Marioni JC",
+  "year": 2022,
+  "title": "Integration of spatial and single-cell transcriptomic data elucidates mouse organogenesis",
+  "venue": "Nature Biotechnology 40:74",
+  "doi": "10.1038/s41587-021-01006-2",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "maynard2021": {
+  "authors": "Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE",
+  "year": 2021,
+  "title": "Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex",
+  "venue": "Nature Neuroscience 24:425",
+  "doi": "10.1038/s41593-020-00787-0",
+  "how": "Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text."
+ },
+ "meylan2022": {
+  "authors": "Meylan M, Petitprez F, Becht E, et al., Fridman WH",
+  "year": 2022,
+  "title": "Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer",
+  "venue": "Immunity 55:527",
+  "doi": "10.1016/j.immuni.2022.02.001",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "moldoveanu2022": {
+  "authors": "Moldoveanu D, Ramsay L, Lajoie M, et al., Watson IR",
+  "year": 2022,
+  "title": "Spatially mapping the immune landscape of melanoma using imaging mass cytometry",
+  "venue": "Science Immunology 7:eabi5072",
+  "doi": "10.1126/sciimmunol.abi5072",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "phillips2021": {
+  "authors": "Phillips D, Matusiak M, Gutierrez BR, et al., Nolan GP",
+  "year": 2021,
+  "title": "Immune cell topography predicts response to PD-1 blockade in cutaneous T cell lymphoma",
+  "venue": "Nature Communications 12:6726",
+  "doi": "10.1038/s41467-021-26974-6",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "sahin2025": {
+  "authors": "Sahin AA, Chen H, Xiao H, Senthil D, Meric-Bernstam F",
+  "year": 2025,
+  "title": "Emerging molecular therapeutic targets in breast cancer: pathologic identification and clinical implications",
+  "venue": "Human Pathology 162:105881",
+  "doi": "10.1016/j.humpath.2025.105881",
+  "how": "Peer-reviewed review. Abstract only checked."
+ },
+ "schulz2019": {
+  "authors": "Schulz S, Becker M, Groseclose MR, Schadt S, Hopf C",
+  "year": 2019,
+  "title": "Advanced MALDI mass spectrometry imaging in pharmaceutical research and drug development",
+  "venue": "Current Opinion in Biotechnology 55:51",
+  "doi": "10.1016/j.copbio.2018.08.003",
+  "how": "Peer-reviewed review. Abstract only checked."
+ },
+ "schurch2020": {
+  "authors": "Schürch CM, Bhate SS, Barlow GL, et al., Nolan GP",
+  "year": 2020,
+  "title": "Coordinated cellular neighborhoods orchestrate antitumoral immunity at the colorectal cancer invasive front",
+  "venue": "Cell 182:1341",
+  "doi": "10.1016/j.cell.2020.07.005",
+  "how": "Peer-reviewed. Checked against the PubMed abstract."
+ },
+ "sorin2023": {
+  "authors": "Sorin M, Rezanejad M, Karimi E, et al., Walsh LA",
+  "year": 2023,
+  "title": "Single-cell spatial landscapes of the lung tumour immune microenvironment",
+  "venue": "Nature 614:548",
+  "doi": "10.1038/s41586-022-05672-3",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "wu2021": {
+  "authors": "Wu SZ, Al-Eryani G, Roden DL, et al., Swarbrick A",
+  "year": 2021,
+  "title": "A single-cell and spatially resolved atlas of human breast cancers",
+  "venue": "Nature Genetics 53:1334",
+  "doi": "10.1038/s41588-021-00911-1",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "yao2023": {
+  "authors": "Yao Z, van Velthoven CTJ, Kunst M, et al., Zeng H",
+  "year": 2023,
+  "title": "A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain",
+  "venue": "Nature 624:317",
+  "doi": "10.1038/s41586-023-06812-z",
+  "how": "Peer-reviewed. Abstract only checked."
+ }
+}

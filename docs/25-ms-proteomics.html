@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<title>Proteomics by mass spectrometry · Spatial Omics Handbook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<nav class="nav" aria-label="Chapters">
+<button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
+<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<div class="drawer">
+<input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
+<ul class="results" id="results"></ul>
+<p class="part">Start here</p><ol><li><span>1</span><a href="01-how-to-use.html">How to use this handbook</a></li><li><span>2</span><a href="02-twenty-minutes.html">Spatial omics in 20 minutes</a></li><li><span>S</span><a href="00-setup.html">Set up and download</a></li></ol><p class="part">Foundations</p><ol><li><span>3</span><a href="03-cells-tissues.html">Cells, tissues, histology</a></li><li><span>4</span><a href="04-molecules.html">The molecules</a></li><li><span>5</span><a href="05-microscopy.html">Microscopy and fluorescence</a></li><li><span>6</span><a href="06-sequencing.html">Sequencing and barcodes</a></li><li><span>7</span><a href="07-single-cell.html">Single-cell omics</a></li><li><span>8</span><a href="08-maths.html">The maths you need</a></li><li><span>9</span><a href="09-history.html">History and family tree</a></li></ol><p class="part">Planning an experiment</p><ol><li><span>10</span><a href="10-metrics.html">Metrics</a></li><li><span>11</span><a href="11-tissue-handling.html">Tissue handling</a></li><li><span>12</span><a href="12-study-design.html">Study design</a></li></ol><p class="part">Imaging transcriptomics</p><ol><li><span>13</span><a href="13-smfish.html">From smFISH to combinatorial barcodes</a></li><li><span>14</span><a href="14-merfish.html">MERFISH and error-correcting codes</a></li><li><span>15</span><a href="15-in-situ-sequencing.html">In situ sequencing</a></li><li><span>16</span><a href="16-amplification-3d.html">Amplification and thick tissue</a></li><li><span>17</span><a href="17-commercial-imaging.html">Commercial in situ platforms</a></li></ol><p class="part">Capture and sequencing</p><ol><li><span>18</span><a href="18-spot-arrays.html">Spot and bead arrays</a></li><li><span>19</span><a href="19-high-resolution.html">High-resolution arrays</a></li><li><span>20</span><a href="20-roi-methods.html">Region-of-interest methods</a></li><li><span>21</span><a href="21-imaging-free.html">Imaging-free methods</a></li></ol><p class="part">Commercial platforms</p><ol><li><span>C1</span><a href="c1-visium.html">Visium and Visium HD</a></li><li><span>C2</span><a href="c2-xenium.html">Xenium</a></li><li><span>C3</span><a href="c3-atera.html">Atera</a></li><li><span>C4</span><a href="c4-cosmx-geomx.html">CosMx and GeoMx</a></li><li><span>C5</span><a href="c5-more-platforms.html">More platforms and newcomers</a></li></ol><p class="part">Beyond RNA</p><ol><li><span>22</span><a href="22-cyclic-if.html">Cyclic immunofluorescence</a></li><li><span>23</span><a href="23-imc-mibi.html">IMC and MIBI</a></li><li><span>24</span><a href="24-mass-spec-imaging.html">Mass spectrometry imaging</a></li><li aria-current="page"><span>25</span><a href="25-ms-proteomics.html">Proteomics by mass spectrometry</a></li><li><span>26</span><a href="26-epigenomics.html">Spatial epigenomics</a></li><li><span>27</span><a href="27-genomics.html">Spatial genomics</a></li><li><span>28</span><a href="28-multi-omics.html">Multi-omics</a></li></ol><p class="part">From raw data to cells</p><ol><li><span>29</span><a href="29-computing.html">Computing and file formats</a></li><li><span>30</span><a href="30-decoding.html">Registration and decoding</a></li><li><span>31</span><a href="31-segmentation.html">Segmentation</a></li><li><span>32</span><a href="32-qc-normalisation.html">QC and normalisation</a></li></ol><p class="part">Analysis</p><ol><li><span>33</span><a href="33-clustering-typing.html">Clustering and cell typing</a></li><li><span>34</span><a href="34-deconvolution.html">Deconvolution</a></li><li><span>35</span><a href="35-spatial-statistics.html">Spatial statistics</a></li><li><span>36</span><a href="36-domains-niches.html">Domains and niches</a></li><li><span>37</span><a href="37-communication.html">Cell-cell communication</a></li><li><span>38</span><a href="38-alignment-3d.html">Alignment, 3D, trajectories</a></li><li><span>39</span><a href="39-integration-histology.html">Integration and histology</a></li></ol><p class="part">Software, data, applications</p><ol><li><span>40</span><a href="40-software-atlas.html">Software atlas</a></li><li><span>41</span><a href="41-atlases-datasets.html">Atlases and datasets</a></li><li><span>42</span><a href="42-applications.html">Applications</a></li></ol><p class="part">Pipeline case studies</p><ol><li><span>43</span><a href="43-iss-nf.html">iss-nf</a></li><li><span>44</span><a href="44-pipefish.html">PIPEFISH</a></li><li><span>45</span><a href="45-sopa.html">Sopa</a></li><li><span>46</span><a href="46-spacemake.html">spacemake</a></li><li><span>47</span><a href="47-mcmicro.html">MCMICRO</a></li><li><span>48</span><a href="48-opendvp.html">openDVP</a></li><li><span>49</span><a href="49-msiflow-metaspace.html">msiFlow and METASPACE</a></li><li><span>50</span><a href="50-spatial-atac-code.html">Spatial ATAC code</a></li><li><span>51</span><a href="51-magpie.html">MAGPIE</a></li><li><span>52</span><a href="52-pipelines-compared.html">Pipelines compared</a></li></ol><p class="part">Practice</p><ol><li><span>53</span><a href="53-choosing-reading.html">Choosing and critical reading</a></li><li><span>54</span><a href="54-projects-glossary.html">Projects and glossary</a></li></ol><p class="part">Further topics</p><ol><li><span>55</span><a href="55-comparing-conditions.html">Comparing conditions</a></li><li><span>56</span><a href="56-newer-areas.html">Newer and specialist areas</a></li></ol>
+</div></nav>
+<main id="main"><article class="page">
+<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>
+<h1>Proteomics by mass spectrometry</h1>
+<p class="lede">Antibody methods show where chosen proteins are. To find out which proteins are present without choosing them first, pieces of tissue can be cut out and analysed by mass spectrometry. The cost is that each place measured must be collected and run as its own sample.</p>
+<p class="meta">Chapter 25. Reading time about 10 minutes. Helpful first: <a href="04-molecules.html">the molecules</a> and mass spectra in <a href="24-mass-spec-imaging.html">chapter 24</a>.</p>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<ul>
+<li>Describe how a mass spectrometer identifies proteins from their fragments.</li>
+<li>Explain how laser microdissection turns a place into a sample.</li>
+<li>Outline Deep Visual Proteomics and nanoPOTS.</li>
+<li>Reason about the trade between depth, resolution and number of places.</li>
+<li>Spot the main sources of bias, loss and over-interpretation.</li>
+</ul>
+<p><strong>Evidence labels.</strong> A numbered superscript points to a source in the reference list, which says how it was checked. <span class="tag general">general knowledge</span> marks standard background not checked against a source here. <span class="tag teach">teaching example</span> marks invented numbers.</p>
+<h2 id="reading-proteins-by-weight">Reading proteins by weight</h2>
+<p>The <button type="button" class="term" data-def="All the proteins present in a cell or sample.">proteome</button> is the set of proteins present in a cell or tissue. Mass spectrometry is a widely used way to study its composition and function without picking targets in advance<sup class="cite"><a href="#ref-aebersold2016" aria-label="Reference 1">1</a></sup>.</p>
+<p>The common approach is called <strong>bottom-up</strong> proteomics, and runs as follows. <span class="tag general">general knowledge</span></p>
+<ol>
+<li><strong>Lyse</strong> the sample, meaning break it open and dissolve the proteins.</li>
+<li><strong>Digest</strong> the proteins with an enzyme, usually trypsin, into short pieces called <button type="button" class="term" data-def="A short chain of amino acids, for example a piece of a digested protein.">peptides</button>.</li>
+<li>Separate the peptides by <button type="button" class="term" data-def="Separating molecules in a liquid by how long they take to pass through a packed column.">liquid chromatography</button> (LC): they are pushed through a thin packed column and come out at different times.</li>
+<li>Weigh them as they emerge, break chosen ones apart and weigh the fragments. This second weighing is called <strong>tandem mass spectrometry</strong> (MS/MS).</li>
+<li>Match the fragment patterns against a database of protein sequences, with a false discovery rate set as in <a href="24-mass-spec-imaging.html">chapter 24</a>.</li>
+</ol>
+<p>LC-MS/MS gives names with much more confidence than a single mass does, because the fragments carry sequence information. What you pay is time: each sample occupies the instrument for minutes to hours. <span class="tag general">general knowledge</span></p>
+<p>Unlike DNA, proteins cannot be copied in the tube. There is no PCR for proteins, so a smaller piece of tissue simply gives less to measure. <span class="tag general">general knowledge</span> This one fact drives the whole chapter.</p>
+<h2 id="cutting-out-places-laser-microdissection">Cutting out places: laser microdissection</h2>
+<p><button type="button" class="term" data-def="Using a laser under a microscope to lift chosen cells or regions out of a tissue section.">Laser microdissection</button> is the removal of chosen parts of a tissue section under a microscope with the help of a laser. The method published in 1996 as laser capture microdissection lays a thin plastic film over the section; a laser pulse activates the film above the chosen cells, which then stick to it and are lifted away<sup class="cite"><a href="#ref-emmertbuck1996" aria-label="Reference 2">2</a></sup>. Another widely used design cuts around the shape with an ultraviolet laser and drops or catapults the piece into a well. <span class="tag general">general knowledge</span></p>
+<p>Either way, the user decides which places matter, based on how the section looks. The record of space is the outline and its position. Nothing between the outlines is measured. <span class="tag general">general knowledge</span> The same logic of chosen regions appears for RNA in <a href="20-roi-methods.html">chapter 20</a>.</p>
+<figure class="diagram">
+<svg viewBox="0 0 900 240" role="img" aria-labelledby="msp-t">
+<title id="msp-t">Image a section, outline chosen cells, cut them into a well, digest to peptides, and analyse by liquid chromatography and tandem mass spectrometry.</title>
+<g fill="#121822" stroke="#93a0b3" stroke-width="1.5"><rect x="15" y="60" width="150" height="110" rx="8"/><rect x="195" y="60" width="150" height="110" rx="8"/><rect x="375" y="60" width="150" height="110" rx="8"/><rect x="555" y="60" width="150" height="110" rx="8"/><rect x="735" y="60" width="150" height="110" rx="8"/></g>
+<g stroke="#47d7ff" stroke-width="2" fill="none"><path d="M165 115H192M184 109l8 6-8 6"/><path d="M345 115H372M364 109l8 6-8 6"/><path d="M525 115H552M544 109l8 6-8 6"/><path d="M705 115H732M724 109l8 6-8 6"/></g>
+<g fill="none" stroke-width="2.5"><circle cx="60" cy="100" r="16" stroke="#93a0b3"/><circle cx="115" cy="98" r="16" stroke="#93a0b3"/><circle cx="240" cy="100" r="16" stroke="#ffd84a" stroke-dasharray="4 3"/><circle cx="295" cy="98" r="16" stroke="#93a0b3"/><path d="M425 82v28q25 22 50 0V82" stroke="#93a0b3"/><circle cx="450" cy="106" r="7" stroke="#ffd84a"/><path d="M585 92q14-14 26 0M625 106q14 14 28 0M655 88q8-10 18 0" stroke="#6ee7a0"/><path d="M760 115H860M780 115V90M805 115V80M830 115V102" stroke="#ff6bd0"/></g>
+<g text-anchor="middle" font-size="15"><text x="90" y="150">image section</text><text x="270" y="150">outline cells</text><text x="450" y="150">cut into well</text><text x="630" y="150">digest</text><text x="810" y="150">LC-MS/MS</text><text x="630" y="195">peptides</text><text x="810" y="195">protein table</text><text x="270" y="195">position recorded</text></g>
+</svg>
+<figcaption>Space is carried by the record of where each cut-out came from, not by the mass spectrometer.</figcaption>
+</figure>
+<h2 id="deep-visual-proteomics">Deep Visual Proteomics</h2>
+<p><strong>Deep Visual Proteomics</strong> (DVP) joins four steps: high-resolution microscopy of the section; image analysis with artificial intelligence to find cells and sort them by appearance; automated laser microdissection of the chosen cells or nuclei; and very sensitive mass spectrometry<sup class="cite"><a href="#ref-mund2022" aria-label="Reference 3">3</a></sup>. Its authors wrote software that passes cell outlines from the scanning microscope to the dissection microscope<sup class="cite"><a href="#ref-mund2022" aria-label="Reference 3">3</a></sup>.</p>
+<p>Their demonstrations show two uses<sup class="cite"><a href="#ref-mund2022" aria-label="Reference 3">3</a></sup>:</p>
+<ul>
+<li>In cultured cells, nuclei were excised one by one and grouped by their appearance, and the groups had distinct protein profiles. The analysis of five such classes covered 3,653 protein groups.</li>
+<li>In an archived primary melanoma, protein changes were traced from normal pigment cells to fully invasive tumour, including lower interferon signalling and antigen presentation in the invasive part.</li>
+</ul>
+<p>A <button type="button" class="term" data-def="Proteins reported together because the detected peptides cannot tell them apart.">protein group</button> is the unit usually counted: when the peptides found cannot tell several related proteins apart, they are reported together. <span class="tag general">general knowledge</span></p>
+<p>Note what is combined here. &quot;Single-cell&quot; selection means cells are chosen one at a time. A measurement is often a <strong>pool</strong> of many such cut-outs of the same class, collected into one well to give enough material. The pool is spatially informed but is not one cell. <span class="tag general">general knowledge</span></p>
+<p>DVP was later applied to archived skin biopsies from patients with drug reactions, including toxic epidermal necrolysis, a severe reaction in which the outer skin detaches. The study reports around 5,000 proteins per cell type in keratinocytes and immune cells, and strong interferon signatures in the severe disease. The authors then tested JAK inhibitor drugs, which block that signalling route, in cell and mouse models<sup class="cite"><a href="#ref-nordmann2024" aria-label="Reference 4">4</a></sup>.</p>
+<h2 id="small-samples-without-losing-them">Small samples without losing them</h2>
+<p>When there are only a few cells, much of the protein can stick to tube walls and pipette tips. <strong>nanoPOTS</strong> (nanodroplet processing in one pot for trace samples) does the whole preparation in droplets of less than 200 nanolitres to reduce those surface losses. With sensitive LC-MS the authors identified about 1,500 to 3,000 proteins from about 10 to 140 cells, and quantified about 2,400 proteins from single thin sections of human pancreatic islets<sup class="cite"><a href="#ref-zhu2018" aria-label="Reference 5">5</a></sup>. They also report more than 3,000 proteins consistently from as few as 10 cells when using &quot;match between runs&quot;<sup class="cite"><a href="#ref-zhu2018" aria-label="Reference 5">5</a></sup>, a computational step that carries an identification from one run to a matching signal in another where it was not fragmented.</p>
+<p>Combined with automated dissection, the same preparation was used to cut a section into a regular grid of squares, called <strong>voxels</strong>, and map more than 2,000 proteins at 100 µm spacing across mouse uterus around the time of embryo implantation<sup class="cite"><a href="#ref-piehowski2020" aria-label="Reference 6">6</a></sup>. This gives a true map, in the sense that the places are not chosen by appearance.</p>
+<p>Other work pushes input lower still:</p>
+<ul>
+<li>A workflow with miniaturised preparation, very low flow chromatography and an instrument with ion mobility separation quantified proteomes of single cells taken from suspension<sup class="cite"><a href="#ref-brunner2022" aria-label="Reference 7">7</a></sup>.</li>
+<li><strong>scDVP</strong> combined DVP with multiplexed mass spectrometry on mouse liver and reports a depth of 1,700 proteins from a slice of one hepatocyte. Liver cells change their protein content with distance from the central vein, and the study found half of the measured proteome differing in a spatial manner<sup class="cite"><a href="#ref-rosenberger2023" aria-label="Reference 8">8</a></sup>. The shapes came from 10 µm sections, so each held a third to a half of a hepatocyte<sup class="cite"><a href="#ref-rosenberger2023" aria-label="Reference 8">8</a></sup>.</li>
+<li>A framework for archived (fixed) tissue reports up to 2,000 proteins from single hepatocyte outlines and nearly 5,000 from 50-cell regions in mouse liver, and profiled 146 small regions of human tonsil<sup class="cite"><a href="#ref-makhmut2023" aria-label="Reference 9">9</a></sup>.</li>
+</ul>
+<h2 id="depth-against-resolution">Depth against resolution</h2>
+<p><strong>Depth</strong> means how many proteins are quantified. <strong>Resolution</strong> is the size of the smallest place. They pull against each other because a smaller place holds less protein.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Material per measurement</th>
+<th>Reported depth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scDVP, mouse liver<sup class="cite"><a href="#ref-rosenberger2023" aria-label="Reference 8">8</a></sup></td>
+<td>A slice of one hepatocyte</td>
+<td>1,700 proteins</td>
+</tr>
+<tr>
+<td>Low-input FFPE workflow, mouse liver<sup class="cite"><a href="#ref-makhmut2023" aria-label="Reference 9">9</a></sup></td>
+<td>One hepatocyte outline / 50 cells</td>
+<td>Up to 2,000 / nearly 5,000</td>
+</tr>
+<tr>
+<td>nanoPOTS, cell populations<sup class="cite"><a href="#ref-zhu2018" aria-label="Reference 5">5</a></sup></td>
+<td>About 10 to 140 cells</td>
+<td>About 1,500 to 3,000</td>
+</tr>
+<tr>
+<td>nanoPOTS voxel grid, mouse uterus<sup class="cite"><a href="#ref-piehowski2020" aria-label="Reference 6">6</a></sup></td>
+<td>100 µm voxel</td>
+<td>More than 2,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>Do not read this as a league table. The cell types, preservation, instruments, years and counting rules differ. Within one study, the FFPE liver comparison does show the expected direction: more cells, more proteins<sup class="cite"><a href="#ref-makhmut2023" aria-label="Reference 9">9</a></sup>.</p>
+<h3 id="counting-the-budget">Counting the budget</h3>
+<p>For scale, the scDVP study estimates roughly 250 picograms of protein in one hepatocyte slice<sup class="cite"><a href="#ref-rosenberger2023" aria-label="Reference 8">8</a></sup>. Suppose a cell cut-out of another type holds 200 pg. A 50-cell pool then holds about <code>50 × 200 pg = 10 ng</code>. <span class="tag teach">teaching example</span></p>
+<p>Now suppose each sample takes 40 minutes of instrument time. 36 samples a day fit. A 5 mm by 5 mm area cut into 100 µm squares has <code>50 × 50 = 2,500</code> squares, which is about 69 days. Choosing 100 regions by appearance takes under three days. <span class="tag teach">teaching example</span> This is why most designs select, and few map everything.</p>
+<details class="deeper"><summary>Go deeper: data acquisition and missing values</summary>
+<p>The instrument cannot fragment everything at once. In <strong>data-dependent acquisition</strong> it picks the strongest peptide signals at each moment, so weak ones are picked in some runs and not others. In <strong>data-independent acquisition</strong> it fragments wide mass windows in turn and software untangles the mixture, which usually gives fewer gaps. <span class="tag general">general knowledge</span></p>
+<p><strong>Multiplexing</strong> by chemical labels lets several samples share a run; one label channel can be given a larger &quot;carrier&quot; or reference sample. It saves time but can compress differences between channels. <span class="tag general">general knowledge</span></p>
+<p>A missing value in low-input data often means &quot;below detection&quot;, not &quot;absent&quot;. Filling gaps with invented small numbers (imputation) changes variance and test results, so report how many values were filled. <span class="tag general">general knowledge</span></p>
+</details>
+<h2 id="choosing-what-to-cut">Choosing what to cut</h2>
+<p>The selection is part of the measurement. <span class="tag general">general knowledge</span></p>
+<ul>
+<li><strong>By stain.</strong> Antibody or dye staining marks a cell type, and those areas are cut.</li>
+<li><strong>By shape.</strong> A classifier sorts cells by appearance, as in DVP. Its errors become mixtures in the sample.</li>
+<li><strong>By grid.</strong> Unbiased in place, expensive in time.</li>
+<li><strong>Section depth.</strong> A cut-out is a column through the section and may include parts of cells above or below.</li>
+</ul>
+<p>Controls worth having: an empty piece of slide or membrane next to the tissue, to measure background; repeat pools from the same region, to measure technical spread; and several patients or animals, since repeats from one block are not independent (see <a href="12-study-design.html">study design</a>). Common contaminants such as keratin from skin and hair need watching, except of course where keratin is the biology. <span class="tag general">general knowledge</span></p>
+<h2 id="compared-with-other-protein-methods">Compared with other protein methods</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>LC-MS on cut-outs</th>
+<th>Antibody imaging</th>
+<th>Mass spectrometry imaging</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Targets</td>
+<td>Discovery, thousands</td>
+<td>Chosen panel, tens <span class="tag general">general knowledge</span></td>
+<td>Discovery; mostly smaller molecules <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Identification</td>
+<td>Peptide fragments</td>
+<td>Antibody specificity</td>
+<td>Mass, formula-level for many <span class="tag general">general knowledge</span></td>
+</tr>
+<tr>
+<td>Spatial detail</td>
+<td>Chosen outlines or coarse grid</td>
+<td>Subcellular <span class="tag general">general knowledge</span></td>
+<td>Pixel grid</td>
+</tr>
+<tr>
+<td>Sample kept</td>
+<td>Cut-outs are consumed <span class="tag general">general knowledge</span></td>
+<td>Often largely kept <span class="tag general">general knowledge</span></td>
+<td>Surface sampled <span class="tag general">general knowledge</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>See <a href="22-cyclic-if.html">cyclic immunofluorescence</a> and <a href="23-imc-mibi.html">IMC and MIBI</a>. A common design uses discovery proteomics to find candidates and antibody imaging to place them in many more cells. <span class="tag general">general knowledge</span> The openDVP pipeline will be walked through in <a href="48-opendvp.html">chapter 48</a>.</p>
+<h2 id="common-confusions">Common confusions</h2>
+<ul>
+<li><strong>&quot;Single-cell selection means single-cell proteomes.&quot;</strong> Often the cut-outs are pooled.</li>
+<li><strong>&quot;Not detected means not expressed.&quot;</strong> At low input many real proteins fall below detection.</li>
+<li><strong>&quot;This is imaging.&quot;</strong> Most of these studies measure selected places, and a picture of results fills in only those places.</li>
+<li><strong>&quot;The protein count measures quality.&quot;</strong> It depends on input, instrument time, database, filtering and counting rules.</li>
+<li><strong>&quot;Transcript data would give the same answer.&quot;</strong> RNA and protein levels do not match one to one. <span class="tag general">general knowledge</span></li>
+</ul>
+<h2 id="check-yourself">Check yourself</h2>
+<details class="answer"><summary>Why is a small piece of tissue harder for proteins than for RNA or DNA?</summary>
+<p>Proteins cannot be amplified, so signal is limited to the molecules present and lost during handling.</p>
+</details>
+<details class="answer"><summary>What are the four steps joined in Deep Visual Proteomics?</summary>
+<p>High-resolution imaging, AI-based image analysis, automated laser microdissection and ultra-sensitive mass spectrometry.</p>
+</details>
+<details class="answer"><summary>What problem does nanoPOTS address?</summary>
+<p>Loss of tiny amounts of protein on surfaces during preparation, by working in nanolitre droplets.</p>
+</details>
+<details class="answer"><summary>At 40 minutes per sample, how long do 90 samples take?</summary>
+<p>3,600 minutes, which is 2.5 days of continuous running, before blanks and quality checks.</p>
+</details>
+<details class="answer"><summary>A study compares tumour and stroma outlines from one patient with ten cuts of each. What can it claim?</summary>
+<p>Differences within that patient's block. The ten cuts are not ten patients.</p>
+</details>
+<h2 id="what-is-not-covered-or-not-verified-here">What is not covered or not verified here</h2>
+<ul>
+<li>The LC-MS/MS workflow, acquisition modes, labelling, contaminants and the ultraviolet cutting design are background knowledge not checked against a source.</li>
+<li>Brunner, Makhmut, Aebersold and Emmert-Buck were checked by abstract only.</li>
+<li>Proximity labelling, expansion-based spatial proteomics, top-down proteomics, modifications such as phosphorylation, and current instrument models are not covered.</li>
+<li>No head-to-head benchmark of low-input workflows on identical samples is cited.</li>
+</ul>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-aebersold2016">Aebersold R, Mann M (2016). Mass-spectrometric exploration of proteome structure and function. <i>Nature 537:347</i>. <a href="https://doi.org/10.1038/nature19949">10.1038/nature19949</a><span class="how">Peer-reviewed review. Abstract only checked.</span></li>
+<li id="ref-emmertbuck1996">Emmert-Buck MR, Bonner RF, Smith PD, et al., Liotta LA (1996). Laser capture microdissection. <i>Science 274:998</i>. <a href="https://doi.org/10.1126/science.274.5289.998">10.1126/science.274.5289.998</a><span class="how">Peer-reviewed. Checked against the PubMed record and abstract.</span></li>
+<li id="ref-mund2022">Mund A, Coscia F, Kriston A, et al., Mann M (2022). Deep Visual Proteomics defines single-cell identity and heterogeneity. <i>Nature Biotechnology 40:1231</i>. <a href="https://doi.org/10.1038/s41587-022-01302-5">10.1038/s41587-022-01302-5</a><span class="how">Peer-reviewed. Checked against the PubMed abstract.</span></li>
+<li id="ref-nordmann2024">Nordmann TM, Anderton H, Hasegawa A, Schweizer L, Zhang P, Stadler PC, et al. (2024). Spatial proteomics identifies JAKi as treatment for a lethal skin disease. <i>Nature 635:1001</i>. <a href="https://doi.org/10.1038/s41586-024-08061-0">10.1038/s41586-024-08061-0</a><span class="how">Peer-reviewed. Abstract read; protein count per cell type found in the PubMed Central full text.</span></li>
+<li id="ref-zhu2018">Zhu Y, Piehowski PD, Zhao R, Chen J, Shen Y, Moore RJ, et al. (2018). Nanodroplet processing platform for deep and quantitative proteome profiling of 10-100 mammalian cells. <i>Nature Communications 9:882</i>. <a href="https://doi.org/10.1038/s41467-018-03367-w">10.1038/s41467-018-03367-w</a><span class="how">Peer-reviewed. Abstract read; numbers also found in the PubMed Central full text.</span></li>
+<li id="ref-piehowski2020">Piehowski PD, Zhu Y, Bramer LM, Stratton KG, Zhao R, Orton DJ, et al. (2020). Automated mass spectrometry imaging of over 2000 proteins from tissue sections at 100-µm spatial resolution. <i>Nature Communications 11:8</i>. <a href="https://doi.org/10.1038/s41467-019-13858-z">10.1038/s41467-019-13858-z</a><span class="how">Peer-reviewed. Abstract read; numbers also found in the PubMed Central full text.</span></li>
+<li id="ref-brunner2022">Brunner AD, Thielert M, Vasilopoulou C, Ammar C, Coscia F, Mund A, et al. (2022). Ultra-high sensitivity mass spectrometry quantifies single-cell proteome changes upon perturbation. <i>Molecular Systems Biology 18:e10798</i>. <a href="https://doi.org/10.15252/msb.202110798">10.15252/msb.202110798</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+<li id="ref-rosenberger2023">Rosenberger FA, Thielert M, Strauss MT, Schweizer L, Ammar C, Mädler SC, et al. (2023). Spatial single-cell mass spectrometry defines zonation of the hepatocyte proteome. <i>Nature Methods 20:1530</i>. <a href="https://doi.org/10.1038/s41592-023-02007-6">10.1038/s41592-023-02007-6</a><span class="how">Peer-reviewed. Abstract read; section thickness and input estimate found in the PubMed Central full text.</span></li>
+<li id="ref-makhmut2023">Makhmut A, Qin D, Fritzsche S, Nimo J, König J, Coscia F (2023). A framework for ultra-low-input spatial tissue proteomics. <i>Cell Systems 14:1002</i>. <a href="https://doi.org/10.1016/j.cels.2023.10.003">10.1016/j.cels.2023.10.003</a><span class="how">Peer-reviewed. Abstract only checked.</span></li>
+</ol>
+
+<div class="pager"><a href="24-mass-spec-imaging.html">Previous: 24. Mass spectrometry imaging</a><a href="26-epigenomics.html">Next: 26. Spatial epigenomics</a></div>
+<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>
+</article></main>
+</div>
+<script src="assets/search-index.js" defer></script>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

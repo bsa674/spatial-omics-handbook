@@ -1,0 +1,18 @@
+{
+ "maynard2021": {
+  "authors": "Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE",
+  "year": 2021,
+  "title": "Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex",
+  "venue": "Nature Neuroscience 24:425",
+  "doi": "10.1038/s41593-020-00787-0",
+  "how": "Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text."
+ },
+ "moffitt2018": {
+  "authors": "Moffitt JR, Bambah-Mukku D, Eichhorn SW, et al., Zhuang X",
+  "year": 2018,
+  "title": "Molecular, spatial, and functional single-cell profiling of the hypothalamic preoptic region",
+  "venue": "Science 362:eaau5324",
+  "doi": "10.1126/science.aau5324",
+  "how": "Peer-reviewed. Checked against the main text; supplement not retrieved."
+ }
+}

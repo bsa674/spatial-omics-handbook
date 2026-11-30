@@ -1,0 +1,82 @@
+{
+ "dhainaut2022": {
+  "authors": "Dhainaut M, Rose SA, Akturk G, et al., Brown BD",
+  "year": 2022,
+  "title": "Spatial CRISPR genomics identifies regulators of the tumor microenvironment",
+  "venue": "Cell 185:1223",
+  "doi": "10.1016/j.cell.2022.02.015",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "binan2025": {
+  "authors": "Binan L, Jiang A, Danquah SA, et al., Farhi SL",
+  "year": 2025,
+  "title": "Simultaneous CRISPR screening and spatial transcriptomics reveal intracellular, intercellular, and functional transcriptional circuits",
+  "venue": "Cell 188:2141",
+  "doi": "10.1016/j.cell.2025.02.012",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "liu2022tcr": {
+  "authors": "Liu S, Iorgulescu JB, Li S, et al., Chen F",
+  "year": 2022,
+  "title": "Spatial maps of T cell receptors and transcriptomes reveal distinct immune niches and interactions in the adaptive immune response",
+  "venue": "Immunity 55:1940",
+  "doi": "10.1016/j.immuni.2022.09.002",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "engblom2023": {
+  "authors": "Engblom C, Thrane K, Lin Q, et al., Frisén J",
+  "year": 2023,
+  "title": "Spatial transcriptomics of B cell and T cell receptors reveals lymphocyte clonal dynamics",
+  "venue": "Science 382:eadf8486",
+  "doi": "10.1126/science.adf8486",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "chow2021": {
+  "authors": "Chow KK, Budde MW, Granados AA, et al., Elowitz MB",
+  "year": 2021,
+  "title": "Imaging cell lineage with a synthetic digital recording system",
+  "venue": "Science 372:eabb3099",
+  "doi": "10.1126/science.abb3099",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "zeng2023": {
+  "authors": "Zeng H, Huang J, Ren J, et al., Wang X",
+  "year": 2023,
+  "title": "Spatially resolved single-cell translatomics at molecular resolution",
+  "venue": "Science 380:eadd3067",
+  "doi": "10.1126/science.add3067",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "shi2020": {
+  "authors": "Shi H, Shi Q, Grodner B, et al., De Vlaminck I",
+  "year": 2020,
+  "title": "Highly multiplexed spatial mapping of microbial communities",
+  "venue": "Nature 588:676",
+  "doi": "10.1038/s41586-020-2983-4",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "mckellar2023": {
+  "authors": "McKellar DW, Mantri M, Hinchman MM, et al., De Vlaminck I",
+  "year": 2023,
+  "title": "Spatial mapping of the total transcriptome by in situ polyadenylation",
+  "venue": "Nat Biotechnol 41:513",
+  "doi": "10.1038/s41587-022-01517-6",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "giacomello2017": {
+  "authors": "Giacomello S, Salmén F, Terebieniec BK, et al., Lundeberg J",
+  "year": 2017,
+  "title": "Spatially resolved transcriptome profiling in model plant species",
+  "venue": "Nat Plants 3:17061",
+  "doi": "10.1038/nplants.2017.61",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ },
+ "mah2024": {
+  "authors": "Mah CK, Ahmed N, Lopez NA, Yeo GW",
+  "year": 2024,
+  "title": "Bento: a toolkit for subcellular analysis of spatial transcriptomics data",
+  "venue": "Genome Biology 25:82",
+  "doi": "10.1186/s13059-024-03217-7",
+  "how": "Peer-reviewed. Record and abstract checked on 2026-11-30."
+ }
+}

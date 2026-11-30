@@ -1,0 +1,4 @@
+{
+ "spatial weights": "A table saying which locations count as neighbours and how strongly.",
+ "spatially variable gene": "A gene whose expression depends on where in the tissue it is measured."
+}

@@ -1,0 +1,82 @@
+{
+ "armingol2021": {
+  "authors": "Armingol E, Officer A, Harismendy O, Lewis NE",
+  "year": 2021,
+  "title": "Deciphering cell-cell interactions and communication from gene expression",
+  "venue": "Nature Reviews Genetics 22:71",
+  "doi": "10.1038/s41576-020-00292-x",
+  "how": "Peer-reviewed review. Abstract only checked."
+ },
+ "browaeys2020": {
+  "authors": "Browaeys R, Saelens W, Saeys Y",
+  "year": 2020,
+  "title": "NicheNet: modeling intercellular communication by linking ligands to target genes",
+  "venue": "Nature Methods 17:159",
+  "doi": "10.1038/s41592-019-0667-5",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "cang2023": {
+  "authors": "Cang Z, Zhao Y, Almet AA, et al., Nie Q",
+  "year": 2023,
+  "title": "Screening cell-cell communication in spatial transcriptomics via collective optimal transport",
+  "venue": "Nature Methods 20:218",
+  "doi": "10.1038/s41592-022-01728-4",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "dimitrov2022": {
+  "authors": "Dimitrov D, Türei D, Garrido-Rodriguez M, et al., Saez-Rodriguez J",
+  "year": 2022,
+  "title": "Comparison of methods and resources for cell-cell communication inference from single-cell RNA-seq data",
+  "venue": "Nature Communications 13:3224",
+  "doi": "10.1038/s41467-022-30755-0",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "dimitrov2024": {
+  "authors": "Dimitrov D, Schäfer PSL, Farr E, et al., Saez-Rodriguez J",
+  "year": 2024,
+  "title": "LIANA+ provides an all-in-one framework for cell-cell communication inference",
+  "venue": "Nature Cell Biology 26:1613",
+  "doi": "10.1038/s41556-024-01469-w",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "efremova2020": {
+  "authors": "Efremova M, Vento-Tormo M, Teichmann SA, Vento-Tormo R",
+  "year": 2020,
+  "title": "CellPhoneDB: inferring cell-cell communication from combined expression of multi-subunit ligand-receptor complexes",
+  "venue": "Nature Protocols 15:1484",
+  "doi": "10.1038/s41596-020-0292-x",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "jin2021": {
+  "authors": "Jin S, Guerrero-Juarez CF, Zhang L, et al., Nie Q",
+  "year": 2021,
+  "title": "Inference and analysis of cell-cell communication using CellChat",
+  "venue": "Nature Communications 12:1088",
+  "doi": "10.1038/s41467-021-21246-9",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "li2023dm": {
+  "authors": "Li Z, Wang T, Liu P, Huang Y",
+  "year": 2023,
+  "title": "SpatialDM for rapid identification of spatially co-expressed ligand-receptor and revealing cell-cell communication patterns",
+  "venue": "Nature Communications 14:3995",
+  "doi": "10.1038/s41467-023-39608-w",
+  "how": "Peer-reviewed. Abstract only checked."
+ },
+ "maynard2021": {
+  "authors": "Maynard KR, Collado-Torres L, Weber LM, et al., Jaffe AE",
+  "year": 2021,
+  "title": "Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex",
+  "venue": "Nature Neuroscience 24:425",
+  "doi": "10.1038/s41593-020-00787-0",
+  "how": "Peer-reviewed. Numbers checked against relevant passages of the PubMed Central full text."
+ },
+ "turei2021": {
+  "authors": "Türei D, Valdeolivas A, Gul L, et al., Saez-Rodriguez J",
+  "year": 2021,
+  "title": "Integrated intra- and intercellular signaling knowledge for multicellular omics analysis",
+  "venue": "Molecular Systems Biology 17:e9923",
+  "doi": "10.15252/msb.20209923",
+  "how": "Peer-reviewed. Abstract only checked."
+ }
+}
