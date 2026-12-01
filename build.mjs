@@ -2,6 +2,7 @@
 //   node build.mjs                 build everything
 //   node build.mjs --lint 03-cells check one chapter without writing anything
 import { build as esbuild } from "esbuild";
+import { landing } from "./src/landing.mjs";
 import MarkdownIt from "markdown-it";
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
@@ -58,13 +59,16 @@ function nav(current) {
   const note = written.length < chapters.length ? '<p class="note">Linked chapters are written. The rest are planned.</p>' : "";
   return `<nav class="nav" aria-label="Chapters">
 <button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
-<a class="brand" href="index.html">Spatial Omics Handbook</a>
+<a class="brand" href="contents.html">Spatial Omics Handbook</a>
 <div class="drawer">
 <input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
 <ul class="results" id="results"></ul>
 ${note}${parts}
 </div></nav>`;
 }
+
+const AI_NOTE = '<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>';
+const LICENCE_NOTE = '<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>';
 
 function page(title, current, body) {
   const data = [...new Set([...body.matchAll(/data-js="([\w.-]+)"/g)].map((m) => m[1]))];
@@ -84,9 +88,9 @@ function page(title, current, body) {
 <div class="shell">
 ${nav(current)}
 <main id="main"><article class="page">
-${PUBLIC ? '<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>' : ""}
+${PUBLIC ? AI_NOTE : ""}
 ${body}
-${PUBLIC ? '<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>' : ""}
+${PUBLIC ? LICENCE_NOTE : ""}
 </article></main>
 </div>
 <script src="assets/search-index.js" defer></script>
@@ -244,11 +248,14 @@ if (lintOnly) {
 
   written.forEach(chapter);
 
-  writeFileSync(`${SITE}/index.html`, page("Spatial Omics Handbook", 0, `
+  writeFileSync(`${SITE}/contents.html`, page("Spatial Omics Handbook", 0, `
 <h1>Spatial Omics Handbook</h1>
 <p class="lede">How to measure molecules in tissue without losing track of where they were, for readers new to the field.</p>
 <p>${written.length === chapters.length ? `${chapters.length} chapters.` : `${written.length} of ${chapters.length} chapters are written.`} New here? Start with <a href="${written[0].file}.html">chapter 1</a>.</p>
 ${toc.parts.map((p) => `<h3>${esc(p.title)}</h3><ul>${p.chapters.map((c) => `<li>${written.includes(c) ? `<a href="${c.file}.html">${c.n}. ${esc(c.title)}</a>` : `${c.n}. ${esc(c.title)}`}</li>`).join("")}</ul>`).join("\n")}`));
+  writeFileSync(`${SITE}/index.html`, landing({ parts: toc.parts, written, esc, scenes: list("src", ".js").filter((f) => f.startsWith("scene-")).length, notes: PUBLIC ? AI_NOTE + LICENCE_NOTE : "" }));
+  for (const f of ["landing.css", "landing.js"]) cpSync(`src/${f}`, `${SITE}/assets/${f}`);
+  if (existsSync("news/news.js")) cpSync("news/news.js", `${SITE}/assets/news.js`);
   writeFileSync(`${SITE}/assets/search-index.js`, `window.SEARCH=${JSON.stringify(search)};`);
 
   // Every src/scene-NAME.js and src/widget-NAME.js has a default export and is registered automatically.

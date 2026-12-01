@@ -1,0 +1,66 @@
+/* Landing page only. Tokens and base type come from styles.css. */
+.landing { overflow-x: clip; }
+.landing .wrap { width: min(70rem, 100% - 2rem); margin-inline: auto; }
+
+.top { position: absolute; z-index: 2; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.1rem clamp(1rem, 4vw, 3rem); font: 600 .95rem/1.3 var(--display); }
+.top a { color: var(--ink-hi); text-decoration: none; }
+.top a:hover { color: var(--cyan); }
+.top span { display: flex; gap: 1.5rem; }
+
+.hero { position: relative; min-height: max(36rem, 92svh); display: flex; align-items: flex-end; border-bottom: 1px solid var(--line); }
+.hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; }
+/* keeps the text readable over the cells */
+.hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(28deg, var(--field) 22%, rgb(5 7 10 / .88) 40%, rgb(5 7 10 / 0) 68%); }
+.hero .copy { position: relative; z-index: 1; padding-block: 6rem 3.5rem; pointer-events: none; }
+.hero .copy a { pointer-events: auto; }
+.landing h1 { font-size: clamp(2.9rem, 1rem + 7.4vw, 6rem); line-height: .95; letter-spacing: -0.04em; font-weight: 780; margin: 0 0 1.25rem; max-width: 9em; }
+.hero p { max-width: 31rem; font-size: 1.25rem; line-height: 1.55; color: var(--ink-hi); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 1.75rem; font: 600 1rem/1.3 var(--display); }
+.go { display: inline-flex; align-items: center; gap: .7rem; background: var(--cyan); color: #00141c; border-radius: 8px; padding: 1rem 1.6rem; font: 700 1.1rem/1 var(--display); text-decoration: none; transition: transform .2s var(--ease), background-color .2s var(--ease), box-shadow .2s var(--ease); }
+.go:hover { background: #8ae5ff; transform: translateY(-2px); box-shadow: 0 10px 24px -8px rgb(71 215 255 / .55); text-decoration: none; }
+.go:active { transform: none; box-shadow: none; }
+.go svg { width: 1.1em; height: 1.1em; transition: transform .2s var(--ease); }
+.go:hover svg { transform: translateX(3px); }
+.hero .note { position: absolute; z-index: 1; right: clamp(1rem, 3vw, 2rem); bottom: 1rem; margin: 0; max-width: 17rem; text-align: right; font: 400 .85rem/1.45 var(--display); color: var(--ink); text-shadow: 0 1px 3px #000, 0 0 10px #000; }
+
+.landing section { padding-top: clamp(4.5rem, 10vw, 8rem); }
+.landing h2 { font-size: clamp(2rem, 1.2rem + 2.8vw, 3.4rem); letter-spacing: -0.03em; line-height: 1.05; margin: 0 0 1rem; }
+.landing .intro { max-width: 38rem; margin-bottom: 3rem; }
+
+.ways { list-style: none; padding: 0; margin: 0; }
+.ways li { display: grid; grid-template-columns: 15rem minmax(0, 1fr) minmax(0, 1.3fr); gap: 1rem 2.5rem; align-items: center; padding: 2rem 0; border-top: 1px solid var(--line); margin: 0; }
+.ways svg { width: 100%; height: auto; }
+.ways h3 { margin: 0; font-size: 1.55rem; }
+.ways p { margin: 0 0 .5rem; }
+.ways a { font: 600 .95rem/1.4 var(--display); }
+
+.news { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
+.news li { border-top: 1px solid var(--line); padding: 1.25rem 0 1.5rem; margin: 0; overflow-wrap: anywhere; }
+.news h3 { margin: .45rem 0 .5rem; font-size: 1.15rem; line-height: 1.3; letter-spacing: -0.01em; }
+.news h3 a { color: var(--ink-hi); text-decoration: none; }
+.news h3 a:hover { color: var(--cyan); text-decoration: underline; }
+.news p { margin: 0; font-size: 1rem; line-height: 1.6; }
+.news .meta { font-size: .85rem; }
+[hidden] { display: none !important; }
+
+.inside { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 2rem 4rem; align-items: start; }
+.partlist { list-style: none; padding: 0; margin: 0; font-family: var(--display); }
+.partlist li { margin: 0; border-top: 1px solid var(--line); }
+.partlist a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; align-items: baseline; padding: .9rem .25rem; text-decoration: none; color: var(--ink-hi); font-size: 1.2rem; font-weight: 650; transition: color .15s var(--ease), padding .2s var(--ease); }
+.partlist a:hover { color: var(--cyan); padding-left: .75rem; }
+.partlist small { font: 400 .88rem/1.4 var(--display); color: var(--ink-lo); font-variant-numeric: tabular-nums; }
+
+.landing .close { text-align: center; padding-block: clamp(5rem, 12vw, 9rem) 3rem; }
+.close .actions { justify-content: center; }
+.landing footer { border-top: 1px solid var(--line); padding-block: 1.5rem 3rem; }
+
+@media (max-width: 52rem) {
+  .hero::after { background: linear-gradient(0deg, var(--field) 42%, rgb(5 7 10 / .85) 58%, rgb(5 7 10 / 0) 78%); }
+  .hero { min-height: max(44rem, 94svh); }
+  .hero .note { top: 4rem; bottom: auto; }
+  .hero .copy { padding-bottom: 2.5rem; }
+  .ways li { grid-template-columns: minmax(0, 1fr); }
+  .ways svg { max-width: 18rem; }
+  .inside, .news { grid-template-columns: minmax(0, 1fr); }
+  .top > a { max-width: 8rem; }
+}
