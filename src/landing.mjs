@@ -1,31 +1,108 @@
 // Front page (index.html). Imported by build.mjs.
-const arrow = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const go = `<a class="go" href="contents.html">Get started ${arrow}</a>`;
 
-// small drawings, one per way of keeping position
-const svg = (body) => `<svg viewBox="0 0 240 120" aria-hidden="true">${body}</svg>`;
-const grid = (f) => Array.from({ length: 8 * 4 }, (_, i) => f(24 + (i % 8) * 27, 18 + Math.floor(i / 8) * 28, i)).join("");
-const cells = grid((x, y) => `<ellipse cx="${x}" cy="${y}" rx="12" ry="11" fill="none" stroke="#3a4759"/>`);
+// The hero picture: five drawn (synthetic) levels, organ to gene, that landing.js zooms through.
+// All share one 1200 x 600 frame (y from -175) behind the hero text, and the thing the next level enlarges
+// sits at its centre (600, 125). Phones show only the middle of the frame.
 
-const WAYS = [
-  ["Image the molecules", "Probes or antibodies bind in the section and a microscope records where the light comes from, over repeated rounds.", "14-merfish", "MERFISH, chapter 14",
-    svg(cells + grid((x, y, i) => (i % 3 ? `<circle cx="${x - 4 + (i % 5) * 2}" cy="${y - 3 + (i % 4) * 2}" r="3" fill="${["#47d7ff", "#ffd84a", "#ff6bd0"][i % 7 % 3]}"/>` : "")))],
-  ["Capture on a barcoded surface", "The section lies on primers that carry a barcode for each location. A sequencer later reads gene and place together.", "18-spot-arrays", "Spot arrays, chapter 18",
-    svg(grid((x, y, i) => `<circle cx="${x}" cy="${y}" r="10" fill="#47d7ff" fill-opacity="${[0.12, 0.3, 0.55, 0.85][(i * 5 + (i >> 3)) % 4]}" stroke="#47d7ff" stroke-opacity=".5"/>`))],
-  ["Cut out regions", "Chosen cells are lifted from the section under the microscope and analysed as small samples.", "20-roi-methods", "Region methods, chapter 20",
-    svg(cells + '<path d="M66 36C92 14 138 28 132 58S96 100 70 82 46 54 66 36Z" fill="#6ee7a0" fill-opacity=".16" stroke="#6ee7a0" stroke-width="2.5" stroke-dasharray="7 5"/>')],
-  ["Scan the surface", "A laser or beam visits one point after another. In mass spectrometry imaging, the molecules released at each point are weighed.", "24-mass-spec-imaging", "Mass spectrometry imaging, chapter 24",
-    svg(grid((x, y, i) => `<rect x="${x - 11}" y="${y - 11}" width="22" height="22" fill="${i < 19 ? "#ffd84a" : "none"}" fill-opacity="${[0.2, 0.45, 0.8][(i * 7) % 3]}" stroke="#3a4759"/>`) + '<path d="M120 4 105 74" stroke="#ff6bd0" stroke-width="2"/><circle cx="105" cy="74" r="4" fill="#ff6bd0"/>')],
-];
+// Tissue: each cell is the part of the plane nearer to its seed than to any other (a Voronoi cell),
+// which packs them the way an epithelium does.
+function tissue() {
+  const W = 1200, H = 250, STEP = 36, TOP = -175, BOTTOM = 425;
+  let s = 11;
+  const rand = () => (s = (s * 48271) % 2147483647) / 2147483647;
+  const duct = (x) => H * 0.52 + 30 * Math.sin(x / 130);
+  // half-width of the duct's lumen: it tapers shut before the edges, so the section stays in one piece
+  const lumen = (x) => 17 * Math.sqrt(Math.max(0, 1 - ((x - 520) / 330) ** 2));
+  const wall = ([x, y]) => Math.abs(y - duct(x)) - lumen(x);
+  const kind = ([x, y]) => (lumen(x) > 4 && wall([x, y]) < STEP * 1.1 ? "duct" : Math.hypot(x - 960, y - 90) < 70 ? "immune" : "stroma");
 
-export function landing({ parts, written, scenes, esc, notes }) {
-  const range = (list) => (list.length > 1 ? `${list[0].n} to ${list.at(-1).n}` : `${list[0].n}`);
-  const rows = parts.map((p) => {
-    const have = p.chapters.filter((c) => written.includes(c));
-    const numbered = have.filter((c) => c.n !== "S");
-    return have.length ? `<li><a href="${have[0].file}.html">${esc(p.title)}<small>${numbered.length > 1 ? "Chapters" : "Chapter"} ${range(numbered)}</small></a></li>` : "";
-  }).join("\n");
+  const seeds = [];
+  for (let row = 0, y = TOP - STEP * 2; y <= BOTTOM + STEP * 2; row++, y += STEP * 0.87)
+    for (let x = (row % 2) * STEP * 0.5 - STEP; x <= W + STEP; x += STEP)
+      seeds.push([x + (rand() - 0.5) * STEP * 0.6, y + (rand() - 0.5) * STEP * 0.6]);
 
+  const cell = (p) => {
+    let poly = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([i, j]) => [p[0] + i * STEP, p[1] + j * STEP]);
+    for (const q of seeds) {
+      const dx = q[0] - p[0], dy = q[1] - p[1];
+      if (q === p || Math.hypot(dx, dy) > STEP * 3) continue;
+      const side = ([x, y]) => (x - (p[0] + q[0]) / 2) * dx + (y - (p[1] + q[1]) / 2) * dy; // > 0 is nearer q
+      poly = poly.flatMap((a, i) => {
+        const b = poly[(i + 1) % poly.length], sa = side(a), sb = side(b), kept = sa <= 0 ? [a] : [];
+        if (sa <= 0 !== sb <= 0) kept.push(a.map((v, k) => v + (b[k] - v) * (sa / (sa - sb))));
+        return kept;
+      });
+    }
+    return poly;
+  };
+
+  const inside = ([x, y]) => x > -STEP / 2 && x < W + STEP / 2 && y > TOP - STEP / 2 && y < BOTTOM + STEP / 2;
+
+  const cells = seeds.filter((p) => inside(p) && (lumen(p[0]) < 4 || wall(p) > STEP * 0.15)).map((p) => {
+    const points = cell(p).map(([x, y]) => `${(p[0] + (x - p[0]) * 0.92).toFixed(1)},${(p[1] + (y - p[1]) * 0.92).toFixed(1)}`).join(" ");
+    const type = kind(p), r = type === "immune" ? 7 : 4 + rand() * 2;
+    return `<g class="${type}"><polygon points="${points}"/><ellipse cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" rx="${r.toFixed(1)}" ry="${(r * 0.8).toFixed(1)}" transform="rotate(${Math.round(rand() * 180)} ${p[0].toFixed(1)} ${p[1].toFixed(1)})"/></g>`;
+  });
+  const off = ([x, y]) => Math.hypot(x - W / 2, y - H / 2);
+  const mid = seeds.filter((p) => inside(p) && (lumen(p[0]) < 4 || wall(p) > STEP * 0.15)).sort((a, b) => off(a) - off(b))[0];
+  const shift = `translate(${(W / 2 - mid[0]).toFixed(1)} ${(H / 2 - mid[1]).toFixed(1)})`;
+  return `<g transform="${shift}">${cells.join("")}</g><circle class="mark" cx="600" cy="125" r="21"/>`;
+}
+
+// a kidney cut open, placed so that a piece of its outer layer is at the centre
+const organ = () => `<g class="organ-art"><g transform="translate(600 125) scale(1.7) translate(-600 -125)"><g transform="translate(684 125)">
+<path class="kidney" d="M-10-112C-70-110-100-62-98-4S-62 112-4 112 82 78 82 40C82 18 46 20 46 0S82-18 82-42C80-84 44-114-10-112Z"/>
+${[[-52, -62, -40], [-66, -2, -90], [-50, 60, -140], [2, 76, 175], [4, -76, 5]].map(([x, y, turn]) => `<path class="pyramid" transform="translate(${x} ${y}) rotate(${turn})" d="M-17-14Q0-24 17-14L3 26Q0 30-3 26Z"/>`).join("")}
+<path class="ureter" d="M62 4C100 6 106 40 108 122"/>
+</g><rect class="mark" x="586" y="111" width="28" height="28" rx="3"/></g></g>`;
+
+// one cell: a nucleus and RNA molecules, one of them at the centre
+function cell() {
+  let s = 5;
+  const rand = () => (s = (s * 48271) % 2147483647) / 2147483647;
+  const rna = (x, y, turn) => `<path class="rna" transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) rotate(${turn.toFixed(0)})" d="M-11 0q5.5-8 11 0t11 0"/>`;
+  const molecules = Array.from({ length: 34 }, (_, i) => {
+    const a = (i / 34) * Math.PI * 2 + rand() * 0.3, d = 0.35 + rand() * 0.5;
+    return [600 + Math.cos(a) * 175 * d, 125 + Math.sin(a) * 105 * d];
+  }).filter(([x, y]) => Math.hypot(x - 530, y - 118) > 60 && Math.hypot(x - 600, y - 125) > 30);
+  return `<g transform="translate(600 125) scale(1.45) translate(-600 -125)"><path class="membrane" d="M420 112C424 40 506 8 596 14S770 26 786 108 724 238 616 236 416 196 420 112Z"/>
+<ellipse class="nucleus" cx="526" cy="118" rx="50" ry="44"/>
+${molecules.map(([x, y]) => rna(x, y, rand() * 180)).join("")}${rna(600, 125, 0)}<circle class="mark" cx="600" cy="125" r="21"/></g>`;
+}
+
+// one RNA molecule: a single strand with its bases
+function strand() {
+  let s = 23;
+  const rand = () => (s = (s * 48271) % 2147483647) / 2147483647;
+  const y = (x) => 105 + 34 * Math.sin((x - 600) / 95);
+  const path = Array.from({ length: 121 }, (_, i) => `${i ? "L" : "M"}${i * 10} ${y(i * 10).toFixed(1)}`).join("");
+  const bases = Array.from({ length: 40 }, (_, i) => {
+    const x = 15 + i * 30, b = "AUGC"[Math.floor(rand() * 4)];
+    return `<g class="base ${b}"><path d="M${x} ${y(x).toFixed(1)}v30"/></g>`;
+  });
+  return `<path class="backbone" d="${path}"/>${bases.join("")}`;
+}
+
+// DNA double helix with one stretch marked as the gene
+function gene() {
+  const inGene = (x) => x >= 450 && x <= 750;
+  const y = (x, phase) => 112 + 46 * Math.sin((x - 600) / 42 + phase);
+  const part = (from, to, phase) => Array.from({ length: (to - from) / 5 + 1 }, (_, i) => `${i ? "L" : "M"}${from + i * 5} ${y(from + i * 5, phase).toFixed(1)}`).join("");
+  const rungs = Array.from({ length: 67 }, (_, i) => 6 + i * 18).map((x) => `<path class="rung${inGene(x) ? " on" : ""}" d="M${x} ${y(x, 0).toFixed(1)}L${x} ${y(x, 2.2).toFixed(1)}"/>`);
+  const strands = [0, 2.2].map((p) => [[0, 450, ""], [450, 750, " on"], [750, 1200, ""]].map(([a, b, on]) => `<path class="helix${on}" d="${part(a, b, p)}"/>`).join(""));
+  return `${rungs.join("")}${strands.join("")}`;
+}
+
+const LEVELS = [organ, tissue, cell, strand, gene];
+
+const zoom = () => `<figure class="zoom">
+<svg class="section-art" viewBox="0 -175 1200 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing, not to scale, that zooms from a kidney into a tissue section, one cell, an RNA molecule and the DNA of its gene.">
+${LEVELS.map((draw, i) => `<g class="level ${i ? "ahead" : "now"}">${draw()}</g>`).join("\n")}
+</svg>
+<button type="button" id="play" aria-label="Pause animation"></button>
+</figure>`;
+
+export function landing({ notes }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -41,47 +118,25 @@ export function landing({ parts, written, scenes, esc, notes }) {
 </head>
 <body class="landing">
 <a class="skip" href="#main">Skip to content</a>
-<nav class="top" aria-label="Site"><a href="index.html">Spatial Omics Handbook</a><span><a href="#latest" data-latest hidden>Latest</a><a href="contents.html">All chapters</a></span></nav>
+<nav class="top wrap" aria-label="Site"><a href="index.html">Spatial Omics Handbook</a><a href="contents.html">All chapters</a></nav>
 <main id="main">
 <header class="hero">
-<canvas id="tissue" role="img" aria-label="Drawing of a tissue section. A lens over it shows coloured dots, standing for RNA molecules, inside each cell."></canvas>
-<div class="copy wrap">
 <h1>A tissue is not a soup.</h1>
-<p>Spatial omics measures many molecules and keeps track of where each came from. This handbook teaches it from the beginning.</p>
-<div class="actions">${go}<a href="02-twenty-minutes.html">Read the 20-minute overview</a></div>
-</div>
-<p class="note">A drawing, not data. Move over the tissue to look inside.</p>
+<p>Learn spatial omics from the beginning.</p>
+<div class="actions"><a class="go" href="contents.html">Get started</a><a href="02-twenty-minutes.html">20-minute overview</a></div>
+${zoom()}
 </header>
 
-<section class="wrap" aria-labelledby="latest" data-latest hidden>
+<section class="latest wrap" aria-labelledby="latest" data-latest hidden>
+<div>
 <h2 id="latest">Latest in spatial omics</h2>
-<p class="intro">Papers and preprints with spatial omics terms in the title, from <a href="https://europepmc.org/">Europe PMC</a>, releases of selected open-source tools, from GitHub, and spatial-related posts from community blogs and forums. Summaries are quoted from the source; none has been checked or reviewed for this handbook. <span id="checked"></span></p>
-<div class="filters" role="group" aria-label="Show"><button class="ctl" type="button" data-feed="items" aria-pressed="true">Papers</button><button class="ctl" type="button" data-feed="releases" aria-pressed="false">Tool releases</button><button class="ctl" type="button" data-feed="posts" aria-pressed="false">Community</button></div>
+<p>Quoted from <a href="https://europepmc.org/">Europe PMC</a>, GitHub and community sites. Not reviewed for this handbook.</p>
+<p id="checked"></p>
+</div>
+<div>
 <ul class="news" id="news"></ul>
 <button class="ctl" type="button" id="more">Show more</button>
-</section>
-
-<section class="wrap" aria-labelledby="ways">
-<h2 id="ways">Four ways to remember where</h2>
-<p class="intro">Grind up a tissue and the arrangement is gone. These methods keep it, each at a different price in breadth, detail, area and sensitivity.</p>
-<ul class="ways">
-${WAYS.map(([title, text, file, label, drawing]) => `<li>${drawing}<h3>${title}</h3><div><p>${text}</p><a href="${file}.html">${label}</a></div></li>`).join("\n")}
-</ul>
-</section>
-
-<section class="wrap inside" aria-labelledby="inside">
-<div>
-<h2 id="inside">What is inside</h2>
-<p>${written.filter((c) => c.n !== "S").length} chapters, ${scenes} animated 3D scenes, interactive widgets and worked examples in Python and R. No background in both biology and computing is assumed.</p>
 </div>
-<ul class="partlist">
-${rows}
-</ul>
-</section>
-
-<section class="wrap close" aria-labelledby="start">
-<h2 id="start">Start with position.</h2>
-<div class="actions">${go}</div>
 </section>
 </main>
 ${notes ? `<footer class="wrap">${notes}</footer>` : ""}

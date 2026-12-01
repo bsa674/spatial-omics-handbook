@@ -253,7 +253,7 @@ if (lintOnly) {
 <p class="lede">How to measure molecules in tissue without losing track of where they were, for readers new to the field.</p>
 <p>${written.length === chapters.length ? `${chapters.length} chapters.` : `${written.length} of ${chapters.length} chapters are written.`} New here? Start with <a href="${written[0].file}.html">chapter 1</a>.</p>
 ${toc.parts.map((p) => `<h3>${esc(p.title)}</h3><ul>${p.chapters.map((c) => `<li>${written.includes(c) ? `<a href="${c.file}.html">${c.n}. ${esc(c.title)}</a>` : `${c.n}. ${esc(c.title)}`}</li>`).join("")}</ul>`).join("\n")}`));
-  writeFileSync(`${SITE}/index.html`, landing({ parts: toc.parts, written, esc, scenes: list("src", ".js").filter((f) => f.startsWith("scene-")).length, notes: PUBLIC ? AI_NOTE + LICENCE_NOTE : "" }));
+  writeFileSync(`${SITE}/index.html`, landing({ notes: PUBLIC ? AI_NOTE + LICENCE_NOTE : "" }));
   for (const f of ["landing.css", "landing.js"]) cpSync(`src/${f}`, `${SITE}/assets/${f}`);
   if (existsSync("news/news.js")) cpSync("news/news.js", `${SITE}/assets/news.js`);
   writeFileSync(`${SITE}/assets/search-index.js`, `window.SEARCH=${JSON.stringify(search)};`);
