@@ -1,6 +1,102 @@
 window.NEWS={
- "checked": "2026-12-01",
+ "checked": "2026-12-03",
  "items": [
+  {
+   "title": "DOST: Distance-preserving optimization for spatial transcriptomics",
+   "date": "2026-12-02",
+   "where": "Bioinformatics (Oxford, England)",
+   "preprint": false,
+   "summary": "Results We present DOST, a distance-preserving optimization-based method for clustering ST spots into spatial domains, employing an explainable loss function that jointly models gene expression similarity and spatial organization. DOST achieves competitive or superior clustering accuracy compared with eight recent ST …",
+   "url": "https://doi.org/10.1093/bioinformatics/btag906"
+  },
+  {
+   "title": "Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation",
+   "date": "2026-12-02",
+   "where": "eLife",
+   "preprint": false,
+   "summary": "Using mouse ST data and Moran's I metric for spatial autocorrelation, we identify genes with spatially regulated RNA processing in the mouse brain and kidney, re-discovering known spatial regulation in Myl6 and identifying previously unknown spatial regulation in genes such as Rps24 , Gng13 , Slc8a1 , Gpm6a , Gpx3 , …",
+   "url": "https://doi.org/10.7554/elife.87211"
+  },
+  {
+   "title": "Scaling integrated spatial proteomics through histological mapping reveals prognostic immune ecosystems in colorectal cancer",
+   "date": "2026-12-01",
+   "where": "medRxiv",
+   "preprint": true,
+   "summary": "Incorporating CIPHER-derived spatial features increased the concordance indices of clinicopathological models from 0.608 to 0.719 in the discovery cohort and from 0.621 to 0.699 in the validation cohort. CIPHER bridges spatial proteomics and routine histology for scalable spatial biomarker discovery and refined risk …",
+   "url": "https://doi.org/10.64898/2026.11.30.26369340"
+  },
+  {
+   "title": "Longitudinal single-cell and spatial transcriptomics reveals intratumor heterogeneity, therapeutic response, and comparative value of canine marginal zone lymphoma",
+   "date": "2026-12-01",
+   "where": "Cancer research communications",
+   "preprint": false,
+   "summary": "T cells (≤6%) showed increased proliferation and upregulation of cytotoxicity markers post-VSV administration, enriching for leukocyte-mediated cytotoxicity pathways consistent with an anti-viral immune response. Ultimately, these results provide an in vivo proof-of-concept for the treatment paradigm in canine …",
+   "url": "https://doi.org/10.1158/2767-9764.crc-26-0490"
+  },
+  {
+   "title": "Integrated Multi-Omics and Spatial Metabolomics Decipher the Mechanisms of Liver Fibrosis in Wilson's Disease",
+   "date": "2026-12-01",
+   "where": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+   "preprint": false,
+   "summary": "Correlation analysis further revealed significant associations between Ptgr1 expression and these spatially validated metabolites. Collectively, integrated multi-omics, human sample validation, and spatial metabolomics reveal Ptgr1-associated arachidonic acid metabolic dysregulation as a potential mechanism involved …",
+   "url": "https://doi.org/10.1096/fj.202603533rr"
+  },
+  {
+   "title": "A Bayesian Integrative Model of Single-Cell and Spatially Resolved Transcriptomics Data",
+   "date": "2026-12-01",
+   "where": "Statistics in medicine",
+   "preprint": false,
+   "summary": "Moreover, the Bayesian inference framework enables information sharing across tasks, improving parameter estimation and the reliability of inference. Through simulation studies and applications to two real datasets, our method demonstrates higher accuracy and stability compared to existing approaches, offering a …",
+   "url": "https://doi.org/10.1002/sim.70822"
+  },
+  {
+   "title": "Dysregulation of Hippo and Wnt Signaling in Leydig Cell Tumors: An Integrated Spatial Transcriptomics and Micro-Proteomics Study",
+   "date": "2026-12-01",
+   "where": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "preprint": false,
+   "summary": "Integrated ST and MOP analyses identified the Hippo and Wnt signaling cascades as pivotal regulatory nodes driving tumorigenesis, and these findings were rigorously validated at both cellular and murine levels. Collectively, our data posit that therapeutic interception of these signaling axes represents a promising …",
+   "url": "https://doi.org/10.1002/advs.79029"
+  },
+  {
+   "title": "SpLin: a function-oriented framework for module colocalization and hotspot tracking in spatial transcriptomics",
+   "date": "2026-12-01",
+   "where": "Bioinformatics (Oxford, England)",
+   "preprint": false,
+   "summary": "Notably, SpLin identifies candidate ageing-associated hotspots in the hippocampal neurogenic niche and splenic white pulp, two potentially distinct invasive-front niches in hepatocellular carcinoma, and intestinal zonation patterns with an exploratory candidate inflammatory bowel disease-associated hotspot. These …",
+   "url": "https://doi.org/10.1093/bioinformatics/btag903"
+  },
+  {
+   "title": "Isomer-resolved mass spectrometry imaging for spatial metabolomics",
+   "date": "2026-12-01",
+   "where": "The Analyst",
+   "preprint": false,
+   "summary": "We discuss how derivatization converts subtle structural differences into diagnostic MS/MS signals and how IMS provides gas-phase separation while preserving spatial coordinates. Finally, we discuss emerging technological challenges and future perspectives for achieving deep isomeric coverage in complex tissues.",
+   "url": "https://doi.org/10.1039/d6an01358a"
+  },
+  {
+   "title": "CoDi: Contrastive distance cell type annotation for spatially resolved transcriptomics",
+   "date": "2026-12-01",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "By harnessing the intrinsic structure of the data, CoDi effectively captures subtle features that characterize distinct cell types, resulting in enhanced annotation accuracy that can detect rare cell types such as neurons in the heart. In summary, CoDi represents a valuable tool, contributing to our understanding of …",
+   "url": "https://doi.org/10.21203/rs.3.rs-4495419/v2"
+  },
+  {
+   "title": "Spatial Multiomics Implicates the Interaction between Tpex and B Cells in Tertiary Lymphoid Structures after Neoadjuvant Therapy",
+   "date": "2026-12-01",
+   "where": "Cancer discovery",
+   "preprint": false,
+   "summary": "We provide a comprehensive spatial multiomic atlas of TLSs and identify invigoration of Tpex cells by B cells in this immunologic niche as a key driver of neoadjuvant therapy-induced evolution of antitumor immune responses.",
+   "url": "https://doi.org/10.1158/2159-8290.cd-25-0806"
+  },
+  {
+   "title": "A self-evolving agentic AI system for spatial multi-omics analysis",
+   "date": "2026-11-30",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "On two new assay technologies, Slide-GoTags and Patho-DBiT, ConTexture reproduced the published analyses from their stated steps and proposed and tested biological hypotheses of its own, by autonomously adapting to the unseen assay technology and expanding its environment with suitable packages. Together, ConTexture …",
+   "url": "https://doi.org/10.64898/2026.11.28.769826"
+  },
   {
    "title": "Screening spatial metabolic communication of cells from spatial multi-omics with MetaChat",
    "date": "2026-11-30",
@@ -62,7 +158,7 @@ window.NEWS={
    "date": "2026-11-27",
    "where": "bioRxiv",
    "preprint": true,
-   "summary": "A GREM1-fibroblast score was associated with shorter survival (hazard ratio 1.23), and unlike the mouse and organoid GREM1-ISLR model the human axis is one-sided. These maps nominate GREM1 neutralisation and IL-1 blockade as front-targeted therapeutic hypotheses and provide a spatial reference of the human colorectal …",
+   "summary": "A GREM1-state score is associated with shorter survival (hazard ratio 1.23 per s.d.; 1,319 patients; not independent of molecular subtype); GREM1 neutralisation and IL-1/IL1R1 blockade are hypotheses for testing. Schematic; cell positions are illustrative.",
    "url": "https://doi.org/10.64898/2026.11.25.769142"
   },
   {
@@ -192,105 +288,23 @@ window.NEWS={
    "preprint": true,
    "summary": "In human IgA nephropathy, RAS blockade is accompanied by a larger population of juxtaglomerular renin cells, in which more juxtaglomerular cells transcribe renin, with the same renin-cell identity and distribution as in untreated patients, in contrast to the findings in mice. At each vascular pole, renin cells …",
    "url": "https://doi.org/10.64898/2026.11.22.26368708"
-  },
-  {
-   "title": "Spatial transcriptomics identifies shared and unique pathomechanisms across different subsets of localized scleroderma",
-   "date": "2026-11-24",
-   "where": "JCI insight",
-   "preprint": false,
-   "summary": "The recent description of a variety of fibroblast populations in a skin atlas allowed to localize distinct myofibroblast subsets to the inflammatory areas surrounding the central fibrotic lesion. Application of in silico drug screening identified several compounds that potentially interfere with activated pathways and …",
-   "url": "https://doi.org/10.1172/jci.insight.209695"
-  },
-  {
-   "title": "A systematic benchmark evaluation of algorithms for 3D tissue alignment and registration with spatial omics",
-   "date": "2026-11-24",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Evaluation metrics captured complementary aspects of alignment quality, highlighting the importance of using multiple criteria for comprehensive assessment. These findings provide practical guidance for method selection and identify priorities for improving the accuracy, scalability, and accessibility of spatial omics …",
-   "url": "https://doi.org/10.64898/2026.11.23.768628"
-  },
-  {
-   "title": "Disentangling within-cell-type heterogeneity from transcript contamination in imaging-based spatial transcriptomics",
-   "date": "2026-11-24",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Inferred gene program activities reveal within-cell-type heterogeneity in the form of distinct cellular states and continuous spatial gradients associated with local tissue environments, while reference-guided panel expansion extends molecular characterization beyond the measured genes. Together, Dancer supports …",
-   "url": "https://doi.org/10.64898/2026.11.22.768448"
-  },
-  {
-   "title": "Measuring and reducing segmentation-driven cell-type labeling errors in imaging spatial transcriptomics",
-   "date": "2026-11-24",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Nuclear labels, where nuclei held enough counts, recovered many lost T cells. Imaged nuclei also carried some neighbor RNA and isolated nuclei carried none, indicating that these losses are lower bounds.",
-   "url": "https://doi.org/10.64898/2026.11.23.768643"
-  },
-  {
-   "title": "A noise-corrected metric for evaluating spatial transcriptomics predicted from histology",
-   "date": "2026-11-24",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Guided by RSC, we designed a pairwise difference loss between neighboring spots that improved fine-scale predictions on average across 11 models. RSC thus provides a foundation for benchmarking predictions, guiding model design and determining which spatial analyses histology can support.",
-   "url": "https://doi.org/10.64898/2026.11.24.768840"
-  },
-  {
-   "title": "Spatial SASP-GAT: dual-graph attention networks for masked SASP gene reconstruction in spatial transcriptomics",
-   "date": "2026-11-24",
-   "where": "Functional & integrative genomics",
-   "preprint": false,
-   "summary": "Reconstructed profiles agreed only partially with the observed clustering. The principal contribution is a systematic evaluation of spatial and PPI information, not improved reconstruction accuracy; the task is SASP expression reconstruction, not identification of senescent cells.",
-   "url": "https://doi.org/10.1007/s10142-026-02141-2"
-  },
-  {
-   "title": "MorphoGeneST: Morphology-guided spatial transcriptomics inference via mixture-of-experts and distance-aware graph transformers",
-   "date": "2026-11-23",
-   "where": "Artificial intelligence in medicine",
-   "preprint": false,
-   "summary": "By structurally penalizing over-smoothing and probabilistically denoising RNA dropouts, MorphoGeneST provides an economical, high-fidelity computational proxy for ST, unlocking vast archival H&E slides for large-scale precision oncology.",
-   "url": "https://doi.org/10.1016/j.artmed.2026.103582"
-  },
-  {
-   "title": "Single-cell and spatial transcriptomics define a fibroblast-mediated taurine metabolism signature for immunotherapy prediction and identify NAMPT as a stromal therapeutic target in colorectal cancer",
-   "date": "2026-11-23",
-   "where": "Neoplasia (New York, N.Y.)",
-   "preprint": false,
-   "summary": "Fibroblast-associated taurine metabolism is linked to stromal-immune interactions and immunotherapy responsiveness in CRC. The Fibro-Taurine signature shows potential as a biomarker for patient stratification and immunotherapy response assessment, while NAMPT represents a candidate therapeutic target warranting …",
-   "url": "https://doi.org/10.1016/j.neo.2026.101415"
-  },
-  {
-   "title": "Spatial proteomics identifies a myeloid-dominated, compartmentalized microenvironment and a proliferation-associated prognostic signature in clear cell sarcoma",
-   "date": "2026-11-23",
-   "where": "medRxiv",
-   "preprint": true,
-   "summary": "Our spatial single-cell proteomic atlas reveals a myeloid-dominated, compartmentalized tumour microenvironment and identifies a proliferative tumour cell state recognizable on routine H&E-stained sections and associated with shorter survival. It also nominates c-MET and B7-H3 as antibody–drug conjugate targets.",
-   "url": "https://doi.org/10.64898/2026.11.20.26368290"
-  },
-  {
-   "title": "SpatialMuSC: Spatial Graph-Conditioned Diffusion Refinement for Robust Spatial Multi-Omics Integration",
-   "date": "2026-11-23",
-   "where": "Bioinformatics (Oxford, England)",
-   "preprint": false,
-   "summary": "Ablation analyses confirm the contributions of graph-conditioned diffusion refinement and perturbation-invariant fusion consistency, rather than post hoc graph smoothing or graph propagation alone. In particular, SpatialMuSC effectively distinguishes adjacent tissue regions, preserves block-wise smoothness and layered …",
-   "url": "https://doi.org/10.1093/bioinformatics/btag851"
-  },
-  {
-   "title": "A unified framework for scalable differential testing for spatial omics",
-   "date": "2026-11-23",
-   "where": "Nature biotechnology",
-   "preprint": false,
-   "summary": "On long-read spatial RNA-seq data, we resolve cell-type-specific isoform switching in the mouse olfactory bulb. On spatial ATAC-seq data from mouse brain, we recover cell-type-specific spatial variation in regulatory motif accessibility.",
-   "url": "https://doi.org/10.1038/s41587-026-03284-0"
-  },
-  {
-   "title": "Scalable, unsupervised, and annotation-free discovery of cell–cell communication modules across 2D and 3D spatial omics with STARComm",
-   "date": "2026-11-23",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "Conclusions STARComm is a scalable method for identifying higher-order spatial communication programs in two- and three-dimensional spatial omics data. It is designed for communication-module discovery rather than for every cell–cell communication task, and the modules it identifies provide hypotheses for downstream …",
-   "url": "https://doi.org/10.21203/rs.3.rs-11434726/v1"
   }
  ],
  "releases": [
+  {
+   "title": "vitessce: v4.3.1",
+   "date": "2026-12-01",
+   "where": "vitessce/vitessce",
+   "summary": "Patch Changes Update sync-cdn script to write ThreeJS and related dependencies to the cdn bucket. ( vitessce ) ( #2707 ) Versioned Sites Docs Demo",
+   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.1"
+  },
+  {
+   "title": "vitessce: v4.3.0: Create release (#2720)",
+   "date": "2026-12-01",
+   "where": "vitessce/vitessce",
+   "summary": "Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.0"
+  },
   {
    "title": "seurat: Version 6.0.1",
    "date": "2026-11-30",
@@ -306,25 +320,11 @@ window.NEWS={
    "url": "https://github.com/ome/ngff/releases/tag/0.6.0"
   },
   {
-   "title": "vitessce: v4.2.2",
-   "date": "2026-11-23",
-   "where": "vitessce/vitessce",
-   "summary": "Patch Changes Update the accelerated 3D spatial view to follow the \"Light background\" option ( spatialBackgroundTheme ) rather than the overall Vitessce theme. ( @vitessce/spatial-accelerated , @vitessce/spatial-beta ) …",
-   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.2.2"
-  },
-  {
    "title": "sopa: v2.3.1",
    "date": "2026-11-20",
    "where": "gustaveroussy/sopa",
    "summary": "What's Changed fix baysor resolve failing with duplicate cell IDs by @alihamraoui in #462 Full Changelog : v2.3.0...v2.3.1",
    "url": "https://github.com/prism-oncology/sopa/releases/tag/v2.3.1"
-  },
-  {
-   "title": "vitessce: v4.2.1",
-   "date": "2026-11-20",
-   "where": "vitessce/vitessce",
-   "summary": "Patch Changes Fix bug that caused errors reading .h5ad files. Add support for reading .h5ad files without a corresponding reference JSON file. ( @vitessce/zarr-utils ) ( #2700 ) The accelerated 3D view now reads and …",
-   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.2.1"
   },
   {
    "title": "nextflow: Version 26.10.7",
@@ -516,13 +516,6 @@ window.NEWS={
    "where": "scverse forum",
    "summary": "TL;DR: I’ve been working on an independent Metal/MLX re-implementation of rapids-singlecell so the scanpy/squidpy GPU workflow can run on the Apple M-series GPU. It’s a drop-in API and covers ~30 pp/tl/gr functions, …",
    "url": "https://discourse.scverse.org/t/metal-singlecell-a-work-in-progress-metal-mlx-port-of-rapids-singlecell-for-apple-silicon-feedback-welcome/4018"
-  },
-  {
-   "title": "EuroBioC2026 conference recap",
-   "date": "2026-06-19",
-   "where": "Bioconductor blog",
-   "summary": "The European Bioconductor Conference 2026 ( EuroBioC2026 ) took place from June 3-5, 2026, in Turku, Finland. Hosted by the University of Turku and the Finnish Society for Bioinformatics at BioCity, the conference …",
-   "url": "https://blog.bioconductor.org/posts/2026-06-19-EuroBioc2026-recap/"
   },
   {
    "title": "\"sd.filter_by_table_query()\" fails with \"IndexError\" on SpatialData 0.7.3 / AnnData 0.12.6",
