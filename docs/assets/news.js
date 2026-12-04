@@ -1,6 +1,38 @@
 window.NEWS={
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "items": [
+  {
+   "title": "Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis",
+   "date": "2026-12-03",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "We demonstrated the capabilities of Digital Dissection using spatial transcriptomics data from patients with prostate adenocarcinoma, lung adenocarcinoma, and glioblastoma. An integrated workflow that produced results comparable to those obtained through manual analysis in R.",
+   "url": "https://doi.org/10.64898/2026.12.02.770955"
+  },
+  {
+   "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
+   "date": "2026-12-02",
+   "where": "Nature genetics",
+   "preprint": false,
+   "summary": "Through quadra-modal integration of SRT, histology, single-nucleus RNA sequencing and inCITE-seq, STEP reconstructs a three-dimensional multi-omics brain cell atlas from six low-resolution SRT sections. Collectively, STEP provides a cost-effective tool for exploring spatial biology by integrating diverse, …",
+   "url": "https://doi.org/10.1038/s41588-026-02846-x"
+  },
+  {
+   "title": "GatorDuo: Global-Consistency Dual-Graph Refinement With Pseudo-Label Agreement for Spatial Transcriptomics",
+   "date": "2026-12-02",
+   "where": "IEEE journal of biomedical and health informatics",
+   "preprint": false,
+   "summary": "The refined view-specific embeddings are integrated through a hybrid-routing Mixture-of-Experts (MoE) module and optimized with contrastive and MoE-alignment objectives. Across eight sequencing- and imaging-based ST benchmarks, GatorDuo achieved the highest mean score in 35 of 40 dataset-metric settings against ten …",
+   "url": "https://doi.org/10.1109/jbhi.2026.3759131"
+  },
+  {
+   "title": "Super-resolved spatial transcriptomics reveals early hippocampal RNA localization changes in a mouse model of Alzheimer's disease",
+   "date": "2026-12-02",
+   "where": "Cell reports",
+   "preprint": false,
+   "summary": "Together, these results suggest that RNA positioning and transcriptional programs are perturbed early in disease. Finally, we provide the complete super-resolution ExSeq dataset as an open resource for early AD research.",
+   "url": "https://doi.org/10.1016/j.celrep.2026.118418"
+  },
   {
    "title": "DOST: Distance-preserving optimization for spatial transcriptomics",
    "date": "2026-12-02",
@@ -16,6 +48,22 @@ window.NEWS={
    "preprint": false,
    "summary": "Using mouse ST data and Moran's I metric for spatial autocorrelation, we identify genes with spatially regulated RNA processing in the mouse brain and kidney, re-discovering known spatial regulation in Myl6 and identifying previously unknown spatial regulation in genes such as Rps24 , Gng13 , Slc8a1 , Gpm6a , Gpx3 , …",
    "url": "https://doi.org/10.7554/elife.87211"
+  },
+  {
+   "title": "Spatial Multiomics Identifies Compartment-Specific Endometrial Alterations in Unexplained Infertility",
+   "date": "2026-12-01",
+   "where": "MedComm",
+   "preprint": false,
+   "summary": "In deeper glandular region, epithelial secretory differentiation and stromal decidualization are impaired, as supported by spatial proteomics. These findings define unexplained infertility as a spatially reprogrammed endometrial state, reveal mechanisms by which disrupted regional regulation drives implantation …",
+   "url": "https://doi.org/10.1002/mco2.71149"
+  },
+  {
+   "title": "Spatial transcriptomics identifies S100A9-high epithelial inflammatory niches as a targetable axis of local immunotherapy resistance in HPV-associated cervical precancer",
+   "date": "2026-12-01",
+   "where": "Neoplasia (New York, N.Y.)",
+   "preprint": false,
+   "summary": "Pharmacologic S100A9 blockade enhanced the antitumor activity of local Nr-CWS treatment in vivo and shifted tumor transcriptomes toward adaptive immune and antiviral response pathways. These findings identify epithelial S100A9-centered spatial niches as candidate biomarkers and potential therapeutic targets for local …",
+   "url": "https://doi.org/10.1016/j.neo.2026.101426"
   },
   {
    "title": "Scaling integrated spatial proteomics through histological mapping reveals prognostic immune ecosystems in colorectal cancer",
@@ -138,6 +186,14 @@ window.NEWS={
    "url": "https://doi.org/10.64898/2026.11.26.26369027"
   },
   {
+   "title": "Spatial Transcriptomic Characterization of Immune-Stromal Organization Associated with APOE-TREM2-TYROBP Signaling in Six Human Renal Tuberculosis Specimens",
+   "date": "2026-11-28",
+   "where": "Journal of inflammation research",
+   "preprint": false,
+   "summary": "These findings provide a spatial framework for understanding immune-stromal organization in advanced renal tuberculosis and identify APOE-TREM2-TYROBP signaling as a candidate pathway associated with immune-stromal remodeling. Further studies involving larger cohorts and functional validation are needed to clarify the …",
+   "url": "https://doi.org/10.2147/jir.s640594"
+  },
+  {
    "title": "Spatial proteomics for protists: Perspectives and opportunities from Protistology-UK Autumn meeting 2026",
    "date": "2026-11-27",
    "where": "Protist",
@@ -232,78 +288,29 @@ window.NEWS={
    "preprint": false,
    "summary": "Acute murine renal IRI is accompanied by suppression of proximal-tubule peroxisomal lipid-handling programs. Convergent bulk, single-nucleus, metabolic-modeling, spatial, and protein evidence prioritizes Crot for mechanistic investigation.",
    "url": "https://doi.org/10.1371/journal.pone.0363553"
-  },
-  {
-   "title": "Functional cooperation, adaptation and synchronization of subcellular processes in cellular neighborhoods as inferred from spatial transcriptomics",
-   "date": "2026-11-25",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Two independent null models, shuffling of SCP labels within the network and shuffling of spots on the tissue slice, distinguish pairs that are functionally non-random and pairs that are additionally enriched within the immediate neighborhood, separating local from tissue-wide coordination. Our results suggest that …",
-   "url": "https://doi.org/10.64898/2026.11.24.768887"
-  },
-  {
-   "title": "Syndri: Context-aware removal of transcript spillover in imaging-based spatial transcriptomics",
-   "date": "2026-11-25",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "In a CosMx lung cancer dataset, S yndri removes nearly all potentially contaminating tumor and macrophage markers from differential expression between tumor-associated and stromal fibroblasts while retaining native fibroblast markers. These results demonstrate the utility of learning from simulated spillover to …",
-   "url": "https://doi.org/10.64898/2026.11.24.751906"
-  },
-  {
-   "title": "GASTON-VI efficiently quantifies spatial axes and molecular gradients from multi-sample, multi-modal spatial-omics data",
-   "date": "2026-11-25",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "On spatial transcriptomics and proteomics data from the intestine, tonsil, and liver, we show that GASTON-VI recovers spatial axes and molecular gradients along these axes more accurately and efficiently than existing methods. In particular, applied to large-scale spatial transcriptomics and proteomics atlases, …",
-   "url": "https://doi.org/10.64898/2026.11.24.769044"
-  },
-  {
-   "title": "Separating robust from fragile cell-type changes in spatial transcriptomics using screening label uncertainty to identify composition effects",
-   "date": "2026-11-25",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Excluding the neutrophil panel reduced the number of optic tract categories whose group difference changed direction from five to two (one of which was the Unclassified category), while the major glial populations were stable across all analyses. SLUICE separates robust from fragile composition changes, identifying …",
-   "url": "https://doi.org/10.64898/2026.11.24.768995"
-  },
-  {
-   "title": "NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics",
-   "date": "2026-11-25",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "This model design enables NovAST to automatically infer whether novel cell populations are absent, singular, or multiple, a question that cannot be specified a priori, thereby avoiding the incorrect assumption of user-defined novel cell types required by existing approaches. Applied to eleven spatial transcriptomics …",
-   "url": "https://doi.org/10.64898/2026.11.18.767106"
-  },
-  {
-   "title": "Emerging Single-Cell and Spatial Transcriptomics: From Multi-Kingdom Interactions to Genetic Variation and Population Diversity",
-   "date": "2026-11-25",
-   "where": "Journal of experimental botany",
-   "preprint": false,
-   "summary": "Beyond methodological advances, we highlight how these technologies are redefining our understanding of plant development, responses to abiotic stress, and interactions among different kingdoms, by revealing dynamic cellular states, regulatory networks, and spatially organized biological processes that remain …",
-   "url": "https://doi.org/10.1093/jxb/erag591"
-  },
-  {
-   "title": "Spatial transcriptomics of juxtaglomerular renin cells under angiotensin receptor blockade in human IgA nephropathy",
-   "date": "2026-11-24",
-   "where": "medRxiv",
-   "preprint": true,
-   "summary": "In human IgA nephropathy, RAS blockade is accompanied by a larger population of juxtaglomerular renin cells, in which more juxtaglomerular cells transcribe renin, with the same renin-cell identity and distribution as in untreated patients, in contrast to the findings in mice. At each vascular pole, renin cells …",
-   "url": "https://doi.org/10.64898/2026.11.22.26368708"
   }
  ],
  "releases": [
+  {
+   "title": "ome-zarr-py: v0.22.0",
+   "date": "2026-12-03",
+   "where": "ome/ome-zarr-py",
+   "summary": "What's Changed ci: add native Linux ARM64 test coverage by @jdotc1 in #704 Fix downloads from URLs with a trailing slash by @Don-Yin in #705 [pre-commit.ci] pre-commit autoupdate by @pre-commit-ci [bot] in #701 feat: …",
+   "url": "https://github.com/ome-zarr-py/ome-zarr-py/releases/tag/v0.22.0"
+  },
+  {
+   "title": "vitessce: v4.3.2",
+   "date": "2026-12-03",
+   "where": "vitessce/vitessce",
+   "summary": "Patch Changes Ignore NaN pixel values when computing image channel statistics, so that initial channel windows of float images with NaN backgrounds are no longer set to the full float32 range. ( @vitessce/spatial-utils …",
+   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.2"
+  },
   {
    "title": "vitessce: v4.3.1",
    "date": "2026-12-01",
    "where": "vitessce/vitessce",
    "summary": "Patch Changes Update sync-cdn script to write ThreeJS and related dependencies to the cdn bucket. ( vitessce ) ( #2707 ) Versioned Sites Docs Demo",
    "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.1"
-  },
-  {
-   "title": "vitessce: v4.3.0: Create release (#2720)",
-   "date": "2026-12-01",
-   "where": "vitessce/vitessce",
-   "summary": "Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
-   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.0"
   },
   {
    "title": "seurat: Version 6.0.1",
@@ -437,13 +444,6 @@ window.NEWS={
    "where": "ome/ome-zarr-py",
    "summary": "What's Changed [pre-commit.ci] pre-commit autoupdate by @pre-commit-ci [bot] in #651 feat: accept any zarr store or a StorePath in ZarrLocation by @li-em in #674 New Contributors @li-em made their first contribution in …",
    "url": "https://github.com/ome-zarr-py/ome-zarr-py/releases/tag/v0.21.0"
-  },
-  {
-   "title": "ome-zarr-py: v0.20.1",
-   "date": "2026-10-05",
-   "where": "ome/ome-zarr-py",
-   "summary": "What's Changed deps: bump transformnd to 0.9.2 by @jo-mueller in #692 Full Changelog : v0.20.0...v0.20.1",
-   "url": "https://github.com/ome-zarr-py/ome-zarr-py/releases/tag/v0.20.1"
   },
   {
    "title": "napari: v0.9.2",
