@@ -1,5 +1,5 @@
 window.NEWS={
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "items": [
   {
    "title": "Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis",
@@ -62,7 +62,7 @@ window.NEWS={
    "date": "2026-12-01",
    "where": "Neoplasia (New York, N.Y.)",
    "preprint": false,
-   "summary": "Pharmacologic S100A9 blockade enhanced the antitumor activity of local Nr-CWS treatment in vivo and shifted tumor transcriptomes toward adaptive immune and antiviral response pathways. These findings identify epithelial S100A9-centered spatial niches as candidate biomarkers and potential therapeutic targets for local …",
+   "summary": "These findings identify epithelial S100A9-centered spatial niches as candidate biomarkers and potential therapeutic targets for local immunotherapy resistance during HPV-associated cervical carcinogenesis.",
    "url": "https://doi.org/10.1016/j.neo.2026.101426"
   },
   {
@@ -292,6 +292,13 @@ window.NEWS={
  ],
  "releases": [
   {
+   "title": "vitessce: v4.3.3",
+   "date": "2026-12-04",
+   "where": "vitessce/vitessce",
+   "summary": "Patch Changes Use raw/obs and raw/var as the observation and feature indices for elements within adata.raw , such as raw/X or raw/layers/ , for AnnData, MuData, and SpatialData tables. When raw/obs or raw/var is …",
+   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.3"
+  },
+  {
    "title": "ome-zarr-py: v0.22.0",
    "date": "2026-12-03",
    "where": "ome/ome-zarr-py",
@@ -304,13 +311,6 @@ window.NEWS={
    "where": "vitessce/vitessce",
    "summary": "Patch Changes Ignore NaN pixel values when computing image channel statistics, so that initial channel windows of float images with NaN backgrounds are no longer set to the full float32 range. ( @vitessce/spatial-utils …",
    "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.2"
-  },
-  {
-   "title": "vitessce: v4.3.1",
-   "date": "2026-12-01",
-   "where": "vitessce/vitessce",
-   "summary": "Patch Changes Update sync-cdn script to write ThreeJS and related dependencies to the cdn bucket. ( vitessce ) ( #2707 ) Versioned Sites Docs Demo",
-   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.1"
   },
   {
    "title": "seurat: Version 6.0.1",
