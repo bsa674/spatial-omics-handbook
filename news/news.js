@@ -1,5 +1,5 @@
 window.NEWS={
- "checked": "2026-12-05",
+ "checked": "2026-12-06",
  "items": [
   {
    "title": "Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis",
@@ -262,7 +262,7 @@ window.NEWS={
    "date": "2026-11-26",
    "where": "bioRxiv",
    "preprint": true,
-   "summary": "On semi-synthetic colon data, a labeler that over-called one fibroblast subtype reversed claims of the niche method Niche-DE; new draws of the counts and errors spread at random over subtypes almost never did. Our software, nichepeek, reports the direction of this bias in a user’s data.",
+   "summary": "On semi-synthetic colon data, a labeler that over-called one fibroblast subtype reversed claims of the niche method Niche-DE; new draws of the counts and errors spread at random over subtypes almost never did. Our software, nichepeek, reports the direction of this bias in a user's data.",
    "url": "https://doi.org/10.64898/2026.11.23.768633"
   },
   {
