@@ -1,6 +1,22 @@
 window.NEWS={
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "items": [
+  {
+   "title": "PointillViz: an extensible workbench for dynamic exploration and AI-enhanced analysis of spatial omics data",
+   "date": "2026-12-05",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "PointillViz serves an open registry of community-driven tools that extend its built-in features and provides dedicated in-app support for AI agents to explore data, leverage existing methods and write new analyses. Together, these capabilities establish a platform that can evolve alongside the needs of the scientific …",
+   "url": "https://doi.org/10.64898/2026.12.02.770895"
+  },
+  {
+   "title": "spDecon: a simple, unified model for spatial omics deconvolution",
+   "date": "2026-12-05",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Joint RNA-protein and RNA-ATAC analyses also resolved tissue structures that were less apparent in protein-only or ATAC-only analyses. Together, these results support spDecon as a flexible framework for linking spatial mixture estimation to tissue organization and molecular variation across samples and modalities.",
+   "url": "https://doi.org/10.64898/2026.12.03.771269"
+  },
   {
    "title": "Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis",
    "date": "2026-12-03",
@@ -272,22 +288,6 @@ window.NEWS={
    "preprint": false,
    "summary": "Across Human Lymph Node, Mouse Brain, and simulated benchmarks, SPAMO achieves competitive or improved domain-detection performance, with the clearest gains on real datasets. These results support neighborhood-constrained cross-modal fusion as an effective strategy for retaining modality-specific representations while …",
    "url": "https://doi.org/10.1093/bioinformatics/btag871"
-  },
-  {
-   "title": "A Spatiotemporal Embryonic Atlas of Bombyx mori Integrating Single-Nucleus RNA Sequencing and Spatial Transcriptomics",
-   "date": "2026-11-25",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "These findings expand the molecular marker resources available for multiple cell types in B. mori embryos. This study provides valuable data and a framework for improving our understanding of cellular heterogeneity and organogenesis during embryonic development in B. mori and other lepidopteran insects.",
-   "url": "https://doi.org/10.64898/2026.11.20.768035"
-  },
-  {
-   "title": "Integrated bulk, single-nucleus, spatial transcriptomic, and proteomic analyses identify Crot-associated proximal-tubule peroxisomal dysregulation in murine renal ischemia-reperfusion injury",
-   "date": "2026-11-25",
-   "where": "PloS one",
-   "preprint": false,
-   "summary": "Acute murine renal IRI is accompanied by suppression of proximal-tubule peroxisomal lipid-handling programs. Convergent bulk, single-nucleus, metabolic-modeling, spatial, and protein evidence prioritizes Crot for mechanistic investigation.",
-   "url": "https://doi.org/10.1371/journal.pone.0363553"
   }
  ],
  "releases": [
