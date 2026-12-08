@@ -1,6 +1,14 @@
 window.NEWS={
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "items": [
+  {
+   "title": "Spatial transcriptomics identifies the Pseudomonas aeruginosa major outer membrane protein OprF as a critical factor in blinding corneal infections",
+   "date": "2026-12-07",
+   "where": "Infection and immunity",
+   "preprint": false,
+   "summary": "Corneal infection with either the PA14 or PAO1 ∆ oprF mutants resulted in reduced corneal virulence and lower colony-forming units (CFU) compared with the parental strains. Collectively, our findings demonstrate a coordinated virulence program connecting OprF functionality with the release of ExoT and its ability to …",
+   "url": "https://doi.org/10.1128/iai.00487-26"
+  },
   {
    "title": "PointillViz: an extensible workbench for dynamic exploration and AI-enhanced analysis of spatial omics data",
    "date": "2026-12-05",
@@ -280,14 +288,6 @@ window.NEWS={
    "preprint": true,
    "summary": "On semi-synthetic colon data, a labeler that over-called one fibroblast subtype reversed claims of the niche method Niche-DE; new draws of the counts and errors spread at random over subtypes almost never did. Our software, nichepeek, reports the direction of this bias in a user's data.",
    "url": "https://doi.org/10.64898/2026.11.23.768633"
-  },
-  {
-   "title": "SPAMO: Spatial Multi-Omics Integration via Dual-Graph Encoding and Neighborhood-Constrained Cross-Modal Fusion",
-   "date": "2026-11-26",
-   "where": "Bioinformatics (Oxford, England)",
-   "preprint": false,
-   "summary": "Across Human Lymph Node, Mouse Brain, and simulated benchmarks, SPAMO achieves competitive or improved domain-detection performance, with the clearest gains on real datasets. These results support neighborhood-constrained cross-modal fusion as an effective strategy for retaining modality-specific representations while …",
-   "url": "https://doi.org/10.1093/bioinformatics/btag871"
   }
  ],
  "releases": [
@@ -455,6 +455,13 @@ window.NEWS={
  ],
  "posts": [
   {
+   "title": "huCIRA on limited spatial panal",
+   "date": "2026-12-08",
+   "where": "scverse forum",
+   "summary": "In the preprint of huCIRA , the authors validate the tool on a spatial dataset with a 960-gene panel. Do the authors have any recommendation on the minimal panel size to use huCIRA on for the results to be trustworthy? …",
+   "url": "https://discourse.scverse.org/t/hucira-on-limited-spatial-panal/4175"
+  },
+  {
    "title": "Using ResolVI corrected counts for cell typing and pseudobulk analysis",
    "date": "2026-11-18",
    "where": "scverse forum",
@@ -516,13 +523,6 @@ window.NEWS={
    "where": "scverse forum",
    "summary": "TL;DR: I’ve been working on an independent Metal/MLX re-implementation of rapids-singlecell so the scanpy/squidpy GPU workflow can run on the Apple M-series GPU. It’s a drop-in API and covers ~30 pp/tl/gr functions, …",
    "url": "https://discourse.scverse.org/t/metal-singlecell-a-work-in-progress-metal-mlx-port-of-rapids-singlecell-for-apple-silicon-feedback-welcome/4018"
-  },
-  {
-   "title": "\"sd.filter_by_table_query()\" fails with \"IndexError\" on SpatialData 0.7.3 / AnnData 0.12.6",
-   "date": "2026-06-16",
-   "where": "scverse forum",
-   "summary": "Hi, I’m encountering an IndexError when using sd.filter_by_table_query() on a SpatialData object. Versions spatialdata: 0.7.3 anndata: 0.12.6 annsel: 0.1.2 Variables print(type(keep_mask)) > print(getattr(keep_mask, …",
-   "url": "https://discourse.scverse.org/t/sd-filter-by-table-query-fails-with-indexerror-on-spatialdata-0-7-3-anndata-0-12-6/4012"
   }
  ]
 };
