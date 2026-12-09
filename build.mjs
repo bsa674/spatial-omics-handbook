@@ -60,6 +60,7 @@ function nav(current) {
   return `<nav class="nav" aria-label="Chapters">
 <button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
 <a class="brand" href="index.html" title="Back to the front page and latest news">Spatial Omics Handbook</a>
+<a class="latest-link" href="index.html#latest">Latest news</a>
 <div class="drawer">
 <input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
 <ul class="results" id="results"></ul>
