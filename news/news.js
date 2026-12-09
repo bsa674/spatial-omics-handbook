@@ -1,6 +1,38 @@
 window.NEWS={
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "items": [
+  {
+   "title": "Systematic Benchmarking of Sequencing-based Spatial Transcriptomics Workflows",
+   "date": "2026-12-08",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Applying targeted hyperparameter optimization over 50,000 parameter trials, we show that results from 88.6% workflows can be improved across various tissues, with pipeline combinations involving SpatialPCA, SpatialLeiden and BANKSY showing the most substantial and consistent performance improvements. Supported by the …",
+   "url": "https://doi.org/10.64898/2026.12.08.772123"
+  },
+  {
+   "title": "Patient-reproducible interferon-associated macrophage states in pancreatic ductal adenocarcinoma: donor-aware integration of cis- regulatory networks, RNA velocity, and spatial transcriptomics",
+   "date": "2026-12-08",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "An interferon-associated macrophage state recurs across PDAC cohorts. The consistent difference in CD47 transcript levels supports testing the functional role of CD47 in this state.",
+   "url": "https://doi.org/10.21203/rs.3.rs-11817008/v1"
+  },
+  {
+   "title": "Spatial Proteomics Data Analysis in Python: A Practical Guide to the SPACEc Pipeline",
+   "date": "2026-12-07",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation, and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures …",
+   "url": "https://doi.org/10.64898/2026.12.05.771612"
+  },
+  {
+   "title": "Decoding the rice root under drought: integrating spatial multi-omics, AI-driven root phenomics and precision genome editing for climate-resilient breeding",
+   "date": "2026-12-07",
+   "where": "Plant signaling & behavior",
+   "preprint": false,
+   "summary": "To translate these advances into crop improvement, we suggest a Root-to-Genome Design Framework that combines the use of root phenotyping, AI-assisted prediction, ideotype design, precision genome editing, and multi-environment field validation. This framework offers a conceptual approach to shift from description of …",
+   "url": "https://doi.org/10.1080/15592324.2026.2772215"
+  },
   {
    "title": "Spatial transcriptomics identifies the Pseudomonas aeruginosa major outer membrane protein OprF as a critical factor in blinding corneal infections",
    "date": "2026-12-07",
@@ -74,6 +106,14 @@ window.NEWS={
    "url": "https://doi.org/10.7554/elife.87211"
   },
   {
+   "title": "Integrated Single-Cell and Spatial Transcriptomics Identifies APP-CD74 Signaling as a Candidate Central Mediator of Podocyte-Macrophage Communication in Diabetic Kidney Disease",
+   "date": "2026-12-01",
+   "where": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+   "preprint": false,
+   "summary": "Mouse single-cell analysis and in silico gene perturbation generate hypotheses for its potential immune-metabolic functions. These findings provide candidate biomarkers and therapeutic targets for future experimental validation in DKD.",
+   "url": "https://doi.org/10.1096/fj.202601989rr"
+  },
+  {
    "title": "Spatial Multiomics Identifies Compartment-Specific Endometrial Alterations in Unexplained Infertility",
    "date": "2026-12-01",
    "where": "MedComm",
@@ -88,6 +128,14 @@ window.NEWS={
    "preprint": false,
    "summary": "These findings identify epithelial S100A9-centered spatial niches as candidate biomarkers and potential therapeutic targets for local immunotherapy resistance during HPV-associated cervical carcinogenesis.",
    "url": "https://doi.org/10.1016/j.neo.2026.101426"
+  },
+  {
+   "title": "Hippocampal Meis2+ Interneurons Remodeling Involved in the Chronic Pb Exposure-Induced Learning and Memory Impairment: Single-Nucleus and Spatial Multiomics Evidence",
+   "date": "2026-12-01",
+   "where": "Environmental science & technology",
+   "preprint": false,
+   "summary": "Moreover, reduced NRG signaling output from oligodendrocytes and microglia to IN subtypes likely exacerbates the impairment. Our findings highlight Meis2+ interneurons as a core IN subtype that may drive a cascade of \"transcriptional changes - calcium signaling dysregulation - impaired neuronal interactions - reduced …",
+   "url": "https://doi.org/10.1021/acs.est.6c00855"
   },
   {
    "title": "Scaling integrated spatial proteomics through histological mapping reveals prognostic immune ecosystems in colorectal cancer",
@@ -240,57 +288,16 @@ window.NEWS={
    "preprint": true,
    "summary": "A GREM1-state score is associated with shorter survival (hazard ratio 1.23 per s.d.; 1,319 patients; not independent of molecular subtype); GREM1 neutralisation and IL-1/IL1R1 blockade are hypotheses for testing. Schematic; cell positions are illustrative.",
    "url": "https://doi.org/10.64898/2026.11.25.769142"
-  },
-  {
-   "title": "Single-cell and spatial transcriptomics reveal a cyst-neuron-microglia network underlying brain damage during Toxoplasma gondii infection",
-   "date": "2026-11-27",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "In mice with chronic infection, suppressed NMDA receptor signalling, enhanced complement-mediated synaptic pruning, impaired adult neurogenesis, and induced lipid reprogramming was found in the cyst neighbourhood. This cyst-neuron-microglia network thus underpins both infection persistence and neuronal injury, …",
-   "url": "https://doi.org/10.21203/rs.3.rs-11779134/v1"
-  },
-  {
-   "title": "Integrated Pan-Cancer and Spatial Transcriptomic Analyses of SAE1 Reveal Its Associations with Prognosis, Chemoresistance, and the Tumor Immune Microenvironment",
-   "date": "2026-11-27",
-   "where": "Preprints.org",
-   "preprint": true,
-   "summary": "This study highlights the clinical and molecular relevance of SAE1 in the context of the SUMOylation network and suggests that SAE1 might be a prognostic and/or treatment-associated biomarker in selected types of cancer. This study provides an integrated framework for the study of the molecular heterogeneity of …",
-   "url": "https://doi.org/10.20944/preprints202611.2927.v1"
-  },
-  {
-   "title": "A one-pot workflow for spatial proteomics aided by ShapeX",
-   "date": "2026-11-26",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Spatial reconstruction recovered opposing gradients in proteins associated with epithelial differentiation and replication and distinguished the sampled glandular epithelium from adjacent stroma. Together, the one-pot preparation and ShapeX provide a practical workflow for image-guided spatial proteomics, from tissue …",
-   "url": "https://doi.org/10.64898/2026.11.24.768900"
-  },
-  {
-   "title": "Multi-level Prediction and Landscape Characterization of Human γδ T Cells Across Single-Cell and Spatial Transcriptomic Atlases",
-   "date": "2026-11-26",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Consensus non-negative matrix factorization identified eight transcriptional programmes that captured stimulus-associated variation and organized a cross-dataset atlas of 182,638 γδ T-cell records. Applied to colorectal cancer spatial transcriptomics data, gdTProfiler identified candidate γδ T-cell-associated regions …",
-   "url": "https://doi.org/10.64898/2026.11.24.769075"
-  },
-  {
-   "title": "A spatial transcriptomic map of subcutaneous adipose tissue aging in male mice",
-   "date": "2026-11-26",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Independent validation confirmed functionally reduced glycolytic capacity in aged female and male LAMs. Together, our study provides a deeply sequenced spatiotemporal resource for investigating adipose tissue aging biology, and for prioritizing spatially defined macrophage niches.",
-   "url": "https://doi.org/10.64898/2026.11.24.768963"
-  },
-  {
-   "title": "Cell-type label errors inflate neighborhood effects and can reverse niche claims in spatial transcriptomics",
-   "date": "2026-11-26",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "On semi-synthetic colon data, a labeler that over-called one fibroblast subtype reversed claims of the niche method Niche-DE; new draws of the counts and errors spread at random over subtypes almost never did. Our software, nichepeek, reports the direction of this bias in a user's data.",
-   "url": "https://doi.org/10.64898/2026.11.23.768633"
   }
  ],
  "releases": [
+  {
+   "title": "qupath: v0.7.1",
+   "date": "2026-12-08",
+   "where": "qupath/qupath",
+   "summary": "We're pleased to announce QuPath v0.7.1! This is a minor update that is intended to be compatible with v0.7.0. It includes bug fixes and security updates, both within QuPath itself and its dependencies. For more …",
+   "url": "https://github.com/qupath/qupath/releases/tag/v0.7.1"
+  },
   {
    "title": "vitessce: v4.3.3",
    "date": "2026-12-04",
