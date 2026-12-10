@@ -1,6 +1,22 @@
 window.NEWS={
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "items": [
+  {
+   "title": "SpaceMarkers 2: Tissue based cell-cell communication inference from spatial transcriptomic data",
+   "date": "2026-12-09",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "The undirected workflow on a single Visium sample completed in ~12.4 minutes, and the directed LR workflow on a VisiumHD took ~7.4 minutes on a MacOS M3 laptop. Compared to other methods, SpaceMarkers explicitly delineates interaction boundaries, and interaction-specific gene programs, elucidating cellular …",
+   "url": "https://doi.org/10.64898/2026.12.01.766586"
+  },
+  {
+   "title": "PhysiSpatial: simulating drug response on spatial transcriptomics-derived tumour architecture with controlled geometric references",
+   "date": "2026-12-08",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "In simulations initialised from sample-derived endothelial positions, dmin was set by the same isolated vessel in all 27 conditions analysed and agreed with the vessel-centred cylinder reference to within approximately one cell diameter (17 μm) in 15 of the 23 conditions compared, and exceeded it at the highest …",
+   "url": "https://doi.org/10.64898/2026.12.04.769117"
+  },
   {
    "title": "Systematic Benchmarking of Sequencing-based Spatial Transcriptomics Workflows",
    "date": "2026-12-08",
@@ -22,7 +38,7 @@ window.NEWS={
    "date": "2026-12-07",
    "where": "bioRxiv",
    "preprint": true,
-   "summary": "Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation, and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures …",
+   "summary": "Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures …",
    "url": "https://doi.org/10.64898/2026.12.05.771612"
   },
   {
@@ -54,7 +70,7 @@ window.NEWS={
    "date": "2026-12-05",
    "where": "bioRxiv",
    "preprint": true,
-   "summary": "Joint RNA-protein and RNA-ATAC analyses also resolved tissue structures that were less apparent in protein-only or ATAC-only analyses. Together, these results support spDecon as a flexible framework for linking spatial mixture estimation to tissue organization and molecular variation across samples and modalities.",
+   "summary": "Joint RNA–protein and RNA–ATAC analyses also resolved tissue structures that were less apparent in protein-only or ATAC-only analyses. Together, these results support spDecon as a flexible framework for linking spatial mixture estimation to tissue organization and molecular variation across samples and modalities.",
    "url": "https://doi.org/10.64898/2026.12.03.771269"
   },
   {
@@ -106,12 +122,28 @@ window.NEWS={
    "url": "https://doi.org/10.7554/elife.87211"
   },
   {
+   "title": "Turning spatial omics networks into patient-level predictions",
+   "date": "2026-12-01",
+   "where": "Cell genomics",
+   "preprint": false,
+   "summary": "Spatial omics identifies molecular patterns within intact tissues, but translating these patterns into patient-level, clinical predictions remains difficult. Liu et al.1 introduce Spatial Predictive Integration Network (SPIN), which resolves each patient's spatial gene or protein network into subnetworks for modeling …",
+   "url": "https://doi.org/10.1016/j.xgen.2026.101453"
+  },
+  {
    "title": "Integrated Single-Cell and Spatial Transcriptomics Identifies APP-CD74 Signaling as a Candidate Central Mediator of Podocyte-Macrophage Communication in Diabetic Kidney Disease",
    "date": "2026-12-01",
    "where": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
    "preprint": false,
    "summary": "Mouse single-cell analysis and in silico gene perturbation generate hypotheses for its potential immune-metabolic functions. These findings provide candidate biomarkers and therapeutic targets for future experimental validation in DKD.",
    "url": "https://doi.org/10.1096/fj.202601989rr"
+  },
+  {
+   "title": "Abstract Supplement: Basic Science and Pathogenesis",
+   "date": "2026-12-01",
+   "where": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+   "preprint": false,
+   "summary": "Tau-mediated dysfunction of the DRN may be driven by changes in ion channel activity that concomitantly enable the spread of Ptau in Braak progression. Modulation of Kv1.4 activity and gene expression in 5HT/glut neurons may represent a critical therapeutic target for the treatment of tau-based AD.",
+   "url": "https://doi.org/10.1002/alz71965_000455"
   },
   {
    "title": "Spatial Multiomics Identifies Compartment-Specific Endometrial Alterations in Unexplained Infertility",
@@ -128,6 +160,14 @@ window.NEWS={
    "preprint": false,
    "summary": "These findings identify epithelial S100A9-centered spatial niches as candidate biomarkers and potential therapeutic targets for local immunotherapy resistance during HPV-associated cervical carcinogenesis.",
    "url": "https://doi.org/10.1016/j.neo.2026.101426"
+  },
+  {
+   "title": "Pathology-Guided Spatial Metabolomics Characterizes Glycerophospholipid Remodeling Associated with Radioresistance in Nasopharyngeal Carcinoma",
+   "date": "2026-12-01",
+   "where": "Journal of proteome research",
+   "preprint": false,
+   "summary": "No MSI feature achieved patient-level significance after multiple-testing correction, and the direction of the highlighted lipid pattern was sensitive to aggregation. These findings are hypothesis-generating and warrant evaluation in larger, independently accrued cohorts.",
+   "url": "https://doi.org/10.1021/acs.jproteome.6c00670"
   },
   {
    "title": "Hippocampal Meis2+ Interneurons Remodeling Involved in the Chronic Pb Exposure-Induced Learning and Memory Impairment: Single-Nucleus and Spatial Multiomics Evidence",
@@ -248,49 +288,16 @@ window.NEWS={
    "preprint": false,
    "summary": "Using this approach, we found that the Toll-like receptor Tollo controls tissue flow, contraction, and apoptosis. Together, our work integrates spatial transcriptomics with quantitative live morphometrics, providing a generalizable strategy to probe and understand developmental processes.",
    "url": "https://doi.org/10.1016/j.celrep.2026.118285"
-  },
-  {
-   "title": "Single-cell-level spatial transcriptomics identifies erythropoietin-expressing fibroblasts and their tissue niche in human kidney disease",
-   "date": "2026-11-29",
-   "where": "medRxiv",
-   "preprint": true,
-   "summary": "In human kidney disease, EPO is expressed in the zone of straight tubules by a subset of interstitial fibroblasts with active hypoxia signaling and low TGF-β signaling, a profile reproduced across single-nucleus and spatial datasets. These cells are scarce in injured and inflamed tissue, and their genes provide …",
-   "url": "https://doi.org/10.64898/2026.11.26.26369027"
-  },
-  {
-   "title": "Spatial Transcriptomic Characterization of Immune-Stromal Organization Associated with APOE-TREM2-TYROBP Signaling in Six Human Renal Tuberculosis Specimens",
-   "date": "2026-11-28",
-   "where": "Journal of inflammation research",
-   "preprint": false,
-   "summary": "These findings provide a spatial framework for understanding immune-stromal organization in advanced renal tuberculosis and identify APOE-TREM2-TYROBP signaling as a candidate pathway associated with immune-stromal remodeling. Further studies involving larger cohorts and functional validation are needed to clarify the …",
-   "url": "https://doi.org/10.2147/jir.s640594"
-  },
-  {
-   "title": "Spatial proteomics for protists: Perspectives and opportunities from Protistology-UK Autumn meeting 2026",
-   "date": "2026-11-27",
-   "where": "Protist",
-   "preprint": false,
-   "summary": "We also report on the meeting and the outcomes of the workshop, indicating potential applications, challenges and future opportunities for spatial proteomics in protistology. We discuss how these approaches could extend spatially resolved proteomic analyses beyond established model and parasitic protists to address …",
-   "url": "https://doi.org/10.1016/j.protis.2026.126192"
-  },
-  {
-   "title": "SENNA: hypothesis-driven spatial omics analysis via curve-based coordinate systems",
-   "date": "2026-11-27",
-   "where": "Molecular systems biology",
-   "preprint": false,
-   "summary": "Researchers can leverage this new system in their tailored downstream analysis, including spatial variable gene (SVG) identification along spatial trajectory and cell-type trends visualization from tumor periphery to core. We also demonstrate SENNA's versatility across spatial multi-omics platforms beyond SRT.",
-   "url": "https://doi.org/10.1038/s44320-026-00258-x"
-  },
-  {
-   "title": "A BMP-to-GREM1 cancer-associated fibroblast switch at the colorectal cancer invasive front, revealed by histology-anchored spatial transcriptomics",
-   "date": "2026-11-27",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "A GREM1-state score is associated with shorter survival (hazard ratio 1.23 per s.d.; 1,319 patients; not independent of molecular subtype); GREM1 neutralisation and IL-1/IL1R1 blockade are hypotheses for testing. Schematic; cell positions are illustrative.",
-   "url": "https://doi.org/10.64898/2026.11.25.769142"
   }
  ],
  "releases": [
+  {
+   "title": "vitessce: v4.3.4",
+   "date": "2026-12-09",
+   "where": "vitessce/vitessce",
+   "summary": "Patch Changes Renamed neuroglancer-two-layer config and added detailed NG-view. ( @vitessce/example-configs ) ( #2760 ) Explain how to use a public Hugging Face Zarr store in Vitessce. ( docs ) ( e699f80e4 ) Fixed urls …",
+   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.4"
+  },
   {
    "title": "qupath: v0.7.1",
    "date": "2026-12-08",
@@ -311,13 +318,6 @@ window.NEWS={
    "where": "ome/ome-zarr-py",
    "summary": "What's Changed ci: add native Linux ARM64 test coverage by @jdotc1 in #704 Fix downloads from URLs with a trailing slash by @Don-Yin in #705 [pre-commit.ci] pre-commit autoupdate by @pre-commit-ci [bot] in #701 feat: …",
    "url": "https://github.com/ome-zarr-py/ome-zarr-py/releases/tag/v0.22.0"
-  },
-  {
-   "title": "vitessce: v4.3.2",
-   "date": "2026-12-03",
-   "where": "vitessce/vitessce",
-   "summary": "Patch Changes Ignore NaN pixel values when computing image channel statistics, so that initial channel windows of float images with NaN backgrounds are no longer set to the full float32 range. ( @vitessce/spatial-utils …",
-   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.2"
   },
   {
    "title": "seurat: Version 6.0.1",
@@ -462,6 +462,13 @@ window.NEWS={
  ],
  "posts": [
   {
+   "title": "Spatial-sanctuary & InSituGame: Visium HD transport boundaries and evolutionary game-theoretic assays for spatial transcriptomics",
+   "date": "2026-12-10",
+   "where": "scverse forum",
+   "summary": "Hi scverse community, Following up on spatial-continuum (now in the scverse ecosystem registry), I wanted to share two companion open-source Python packages designed for spatial transcriptomics workflows and ask for …",
+   "url": "https://discourse.scverse.org/t/spatial-sanctuary-insitugame-visium-hd-transport-boundaries-and-evolutionary-game-theoretic-assays-for-spatial-transcriptomics/4181"
+  },
+  {
    "title": "huCIRA on limited spatial panal",
    "date": "2026-12-08",
    "where": "scverse forum",
@@ -523,13 +530,6 @@ window.NEWS={
    "where": "scverse forum",
    "summary": "I only today started looking into spatial analysis and squidpy, so please be patient with me if this has an easy answer. I loaded my data from a whole slide image with 754130 cells, each one carrying a cell type and …",
    "url": "https://discourse.scverse.org/t/squidpy-calculations-on-giant-data/4041"
-  },
-  {
-   "title": "metal-SingleCell — a work-in-progress Metal/MLX port of rapids-singlecell for Apple Silicon (feedback welcome)",
-   "date": "2026-07-02",
-   "where": "scverse forum",
-   "summary": "TL;DR: I’ve been working on an independent Metal/MLX re-implementation of rapids-singlecell so the scanpy/squidpy GPU workflow can run on the Apple M-series GPU. It’s a drop-in API and covers ~30 pp/tl/gr functions, …",
-   "url": "https://discourse.scverse.org/t/metal-singlecell-a-work-in-progress-metal-mlx-port-of-rapids-singlecell-for-apple-silicon-feedback-welcome/4018"
   }
  ]
 };
