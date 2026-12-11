@@ -1,6 +1,22 @@
 window.NEWS={
- "checked": "2026-12-10",
+ "checked": "2026-12-11",
  "items": [
+  {
+   "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches",
+   "date": "2026-12-10",
+   "where": "Nature medicine",
+   "preprint": false,
+   "summary": "Finally, we illustrate how our atlas can be used to generate high-resolution representations using transfer learning. Overall, our study integrates histopathology, atlas-scale genomics and artificial intelligence to reveal insights into inflammatory disease pathogenesis and provides a rich resource for the community.",
+   "url": "https://doi.org/10.1038/s41591-026-04738-3"
+  },
+  {
+   "title": "SegTraQ: A toolbox to assess segmentation and transcript assignment quality in spatial transcriptomics data",
+   "date": "2026-12-10",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "We used SegTraQ to identify low-quality samples on a CosMx tissue microarray, and to compare alternative segmentation methods on Xenium and Visium HD data. SegTraQ builds on the SpatialData format and can be used to detect outlier samples and systematic technical problems, to select a segmentation method for a given …",
+   "url": "https://doi.org/10.64898/2026.12.08.772380"
+  },
   {
    "title": "SpaceMarkers 2: Tissue based cell-cell communication inference from spatial transcriptomic data",
    "date": "2026-12-09",
@@ -38,7 +54,7 @@ window.NEWS={
    "date": "2026-12-07",
    "where": "bioRxiv",
    "preprint": true,
-   "summary": "Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures …",
+   "summary": "Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation, and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures …",
    "url": "https://doi.org/10.64898/2026.12.05.771612"
   },
   {
@@ -122,11 +138,19 @@ window.NEWS={
    "url": "https://doi.org/10.7554/elife.87211"
   },
   {
+   "title": "Everything everywhere all at once: Will spatial transcriptomics dethrone mutants?",
+   "date": "2026-12-01",
+   "where": "Cell",
+   "preprint": false,
+   "summary": "In this issue of Cell, Saarenpää et al. present a detailed time-resolved spatial transcriptomic analysis of reproductive development in Norway spruce. This breakthrough in the molecular analysis of non-model organisms may change the way we conduct genetics research.",
+   "url": "https://doi.org/10.1016/j.cell.2026.11.006"
+  },
+  {
    "title": "Turning spatial omics networks into patient-level predictions",
    "date": "2026-12-01",
    "where": "Cell genomics",
    "preprint": false,
-   "summary": "Spatial omics identifies molecular patterns within intact tissues, but translating these patterns into patient-level, clinical predictions remains difficult. Liu et al.1 introduce Spatial Predictive Integration Network (SPIN), which resolves each patient's spatial gene or protein network into subnetworks for modeling …",
+   "summary": "Spatial omics identifies molecular patterns within intact tissues, but translating these patterns into patient-level, clinical predictions remains difficult. Liu et al. 1 introduce Spatial Predictive Integration Network (SPIN), which resolves each patient's spatial gene or protein network into subnetworks for modeling …",
    "url": "https://doi.org/10.1016/j.xgen.2026.101453"
   },
   {
@@ -264,33 +288,16 @@ window.NEWS={
    "preprint": false,
    "summary": "To validate, using perturbed metabolic profiles in both human cortical organoids and aged mouse livers, we generated experimental data to analyze MetaChat predictions. We analyzed seven datasets from different technologies for both human and mouse with disease or non-disease conditions, demonstrating MetaChat's …",
    "url": "https://doi.org/10.1038/s44320-026-00259-w"
-  },
-  {
-   "title": "Adaptive multi-scale graph learning enhances structural resolution in spatial transcriptomics",
-   "date": "2026-11-30",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "It remains robust across platforms and sequencing depths, while cross-section links improve spatial continuity and consistency over intra-section graphs. Overall, BASGA balances local coherence with sharp boundary preservation for anatomically faithful ST analysis.",
-   "url": "https://doi.org/10.64898/2026.11.28.769829"
-  },
-  {
-   "title": "Single-cell and emerging spatial omics in metabolic and bariatric surgery",
-   "date": "2026-11-30",
-   "where": "Metabolism: clinical and experimental",
-   "preprint": false,
-   "summary": "Postoperative assays may instead support monitoring. Both applications require external prospective validation and demonstrated added clinical value.",
-   "url": "https://doi.org/10.1016/j.metabol.2026.156860"
-  },
-  {
-   "title": "Morphodynamic domains enable integration of live morphometrics and spatial transcriptomics",
-   "date": "2026-11-30",
-   "where": "Cell reports",
-   "preprint": false,
-   "summary": "Using this approach, we found that the Toll-like receptor Tollo controls tissue flow, contraction, and apoptosis. Together, our work integrates spatial transcriptomics with quantitative live morphometrics, providing a generalizable strategy to probe and understand developmental processes.",
-   "url": "https://doi.org/10.1016/j.celrep.2026.118285"
   }
  ],
  "releases": [
+  {
+   "title": "nextflow: Version 26.10.8",
+   "date": "2026-12-11",
+   "where": "nextflow-io/nextflow",
+   "summary": "Apply the POSIX dot rule to each glob pattern component ( #7481 ) [ 14b60c1 ] Finalize task when checking its status fails ( #7896 ) [ ed31061 ] Fix hang when task submission fails with ignore error strategy ( #7894 ) [ …",
+   "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.8"
+  },
   {
    "title": "vitessce: v4.3.4",
    "date": "2026-12-09",
@@ -395,13 +402,6 @@ window.NEWS={
    "where": "saeyslab/harpy",
    "summary": "What's Changed hp.tb.concat, and single-pass per-instance statistics with MomentAggregator by @ArneDefauw in #289 Full Changelog : v0.5.3...v0.5.4",
    "url": "https://github.com/saeyslab/harpy/releases/tag/v0.5.4"
-  },
-  {
-   "title": "nextflow: Version 26.10.6",
-   "date": "2026-11-12",
-   "where": "nextflow-io/nextflow",
-   "summary": "Don't block a dataflow thread on value inputs in combine ( #8046 ) [ 2a1b5cb ] Fix Azure file share mount argument order in pool creation ( #8042 ) [ 474f2f6 ] Fix resume for enums declared in script modules ( #8049 ) [ …",
-   "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.6"
   },
   {
    "title": "seurat: Version 6.0.0",
