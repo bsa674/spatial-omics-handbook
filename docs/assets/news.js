@@ -1,6 +1,38 @@
 window.NEWS={
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "items": [
+  {
+   "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
+   "date": "2026-12-11",
+   "where": "Nature methods",
+   "preprint": false,
+   "summary": "Together, our results establish spatiotemporally coordinated RNA interactions as an influential, tightly regulated, yet underexplored layer of post-transcriptional control, a substantial extension beyond the well-studied protein interaction networks. SCRIN thus provides both a generalizable analytical framework and a …",
+   "url": "https://doi.org/10.1038/s41592-026-03366-6"
+  },
+  {
+   "title": "SpatialFuser: a unified framework for integrative analysis of unpaired spatial multi-omics data",
+   "date": "2026-12-11",
+   "where": "Journal of genetics and genomics = Yi chuan xue bao",
+   "preprint": false,
+   "summary": "Cross-resolution integration of weakly correlated modalities by our method further uncovers previously obscured biological variation. The generalizability and versatility of SpatialFuser provide a practical, unified solution for diverse spatial multi-omics analyses, supporting customized analytical workflows and …",
+   "url": "https://doi.org/10.1016/j.jgg.2026.12.003"
+  },
+  {
+   "title": "Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival",
+   "date": "2026-12-11",
+   "where": "Science advances",
+   "preprint": false,
+   "summary": "These findings reveal a context-dependent, tumor-suppressive facet of IDO1 and propose a model of how IDO1i can paradoxically favor cancer viability. Our findings call for reevaluation of IDO1 as a therapeutic target and suggest exploiting the tryptophan starvation-driven GCN2-ISR axis as a potential vulnerability to …",
+   "url": "https://doi.org/10.1126/sciadv.aeb7781"
+  },
+  {
+   "title": "Benchmarking computational methods for spatial multi-omics integration",
+   "date": "2026-12-11",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Moreover, to address the scalability limitations of existing methods, we develop Spatial-OEC, a lightweight strategy successfully applied to a slice containing over 650,000 cells. Together, our study provides a multidimensional assessment of existing spatial multi-omics integration methods, offering valuable insights …",
+   "url": "https://doi.org/10.64898/2026.12.10.772854"
+  },
   {
    "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches",
    "date": "2026-12-10",
@@ -30,7 +62,7 @@ window.NEWS={
    "date": "2026-12-08",
    "where": "bioRxiv",
    "preprint": true,
-   "summary": "In simulations initialised from sample-derived endothelial positions, dmin was set by the same isolated vessel in all 27 conditions analysed and agreed with the vessel-centred cylinder reference to within approximately one cell diameter (17 μm) in 15 of the 23 conditions compared, and exceeded it at the highest …",
+   "summary": "In simulations initialised from sample-derived endothelial positions, d min was set by the same isolated vessel in all 27 conditions analysed and agreed with the vessel-centred cylinder reference to within approximately one cell diameter (17 µm) in 15 of the 23 conditions compared, and exceeded it at the highest …",
    "url": "https://doi.org/10.64898/2026.12.04.769117"
   },
   {
@@ -136,6 +168,14 @@ window.NEWS={
    "preprint": false,
    "summary": "Using mouse ST data and Moran's I metric for spatial autocorrelation, we identify genes with spatially regulated RNA processing in the mouse brain and kidney, re-discovering known spatial regulation in Myl6 and identifying previously unknown spatial regulation in genes such as Rps24 , Gng13 , Slc8a1 , Gpm6a , Gpx3 , …",
    "url": "https://doi.org/10.7554/elife.87211"
+  },
+  {
+   "title": "Reconstructing the cellular ecosystem of autoimmune thyroid disease using single-cell and spatial transcriptomics",
+   "date": "2026-12-01",
+   "where": "Therapeutic advances in endocrinology and metabolism",
+   "preprint": false,
+   "summary": "Studies of immune-related thyroiditis provide an additional perturbation model, highlighting IL21 -associated cytotoxic T-cell responses in thyroid autoimmunity. scRNA-seq and ST have advanced understanding of AITD by moving the field from bulk inflammatory signatures toward spatially organized …",
+   "url": "https://doi.org/10.1177/20420188261512041"
   },
   {
    "title": "Everything everywhere all at once: Will spatial transcriptomics dethrone mutants?",
@@ -248,46 +288,6 @@ window.NEWS={
    "preprint": false,
    "summary": "Notably, SpLin identifies candidate ageing-associated hotspots in the hippocampal neurogenic niche and splenic white pulp, two potentially distinct invasive-front niches in hepatocellular carcinoma, and intestinal zonation patterns with an exploratory candidate inflammatory bowel disease-associated hotspot. These …",
    "url": "https://doi.org/10.1093/bioinformatics/btag903"
-  },
-  {
-   "title": "Isomer-resolved mass spectrometry imaging for spatial metabolomics",
-   "date": "2026-12-01",
-   "where": "The Analyst",
-   "preprint": false,
-   "summary": "We discuss how derivatization converts subtle structural differences into diagnostic MS/MS signals and how IMS provides gas-phase separation while preserving spatial coordinates. Finally, we discuss emerging technological challenges and future perspectives for achieving deep isomeric coverage in complex tissues.",
-   "url": "https://doi.org/10.1039/d6an01358a"
-  },
-  {
-   "title": "CoDi: Contrastive distance cell type annotation for spatially resolved transcriptomics",
-   "date": "2026-12-01",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "By harnessing the intrinsic structure of the data, CoDi effectively captures subtle features that characterize distinct cell types, resulting in enhanced annotation accuracy that can detect rare cell types such as neurons in the heart. In summary, CoDi represents a valuable tool, contributing to our understanding of …",
-   "url": "https://doi.org/10.21203/rs.3.rs-4495419/v2"
-  },
-  {
-   "title": "Spatial Multiomics Implicates the Interaction between Tpex and B Cells in Tertiary Lymphoid Structures after Neoadjuvant Therapy",
-   "date": "2026-12-01",
-   "where": "Cancer discovery",
-   "preprint": false,
-   "summary": "We provide a comprehensive spatial multiomic atlas of TLSs and identify invigoration of Tpex cells by B cells in this immunologic niche as a key driver of neoadjuvant therapy-induced evolution of antitumor immune responses.",
-   "url": "https://doi.org/10.1158/2159-8290.cd-25-0806"
-  },
-  {
-   "title": "A self-evolving agentic AI system for spatial multi-omics analysis",
-   "date": "2026-11-30",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "On two new assay technologies, Slide-GoTags and Patho-DBiT, ConTexture reproduced the published analyses from their stated steps and proposed and tested biological hypotheses of its own, by autonomously adapting to the unseen assay technology and expanding its environment with suitable packages. Together, ConTexture …",
-   "url": "https://doi.org/10.64898/2026.11.28.769826"
-  },
-  {
-   "title": "Screening spatial metabolic communication of cells from spatial multi-omics with MetaChat",
-   "date": "2026-11-30",
-   "where": "Molecular systems biology",
-   "preprint": false,
-   "summary": "To validate, using perturbed metabolic profiles in both human cortical organoids and aged mouse livers, we generated experimental data to analyze MetaChat predictions. We analyzed seven datasets from different technologies for both human and mouse with disease or non-disease conditions, demonstrating MetaChat's …",
-   "url": "https://doi.org/10.1038/s44320-026-00259-w"
   }
  ],
  "releases": [
