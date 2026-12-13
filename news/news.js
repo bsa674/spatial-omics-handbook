@@ -1,5 +1,5 @@
 window.NEWS={
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "items": [
   {
    "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
@@ -86,7 +86,7 @@ window.NEWS={
    "date": "2026-12-07",
    "where": "bioRxiv",
    "preprint": true,
-   "summary": "Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation, and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures …",
+   "summary": "Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures …",
    "url": "https://doi.org/10.64898/2026.12.05.771612"
   },
   {
@@ -122,12 +122,44 @@ window.NEWS={
    "url": "https://doi.org/10.64898/2026.12.03.771269"
   },
   {
+   "title": "Roles of Gingival Resident Cells in Periodontal Homeostasis: Insights from Single-Cell and Spatial Omics",
+   "date": "2026-12-04",
+   "where": "International journal of molecular sciences",
+   "preprint": false,
+   "summary": "We compare how resident cells interact with immune cells across these sites and in the underlying stroma, and how these local networks differ between health and periodontitis. Together, these studies relate regional cell specialization to barrier renewal, immune surveillance and the signals linking gingival …",
+   "url": "https://doi.org/10.3390/ijms272311021"
+  },
+  {
+   "title": "Cross-Disease Single-Nucleus and Spatial Transcriptomics Identify Partially Shared ISR-Associated Lipid-Remodeling Microglial Features in Alzheimer's and Parkinson's Diseases",
+   "date": "2026-12-03",
+   "where": "International journal of molecular sciences",
+   "preprint": false,
+   "summary": "Genetic analyses did not show preferential enrichment of inherited disease risk. Together, these findings characterize partially shared ISR-associated lipid-remodeling microglial features across the analyzed cohorts and suggest candidate regulatory and spatial relationships for future functional investigation.",
+   "url": "https://doi.org/10.3390/ijms272310960"
+  },
+  {
    "title": "Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis",
    "date": "2026-12-03",
    "where": "bioRxiv",
    "preprint": true,
    "summary": "We demonstrated the capabilities of Digital Dissection using spatial transcriptomics data from patients with prostate adenocarcinoma, lung adenocarcinoma, and glioblastoma. An integrated workflow that produced results comparable to those obtained through manual analysis in R.",
    "url": "https://doi.org/10.64898/2026.12.02.770955"
+  },
+  {
+   "title": "SpaRMA: Robust Multi-Slice Spatial Transcriptomics Integration via Masked Reconstruction and Multi-Positive Attention",
+   "date": "2026-12-02",
+   "where": "Biology",
+   "preprint": false,
+   "summary": "Repeated component ablations further supported the contribution of the combined design. Together, these results demonstrate the utility of SpaRMA for multi-slice spatial-domain analysis, without manual spatial-domain annotations entering the training objective.",
+   "url": "https://doi.org/10.3390/biology15232241"
+  },
+  {
+   "title": "Single-Cell and Spatial Transcriptomics in Osteosarcoma: Dissecting Tumor Heterogeneity and the Microenvironment",
+   "date": "2026-12-02",
+   "where": "International journal of molecular sciences",
+   "preprint": false,
+   "summary": "Using newly developed methods like single-cell RNA sequencing and spatial transcriptomics, which analyze gene expression in single cells or in specific regions in tissue, respectively, is a better approach when studying tumor cells and their microenvironment. This review focuses on recent advances in osteosarcoma …",
+   "url": "https://doi.org/10.3390/ijms272310896"
   },
   {
    "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
@@ -256,38 +288,6 @@ window.NEWS={
    "preprint": false,
    "summary": "T cells (≤6%) showed increased proliferation and upregulation of cytotoxicity markers post-VSV administration, enriching for leukocyte-mediated cytotoxicity pathways consistent with an anti-viral immune response. Ultimately, these results provide an in vivo proof-of-concept for the treatment paradigm in canine …",
    "url": "https://doi.org/10.1158/2767-9764.crc-26-0490"
-  },
-  {
-   "title": "Integrated Multi-Omics and Spatial Metabolomics Decipher the Mechanisms of Liver Fibrosis in Wilson's Disease",
-   "date": "2026-12-01",
-   "where": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-   "preprint": false,
-   "summary": "Correlation analysis further revealed significant associations between Ptgr1 expression and these spatially validated metabolites. Collectively, integrated multi-omics, human sample validation, and spatial metabolomics reveal Ptgr1-associated arachidonic acid metabolic dysregulation as a potential mechanism involved …",
-   "url": "https://doi.org/10.1096/fj.202603533rr"
-  },
-  {
-   "title": "A Bayesian Integrative Model of Single-Cell and Spatially Resolved Transcriptomics Data",
-   "date": "2026-12-01",
-   "where": "Statistics in medicine",
-   "preprint": false,
-   "summary": "Moreover, the Bayesian inference framework enables information sharing across tasks, improving parameter estimation and the reliability of inference. Through simulation studies and applications to two real datasets, our method demonstrates higher accuracy and stability compared to existing approaches, offering a …",
-   "url": "https://doi.org/10.1002/sim.70822"
-  },
-  {
-   "title": "Dysregulation of Hippo and Wnt Signaling in Leydig Cell Tumors: An Integrated Spatial Transcriptomics and Micro-Proteomics Study",
-   "date": "2026-12-01",
-   "where": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-   "preprint": false,
-   "summary": "Integrated ST and MOP analyses identified the Hippo and Wnt signaling cascades as pivotal regulatory nodes driving tumorigenesis, and these findings were rigorously validated at both cellular and murine levels. Collectively, our data posit that therapeutic interception of these signaling axes represents a promising …",
-   "url": "https://doi.org/10.1002/advs.79029"
-  },
-  {
-   "title": "SpLin: a function-oriented framework for module colocalization and hotspot tracking in spatial transcriptomics",
-   "date": "2026-12-01",
-   "where": "Bioinformatics (Oxford, England)",
-   "preprint": false,
-   "summary": "Notably, SpLin identifies candidate ageing-associated hotspots in the hippocampal neurogenic niche and splenic white pulp, two potentially distinct invasive-front niches in hepatocellular carcinoma, and intestinal zonation patterns with an exploratory candidate inflammatory bowel disease-associated hotspot. These …",
-   "url": "https://doi.org/10.1093/bioinformatics/btag903"
   }
  ],
  "releases": [
