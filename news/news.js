@@ -1,5 +1,5 @@
 window.NEWS={
- "checked": "2026-12-13",
+ "checked": "2026-12-14",
  "items": [
   {
    "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
@@ -292,6 +292,20 @@ window.NEWS={
  ],
  "releases": [
   {
+   "title": "scanpy: 1.13.1",
+   "date": "2026-12-14",
+   "where": "scverse/scanpy",
+   "summary": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-1",
+   "url": "https://github.com/scverse/scanpy/releases/tag/1.13.1"
+  },
+  {
+   "title": "vitessce: v5.0.0",
+   "date": "2026-12-14",
+   "where": "vitessce/vitessce",
+   "summary": "Major Changes Breaking: upgrade to deck.gl v9.4, luma.gl v9.4, and Viv v0.23, and replace nebula.gl with @deck.gl-community/editable-layers. Applications that use deck.gl or luma.gl on the same page as Vitessce must …",
+   "url": "https://github.com/vitessce/vitessce/releases/tag/v5.0.0"
+  },
+  {
    "title": "nextflow: Version 26.10.8",
    "date": "2026-12-11",
    "where": "nextflow-io/nextflow",
@@ -311,13 +325,6 @@ window.NEWS={
    "where": "qupath/qupath",
    "summary": "We're pleased to announce QuPath v0.7.1! This is a minor update that is intended to be compatible with v0.7.0. It includes bug fixes and security updates, both within QuPath itself and its dependencies. For more …",
    "url": "https://github.com/qupath/qupath/releases/tag/v0.7.1"
-  },
-  {
-   "title": "vitessce: v4.3.3",
-   "date": "2026-12-04",
-   "where": "vitessce/vitessce",
-   "summary": "Patch Changes Use raw/obs and raw/var as the observation and feature indices for elements within adata.raw , such as raw/X or raw/layers/ , for AnnData, MuData, and SpatialData tables. When raw/obs or raw/var is …",
-   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.3"
   },
   {
    "title": "ome-zarr-py: v0.22.0",
@@ -388,13 +395,6 @@ window.NEWS={
    "where": "scverse/scanpy",
    "summary": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0",
    "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0"
-  },
-  {
-   "title": "scanpy: 1.12.6",
-   "date": "2026-11-13",
-   "where": "scverse/scanpy",
-   "summary": "https://scanpy.scverse.org/en/stable/release-notes/#v1-12-6",
-   "url": "https://github.com/scverse/scanpy/releases/tag/1.12.6"
   },
   {
    "title": "harpy: v0.5.4",
