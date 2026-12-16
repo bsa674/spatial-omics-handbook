@@ -1,6 +1,62 @@
 window.NEWS={
- "checked": "2026-12-14",
+ "checked": "2026-12-16",
  "items": [
+  {
+   "title": "Spatial multi-omics of the neonatal cochlea reveals epigenomic gradients patterning cochlear tonotopy in mice",
+   "date": "2026-12-14",
+   "where": "Protein & cell",
+   "preprint": false,
+   "summary": "Single-nucleus RNA sequencing further showed that Eed-deficient inner hair cells aberrantly upregulated developmental gene programs and exhibited enrichment of apoptosis-related signatures, consistent with impaired maturation and low-frequency hearing loss. Together, these data provide a spatial multi-omics framework …",
+   "url": "https://doi.org/10.1093/procel/pwag089"
+  },
+  {
+   "title": "Single-cell and spatial transcriptomics characterize glial stress-defense responses and oligodendrocyte-lineage programs after ischemic stroke",
+   "date": "2026-12-14",
+   "where": "PloS one",
+   "preprint": false,
+   "summary": "Gene overlap, defense weighting, and cellular-context adjustment altered these associations. The data characterize cell-type-specific glial stress-defense responses alongside reduced oligodendrocyte myelin-maintenance transcription, with spatial relationships interpreted within the observed sections and program …",
+   "url": "https://doi.org/10.1371/journal.pone.0364078"
+  },
+  {
+   "title": "CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics",
+   "date": "2026-12-14",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "In a linear cell-type probe with patient-grouped cross-validation, CentiGraph has the highest mean macro F1 (0.6006, against 0.5764 for the markers and 0.5760 for KRONOS) but is best in only 5 of 9 cohorts. The markers score higher on scGraph (0.8542 vs 0.8113).",
+   "url": "https://doi.org/10.64898/2026.12.10.773108"
+  },
+  {
+   "title": "IsoFuse: order-preserving isotonic recalibration of cell-cell communication scores in spatial transcriptomics",
+   "date": "2026-12-14",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "IsoFuse unifies composition estimation, multi-tool communication scoring and order-preserving recalibration. It improves composition accuracy and communication ranking in the in-protocol benchmark and enables retrieval updates without changing the existing within-LR order in external semi-synthetic evaluation.",
+   "url": "https://doi.org/10.64898/2026.12.13.773661"
+  },
+  {
+   "title": "LIFE-seq: longitudinal spatial transcriptomics of living tissue",
+   "date": "2026-12-14",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "Furthermore, longitudinal spatial transcriptomic profiling of cortical injury in the same mouse revealed temporally distinct injury responses, progressive activation of immune-associated gene programs, and spatially heterogeneous cell-type-specific expression changes. By enabling repeated molecular sampling and …",
+   "url": "https://doi.org/10.21203/rs.3.rs-11738693/v1"
+  },
+  {
+   "title": "MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability",
+   "date": "2026-12-14",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "Of the 2,086 ion channels in the shipped model, 310 are transfer-supported. Conclusions MetaboCast turns transcriptome-only datasets into testable metabolite hypotheses ranked by per-ion reliability.",
+   "url": "https://doi.org/10.21203/rs.3.rs-11851042/v1"
+  },
+  {
+   "title": "ROI Protein Browser: from tissue regions of interest to publication-ready spatial omics figures",
+   "date": "2026-12-13",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "High-content data can be filtered by optional feature metadata (e.g., p-values, log2FC), with the same style maintained across multiple features for batch export. We applied ROI Protein Browser to visualize datasets generated using Deep Visual Proteomics, immunofluorescence-guided phosphoproteomics, and spot-level …",
+   "url": "https://doi.org/10.64898/2026.12.12.773555"
+  },
   {
    "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
    "date": "2026-12-11",
@@ -54,8 +110,16 @@ window.NEWS={
    "date": "2026-12-09",
    "where": "bioRxiv",
    "preprint": true,
-   "summary": "The undirected workflow on a single Visium sample completed in ~12.4 minutes, and the directed LR workflow on a VisiumHD took ~7.4 minutes on a MacOS M3 laptop. Compared to other methods, SpaceMarkers explicitly delineates interaction boundaries, and interaction-specific gene programs, elucidating cellular …",
+   "summary": "The undirected workflow on a single Visium sample completed in ∼12.4 minutes, and the directed LR workflow on a VisiumHD took ∼7.4 minutes on a MacOS M3 laptop. Compared to other methods, SpaceMarkers explicitly delineates interaction boundaries, and interaction-specific gene programs, elucidating cellular …",
    "url": "https://doi.org/10.64898/2026.12.01.766586"
+  },
+  {
+   "title": "Integrated pan-cancer and spatial transcriptomic analyses suggest context-dependent roles of the ESCRT-associated protein CHMP2A in cancer",
+   "date": "2026-12-08",
+   "where": "BMC medical genomics",
+   "preprint": false,
+   "summary": "CHMP2A exhibits cancer-dependent expression and associations with prognosis and the tumor immune microenvironment. Together with the invasion phenotypes observed after knockdown, these findings support further investigation of its context-dependent roles in cancer.",
+   "url": "https://doi.org/10.1186/s12920-026-02546-9"
   },
   {
    "title": "PhysiSpatial: simulating drug response on spatial transcriptomics-derived tumour architecture with controlled geometric references",
@@ -200,94 +264,6 @@ window.NEWS={
    "preprint": false,
    "summary": "Using mouse ST data and Moran's I metric for spatial autocorrelation, we identify genes with spatially regulated RNA processing in the mouse brain and kidney, re-discovering known spatial regulation in Myl6 and identifying previously unknown spatial regulation in genes such as Rps24 , Gng13 , Slc8a1 , Gpm6a , Gpx3 , …",
    "url": "https://doi.org/10.7554/elife.87211"
-  },
-  {
-   "title": "Reconstructing the cellular ecosystem of autoimmune thyroid disease using single-cell and spatial transcriptomics",
-   "date": "2026-12-01",
-   "where": "Therapeutic advances in endocrinology and metabolism",
-   "preprint": false,
-   "summary": "Studies of immune-related thyroiditis provide an additional perturbation model, highlighting IL21 -associated cytotoxic T-cell responses in thyroid autoimmunity. scRNA-seq and ST have advanced understanding of AITD by moving the field from bulk inflammatory signatures toward spatially organized …",
-   "url": "https://doi.org/10.1177/20420188261512041"
-  },
-  {
-   "title": "Everything everywhere all at once: Will spatial transcriptomics dethrone mutants?",
-   "date": "2026-12-01",
-   "where": "Cell",
-   "preprint": false,
-   "summary": "In this issue of Cell, Saarenpää et al. present a detailed time-resolved spatial transcriptomic analysis of reproductive development in Norway spruce. This breakthrough in the molecular analysis of non-model organisms may change the way we conduct genetics research.",
-   "url": "https://doi.org/10.1016/j.cell.2026.11.006"
-  },
-  {
-   "title": "Turning spatial omics networks into patient-level predictions",
-   "date": "2026-12-01",
-   "where": "Cell genomics",
-   "preprint": false,
-   "summary": "Spatial omics identifies molecular patterns within intact tissues, but translating these patterns into patient-level, clinical predictions remains difficult. Liu et al. 1 introduce Spatial Predictive Integration Network (SPIN), which resolves each patient's spatial gene or protein network into subnetworks for modeling …",
-   "url": "https://doi.org/10.1016/j.xgen.2026.101453"
-  },
-  {
-   "title": "Integrated Single-Cell and Spatial Transcriptomics Identifies APP-CD74 Signaling as a Candidate Central Mediator of Podocyte-Macrophage Communication in Diabetic Kidney Disease",
-   "date": "2026-12-01",
-   "where": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-   "preprint": false,
-   "summary": "Mouse single-cell analysis and in silico gene perturbation generate hypotheses for its potential immune-metabolic functions. These findings provide candidate biomarkers and therapeutic targets for future experimental validation in DKD.",
-   "url": "https://doi.org/10.1096/fj.202601989rr"
-  },
-  {
-   "title": "Abstract Supplement: Basic Science and Pathogenesis",
-   "date": "2026-12-01",
-   "where": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-   "preprint": false,
-   "summary": "Tau-mediated dysfunction of the DRN may be driven by changes in ion channel activity that concomitantly enable the spread of Ptau in Braak progression. Modulation of Kv1.4 activity and gene expression in 5HT/glut neurons may represent a critical therapeutic target for the treatment of tau-based AD.",
-   "url": "https://doi.org/10.1002/alz71965_000455"
-  },
-  {
-   "title": "Spatial Multiomics Identifies Compartment-Specific Endometrial Alterations in Unexplained Infertility",
-   "date": "2026-12-01",
-   "where": "MedComm",
-   "preprint": false,
-   "summary": "In deeper glandular region, epithelial secretory differentiation and stromal decidualization are impaired, as supported by spatial proteomics. These findings define unexplained infertility as a spatially reprogrammed endometrial state, reveal mechanisms by which disrupted regional regulation drives implantation …",
-   "url": "https://doi.org/10.1002/mco2.71149"
-  },
-  {
-   "title": "Spatial transcriptomics identifies S100A9-high epithelial inflammatory niches as a targetable axis of local immunotherapy resistance in HPV-associated cervical precancer",
-   "date": "2026-12-01",
-   "where": "Neoplasia (New York, N.Y.)",
-   "preprint": false,
-   "summary": "These findings identify epithelial S100A9-centered spatial niches as candidate biomarkers and potential therapeutic targets for local immunotherapy resistance during HPV-associated cervical carcinogenesis.",
-   "url": "https://doi.org/10.1016/j.neo.2026.101426"
-  },
-  {
-   "title": "Pathology-Guided Spatial Metabolomics Characterizes Glycerophospholipid Remodeling Associated with Radioresistance in Nasopharyngeal Carcinoma",
-   "date": "2026-12-01",
-   "where": "Journal of proteome research",
-   "preprint": false,
-   "summary": "No MSI feature achieved patient-level significance after multiple-testing correction, and the direction of the highlighted lipid pattern was sensitive to aggregation. These findings are hypothesis-generating and warrant evaluation in larger, independently accrued cohorts.",
-   "url": "https://doi.org/10.1021/acs.jproteome.6c00670"
-  },
-  {
-   "title": "Hippocampal Meis2+ Interneurons Remodeling Involved in the Chronic Pb Exposure-Induced Learning and Memory Impairment: Single-Nucleus and Spatial Multiomics Evidence",
-   "date": "2026-12-01",
-   "where": "Environmental science & technology",
-   "preprint": false,
-   "summary": "Moreover, reduced NRG signaling output from oligodendrocytes and microglia to IN subtypes likely exacerbates the impairment. Our findings highlight Meis2+ interneurons as a core IN subtype that may drive a cascade of \"transcriptional changes - calcium signaling dysregulation - impaired neuronal interactions - reduced …",
-   "url": "https://doi.org/10.1021/acs.est.6c00855"
-  },
-  {
-   "title": "Scaling integrated spatial proteomics through histological mapping reveals prognostic immune ecosystems in colorectal cancer",
-   "date": "2026-12-01",
-   "where": "medRxiv",
-   "preprint": true,
-   "summary": "Incorporating CIPHER-derived spatial features increased the concordance indices of clinicopathological models from 0.608 to 0.719 in the discovery cohort and from 0.621 to 0.699 in the validation cohort. CIPHER bridges spatial proteomics and routine histology for scalable spatial biomarker discovery and refined risk …",
-   "url": "https://doi.org/10.64898/2026.11.30.26369340"
-  },
-  {
-   "title": "Longitudinal single-cell and spatial transcriptomics reveals intratumor heterogeneity, therapeutic response, and comparative value of canine marginal zone lymphoma",
-   "date": "2026-12-01",
-   "where": "Cancer research communications",
-   "preprint": false,
-   "summary": "T cells (≤6%) showed increased proliferation and upregulation of cytotoxicity markers post-VSV administration, enriching for leukocyte-mediated cytotoxicity pathways consistent with an anti-viral immune response. Ultimately, these results provide an in vivo proof-of-concept for the treatment paradigm in canine …",
-   "url": "https://doi.org/10.1158/2767-9764.crc-26-0490"
   }
  ],
  "releases": [
@@ -451,16 +427,16 @@ window.NEWS={
    "where": "ome/ome-zarr-py",
    "summary": "What's Changed [pre-commit.ci] pre-commit autoupdate by @pre-commit-ci [bot] in #651 feat: accept any zarr store or a StorePath in ZarrLocation by @li-em in #674 New Contributors @li-em made their first contribution in …",
    "url": "https://github.com/ome-zarr-py/ome-zarr-py/releases/tag/v0.21.0"
-  },
-  {
-   "title": "napari: v0.9.2",
-   "date": "2026-09-29",
-   "where": "napari/napari",
-   "summary": "napari 0.9.2 Tue, Sep 29, 2026 We're happy to announce the release of napari 0.9.2! napari is a fast, interactive, multi-dimensional image viewer for Python. It's designed for browsing, annotating, and analyzing large …",
-   "url": "https://github.com/napari/napari/releases/tag/v0.9.2"
   }
  ],
  "posts": [
+  {
+   "title": "Seeking research advice: Struggling to find a meaningful methodological contribution in spatial transcriptomics",
+   "date": "2026-12-15",
+   "where": "scverse forum",
+   "summary": "Hi everyone, I’m a master’s student working on spatial transcriptomics, and I’m currently struggling to find a meaningful methodological contribution for my thesis. I would really appreciate some guidance from …",
+   "url": "https://discourse.scverse.org/t/seeking-research-advice-struggling-to-find-a-meaningful-methodological-contribution-in-spatial-transcriptomics/4254"
+  },
   {
    "title": "Spatial-sanctuary & InSituGame: Visium HD transport boundaries and evolutionary game-theoretic assays for spatial transcriptomics",
    "date": "2026-12-10",
@@ -523,13 +499,6 @@ window.NEWS={
    "where": "Bioconductor blog",
    "summary": "Announcing the Bioconductor Student-ECR Council From an idea that hatched during the EuroBioC2026 Birds of a Feather session, we are super excited to announce the formation of the Student-ECR Council ! As a newly …",
    "url": "https://blog.bioconductor.org/posts/2026-08-06-student-ecr-intro/"
-  },
-  {
-   "title": "Squidpy calculations on giant data",
-   "date": "2026-08-04",
-   "where": "scverse forum",
-   "summary": "I only today started looking into spatial analysis and squidpy, so please be patient with me if this has an easy answer. I loaded my data from a whole slide image with 754130 cells, each one carrying a cell type and …",
-   "url": "https://discourse.scverse.org/t/squidpy-calculations-on-giant-data/4041"
   }
  ]
 };
