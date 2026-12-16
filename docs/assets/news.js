@@ -2,6 +2,30 @@ window.NEWS={
  "checked": "2026-12-16",
  "items": [
   {
+   "title": "LUMINAS: An accessible spatial proteomics framework for interrogating the nervous system in development and disease",
+   "date": "2026-12-15",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Furthermore, we establish a framework for leveraging existing brain cell atlases to inform antibody panel design and cross-modally assign putative cellular identities. Together, these approaches facilitate the incorporation of spatial proteomics into conventional microscopy experiments to interrogate neural …",
+   "url": "https://doi.org/10.64898/2026.12.10.773089"
+  },
+  {
+   "title": "Spatial transcriptomic profiling suggests endothelial–perivascular–stromal remodeling in port-wine stain lesions",
+   "date": "2026-12-15",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "Ligand–receptor interaction inference further identified candidate vascular–stromal communication axes, including VIM–CD44, SPARC–ENG, and a collagen–CD44 axis represented by COL1A1–CD44 and COL1A2–CD44. Collectively, this study provides a spatial transcriptomic framework for understanding PWS lesions and suggests …",
+   "url": "https://doi.org/10.21203/rs.3.rs-11285469/v1"
+  },
+  {
+   "title": "Single-Cell, Single-Nucleus, and Spatial Transcriptomic Analysis of Stromal- Myeloid Remodeling and Epithelial Invasive Plasticity in Human Colorectal Inflammation, Adenoma, and Metastatic Carcinoma",
+   "date": "2026-12-15",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "Adjusting for clinical group, C11 correlated with epithelial EMP1+/LAMC2 + invasion (partial r = 0.821, FDR = 0.0076) and C4 correlated with epithelial-intrinsic EMP1/LAMC2/TACSTD2 scoring (partial r = 0.808, FDR = 0.0076), with conserved > 75th-percentile C4-macrophage spatial hotspots. Conclusion Provenance-curated …",
+   "url": "https://doi.org/10.21203/rs.3.rs-11965314/v1"
+  },
+  {
    "title": "Spatial multi-omics of the neonatal cochlea reveals epigenomic gradients patterning cochlear tonotopy in mice",
    "date": "2026-12-14",
    "where": "Protein & cell",
@@ -268,6 +292,13 @@ window.NEWS={
  ],
  "releases": [
   {
+   "title": "harpy: v0.6.0",
+   "date": "2026-12-16",
+   "where": "saeyslab/harpy",
+   "summary": "What's Changed Feature/cosmx reader fix by @ArneDefauw in #291 CosMx reader: record each mosaic once, keyed by its coordinate system by @ArneDefauw in #294 fix failing unit tests by @ArneDefauw in #295 CosMx reader: …",
+   "url": "https://github.com/saeyslab/harpy/releases/tag/v0.6.0"
+  },
+  {
    "title": "scanpy: 1.13.1",
    "date": "2026-12-14",
    "where": "scverse/scanpy",
@@ -394,13 +425,6 @@ window.NEWS={
    "url": "https://github.com/napari/napari/releases/tag/v0.10.0"
   },
   {
-   "title": "harpy: v0.5.3",
-   "date": "2026-11-05",
-   "where": "saeyslab/harpy",
-   "summary": "What's Changed Feature/concat tables by @ArneDefauw in #283 Full Changelog : v0.5.2...v0.5.3",
-   "url": "https://github.com/saeyslab/harpy/releases/tag/v0.5.3"
-  },
-  {
    "title": "sopa: v2.3.0",
    "date": "2026-11-04",
    "where": "gustaveroussy/sopa",
@@ -492,13 +516,6 @@ window.NEWS={
    "where": "scverse forum",
    "summary": "Hi! I am working with a CosMx dataset where spatial coordinates are originally defined per FOV. CosMx also provides coordinates transformed into a global coordinate system, which I use to visualize all FOVs belonging to …",
    "url": "https://discourse.scverse.org/t/spatial-scatter-library-id-warning/4043"
-  },
-  {
-   "title": "Introducing the Bioconductor Student-ECR Council",
-   "date": "2026-08-06",
-   "where": "Bioconductor blog",
-   "summary": "Announcing the Bioconductor Student-ECR Council From an idea that hatched during the EuroBioC2026 Birds of a Feather session, we are super excited to announce the formation of the Student-ECR Council ! As a newly …",
-   "url": "https://blog.bioconductor.org/posts/2026-08-06-student-ecr-intro/"
   }
  ]
 };
