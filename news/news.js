@@ -1,6 +1,38 @@
 window.NEWS={
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "items": [
+  {
+   "title": "Spatial proteomics identifies FOXP3⁺ regulatory T-cells niches and tertiary lymphoid structure ecosystems associated with immune checkpoint inhibitor response in pulmonary large-cell neuroendocrine carcinoma (LCNEC)",
+   "date": "2026-12-16",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "The spatial organization of Treg-associated immunosuppressive niches, together with differences in mature TLS localization, highlights potentially relevant determinants of ICI response. These findings suggest that the spatial context of regulatory immune cells, rather than their abundance alone, may represent a …",
+   "url": "https://doi.org/10.21203/rs.3.rs-11790408/v1"
+  },
+  {
+   "title": "A skeletal muscle–adapted pipeline for fibre- and nucleus-resolved spatial transcriptomics",
+   "date": "2026-12-16",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "The results demonstrate that segmentation, quality control, and downstream method selection can have important implications for biological interpretation and highlight the importance of tissue-specific validation. The workflow enables reproducible analysis and provides guidance for selecting computational approaches …",
+   "url": "https://doi.org/10.21203/rs.3.rs-11746053/v1"
+  },
+  {
+   "title": "Plant single-cell and spatial transcriptomics: Technological advances, expanding applications, and future perspectives",
+   "date": "2026-12-16",
+   "where": "Journal of integrative plant biology",
+   "preprint": false,
+   "summary": "Building on our work in single-molecule imaging, three-dimensional cell reconstruction, and Raman spectroscopy, we propose four priorities for future research, including establishing standardized yet adaptable experimental and analytical frameworks, constructing a multimodal plant cell atlas, developing a robust …",
+   "url": "https://doi.org/10.1111/jipb.70492"
+  },
+  {
+   "title": "Platform-specific count-matrix preprocessing workflows for spatial transcriptomics data analysis",
+   "date": "2026-12-15",
+   "where": "Nature computational science",
+   "preprint": false,
+   "summary": "We developed platform-specific and data-structure-guided recommendations to assist users in selecting the optimal count-matrix preprocessing workflow, validated across a broader range of downstream tasks. Our data-driven recommendations uncovered subtle biologically meaningful spatial patterns in new data that were …",
+   "url": "https://doi.org/10.1038/s43588-026-01086-7"
+  },
   {
    "title": "LUMINAS: An accessible spatial proteomics framework for interrogating the nervous system in development and disease",
    "date": "2026-12-15",
@@ -232,65 +264,16 @@ window.NEWS={
    "preprint": true,
    "summary": "We demonstrated the capabilities of Digital Dissection using spatial transcriptomics data from patients with prostate adenocarcinoma, lung adenocarcinoma, and glioblastoma. An integrated workflow that produced results comparable to those obtained through manual analysis in R.",
    "url": "https://doi.org/10.64898/2026.12.02.770955"
-  },
-  {
-   "title": "SpaRMA: Robust Multi-Slice Spatial Transcriptomics Integration via Masked Reconstruction and Multi-Positive Attention",
-   "date": "2026-12-02",
-   "where": "Biology",
-   "preprint": false,
-   "summary": "Repeated component ablations further supported the contribution of the combined design. Together, these results demonstrate the utility of SpaRMA for multi-slice spatial-domain analysis, without manual spatial-domain annotations entering the training objective.",
-   "url": "https://doi.org/10.3390/biology15232241"
-  },
-  {
-   "title": "Single-Cell and Spatial Transcriptomics in Osteosarcoma: Dissecting Tumor Heterogeneity and the Microenvironment",
-   "date": "2026-12-02",
-   "where": "International journal of molecular sciences",
-   "preprint": false,
-   "summary": "Using newly developed methods like single-cell RNA sequencing and spatial transcriptomics, which analyze gene expression in single cells or in specific regions in tissue, respectively, is a better approach when studying tumor cells and their microenvironment. This review focuses on recent advances in osteosarcoma …",
-   "url": "https://doi.org/10.3390/ijms272310896"
-  },
-  {
-   "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
-   "date": "2026-12-02",
-   "where": "Nature genetics",
-   "preprint": false,
-   "summary": "Through quadra-modal integration of SRT, histology, single-nucleus RNA sequencing and inCITE-seq, STEP reconstructs a three-dimensional multi-omics brain cell atlas from six low-resolution SRT sections. Collectively, STEP provides a cost-effective tool for exploring spatial biology by integrating diverse, …",
-   "url": "https://doi.org/10.1038/s41588-026-02846-x"
-  },
-  {
-   "title": "GatorDuo: Global-Consistency Dual-Graph Refinement With Pseudo-Label Agreement for Spatial Transcriptomics",
-   "date": "2026-12-02",
-   "where": "IEEE journal of biomedical and health informatics",
-   "preprint": false,
-   "summary": "The refined view-specific embeddings are integrated through a hybrid-routing Mixture-of-Experts (MoE) module and optimized with contrastive and MoE-alignment objectives. Across eight sequencing- and imaging-based ST benchmarks, GatorDuo achieved the highest mean score in 35 of 40 dataset-metric settings against ten …",
-   "url": "https://doi.org/10.1109/jbhi.2026.3759131"
-  },
-  {
-   "title": "Super-resolved spatial transcriptomics reveals early hippocampal RNA localization changes in a mouse model of Alzheimer's disease",
-   "date": "2026-12-02",
-   "where": "Cell reports",
-   "preprint": false,
-   "summary": "Together, these results suggest that RNA positioning and transcriptional programs are perturbed early in disease. Finally, we provide the complete super-resolution ExSeq dataset as an open resource for early AD research.",
-   "url": "https://doi.org/10.1016/j.celrep.2026.118418"
-  },
-  {
-   "title": "DOST: Distance-preserving optimization for spatial transcriptomics",
-   "date": "2026-12-02",
-   "where": "Bioinformatics (Oxford, England)",
-   "preprint": false,
-   "summary": "Results We present DOST, a distance-preserving optimization-based method for clustering ST spots into spatial domains, employing an explainable loss function that jointly models gene expression similarity and spatial organization. DOST achieves competitive or superior clustering accuracy compared with eight recent ST …",
-   "url": "https://doi.org/10.1093/bioinformatics/btag906"
-  },
-  {
-   "title": "Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation",
-   "date": "2026-12-02",
-   "where": "eLife",
-   "preprint": false,
-   "summary": "Using mouse ST data and Moran's I metric for spatial autocorrelation, we identify genes with spatially regulated RNA processing in the mouse brain and kidney, re-discovering known spatial regulation in Myl6 and identifying previously unknown spatial regulation in genes such as Rps24 , Gng13 , Slc8a1 , Gpm6a , Gpx3 , …",
-   "url": "https://doi.org/10.7554/elife.87211"
   }
  ],
  "releases": [
+  {
+   "title": "squidpy: v1.8.5",
+   "date": "2026-12-16",
+   "where": "scverse/squidpy",
+   "summary": "What's Changed Added feat: stalign api and landmark alignment by @selmanozleyen in #1195 Changed chore: drop pynndescent pin, require scanpy>=1.12.5 by @selmanozleyen in #1337 chore: drop centrosome as a direct …",
+   "url": "https://github.com/scverse/squidpy/releases/tag/v1.8.5"
+  },
   {
    "title": "harpy: v0.6.0",
    "date": "2026-12-16",
