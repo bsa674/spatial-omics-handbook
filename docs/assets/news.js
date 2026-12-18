@@ -1,6 +1,46 @@
 window.NEWS={
- "checked": "2026-12-17",
+ "checked": "2026-12-18",
  "items": [
+  {
+   "title": "Spatial multi-omics reveals a spatial-temporal maturation model of cancer nests and stratifies clinical outcomes in triple-negative breast cancer",
+   "date": "2026-12-17",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "We propose a cancer nest maturation model where ILF2 and MIF define structural and immune maturation states. Collectively, our findings establish a spatial-temporal maturation framework that reinterprets pCR-DFS decoupling through an ecological lens, with the ILF2/MIF axis serving as a clinically tractable readout for …",
+   "url": "https://doi.org/10.64898/2026.12.15.774210"
+  },
+  {
+   "title": "Spatial Transcriptomic Profiling Identifies Metabolic, Oxidative, and Neuroimmune Signatures of Tufted Astrocytes in Progressive Supranuclear Palsy",
+   "date": "2026-12-17",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "Histological validation demonstrated increased 4-hydroxynonenal immunoreactivity and evidence of mitochondrial network remodeling in tufted astrocytes, consistent with elevated lipid peroxidation and oxidative damage. The findings presented here provide new insight into the cellular mechanisms associated with …",
+   "url": "https://doi.org/10.21203/rs.3.rs-12037945/v1"
+  },
+  {
+   "title": "spEnhance: trustworthy super-resolution reconstruction across spatial omics modalities",
+   "date": "2026-12-17",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "Moreover, existing methods primarily focus on gene-level expression, with limited capabilities for enhancing other molecular measurements. Here, we introduce spEnhance, a framework for trustworthy spatial super-resolution reconstruction that integrates single-section model selection with uncertainty quantification.",
+   "url": "https://doi.org/10.21203/rs.3.rs-11765483/v1"
+  },
+  {
+   "title": "Spacelab: Scalable cloud native data visualization to enable sharing of large spatial transcriptomics data collections",
+   "date": "2026-12-16",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Spacelab enables visualization of large galleries of spatial data samples, and scales to more than 1 million cells per sample, all within the user's web browser. Flexible data preparation, local and hosted deployment, and sharing tools make Spacelab a useful tool for collaborative spatial biology.",
+   "url": "https://doi.org/10.64898/2026.12.10.772731"
+  },
+  {
+   "title": "KidneyMorph-Trust Stratifies Histology-Derived Molecular Programs Using Cross-Study Spatial Transcriptomic Evidence",
+   "date": "2026-12-16",
+   "where": "Omics : a journal of integrative biology",
+   "preprint": false,
+   "summary": "All seven also met the criteria using segmentation-derived composition, alongside three additional programs. These profiles distinguish candidates supported across analytic choices from those whose interpretation depends on the tissue comparison.",
+   "url": "https://doi.org/10.1177/15578100261516200"
+  },
   {
    "title": "Spatial proteomics identifies FOXP3⁺ regulatory T-cells niches and tertiary lymphoid structure ecosystems associated with immune checkpoint inhibitor response in pulmonary large-cell neuroendocrine carcinoma (LCNEC)",
    "date": "2026-12-16",
@@ -82,7 +122,7 @@ window.NEWS={
    "url": "https://doi.org/10.64898/2026.12.10.773108"
   },
   {
-   "title": "IsoFuse: order-preserving isotonic recalibration of cell-cell communication scores in spatial transcriptomics",
+   "title": "IsoFuse: order-preserving isotonic recalibration of cell–cell communication scores in spatial transcriptomics",
    "date": "2026-12-14",
    "where": "bioRxiv",
    "preprint": true,
@@ -248,25 +288,37 @@ window.NEWS={
    "preprint": false,
    "summary": "We compare how resident cells interact with immune cells across these sites and in the underlying stroma, and how these local networks differ between health and periodontitis. Together, these studies relate regional cell specialization to barrier renewal, immune surveillance and the signals linking gingival …",
    "url": "https://doi.org/10.3390/ijms272311021"
-  },
-  {
-   "title": "Cross-Disease Single-Nucleus and Spatial Transcriptomics Identify Partially Shared ISR-Associated Lipid-Remodeling Microglial Features in Alzheimer's and Parkinson's Diseases",
-   "date": "2026-12-03",
-   "where": "International journal of molecular sciences",
-   "preprint": false,
-   "summary": "Genetic analyses did not show preferential enrichment of inherited disease risk. Together, these findings characterize partially shared ISR-associated lipid-remodeling microglial features across the analyzed cohorts and suggest candidate regulatory and spatial relationships for future functional investigation.",
-   "url": "https://doi.org/10.3390/ijms272310960"
-  },
-  {
-   "title": "Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis",
-   "date": "2026-12-03",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "We demonstrated the capabilities of Digital Dissection using spatial transcriptomics data from patients with prostate adenocarcinoma, lung adenocarcinoma, and glioblastoma. An integrated workflow that produced results comparable to those obtained through manual analysis in R.",
-   "url": "https://doi.org/10.64898/2026.12.02.770955"
   }
  ],
  "releases": [
+  {
+   "title": "spatialdata: v0.9.1",
+   "date": "2026-12-17",
+   "where": "scverse/spatialdata",
+   "summary": "What's Changed Added feat: support raster labels up to 2^53-1 (old limit: 2^16-1) by @stanbot8 in #1167 feat(centroids): add return_area to get_centroids by @jan-glx in #1337 Fixed fix: resample multiscale labels with …",
+   "url": "https://github.com/scverse/spatialdata/releases/tag/v0.9.1"
+  },
+  {
+   "title": "spatialdata-io: v0.7.3",
+   "date": "2026-12-17",
+   "where": "scverse/spatialdata-io",
+   "summary": "What's Changed Added ci: download the tiny Atera example dataset in prepare_test_data by @LucaMarconato in #442 xenium: place an H&E image without an alignment CSV by an affine fit to its keypoints by @timtreis in #447 …",
+   "url": "https://github.com/scverse/spatialdata-io/releases/tag/v0.7.3"
+  },
+  {
+   "title": "napari-spatialdata: v0.7.5",
+   "date": "2026-12-17",
+   "where": "scverse/napari-spatialdata",
+   "summary": "What's Changed Fixed fix: importing set_colors_for_categorical_obs from scanpy by @ajkswamy in #410 New Contributors @ajkswamy made their first contribution in #410 Full Changelog : v0.7.3...v0.7.5",
+   "url": "https://github.com/scverse/napari-spatialdata/releases/tag/v0.7.5"
+  },
+  {
+   "title": "napari: v0.10.1",
+   "date": "2026-12-17",
+   "where": "napari/napari",
+   "summary": "napari 0.10.1 Thu, Dec 03, 2026 We're happy to announce the release of napari 0.10.1! napari is a fast, interactive, multi-dimensional image viewer for Python. It's designed for browsing, annotating, and analyzing large …",
+   "url": "https://github.com/napari/napari/releases/tag/v0.10.1"
+  },
   {
    "title": "squidpy: v1.8.5",
    "date": "2026-12-16",
@@ -371,13 +423,6 @@ window.NEWS={
    "where": "scverse/spatialdata-io",
    "summary": "This release adds support for ingesting very old Xenium data (pre-1.3.0). Besides this, it only introduces technical fixes to the repo infrastructure. What's Changed Added ci: add autofix.ci workflow by @flying-sheep in …",
    "url": "https://github.com/scverse/spatialdata-io/releases/tag/v0.7.2"
-  },
-  {
-   "title": "napari-spatialdata: v0.7.3",
-   "date": "2026-11-13",
-   "where": "scverse/napari-spatialdata",
-   "summary": "What's Changed Fixed fix AttributeError: 'AnnData' object has no attribute '_get_X' by @LucaMarconato in #403 Qt6 support: all extra installs napari[qt], fix ROI drawing on PyQt6 by @jan-glx in #406 Other Changes docs: …",
-   "url": "https://github.com/scverse/napari-spatialdata/releases/tag/v0.7.3"
   },
   {
    "title": "scanpy: 1.13.0",
