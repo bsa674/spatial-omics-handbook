@@ -1,6 +1,38 @@
 window.NEWS={
- "checked": "2026-12-18",
+ "checked": "2026-12-19",
  "items": [
+  {
+   "title": "Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?",
+   "date": "2026-12-18",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Predicting from other regions of the same slide raises this fraction to 47-63% on two of three slides. Prediction from histology can therefore denoise, and not merely imitate, spatial transcriptomics.",
+   "url": "https://doi.org/10.64898/2026.12.11.773232"
+  },
+  {
+   "title": "CoSR complements expression maps with local spatial-change estimates in spatial transcriptomics",
+   "date": "2026-12-18",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Together, these findings position CoSR as a framework for estimating the magnitude and direction of local spatial change in gene expression from spatial transcriptomic data. By distinguishing where gene programs have high expression levels from where they change most sharply, CoSR adds a quantitative dimension for …",
+   "url": "https://doi.org/10.64898/2026.12.09.772460"
+  },
+  {
+   "title": "Multiscale histopathology informed by spatial transcriptomics enables virtual patient and tissue phenotyping",
+   "date": "2026-12-18",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "In primary sclerosing cholangitis liver, macroscale representations recover pathologist-annotated anatomical regions, whereas microscale representations uncover a sparse, hidden cytotoxic infiltrate leaving an interferon-γ footprint on neighboring hepatocytes. By linking histology to single-cell molecular states at …",
+   "url": "https://doi.org/10.64898/2026.12.17.774243"
+  },
+  {
+   "title": "Spatial transcriptomics revealed different transcriptional burdens of cccDNA and integrated HBV DNA in chronic HBV-infected patients",
+   "date": "2026-12-17",
+   "where": "Antiviral research",
+   "preprint": false,
+   "summary": "The transcriptional burden of HBV cccDNA and integrated HBV DNA varied among patients. Both virus-host chimeric RNA and non-chimeric cps-RNA should be measured to more accurately reflect the transcriptional activity of integrated HBV DNA.",
+   "url": "https://doi.org/10.1016/j.antiviral.2026.106601"
+  },
   {
    "title": "Spatial multi-omics reveals a spatial-temporal maturation model of cancer nests and stratifies clinical outcomes in triple-negative breast cancer",
    "date": "2026-12-17",
@@ -256,41 +288,16 @@ window.NEWS={
    "preprint": false,
    "summary": "To translate these advances into crop improvement, we suggest a Root-to-Genome Design Framework that combines the use of root phenotyping, AI-assisted prediction, ideotype design, precision genome editing, and multi-environment field validation. This framework offers a conceptual approach to shift from description of …",
    "url": "https://doi.org/10.1080/15592324.2026.2772215"
-  },
-  {
-   "title": "Spatial transcriptomics identifies the Pseudomonas aeruginosa major outer membrane protein OprF as a critical factor in blinding corneal infections",
-   "date": "2026-12-07",
-   "where": "Infection and immunity",
-   "preprint": false,
-   "summary": "Corneal infection with either the PA14 or PAO1 ∆ oprF mutants resulted in reduced corneal virulence and lower colony-forming units (CFU) compared with the parental strains. Collectively, our findings demonstrate a coordinated virulence program connecting OprF functionality with the release of ExoT and its ability to …",
-   "url": "https://doi.org/10.1128/iai.00487-26"
-  },
-  {
-   "title": "PointillViz: an extensible workbench for dynamic exploration and AI-enhanced analysis of spatial omics data",
-   "date": "2026-12-05",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "PointillViz serves an open registry of community-driven tools that extend its built-in features and provides dedicated in-app support for AI agents to explore data, leverage existing methods and write new analyses. Together, these capabilities establish a platform that can evolve alongside the needs of the scientific …",
-   "url": "https://doi.org/10.64898/2026.12.02.770895"
-  },
-  {
-   "title": "spDecon: a simple, unified model for spatial omics deconvolution",
-   "date": "2026-12-05",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Joint RNA–protein and RNA–ATAC analyses also resolved tissue structures that were less apparent in protein-only or ATAC-only analyses. Together, these results support spDecon as a flexible framework for linking spatial mixture estimation to tissue organization and molecular variation across samples and modalities.",
-   "url": "https://doi.org/10.64898/2026.12.03.771269"
-  },
-  {
-   "title": "Roles of Gingival Resident Cells in Periodontal Homeostasis: Insights from Single-Cell and Spatial Omics",
-   "date": "2026-12-04",
-   "where": "International journal of molecular sciences",
-   "preprint": false,
-   "summary": "We compare how resident cells interact with immune cells across these sites and in the underlying stroma, and how these local networks differ between health and periodontitis. Together, these studies relate regional cell specialization to barrier renewal, immune surveillance and the signals linking gingival …",
-   "url": "https://doi.org/10.3390/ijms272311021"
   }
  ],
  "releases": [
+  {
+   "title": "vitessce: v5.1.0",
+   "date": "2026-12-18",
+   "where": "vitessce/vitessce",
+   "summary": "Minor Changes Adds support for ome-zarr images and segmentations (2D) in Neuroglancer view. Volume rendering follows the volumetricRenderingAlgorithm coordination type in 3D rendering mode. OME-NGFF images without omero …",
+   "url": "https://github.com/vitessce/vitessce/releases/tag/v5.1.0"
+  },
   {
    "title": "spatialdata: v0.9.1",
    "date": "2026-12-17",
@@ -353,13 +360,6 @@ window.NEWS={
    "where": "nextflow-io/nextflow",
    "summary": "Apply the POSIX dot rule to each glob pattern component ( #7481 ) [ 14b60c1 ] Finalize task when checking its status fails ( #7896 ) [ ed31061 ] Fix hang when task submission fails with ignore error strategy ( #7894 ) [ …",
    "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.8"
-  },
-  {
-   "title": "vitessce: v4.3.4",
-   "date": "2026-12-09",
-   "where": "vitessce/vitessce",
-   "summary": "Patch Changes Renamed neuroglancer-two-layer config and added detailed NG-view. ( @vitessce/example-configs ) ( #2760 ) Explain how to use a public Hugging Face Zarr store in Vitessce. ( docs ) ( e699f80e4 ) Fixed urls …",
-   "url": "https://github.com/vitessce/vitessce/releases/tag/v4.3.4"
   },
   {
    "title": "qupath: v0.7.1",
