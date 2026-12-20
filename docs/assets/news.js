@@ -1,6 +1,14 @@
 window.NEWS={
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "items": [
+  {
+   "title": "SpaceExpress enables differential spatial transcriptomics with natural coordinate systems",
+   "date": "2026-12-18",
+   "where": "Proceedings of the National Academy of Sciences of the United States of America",
+   "preprint": false,
+   "summary": "We demonstrate the tool's effectiveness on synthetic and real ST datasets, revealing mechanistic insights into behavior- and development-related neurogenomic changes in honey bees and mice. Our work extends the highly influential paradigm of differential gene expression analysis to spatial omics.",
+   "url": "https://doi.org/10.1073/pnas.2632265123"
+  },
   {
    "title": "Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?",
    "date": "2026-12-18",
@@ -280,17 +288,16 @@ window.NEWS={
    "preprint": true,
    "summary": "Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures …",
    "url": "https://doi.org/10.64898/2026.12.05.771612"
-  },
-  {
-   "title": "Decoding the rice root under drought: integrating spatial multi-omics, AI-driven root phenomics and precision genome editing for climate-resilient breeding",
-   "date": "2026-12-07",
-   "where": "Plant signaling & behavior",
-   "preprint": false,
-   "summary": "To translate these advances into crop improvement, we suggest a Root-to-Genome Design Framework that combines the use of root phenotyping, AI-assisted prediction, ideotype design, precision genome editing, and multi-environment field validation. This framework offers a conceptual approach to shift from description of …",
-   "url": "https://doi.org/10.1080/15592324.2026.2772215"
   }
  ],
  "releases": [
+  {
+   "title": "napari: v0.10.1",
+   "date": "2026-12-20",
+   "where": "napari/napari",
+   "summary": "napari 0.10.1 Thu, Dec 03, 2026 We're happy to announce the release of napari 0.10.1! napari is a fast, interactive, multi-dimensional image viewer for Python. It's designed for browsing, annotating, and analyzing large …",
+   "url": "https://github.com/napari/napari/releases/tag/v0.10.1"
+  },
   {
    "title": "vitessce: v5.1.0",
    "date": "2026-12-18",
@@ -318,13 +325,6 @@ window.NEWS={
    "where": "scverse/napari-spatialdata",
    "summary": "What's Changed Fixed fix: importing set_colors_for_categorical_obs from scanpy by @ajkswamy in #410 New Contributors @ajkswamy made their first contribution in #410 Full Changelog : v0.7.3...v0.7.5",
    "url": "https://github.com/scverse/napari-spatialdata/releases/tag/v0.7.5"
-  },
-  {
-   "title": "napari: v0.10.1",
-   "date": "2026-12-17",
-   "where": "napari/napari",
-   "summary": "napari 0.10.1 Thu, Dec 03, 2026 We're happy to announce the release of napari 0.10.1! napari is a fast, interactive, multi-dimensional image viewer for Python. It's designed for browsing, annotating, and analyzing large …",
-   "url": "https://github.com/napari/napari/releases/tag/v0.10.1"
   },
   {
    "title": "squidpy: v1.8.5",
@@ -483,6 +483,13 @@ window.NEWS={
  ],
  "posts": [
   {
+   "title": "Two subtle traps we hit in skin scRNA-seq deconvolution and 8 µm Visium HD ligand–receptor analysis (ambient keratinocyte bleed & homophilic self-bins)",
+   "date": "2026-12-20",
+   "where": "scverse forum",
+   "summary": "Hi scverse community, We recently ran a pair of pre-registered single-cell and spatial audits across human skin whole-biopsy scRNA-seq ( GSE298871 , 24,634 QC cells), epidermal suction-blister scRNA-seq ( GSE203262 , …",
+   "url": "https://discourse.scverse.org/t/two-subtle-traps-we-hit-in-skin-scrna-seq-deconvolution-and-8-m-visium-hd-ligand-receptor-analysis-ambient-keratinocyte-bleed-homophilic-self-bins/4264"
+  },
+  {
    "title": "Seeking research advice: Struggling to find a meaningful methodological contribution in spatial transcriptomics",
    "date": "2026-12-15",
    "where": "scverse forum",
@@ -537,13 +544,6 @@ window.NEWS={
    "where": "scverse forum",
    "summary": "We developed a machine-learning-aided analysis pipeline for highly multiplexed spatial transcriptomics and proteomics data from mouse brain tissue. The pipeline integrates image processing, 3D registration, cell/nucleus …",
    "url": "https://discourse.scverse.org/t/open-source-pipeline-for-integrating-spatial-transcriptomics-and-proteomics-in-3d-microscopy/4046"
-  },
-  {
-   "title": "Spatial scatter \"library_id\" warning",
-   "date": "2026-08-19",
-   "where": "scverse forum",
-   "summary": "Hi! I am working with a CosMx dataset where spatial coordinates are originally defined per FOV. CosMx also provides coordinates transformed into a global coordinate system, which I use to visualize all FOVs belonging to …",
-   "url": "https://discourse.scverse.org/t/spatial-scatter-library-id-warning/4043"
   }
  ]
 };
