@@ -1,6 +1,22 @@
 window.NEWS={
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "items": [
+  {
+   "title": "Spatial transcriptomics and hormone reporter imaging characterize adventitious root primordia in poplar",
+   "date": "2026-12-19",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "In a separate assay, fluridone reduced rooting by an average of 19.22 percentage points relative to water controls across four repeats. These findings identify spatial differences in hormone responses and prioritize genes for functional studies of adventitious rooting in poplar.",
+   "url": "https://doi.org/10.64898/2026.12.12.772323"
+  },
+  {
+   "title": "Integrative single-cell, spatial transcriptomic, and pathomic analyses reveal stemness-associated malignant states and therapeutic vulnerabilities in clear cell renal cell carcinoma",
+   "date": "2026-12-19",
+   "where": "Translational oncology",
+   "preprint": false,
+   "summary": "This study characterizes stemness-associated malignant states and their molecular, spatial, immune, and morphological correlates. The pathomics score and TNFRSF12A + population are candidates requiring independent external, functional, and clinical validation; drug-response findings are hypothesis-generating.",
+   "url": "https://doi.org/10.1016/j.tranon.2026.103174"
+  },
   {
    "title": "SpaceExpress enables differential spatial transcriptomics with natural coordinate systems",
    "date": "2026-12-18",
@@ -272,22 +288,6 @@ window.NEWS={
    "preprint": true,
    "summary": "Applying targeted hyperparameter optimization over 50,000 parameter trials, we show that results from 88.6% workflows can be improved across various tissues, with pipeline combinations involving SpatialPCA, SpatialLeiden and BANKSY showing the most substantial and consistent performance improvements. Supported by the …",
    "url": "https://doi.org/10.64898/2026.12.08.772123"
-  },
-  {
-   "title": "Patient-reproducible interferon-associated macrophage states in pancreatic ductal adenocarcinoma: donor-aware integration of cis- regulatory networks, RNA velocity, and spatial transcriptomics",
-   "date": "2026-12-08",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "An interferon-associated macrophage state recurs across PDAC cohorts. The consistent difference in CD47 transcript levels supports testing the functional role of CD47 in this state.",
-   "url": "https://doi.org/10.21203/rs.3.rs-11817008/v1"
-  },
-  {
-   "title": "Spatial Proteomics Data Analysis in Python: A Practical Guide to the SPACEc Pipeline",
-   "date": "2026-12-07",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures …",
-   "url": "https://doi.org/10.64898/2026.12.05.771612"
   }
  ],
  "releases": [
@@ -483,6 +483,13 @@ window.NEWS={
  ],
  "posts": [
   {
+   "title": "Question about negative controls and spot composition in a Visium H&E/GRN student project",
+   "date": "2026-12-20",
+   "where": "scverse forum",
+   "summary": "Hi everyone, I’m a high school student in France learning spatial transcriptomics on public 10x Visium datasets ( V1_Human_Lymph_Node and V1_Adult_Mouse_Brain ) using Scanpy and Squidpy. I put together a couple of small …",
+   "url": "https://discourse.scverse.org/t/question-about-negative-controls-and-spot-composition-in-a-visium-h-e-grn-student-project/4265"
+  },
+  {
    "title": "Two subtle traps we hit in skin scRNA-seq deconvolution and 8 µm Visium HD ligand–receptor analysis (ambient keratinocyte bleed & homophilic self-bins)",
    "date": "2026-12-20",
    "where": "scverse forum",
@@ -537,13 +544,6 @@ window.NEWS={
    "where": "Bioconductor blog",
    "summary": "The North American Bioconductor Conference 2026 ( BioC2026 ) took place from August 10-12, 2026, at the Fred Hutchinson Cancer Center in Seattle, Washington. The conference brought together researchers, developers, …",
    "url": "https://blog.bioconductor.org/posts/2026-09-30-BioC2026-recap/"
-  },
-  {
-   "title": "Open-source pipeline for integrating spatial transcriptomics and proteomics in 3D microscopy",
-   "date": "2026-09-04",
-   "where": "scverse forum",
-   "summary": "We developed a machine-learning-aided analysis pipeline for highly multiplexed spatial transcriptomics and proteomics data from mouse brain tissue. The pipeline integrates image processing, 3D registration, cell/nucleus …",
-   "url": "https://discourse.scverse.org/t/open-source-pipeline-for-integrating-spatial-transcriptomics-and-proteomics-in-3d-microscopy/4046"
   }
  ]
 };
