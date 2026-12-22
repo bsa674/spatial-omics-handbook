@@ -92,6 +92,25 @@ nav?.querySelector(".menu").addEventListener("click", (e) => {
   const open = nav.classList.toggle("open");
   e.target.setAttribute("aria-expanded", open);
 });
+// the sticky phone header would keep the drawer open over the page after an in-page jump
+nav?.querySelector(".drawer").addEventListener("click", (e) => {
+  if (e.target.closest("a")) { nav.classList.remove("open"); nav.querySelector(".menu").setAttribute("aria-expanded", false); }
+});
+const here = nav?.querySelector("li[aria-current]");
+if (here) nav.scrollTop = here.offsetTop - nav.clientHeight / 2;
+
+// mark the section being read in the "On this page" column
+const tocLinks = [...document.querySelectorAll(".toc-side a")];
+if (tocLinks.length) {
+  const heads = tocLinks.map((a) => document.getElementById(a.hash.slice(1)));
+  const mark = () => {
+    const at = heads.filter((h) => h.getBoundingClientRect().top < innerHeight * 0.3).length - 1; // headings are in page order
+    tocLinks.forEach((a, i) => (i === at ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current")));
+  };
+  addEventListener("scroll", mark, { passive: true });
+  mark();
+}
+
 const search = document.getElementById("search");
 const results = document.getElementById("results");
 search?.addEventListener("input", () => {

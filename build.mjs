@@ -53,9 +53,10 @@ const links = json("research/links.json"); // repository and documentation links
 let totalWords = 0;
 
 function nav(current) {
-  const parts = toc.parts.map((p) => `<p class="part">${esc(p.title)}</p><ol>${p.chapters.map((c) =>
+  // only the part holding this page starts open, so the current chapter is near the top of a 60-chapter list
+  const parts = toc.parts.map((p) => `<details class="group"${p.chapters.some((c) => c.n === current) ? " open" : ""}><summary class="part">${esc(p.title)}</summary><ol>${p.chapters.map((c) =>
     `<li${c.n === current ? ' aria-current="page"' : ""}><span>${c.n}</span>${written.includes(c)
-      ? `<a href="${c.file}.html">${esc(c.title)}${c.done ? "" : ' <em class="draft">draft</em>'}</a>` : `<span>${esc(c.title)}</span>`}</li>`).join("")}</ol>`).join("");
+      ? `<a href="${c.file}.html">${esc(c.title)}${c.done ? "" : ' <em class="draft">draft</em>'}</a>` : `<span>${esc(c.title)}</span>`}</li>`).join("")}</ol></details>`).join("");
   const note = written.length < chapters.length ? '<p class="note">Linked chapters are written. The rest are planned.</p>' : "";
   return `<nav class="nav" aria-label="Chapters">
 <button class="ctl menu" type="button" aria-expanded="false">Chapters</button>
@@ -71,7 +72,7 @@ ${note}${parts}
 const AI_NOTE = '<p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p>';
 const LICENCE_NOTE = '<p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p>';
 
-function page(title, current, body) {
+function page(title, current, body, aside = "") {
   const data = [...new Set([...body.matchAll(/data-js="([\w.-]+)"/g)].map((m) => m[1]))];
   return `<!doctype html>
 <html lang="en">
@@ -92,7 +93,7 @@ ${nav(current)}
 ${PUBLIC ? AI_NOTE : ""}
 ${body}
 ${PUBLIC ? LICENCE_NOTE : ""}
-</article></main>
+</article>${aside}</main>
 </div>
 <script src="assets/search-index.js" defer></script>
 ${data.map((f) => `<script src="assets/${f}" defer></script>`).join("\n")}
@@ -190,7 +191,7 @@ function chapter(c) {
     let id = slug(text);
     while (ids.has(id)) id += "-2";
     ids.add(id);
-    sections.push({ id, text: text.replace(/<[^>]+>/g, "") });
+    sections.push({ id, level, text: text.replace(/<[^>]+>/g, "") });
     return `<h${level} id="${id}">${text}</h${level}>`;
   });
 
@@ -221,7 +222,16 @@ function chapter(c) {
   const words = src.replace(/<svg[\s\S]*?<\/svg>/g, " ").replace(/```[\s\S]*?```/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   totalWords += words;
   console.log(`${c.file}: ~${words} words, ${used.length} references`);
-  if (!lintOnly) writeFileSync(`${SITE}/${c.file}.html`, page(`${c.title} · Spatial Omics Handbook`, c.n, html));
+  // "On this page": a sticky column on wide screens, a folded list under the chapter intro on narrow ones
+  const h2s = sections.filter((s) => s.level === "2");
+  const list = `<ol>${h2s.map((s) => `<li><a href="#${s.id}">${esc(s.text)}</a></li>`).join("")}</ol>`;
+  let aside = "";
+  if (h2s.length >= 3) {
+    html = html.replace(/^(\s*<h1[\s\S]*?<\/h1>\s*(?:<p class="(?:box|lede|meta)">[\s\S]*?<\/p>\s*)*)/,
+      (intro) => `${intro}<details class="toc"><summary>On this page</summary>${list}</details>\n`);
+    aside = `<aside class="toc-side"><nav aria-label="On this page"><p class="part">On this page</p>${list}</nav></aside>`;
+  }
+  if (!lintOnly) writeFileSync(`${SITE}/${c.file}.html`, page(`${c.title} · Spatial Omics Handbook`, c.n, html, aside));
 }
 
 if (lintOnly) {
