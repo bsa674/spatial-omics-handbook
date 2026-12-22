@@ -1,5 +1,5 @@
 window.NEWS={
- "checked": "2026-12-21",
+ "checked": "2026-12-22",
  "items": [
   {
    "title": "Spatial transcriptomics and hormone reporter imaging characterize adventitious root primordia in poplar",
@@ -292,6 +292,13 @@ window.NEWS={
  ],
  "releases": [
   {
+   "title": "nextflow: Version 26.10.9",
+   "date": "2026-12-21",
+   "where": "nextflow-io/nextflow",
+   "summary": "Warning The seqera executor now uses the Seqera scheduler v1b1 API ( #8192 ). This removes the ECS-only seqera.executor.machineRequirement options diskType , diskThroughputMiBps , diskIops , diskEncrypted and …",
+   "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.9"
+  },
+  {
    "title": "napari: v0.10.1",
    "date": "2026-12-20",
    "where": "napari/napari",
@@ -395,13 +402,6 @@ window.NEWS={
    "where": "gustaveroussy/sopa",
    "summary": "What's Changed fix baysor resolve failing with duplicate cell IDs by @alihamraoui in #462 Full Changelog : v2.3.0...v2.3.1",
    "url": "https://github.com/prism-oncology/sopa/releases/tag/v2.3.1"
-  },
-  {
-   "title": "nextflow: Version 26.10.7",
-   "date": "2026-11-20",
-   "where": "nextflow-io/nextflow",
-   "summary": "Add cuda option to the accelerator directive ( #8032 ) [ cfcbe73 ] Add azure.storage.nodeIdentity ( #8107 ) [ e857655 ] Align tower.autoLabels tag keys with the Seqera scheduler ( #8106 ) [ 2f0bc5a ] Report the …",
-   "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7"
   },
   {
    "title": "napari-spatialdata: v0.7.4",
