@@ -41,7 +41,7 @@ a:hover { text-decoration-thickness: 2px; }
   font: 400 .9rem/1.4 var(--display); background: var(--field);
 }
 .brand { display: block; font-weight: 700; font-size: 1.05rem; color: var(--ink-hi); text-decoration: none; margin-bottom: 1rem; }
-.latest-link { display: inline-block; margin: -.4rem 0 1rem; padding: .25rem .7rem; border: 1px solid var(--cyan); border-radius: 999px; color: var(--cyan); font-size: .85rem; font-weight: 600; text-decoration: none; }
+.latest-link { display: inline-block; margin: 0 0 1rem; padding: .25rem .7rem; border: 1px solid var(--cyan); border-radius: 999px; color: var(--cyan); font-size: .85rem; font-weight: 600; text-decoration: none; }
 .latest-link:hover { background: var(--cyan); color: #00141c; }
 .nav input[type=search] {
   width: 100%; background: var(--stage); border: 1px solid var(--line); color: var(--ink);
@@ -215,6 +215,17 @@ span.bit { cursor: default; }
   .bits { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .sliders label, .meter { grid-template-columns: 1fr 4.5rem; }
   .sliders label input, .meter i { grid-column: 1 / -1; order: 3; }
+}
+/* touch screens: controls at least 44px tall; citation numbers get a larger hit area without moving the text */
+@media (pointer: coarse) {
+  button.ctl, select.ctl, button.term, button.bit, .latest-link, .nav input[type=search], input[type=range] { min-height: 2.75rem; }
+  .latest-link { display: inline-flex; align-items: center; }
+  .brand { padding-block: .65rem; margin-block: 0; }
+  summary.part, .toc summary { padding-block: .8rem; }
+  .nav li { align-items: center; padding: 0; }
+  .nav li a, .toc a, .toc-side a, .results a { display: flex; align-items: center; min-height: 2.75rem; }
+  sup.cite a { position: relative; }
+  sup.cite a::after { content: ""; position: absolute; inset: -.9rem -.6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
