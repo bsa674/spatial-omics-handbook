@@ -76,11 +76,12 @@
   const run = async () => {
     await load();
     const q = input.value.trim().toLowerCase();
-    const found = q.length < 2 ? [] : (window.SEARCH ?? []).filter((s) => (s.title + " " + s.text).toLowerCase().includes(q)).slice(0, 6);
+    const all = q.length < 2 || !window.searchRank ? [] : window.searchRank(q), found = all.slice(0, 6);
     hits.replaceChildren(...found.map((h) => {
       const at = h.text.toLowerCase().indexOf(q);
       return make("li", {}, make("a", { href: h.url, textContent: h.title }), make("small", { textContent: at < 0 ? "" : "…" + h.text.slice(Math.max(0, at - 30), at + 60) + "…" }));
     }));
+    if (all.length > found.length) hits.append(make("li", {}, make("a", { href: "contents.html", textContent: `${found.length} of ${all.length} matches shown. Add a word to narrow it, or browse all chapters.` })));
     if (q.length >= 2 && !found.length) hits.append(make("li", { textContent: "No match in the chapters." }));
   };
   input.addEventListener("focus", load, { once: true });

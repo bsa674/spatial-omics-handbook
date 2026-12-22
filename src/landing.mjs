@@ -157,7 +157,7 @@ export function landing({ notes, parts, chapters, counts }) {
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar wrap">
 <a class="brand" href="index.html"><span class="logo" aria-hidden="true"></span>Spatial Omics Handbook</a>
-<nav aria-label="Site"><a href="#latest">Latest</a><a href="#paths">Paths</a><a href="contents.html">All chapters</a></nav>
+<nav aria-label="Site"><a href="#paths">Paths</a><a href="#latest">Latest</a><a href="contents.html">All chapters</a></nav>
 </header>
 <main id="main">
 <section class="hero wrap">
@@ -175,6 +175,9 @@ ${zoom()}
 </section>
 ${stats(counts)}
 
+${paths(chapters)}
+${map(parts)}
+
 <section class="latest wrap" aria-labelledby="latest" data-latest hidden>
 <div class="head">
 <div><p class="kicker">Fresh from the field</p><h2 id="latest">Latest in spatial omics</h2></div>
@@ -185,9 +188,6 @@ ${stats(counts)}
 <ul class="news" id="news"></ul>
 <div class="foot"><p>Quoted from <a href="https://europepmc.org/">Europe PMC</a>, GitHub and community sites. Not reviewed for this handbook. <span id="checked"></span></p><button class="ctl" type="button" id="more">Show more</button></div>
 </section>
-
-${paths(chapters)}
-${map(parts)}
 </main>
 ${notes ? `<footer class="wrap">${notes}</footer>` : ""}
 <script src="assets/news.js" defer></script>

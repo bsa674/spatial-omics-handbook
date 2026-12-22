@@ -115,11 +115,12 @@ const search = document.getElementById("search");
 const results = document.getElementById("results");
 search?.addEventListener("input", () => {
   const q = search.value.trim().toLowerCase();
-  const hits = q.length < 2 ? [] : (window.SEARCH ?? []).filter((s) => (s.title + " " + s.text).toLowerCase().includes(q)).slice(0, 8);
+  const all = q.length < 2 ? [] : window.searchRank(q), hits = all.slice(0, 8);
   results.replaceChildren(...hits.map((h) => {
     const at = h.text.toLowerCase().indexOf(q);
     const snippet = at < 0 ? "" : "…" + h.text.slice(Math.max(0, at - 30), at + 50) + "…";
     return el("li", {}, el("a", { href: h.url }, h.title), el("small", {}, snippet));
   }));
+  if (all.length > hits.length) results.append(el("li", {}, el("a", { href: "contents.html" }, `${hits.length} of ${all.length} matches shown. Add a word to narrow it, or browse all chapters.`)));
   if (q.length >= 2 && !hits.length) results.append(el("li", {}, "No match in the chapters written so far."));
 });

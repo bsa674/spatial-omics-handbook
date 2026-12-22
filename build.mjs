@@ -7,6 +7,15 @@ import MarkdownIt from "markdown-it";
 import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
+// Ranks search matches: chapter title, then section title, then body text, then by how often the words appear.
+// Shipped as source inside search-index.js so the front page and chapter pages share it; check.mjs tests it.
+const searchRank = `window.searchRank = (q) => {
+  const tier = (s) => s.title.toLowerCase().includes(q) ? (s.url.includes("#") ? 1 : 0) : s.text.toLowerCase().includes(q) ? 2 : 3;
+  const times = (s) => s.text.toLowerCase().split(q).length - 1;
+  return (window.SEARCH ?? []).map((s) => [s, tier(s), times(s)]).filter((r) => r[1] < 3)
+    .sort((a, b) => a[1] - b[1] || b[2] - a[2]).map((r) => r[0]);
+};`;
+
 const read = (p) => readFileSync(p, "utf8");
 const json = (p) => JSON.parse(read(p));
 const list = (dir, ext) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(ext)).sort() : []);
@@ -279,7 +288,7 @@ ${toc.parts.map((p) => `<h3>${esc(p.title)}</h3><ul>${p.chapters.map((c) => `<li
   }));
   for (const f of ["landing.css", "landing.js"]) cpSync(`src/${f}`, `${SITE}/assets/${f}`);
   if (existsSync("news/news.js")) cpSync("news/news.js", `${SITE}/assets/news.js`);
-  writeFileSync(`${SITE}/assets/search-index.js`, `window.SEARCH=${JSON.stringify(search)};`);
+  writeFileSync(`${SITE}/assets/search-index.js`, `window.SEARCH=${JSON.stringify(search)};\n${searchRank}`);
 
   // Every src/scene-NAME.js and src/widget-NAME.js has a default export and is registered automatically.
   const registry = (prefix, name) => {

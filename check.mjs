@@ -2,7 +2,8 @@
 //   node check.mjs [slug ...]            check pages (all by default)
 //   node check.mjs --shots DIR slug ...  also save a screenshot of each diagram that has a finding
 import { chromium } from "playwright-core";
-import { mkdirSync, readdirSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync } from "node:fs";
+import { runInNewContext } from "node:vm";
 import { pathToFileURL } from "node:url";
 
 const args = process.argv.slice(2);
@@ -80,4 +81,10 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 
   await context.close();
 }
 await browser.close();
+
+// Search must put a chapter whose title matches ahead of passing mentions.
+const sandbox = { window: {} };
+runInNewContext(readFileSync(`${SITE}/assets/search-index.js`, "utf8"), sandbox);
+const top = sandbox.window.searchRank("merfish")[0]?.url;
+if (top !== "14-merfish.html") { findings++; console.log(`search: "merfish" ranks ${top} first, expected 14-merfish.html`); }
 console.log(`${pages.length} pages checked, ${findings} findings`);
