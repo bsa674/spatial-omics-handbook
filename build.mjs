@@ -76,7 +76,8 @@ function nav(current) {
 <div class="drawer">
 <a class="latest-link" href="index.html#latest">Latest news</a>
 <input type="search" id="search" placeholder="Search chapters" aria-label="Search chapters">
-<ul class="results" id="results"></ul>
+<ul class="results" id="results" aria-label="Search results"></ul>
+<p class="sr-only" id="search-status" aria-live="polite"></p>
 ${note}${parts}
 </div></nav>`;
 }

@@ -69,7 +69,7 @@
 
 // Search from the front page. The index is large, so it loads on first use.
 (() => {
-  const input = document.getElementById("find"), hits = document.getElementById("hits");
+  const input = document.getElementById("find"), hits = document.getElementById("hits"), status = document.getElementById("find-status");
   const make = (tag, props, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
   let loading;
   const load = () => (loading ??= new Promise((done) => document.head.append(make("script", { src: "assets/search-index.js", onload: done, onerror: done }))));
@@ -83,7 +83,18 @@
     }));
     if (all.length > found.length) hits.append(make("li", {}, make("a", { href: "contents.html", textContent: `${found.length} of ${all.length} matches shown. Add a word to narrow it, or browse all chapters.` })));
     if (q.length >= 2 && !found.length) hits.append(make("li", { textContent: "No match in the chapters." }));
+    // tell screen readers how many matched once typing pauses, not on every key
+    clearTimeout(status.timer);
+    status.timer = setTimeout(() => (status.textContent = q.length < 2 ? "" : all.length ? `${all.length} match${all.length > 1 ? "es" : ""}, ${found.length} shown. Press Down to reach them.` : "No match."), 700);
   };
+  // Down arrow moves from the box into the results, Up and Down between them, Escape back to the box.
+  input.addEventListener("keydown", (e) => { if (e.key === "ArrowDown") { e.preventDefault(); hits.querySelector("a")?.focus(); } });
+  hits.addEventListener("keydown", (e) => {
+    const links = [...hits.querySelectorAll("a")], i = links.indexOf(document.activeElement);
+    if (e.key === "ArrowDown") { e.preventDefault(); links[i + 1]?.focus(); }
+    if (e.key === "ArrowUp") { e.preventDefault(); (links[i - 1] ?? input).focus(); }
+    if (e.key === "Escape") input.focus();
+  });
   input.addEventListener("focus", load, { once: true });
   input.addEventListener("input", run);
   input.form.addEventListener("submit", (e) => {

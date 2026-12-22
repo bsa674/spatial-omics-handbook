@@ -112,7 +112,7 @@ if (tocLinks.length) {
 }
 
 const search = document.getElementById("search");
-const results = document.getElementById("results");
+const results = document.getElementById("results"), status = document.getElementById("search-status");
 search?.addEventListener("input", () => {
   const q = search.value.trim().toLowerCase();
   const all = q.length < 2 ? [] : window.searchRank(q), hits = all.slice(0, 8);
@@ -123,4 +123,17 @@ search?.addEventListener("input", () => {
   }));
   if (all.length > hits.length) results.append(el("li", {}, el("a", { href: "contents.html" }, `${hits.length} of ${all.length} matches shown. Add a word to narrow it, or browse all chapters.`)));
   if (q.length >= 2 && !hits.length) results.append(el("li", {}, "No match in the chapters written so far."));
+  // tell screen readers how many matched once typing pauses, not on every key
+  clearTimeout(status.timer);
+  status.timer = setTimeout(() => (status.textContent = q.length < 2 ? "" : all.length ? `${all.length} match${all.length > 1 ? "es" : ""}, ${hits.length} shown. Press Down to reach them.` : "No match."), 700);
 });
+if (search) {
+  // Down arrow moves from the box into the results, Up and Down between them, Escape back to the box.
+  search.addEventListener("keydown", (e) => { if (e.key === "ArrowDown") { e.preventDefault(); results.querySelector("a")?.focus(); } });
+  results.addEventListener("keydown", (e) => {
+    const links = [...results.querySelectorAll("a")], i = links.indexOf(document.activeElement);
+    if (e.key === "ArrowDown") { e.preventDefault(); links[i + 1]?.focus(); }
+    if (e.key === "ArrowUp") { e.preventDefault(); (links[i - 1] ?? search).focus(); }
+    if (e.key === "Escape") search.focus();
+  });
+}

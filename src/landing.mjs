@@ -167,7 +167,8 @@ export function landing({ notes, parts, chapters, counts }) {
 <p class="dek">Learn spatial omics from the beginning.</p>
 <form class="find" role="search" action="contents.html">
 <input type="search" id="find" placeholder="Search ${chapters.length} chapters" aria-label="Search the chapters" autocomplete="off">
-<ul class="hits" id="hits"></ul>
+<ul class="hits" id="hits" aria-label="Search results"></ul>
+<p class="sr-only" id="find-status" aria-live="polite"></p>
 </form>
 <div class="actions"><a class="go" href="01-how-to-use.html">Start reading</a><a href="02-twenty-minutes.html">The 20-minute overview</a></div>
 </div>
