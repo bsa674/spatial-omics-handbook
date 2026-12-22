@@ -4,6 +4,7 @@
 import { build as esbuild } from "esbuild";
 import { landing } from "./src/landing.mjs";
 import MarkdownIt from "markdown-it";
+import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
 const read = (p) => readFileSync(p, "utf8");
@@ -294,6 +295,15 @@ ${toc.parts.map((p) => `<h3>${esc(p.title)}</h3><ul>${p.chapters.map((c) => `<li
     const bundled = ["three", "@fontsource-variable/bricolage-grotesque", "@fontsource-variable/source-serif-4", "@fontsource/ibm-plex-mono"];
     writeFileSync("docs/assets/licences/NOTICES.txt", read("NOTICES.md") + bundled.map((p) =>
       `\n\n----- ${p} -----\n\n${read(`node_modules/${p}/LICENSE`)}`).join(""));
+  }
+  // Tag each stylesheet and script link with a hash of the file, so a browser holding an old copy after a deploy
+  // fetches the new one instead of mixing new pages with old styles. news.js stays untagged: the news workflow
+  // replaces it without rebuilding the pages.
+  const tag = Object.fromEntries(list(`${SITE}/assets`, "").filter((f) => /\.(css|js)$/.test(f) && f !== "news.js")
+    .map((f) => [f, createHash("sha1").update(readFileSync(`${SITE}/assets/${f}`)).digest("hex").slice(0, 8)]));
+  for (const f of list(SITE, ".html")) {
+    const html = read(`${SITE}/${f}`);
+    writeFileSync(`${SITE}/${f}`, html.replace(/((?:href|src)="assets\/)([\w.-]+\.(?:css|js))"/g, (all, at, name) => (tag[name] ? `${at}${name}?v=${tag[name]}"` : all)));
   }
   console.log(`total: ${written.length} chapters, ~${totalWords} words`);
 }

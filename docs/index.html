@@ -3,26 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#05070a">
+<meta name="theme-color" content="#f6f7fb">
 <meta name="description" content="A free handbook on spatial omics for people new to the field.">
 <title>Spatial Omics Handbook</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/styles.css">
-<link rel="stylesheet" href="assets/landing.css">
+<link rel="stylesheet" href="assets/fonts.css?v=b2e44bfc">
+<link rel="stylesheet" href="assets/styles.css?v=24096be2">
+<link rel="stylesheet" href="assets/landing.css?v=f47108f9">
 </head>
 <body class="landing">
 <a class="skip" href="#main">Skip to content</a>
-<header class="masthead wrap">
-<a class="title" href="index.html">The Spatial Omics Handbook</a>
+<header class="topbar wrap">
+<a class="brand" href="index.html"><span class="logo" aria-hidden="true"></span>Spatial Omics Handbook</a>
 <nav aria-label="Site"><a href="#latest">Latest</a><a href="#paths">Paths</a><a href="contents.html">All chapters</a></nav>
-<p class="dateline"><span>A free, open handbook for readers new to spatial omics</span><span id="dateline"></span></p>
 </header>
 <main id="main">
 <section class="hero wrap">
 <div class="lead">
-<p class="kicker">Spatial omics, from the beginning</p>
-<h1>A tissue is not a soup.</h1>
+<p class="pill">Free and open · for readers new to the field</p>
+<h1>A tissue is <mark>not a soup.</mark></h1>
 <p class="dek">Learn spatial omics from the beginning.</p>
 <form class="find" role="search" action="contents.html">
 <input type="search" id="find" placeholder="Search 62 chapters" aria-label="Search the chapters" autocomplete="off">
@@ -53,7 +52,7 @@
 
 <section class="latest wrap" aria-labelledby="latest" data-latest hidden>
 <div class="head">
-<div><p class="kicker">This week in the field</p><h2 id="latest">Latest in spatial omics</h2></div>
+<div><p class="kicker">Fresh from the field</p><h2 id="latest">Latest in spatial omics</h2></div>
 <div class="chips" role="group" aria-label="Show">
 <button type="button" class="chip" aria-pressed="true" data-kind="">All</button><button type="button" class="chip" aria-pressed="false" data-kind="items">Papers</button><button type="button" class="chip" aria-pressed="false" data-kind="releases">Tools</button><button type="button" class="chip" aria-pressed="false" data-kind="posts">Community</button>
 </div>
@@ -65,13 +64,13 @@
 <section class="paths wrap" id="paths" aria-labelledby="routes">
 <p class="kicker">Learning paths</p>
 <h2 id="routes">Three ways in</h2>
-<ol class="routes"><li>
+<ol class="routes"><li class="bio">
 <h3>From biology</h3><p>You know cells and tissue; pick up the instruments and the maths.</p>
 <ol class="steps"><li><a href="02-twenty-minutes.html"><span class="n">2</span>Spatial omics in 20 minutes</a></li><li><a href="05-microscopy.html"><span class="n">5</span>Microscopy and fluorescence</a></li><li><a href="06-sequencing.html"><span class="n">6</span>Sequencing and barcodes</a></li><li><a href="08-maths.html"><span class="n">8</span>The maths you need</a></li><li><a href="13-smfish.html"><span class="n">13</span>From smFISH to combinatorial barcodes</a></li></ol>
-</li><li>
+</li><li class="comp">
 <h3>From computing</h3><p>You know code and statistics; pick up the biology first.</p>
 <ol class="steps"><li><a href="02-twenty-minutes.html"><span class="n">2</span>Spatial omics in 20 minutes</a></li><li><a href="03-cells-tissues.html"><span class="n">3</span>Cells, tissues, histology</a></li><li><a href="04-molecules.html"><span class="n">4</span>The molecules</a></li><li><a href="05-microscopy.html"><span class="n">5</span>Microscopy and fluorescence</a></li><li><a href="06-sequencing.html"><span class="n">6</span>Sequencing and barcodes</a></li><li><a href="07-single-cell.html"><span class="n">7</span>Single-cell omics</a></li><li><a href="13-smfish.html"><span class="n">13</span>From smFISH to combinatorial barcodes</a></li></ol>
-</li><li>
+</li><li class="plan">
 <h3>Planning a study</h3><p>You are about to run an experiment and need to choose well.</p>
 <ol class="steps"><li><a href="02-twenty-minutes.html"><span class="n">2</span>Spatial omics in 20 minutes</a></li><li><a href="10-metrics.html"><span class="n">10</span>Metrics</a></li><li><a href="11-tissue-handling.html"><span class="n">11</span>Tissue handling</a></li><li><a href="12-study-design.html"><span class="n">12</span>Study design</a></li></ol>
 </li></ol>
@@ -81,50 +80,62 @@
 <p class="kicker">The book</p>
 <h2 id="inside">What is inside</h2>
 <ol class="grid"><li>
+<span class="tile" aria-hidden="true">01</span>
 <a href="01-how-to-use.html">Start here</a>
 <span class="count">3 chapters</span>
 <p>How to use this handbook · Spatial omics in 20 minutes · Set up and download</p>
 </li><li>
+<span class="tile" aria-hidden="true">02</span>
 <a href="03-cells-tissues.html">Foundations</a>
 <span class="count">7 chapters</span>
 <p>Cells, tissues, histology · The molecules · Microscopy and fluorescence · Sequencing and barcodes · Single-cell omics · The maths you need · History and family tree</p>
 </li><li>
+<span class="tile" aria-hidden="true">03</span>
 <a href="10-metrics.html">Planning an experiment</a>
 <span class="count">3 chapters</span>
 <p>Metrics · Tissue handling · Study design</p>
 </li><li>
+<span class="tile" aria-hidden="true">04</span>
 <a href="13-smfish.html">Imaging transcriptomics</a>
 <span class="count">5 chapters</span>
 <p>From smFISH to combinatorial barcodes · MERFISH and error-correcting codes · In situ sequencing · Amplification and thick tissue · Commercial in situ platforms</p>
 </li><li>
+<span class="tile" aria-hidden="true">05</span>
 <a href="18-spot-arrays.html">Capture and sequencing</a>
 <span class="count">4 chapters</span>
 <p>Spot and bead arrays · High-resolution arrays · Region-of-interest methods · Imaging-free methods</p>
 </li><li>
+<span class="tile" aria-hidden="true">06</span>
 <a href="c1-visium.html">Commercial platforms</a>
 <span class="count">5 chapters</span>
 <p>Visium and Visium HD · Xenium · Atera · CosMx and GeoMx · More platforms and newcomers</p>
 </li><li>
+<span class="tile" aria-hidden="true">07</span>
 <a href="22-cyclic-if.html">Beyond RNA</a>
 <span class="count">7 chapters</span>
 <p>Cyclic immunofluorescence · IMC and MIBI · Mass spectrometry imaging · Proteomics by mass spectrometry · Spatial epigenomics · Spatial genomics · Multi-omics</p>
 </li><li>
+<span class="tile" aria-hidden="true">08</span>
 <a href="29-computing.html">From raw data to cells</a>
 <span class="count">4 chapters</span>
 <p>Computing and file formats · Registration and decoding · Segmentation · QC and normalisation</p>
 </li><li>
+<span class="tile" aria-hidden="true">09</span>
 <a href="33-clustering-typing.html">Analysis</a>
 <span class="count">7 chapters</span>
 <p>Clustering and cell typing · Deconvolution · Spatial statistics · Domains and niches · Cell-cell communication · Alignment, 3D, trajectories · Integration and histology</p>
 </li><li>
+<span class="tile" aria-hidden="true">10</span>
 <a href="40-software-atlas.html">Software, data, applications</a>
 <span class="count">3 chapters</span>
 <p>Software atlas · Atlases and datasets · Applications</p>
 </li><li>
+<span class="tile" aria-hidden="true">11</span>
 <a href="43-iss-nf.html">Pipeline case studies</a>
 <span class="count">10 chapters</span>
 <p>iss-nf · PIPEFISH · Sopa · spacemake · MCMICRO · openDVP · msiFlow and METASPACE · Spatial ATAC code · MAGPIE · Pipelines compared</p>
 </li><li>
+<span class="tile" aria-hidden="true">12</span>
 <a href="53-choosing-reading.html">Practice and further topics</a>
 <span class="count">4 chapters</span>
 <p>Choosing and critical reading · Projects and glossary · Comparing conditions · Newer and specialist areas</p>
@@ -133,6 +144,6 @@
 </main>
 <footer class="wrap"><p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p><p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p></footer>
 <script src="assets/news.js" defer></script>
-<script src="assets/landing.js" defer></script>
+<script src="assets/landing.js?v=cb059ae6" defer></script>
 </body>
 </html>

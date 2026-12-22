@@ -64,7 +64,6 @@
     render(6);
   };
   document.getElementById("checked").textContent = `Last updated ${date(data.checked)}.`;
-  document.getElementById("dateline").textContent = `News updated ${date(data.checked)}`;
   document.querySelector("[data-latest]").hidden = false;
 })();
 

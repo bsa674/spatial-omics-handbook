@@ -111,7 +111,8 @@ const link = (c) => `<a href="${c.file}.html"><span class="n">${c.n}</span>${esc
 const map = (parts) => `<section class="parts wrap" aria-labelledby="inside">
 <p class="kicker">The book</p>
 <h2 id="inside">What is inside</h2>
-<ol class="grid">${parts.filter((p) => p.chapters.length).map((p) => `<li>
+<ol class="grid">${parts.filter((p) => p.chapters.length).map((p, i) => `<li>
+<span class="tile" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
 <a href="${p.chapters[0].file}.html">${esc(p.title)}</a>
 <span class="count">${p.chapters.length} chapter${p.chapters.length > 1 ? "s" : ""}</span>
 <p>${p.chapters.map((c) => esc(c.title)).join(" · ")}</p>
@@ -127,7 +128,7 @@ const ROUTES = [
 const paths = (chapters) => `<section class="paths wrap" id="paths" aria-labelledby="routes">
 <p class="kicker">Learning paths</p>
 <h2 id="routes">Three ways in</h2>
-<ol class="routes">${ROUTES.map(([name, who, steps]) => `<li>
+<ol class="routes">${ROUTES.map(([name, who, steps], i) => `<li class="${["bio", "comp", "plan"][i]}">
 <h3>${name}</h3><p>${who}</p>
 <ol class="steps">${steps.map((n) => chapters.find((c) => c.n === n)).filter(Boolean).map((c) => `<li>${link(c)}</li>`).join("")}</ol>
 </li>`).join("")}</ol>
@@ -144,7 +145,7 @@ export function landing({ notes, parts, chapters, counts }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#05070a">
+<meta name="theme-color" content="#f6f7fb">
 <meta name="description" content="A free handbook on spatial omics for people new to the field.">
 <title>Spatial Omics Handbook</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305070a'/%3E%3Ccircle cx='5' cy='6' r='2.5' fill='%2347d7ff'/%3E%3Ccircle cx='11' cy='10' r='2.5' fill='%23ffd84a'/%3E%3C/svg%3E">
@@ -154,16 +155,15 @@ export function landing({ notes, parts, chapters, counts }) {
 </head>
 <body class="landing">
 <a class="skip" href="#main">Skip to content</a>
-<header class="masthead wrap">
-<a class="title" href="index.html">The Spatial Omics Handbook</a>
+<header class="topbar wrap">
+<a class="brand" href="index.html"><span class="logo" aria-hidden="true"></span>Spatial Omics Handbook</a>
 <nav aria-label="Site"><a href="#latest">Latest</a><a href="#paths">Paths</a><a href="contents.html">All chapters</a></nav>
-<p class="dateline"><span>A free, open handbook for readers new to spatial omics</span><span id="dateline"></span></p>
 </header>
 <main id="main">
 <section class="hero wrap">
 <div class="lead">
-<p class="kicker">Spatial omics, from the beginning</p>
-<h1>A tissue is not a soup.</h1>
+<p class="pill">Free and open · for readers new to the field</p>
+<h1>A tissue is <mark>not a soup.</mark></h1>
 <p class="dek">Learn spatial omics from the beginning.</p>
 <form class="find" role="search" action="contents.html">
 <input type="search" id="find" placeholder="Search ${chapters.length} chapters" aria-label="Search the chapters" autocomplete="off">
@@ -177,7 +177,7 @@ ${stats(counts)}
 
 <section class="latest wrap" aria-labelledby="latest" data-latest hidden>
 <div class="head">
-<div><p class="kicker">This week in the field</p><h2 id="latest">Latest in spatial omics</h2></div>
+<div><p class="kicker">Fresh from the field</p><h2 id="latest">Latest in spatial omics</h2></div>
 <div class="chips" role="group" aria-label="Show">
 <button type="button" class="chip" aria-pressed="true" data-kind="">All</button><button type="button" class="chip" aria-pressed="false" data-kind="items">Papers</button><button type="button" class="chip" aria-pressed="false" data-kind="releases">Tools</button><button type="button" class="chip" aria-pressed="false" data-kind="posts">Community</button>
 </div>
