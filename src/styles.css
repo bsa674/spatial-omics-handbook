@@ -191,7 +191,7 @@ span.bit { cursor: default; }
 .toc a:hover, .toc-side a:hover { color: var(--cyan); }
 .toc-side { display: none; }
 @media (min-width: 88rem) {
-  main { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; }
+  .shell > main { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; } /* chapter pages only, not the front page */
   .toc { display: none; }
   .toc-side { display: block; border-left: 1px solid var(--line); }
   .toc-side nav { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; padding: 1.25rem 1rem 2rem; font: 400 .85rem/1.4 var(--display); }

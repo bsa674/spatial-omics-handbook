@@ -102,7 +102,19 @@ ${LEVELS.map((draw, i) => `<g class="level ${i ? "ahead" : "now"}">${draw()}</g>
 <button type="button" id="play" aria-label="Pause animation"></button>
 </figure>`;
 
-export function landing({ notes }) {
+const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+
+// one card per part of the book: its title opens the part's first chapter, the rest says what is inside
+const map = (parts) => `<section class="parts wrap" aria-labelledby="inside">
+<h2 id="inside">What is inside</h2>
+<ol class="grid">${parts.filter((p) => p.chapters.length).map((p) => `<li>
+<a href="${p.chapters[0].file}.html">${esc(p.title)}</a>
+<span class="count">${p.chapters.length} chapter${p.chapters.length > 1 ? "s" : ""}</span>
+<p>${p.chapters.map((c) => esc(c.title)).join(" · ")}</p>
+</li>`).join("")}</ol>
+</section>`;
+
+export function landing({ notes, parts }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -126,6 +138,7 @@ export function landing({ notes }) {
 <div class="actions"><a class="go" href="contents.html">Get started</a><a href="02-twenty-minutes.html">20-minute overview</a></div>
 ${zoom()}
 </header>
+${map(parts)}
 
 <section class="latest wrap" aria-labelledby="latest" data-latest hidden>
 <div>
