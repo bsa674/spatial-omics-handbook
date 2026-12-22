@@ -95,17 +95,21 @@ function gene() {
 
 const LEVELS = [organ, tissue, cell, strand, gene];
 
-const zoom = () => `<figure class="zoom">
+const zoom = () => `<figure class="plate">
+<div class="zoom">
 <svg class="section-art" viewBox="0 -175 1200 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing, not to scale, that zooms from a kidney into a tissue section, one cell, an RNA molecule and the DNA of its gene.">
 ${LEVELS.map((draw, i) => `<g class="level ${i ? "ahead" : "now"}">${draw()}</g>`).join("\n")}
 </svg>
-<button type="button" id="play" aria-label="Pause animation"></button>
+</div>
+<figcaption><span><b>Fig. 1</b> Organ to gene: kidney, tissue, cell, RNA, DNA. Drawn, not to scale.</span><button type="button" id="play" aria-label="Pause animation"></button></figcaption>
 </figure>`;
 
 const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const link = (c) => `<a href="${c.file}.html"><span class="n">${c.n}</span>${esc(c.title)}</a>`;
 
 // one card per part of the book: its title opens the part's first chapter, the rest says what is inside
 const map = (parts) => `<section class="parts wrap" aria-labelledby="inside">
+<p class="kicker">The book</p>
 <h2 id="inside">What is inside</h2>
 <ol class="grid">${parts.filter((p) => p.chapters.length).map((p) => `<li>
 <a href="${p.chapters[0].file}.html">${esc(p.title)}</a>
@@ -114,7 +118,27 @@ const map = (parts) => `<section class="parts wrap" aria-labelledby="inside">
 </li>`).join("")}</ol>
 </section>`;
 
-export function landing({ notes, parts }) {
+// the three reading routes drawn in chapter 1 ("How to use this handbook"); keep the two in step
+const ROUTES = [
+  ["From biology", "You know cells and tissue; pick up the instruments and the maths.", [2, 5, 6, 8, 13]],
+  ["From computing", "You know code and statistics; pick up the biology first.", [2, 3, 4, 5, 6, 7, 13]],
+  ["Planning a study", "You are about to run an experiment and need to choose well.", [2, 10, 11, 12]],
+];
+const paths = (chapters) => `<section class="paths wrap" id="paths" aria-labelledby="routes">
+<p class="kicker">Learning paths</p>
+<h2 id="routes">Three ways in</h2>
+<ol class="routes">${ROUTES.map(([name, who, steps]) => `<li>
+<h3>${name}</h3><p>${who}</p>
+<ol class="steps">${steps.map((n) => chapters.find((c) => c.n === n)).filter(Boolean).map((c) => `<li>${link(c)}</li>`).join("")}</ol>
+</li>`).join("")}</ol>
+<p class="note">Routes from <a href="01-how-to-use.html">chapter 1</a>. Chapter 13 onwards covers the methods; skip anything you already know.</p>
+</section>`;
+
+const stats = (s) => `<ul class="stats wrap" aria-label="The handbook in numbers">${[
+  [s.chapters, "chapters"], [s.scenes, "3D scenes"], [s.widgets, "interactive widgets"], [s.examples, "example scripts in Python and R"], [s.refs, "sources cited"],
+].map(([n, label]) => `<li><b>${n}</b><span>${label}</span></li>`).join("")}</ul>`;
+
+export function landing({ notes, parts, chapters, counts }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -130,27 +154,40 @@ export function landing({ notes, parts }) {
 </head>
 <body class="landing">
 <a class="skip" href="#main">Skip to content</a>
-<nav class="top wrap" aria-label="Site"><a href="index.html">Spatial Omics Handbook</a><a href="contents.html">All chapters</a></nav>
-<main id="main">
-<header class="hero">
-<h1>A tissue is not a soup.</h1>
-<p>Learn spatial omics from the beginning.</p>
-<div class="actions"><a class="go" href="contents.html">Get started</a><a href="02-twenty-minutes.html">20-minute overview</a></div>
-${zoom()}
+<header class="masthead wrap">
+<a class="title" href="index.html">The Spatial Omics Handbook</a>
+<nav aria-label="Site"><a href="#latest">Latest</a><a href="#paths">Paths</a><a href="contents.html">All chapters</a></nav>
+<p class="dateline"><span>A free, open handbook for readers new to spatial omics</span><span id="dateline"></span></p>
 </header>
-${map(parts)}
+<main id="main">
+<section class="hero wrap">
+<div class="lead">
+<p class="kicker">Spatial omics, from the beginning</p>
+<h1>A tissue is not a soup.</h1>
+<p class="dek">Learn spatial omics from the beginning.</p>
+<form class="find" role="search" action="contents.html">
+<input type="search" id="find" placeholder="Search ${chapters.length} chapters" aria-label="Search the chapters" autocomplete="off">
+<ul class="hits" id="hits"></ul>
+</form>
+<div class="actions"><a class="go" href="01-how-to-use.html">Start reading</a><a href="02-twenty-minutes.html">The 20-minute overview</a></div>
+</div>
+${zoom()}
+</section>
+${stats(counts)}
 
 <section class="latest wrap" aria-labelledby="latest" data-latest hidden>
-<div>
-<h2 id="latest">Latest in spatial omics</h2>
-<p>Quoted from <a href="https://europepmc.org/">Europe PMC</a>, GitHub and community sites. Not reviewed for this handbook.</p>
-<p id="checked"></p>
+<div class="head">
+<div><p class="kicker">This week in the field</p><h2 id="latest">Latest in spatial omics</h2></div>
+<div class="chips" role="group" aria-label="Show">
+<button type="button" class="chip" aria-pressed="true" data-kind="">All</button><button type="button" class="chip" aria-pressed="false" data-kind="items">Papers</button><button type="button" class="chip" aria-pressed="false" data-kind="releases">Tools</button><button type="button" class="chip" aria-pressed="false" data-kind="posts">Community</button>
 </div>
-<div>
+</div>
 <ul class="news" id="news"></ul>
-<button class="ctl" type="button" id="more">Show more</button>
-</div>
+<div class="foot"><p>Quoted from <a href="https://europepmc.org/">Europe PMC</a>, GitHub and community sites. Not reviewed for this handbook. <span id="checked"></span></p><button class="ctl" type="button" id="more">Show more</button></div>
 </section>
+
+${paths(chapters)}
+${map(parts)}
 </main>
 ${notes ? `<footer class="wrap">${notes}</footer>` : ""}
 <script src="assets/news.js" defer></script>

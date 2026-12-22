@@ -23,23 +23,73 @@
   const make = (tag, text, className = "") => Object.assign(document.createElement(tag), { textContent: text, className });
   const list = document.getElementById("news"), more = document.getElementById("more");
   const date = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
-  let each = 0;
-  // the newest few of each kind, then by date, so daily papers do not crowd out the rest
-  const add = () => {
-    const from = each;
-    each += 2;
-    const batch = Object.entries(KINDS).flatMap(([key, kind]) => (data[key] ?? []).slice(from, each).map((item) => ({ ...item, kind })));
-    for (const item of batch.sort((a, b) => b.date.localeCompare(a.date))) {
-      const li = document.createElement("li"), a = make("a", item.title);
-      if (item.url.startsWith("https://")) a.href = item.url;
-      li.append(a, make("span", [item.preprint ? "Preprint" : item.kind, item.where, date(item.date)].join(" · ")));
-      list.append(li);
-    }
-    more.hidden = Object.keys(KINDS).every((key) => each >= (data[key]?.length ?? 0));
+  const fresh = (d) => (new Date(data.checked) - new Date(d)) / 864e5 <= 7; // within a week of the last check
+  let kind = "", shown = 0;
+  // "All": the newest few of each kind in turn, so daily papers do not crowd out the rest; one kind: newest first
+  const pool = () => {
+    if (kind) return (data[kind] ?? []).map((item) => ({ ...item, kind: KINDS[kind], key: kind }));
+    const lists = Object.keys(KINDS).map((key) => (data[key] ?? []).map((item) => ({ ...item, kind: KINDS[key], key })));
+    const out = [];
+    for (let from = 0; lists.some((l) => l.length > from); from += 2)
+      out.push(...lists.flatMap((l) => l.slice(from, from + 2)).sort((a, b) => b.date.localeCompare(a.date)));
+    // feature the newest paper: its summary is quoted from the abstract, release notes read poorly at that size
+    const paper = out.findIndex((item) => item.key === "items" && item.summary);
+    if (paper > 0) out.unshift(...out.splice(paper, 1));
+    return out;
   };
-  add();
+  const card = (item, i) => {
+    const li = make("li", "", i === 0 ? "featured" : ""), a = make("a", item.title);
+    if (item.url.startsWith("https://")) a.href = item.url;
+    const label = item.preprint ? "Preprint" : item.kind;
+    const badges = make("p", "", "badges");
+    badges.append(make("span", label, `badge ${item.preprint ? "preprint" : item.key}`));
+    if (fresh(item.date)) badges.append(make("span", "New", "badge new"));
+    li.append(badges, a);
+    if (i === 0 && item.summary) li.append(make("blockquote", item.summary));
+    li.append(make("span", [item.where, date(item.date)].join(" · "), "where"));
+    return li;
+  };
+  const render = (count) => {
+    const items = pool();
+    shown = Math.min(count, items.length);
+    list.replaceChildren(...items.slice(0, shown).map(card));
+    more.hidden = shown >= items.length;
+  };
+  render(6);
   if (!list.children.length) return;
-  more.onclick = add;
+  more.onclick = () => render(shown + 6);
+  for (const chip of document.querySelectorAll(".chip")) chip.onclick = () => {
+    kind = chip.dataset.kind;
+    document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", c === chip));
+    render(6);
+  };
   document.getElementById("checked").textContent = `Last updated ${date(data.checked)}.`;
+  document.getElementById("dateline").textContent = `News updated ${date(data.checked)}`;
   document.querySelector("[data-latest]").hidden = false;
+})();
+
+// Search from the front page. The index is large, so it loads on first use.
+(() => {
+  const input = document.getElementById("find"), hits = document.getElementById("hits");
+  const make = (tag, props, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+  let loading;
+  const load = () => (loading ??= new Promise((done) => document.head.append(make("script", { src: "assets/search-index.js", onload: done, onerror: done }))));
+  const run = async () => {
+    await load();
+    const q = input.value.trim().toLowerCase();
+    const found = q.length < 2 ? [] : (window.SEARCH ?? []).filter((s) => (s.title + " " + s.text).toLowerCase().includes(q)).slice(0, 6);
+    hits.replaceChildren(...found.map((h) => {
+      const at = h.text.toLowerCase().indexOf(q);
+      return make("li", {}, make("a", { href: h.url, textContent: h.title }), make("small", { textContent: at < 0 ? "" : "…" + h.text.slice(Math.max(0, at - 30), at + 60) + "…" }));
+    }));
+    if (q.length >= 2 && !found.length) hits.append(make("li", { textContent: "No match in the chapters." }));
+  };
+  input.addEventListener("focus", load, { once: true });
+  input.addEventListener("input", run);
+  input.form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const first = hits.querySelector("a");
+    if (first) location.href = first.href;
+  });
+  addEventListener("keydown", (e) => e.key === "Escape" && hits.replaceChildren());
 })();

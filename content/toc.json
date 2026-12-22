@@ -404,7 +404,7 @@
    ]
   },
   {
-   "title": "Practice",
+   "title": "Practice and further topics",
    "chapters": [
     {
      "n": 53,
@@ -417,12 +417,7 @@
      "title": "Projects and glossary",
      "file": "54-projects-glossary",
      "done": true
-    }
-   ]
-  },
-  {
-   "title": "Further topics",
-   "chapters": [
+    },
     {
      "n": 55,
      "title": "Comparing conditions",

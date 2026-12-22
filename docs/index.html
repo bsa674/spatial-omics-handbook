@@ -13,13 +13,25 @@
 </head>
 <body class="landing">
 <a class="skip" href="#main">Skip to content</a>
-<nav class="top wrap" aria-label="Site"><a href="index.html">Spatial Omics Handbook</a><a href="contents.html">All chapters</a></nav>
+<header class="masthead wrap">
+<a class="title" href="index.html">The Spatial Omics Handbook</a>
+<nav aria-label="Site"><a href="#latest">Latest</a><a href="#paths">Paths</a><a href="contents.html">All chapters</a></nav>
+<p class="dateline"><span>A free, open handbook for readers new to spatial omics</span><span id="dateline"></span></p>
+</header>
 <main id="main">
-<header class="hero">
+<section class="hero wrap">
+<div class="lead">
+<p class="kicker">Spatial omics, from the beginning</p>
 <h1>A tissue is not a soup.</h1>
-<p>Learn spatial omics from the beginning.</p>
-<div class="actions"><a class="go" href="contents.html">Get started</a><a href="02-twenty-minutes.html">20-minute overview</a></div>
-<figure class="zoom">
+<p class="dek">Learn spatial omics from the beginning.</p>
+<form class="find" role="search" action="contents.html">
+<input type="search" id="find" placeholder="Search 62 chapters" aria-label="Search the chapters" autocomplete="off">
+<ul class="hits" id="hits"></ul>
+</form>
+<div class="actions"><a class="go" href="01-how-to-use.html">Start reading</a><a href="02-twenty-minutes.html">The 20-minute overview</a></div>
+</div>
+<figure class="plate">
+<div class="zoom">
 <svg class="section-art" viewBox="0 -175 1200 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing, not to scale, that zooms from a kidney into a tissue section, one cell, an RNA molecule and the DNA of its gene.">
 <g class="level now"><g class="organ-art"><g transform="translate(600 125) scale(1.7) translate(-600 -125)"><g transform="translate(684 125)">
 <path class="kidney" d="M-10-112C-70-110-100-62-98-4S-62 112-4 112 82 78 82 40C82 18 46 20 46 0S82-18 82-42C80-84 44-114-10-112Z"/>
@@ -33,10 +45,40 @@
 <g class="level ahead"><path class="backbone" d="M0 103.9L10 107.5L20 111.0L30 114.5L40 117.9L50 121.1L60 124.2L70 127.0L80 129.6L90 131.9L100 134.0L110 135.7L120 137.1L130 138.1L140 138.7L150 139.0L160 138.9L170 138.4L180 137.6L190 136.4L200 134.8L210 132.9L220 130.7L230 128.3L240 125.5L250 122.6L260 119.4L270 116.1L280 112.6L290 109.1L300 105.6L310 102.0L320 98.4L330 95.0L340 91.6L350 88.4L360 85.4L370 82.6L380 80.0L390 77.7L400 75.7L410 74.1L420 72.8L430 71.8L440 71.2L450 71.0L460 71.2L470 71.7L480 72.6L490 73.9L500 75.5L510 77.4L520 79.6L530 82.2L540 84.9L550 87.9L560 91.1L570 94.4L580 97.9L590 101.4L600 105.0L610 108.6L620 112.1L630 115.6L640 118.9L650 122.1L660 125.1L670 127.8L680 130.4L690 132.6L700 134.5L710 136.1L720 137.4L730 138.3L740 138.8L750 139.0L760 138.8L770 138.2L780 137.2L790 135.9L800 134.3L810 132.3L820 130.0L830 127.4L840 124.6L850 121.6L860 118.4L870 115.0L880 111.6L890 108.0L900 104.4L910 100.9L920 97.4L930 93.9L940 90.6L950 87.4L960 84.5L970 81.7L980 79.3L990 77.1L1000 75.2L1010 73.6L1020 72.4L1030 71.6L1040 71.1L1050 71.0L1060 71.3L1070 71.9L1080 72.9L1090 74.3L1100 76.0L1110 78.1L1120 80.4L1130 83.0L1140 85.8L1150 88.9L1160 92.1L1170 95.5L1180 99.0L1190 102.5L1200 106.1"/><g class="base A"><path d="M15 109.2v30"/></g><g class="base C"><path d="M45 119.5v30"/></g><g class="base C"><path d="M75 128.3v30"/></g><g class="base G"><path d="M105 134.9v30"/></g><g class="base U"><path d="M135 138.4v30"/></g><g class="base U"><path d="M165 138.7v30"/></g><g class="base C"><path d="M195 135.6v30"/></g><g class="base A"><path d="M225 129.5v30"/></g><g class="base A"><path d="M255 121.0v30"/></g><g class="base A"><path d="M285 110.9v30"/></g><g class="base A"><path d="M315 100.2v30"/></g><g class="base C"><path d="M345 90.0v30"/></g><g class="base U"><path d="M375 81.3v30"/></g><g class="base G"><path d="M405 74.9v30"/></g><g class="base G"><path d="M435 71.5v30"/></g><g class="base C"><path d="M465 71.4v30"/></g><g class="base A"><path d="M495 74.6v30"/></g><g class="base C"><path d="M525 80.9v30"/></g><g class="base G"><path d="M555 89.5v30"/></g><g class="base A"><path d="M585 99.7v30"/></g><g class="base C"><path d="M615 110.3v30"/></g><g class="base C"><path d="M645 120.5v30"/></g><g class="base G"><path d="M675 129.1v30"/></g><g class="base A"><path d="M705 135.4v30"/></g><g class="base G"><path d="M735 138.6v30"/></g><g class="base A"><path d="M765 138.5v30"/></g><g class="base C"><path d="M795 135.1v30"/></g><g class="base G"><path d="M825 128.7v30"/></g><g class="base C"><path d="M855 120.0v30"/></g><g class="base C"><path d="M885 109.8v30"/></g><g class="base G"><path d="M915 99.1v30"/></g><g class="base G"><path d="M945 89.0v30"/></g><g class="base A"><path d="M975 80.5v30"/></g><g class="base C"><path d="M1005 74.4v30"/></g><g class="base A"><path d="M1035 71.3v30"/></g><g class="base A"><path d="M1065 71.6v30"/></g><g class="base C"><path d="M1095 75.1v30"/></g><g class="base G"><path d="M1125 81.7v30"/></g><g class="base G"><path d="M1155 90.5v30"/></g><g class="base A"><path d="M1185 100.8v30"/></g></g>
 <g class="level ahead"><path class="rung" d="M6 66.0L6 138.9"/><path class="rung" d="M24 70.1L24 151.9"/><path class="rung" d="M42 81.7L42 157.8"/><path class="rung" d="M60 98.8L60 155.4"/><path class="rung" d="M78 118.3L78 145.1"/><path class="rung" d="M96 136.7L96 128.9"/><path class="rung" d="M114 150.6L114 109.5"/><path class="rung" d="M132 157.5L132 90.7"/><path class="rung" d="M150 156.2L150 75.7"/><path class="rung" d="M168 146.9L168 67.2"/><path class="rung" d="M186 131.3L186 66.9"/><path class="rung" d="M204 112.2L204 74.7"/><path class="rung" d="M222 93.0L222 89.3"/><path class="rung" d="M240 77.3L240 107.9"/><path class="rung" d="M258 67.9L258 127.4"/><path class="rung" d="M276 66.4L276 144.0"/><path class="rung" d="M294 73.2L294 154.8"/><path class="rung" d="M312 87.0L312 157.9"/><path class="rung" d="M330 105.3L330 152.7"/><path class="rung" d="M348 124.9L348 140.1"/><path class="rung" d="M366 142.0L366 122.5"/><path class="rung" d="M384 153.8L384 102.9"/><path class="rung" d="M402 158.0L402 85.0"/><path class="rung" d="M420 153.9L420 72.0"/><path class="rung" d="M438 142.2L438 66.2"/><path class="rung on" d="M456 125.0L456 68.7"/><path class="rung on" d="M474 105.5L474 79.0"/><path class="rung on" d="M492 87.2L492 95.3"/><path class="rung on" d="M510 73.3L510 114.6"/><path class="rung on" d="M528 66.5L528 133.5"/><path class="rung on" d="M546 67.9L546 148.4"/><path class="rung on" d="M564 77.2L564 156.8"/><path class="rung on" d="M582 92.9L582 157.1"/><path class="rung on" d="M600 112.0L600 149.2"/><path class="rung on" d="M618 131.1L618 134.6"/><path class="rung on" d="M636 146.8L636 115.9"/><path class="rung on" d="M654 156.1L654 96.5"/><path class="rung on" d="M672 157.5L672 79.9"/><path class="rung on" d="M690 150.7L690 69.1"/><path class="rung on" d="M708 136.8L708 66.1"/><path class="rung on" d="M726 118.5L726 71.4"/><path class="rung on" d="M744 99.0L744 84.0"/><path class="rung" d="M762 81.8L762 101.7"/><path class="rung" d="M780 70.1L780 121.3"/><path class="rung" d="M798 66.0L798 139.1"/><path class="rung" d="M816 70.2L816 152.1"/><path class="rung" d="M834 82.0L834 157.8"/><path class="rung" d="M852 99.1L852 155.3"/><path class="rung" d="M870 118.7L870 144.9"/><path class="rung" d="M888 137.0L888 128.5"/><path class="rung" d="M906 150.8L906 109.2"/><path class="rung" d="M924 157.6L924 90.4"/><path class="rung" d="M942 156.1L942 75.5"/><path class="rung" d="M960 146.7L960 67.2"/><path class="rung" d="M978 131.0L978 67.0"/><path class="rung" d="M996 111.8L996 74.9"/><path class="rung" d="M1014 92.7L1014 89.6"/><path class="rung" d="M1032 77.1L1032 108.3"/><path class="rung" d="M1050 67.8L1050 127.7"/><path class="rung" d="M1068 66.5L1068 144.2"/><path class="rung" d="M1086 73.4L1086 155.0"/><path class="rung" d="M1104 87.3L1104 157.9"/><path class="rung" d="M1122 105.7L1122 152.6"/><path class="rung" d="M1140 125.2L1140 139.9"/><path class="rung" d="M1158 142.3L1158 122.1"/><path class="rung" d="M1176 153.9L1176 102.6"/><path class="rung" d="M1194 158.0L1194 84.7"/><path class="helix" d="M0 66.5L5 66.0L10 66.2L15 67.0L20 68.4L25 70.5L30 73.2L35 76.4L40 80.1L45 84.2L50 88.8L55 93.7L60 98.8L65 104.1L70 109.6L75 115.1L80 120.5L85 125.8L90 130.9L95 135.8L100 140.3L105 144.4L110 148.0L115 151.2L120 153.8L125 155.8L130 157.1L135 157.9L140 158.0L145 157.4L150 156.2L155 154.4L160 151.9L165 148.9L170 145.4L175 141.4L180 137.0L185 132.3L190 127.2L195 122.0L200 116.5L205 111.1L210 105.6L215 100.3L220 95.1L225 90.1L230 85.5L235 81.2L240 77.3L245 74.0L250 71.2L255 69.0L260 67.3L265 66.3L270 66.0L275 66.3L280 67.3L285 68.9L290 71.1L295 73.8L300 77.1L305 81.0L310 85.2L315 89.8L320 94.8L325 100.0L330 105.3L335 110.8L340 116.3L345 121.7L350 126.9L355 132.0L360 136.8L365 141.2L370 145.2L375 148.8L380 151.8L385 154.2L390 156.1L395 157.3L400 157.9L405 157.9L410 157.2L415 155.8L420 153.9L425 151.3L430 148.2L435 144.6L440 140.5L445 136.0L450 131.2"/><path class="helix on" d="M450 131.2L455 126.1L460 120.8L465 115.3L470 109.9L475 104.4L480 99.1L485 93.9L490 89.0L495 84.5L500 80.3L505 76.6L510 73.3L515 70.6L520 68.5L525 67.1L530 66.2L535 66.0L540 66.5L545 67.6L550 69.3L555 71.6L560 74.5L565 78.0L570 81.9L575 86.2L580 90.9L585 95.9L590 101.2L595 106.5L600 112.0L605 117.5L610 122.8L615 128.1L620 133.1L625 137.8L630 142.1L635 146.0L640 149.5L645 152.4L650 154.7L655 156.4L660 157.5L665 158.0L670 157.8L675 156.9L680 155.5L685 153.4L690 150.7L695 147.4L700 143.7L705 139.5L710 135.0L715 130.1L720 124.9L725 119.6L730 114.1L735 108.7L740 103.2L745 97.9L750 92.8"/><path class="helix" d="M750 92.8L755 88.0L760 83.5L765 79.4L770 75.8L775 72.7L780 70.1L785 68.2L790 66.8L795 66.1L800 66.1L805 66.7L810 67.9L815 69.8L820 72.2L825 75.2L830 78.8L835 82.8L840 87.2L845 92.0L850 97.1L855 102.3L860 107.7L865 113.2L870 118.7L875 124.0L880 129.2L885 134.2L890 138.8L895 143.0L900 146.9L905 150.2L910 152.9L915 155.1L920 156.7L925 157.7L930 158.0L935 157.7L940 156.7L945 155.0L950 152.8L955 150.0L960 146.7L965 142.8L970 138.5L975 133.9L980 128.9L985 123.7L990 118.4L995 112.9L1000 107.5L1005 102.0L1010 96.8L1015 91.7L1020 87.0L1025 82.6L1030 78.6L1035 75.1L1040 72.1L1045 69.6L1050 67.8L1055 66.6L1060 66.0L1065 66.1L1070 66.9L1075 68.2L1080 70.2L1085 72.8L1090 76.0L1095 79.6L1100 83.7L1105 88.2L1110 93.1L1115 98.2L1120 103.5L1125 108.9L1130 114.4L1135 119.9L1140 125.2L1145 130.3L1150 135.2L1155 139.8L1160 143.9L1165 147.6L1170 150.8L1175 153.5L1180 155.6L1185 157.0L1190 157.8L1195 158.0L1200 157.5"/><path class="helix" d="M0 133.3L5 138.0L10 142.3L15 146.2L20 149.6L25 152.5L30 154.8L35 156.5L40 157.6L45 158.0L50 157.8L55 156.9L60 155.4L65 153.3L70 150.6L75 147.3L80 143.6L85 139.4L90 134.8L95 129.9L100 124.7L105 119.4L110 113.9L115 108.5L120 103.0L125 97.7L130 92.6L135 87.8L140 83.3L145 79.3L150 75.7L155 72.6L160 70.0L165 68.1L170 66.8L175 66.1L180 66.1L185 66.7L190 67.9L195 69.8L200 72.3L205 75.4L210 78.9L215 83.0L220 87.4L225 92.2L230 97.3L235 102.5L240 107.9L245 113.4L250 118.9L255 124.2L260 129.4L265 134.3L270 139.0L275 143.2L280 147.0L285 150.3L290 153.0L295 155.2L300 156.8L305 157.7L310 158.0L315 157.6L320 156.6L325 155.0L330 152.7L335 149.9L340 146.5L345 142.7L350 138.4L355 133.7L360 128.7L365 123.5L370 118.2L375 112.7L380 107.2L385 101.8L390 96.6L395 91.6L400 86.8L405 82.4L410 78.4L415 74.9L420 72.0L425 69.6L430 67.8L435 66.6L440 66.0L445 66.1L450 66.9"/><path class="helix on" d="M450 66.9L455 68.3L460 70.3L465 72.9L470 76.1L475 79.8L480 83.9L485 88.4L490 93.3L495 98.4L500 103.7L505 109.2L510 114.6L515 120.1L520 125.4L525 130.5L530 135.4L535 139.9L540 144.1L545 147.8L550 150.9L555 153.6L560 155.6L565 157.0L570 157.8L575 158.0L580 157.5L585 156.3L590 154.5L595 152.1L600 149.2L605 145.7L610 141.8L615 137.4L620 132.6L625 127.6L630 122.4L635 117.0L640 111.5L645 106.0L650 100.7L655 95.5L660 90.5L665 85.8L670 81.5L675 77.6L680 74.2L685 71.4L690 69.1L695 67.4L700 66.4L705 66.0L710 66.3L715 67.2L720 68.7L725 70.9L730 73.6L735 76.9L740 80.6L745 84.9L750 89.5"/><path class="helix" d="M750 89.5L755 94.4L760 99.6L765 104.9L770 110.4L775 115.8L780 121.3L785 126.5L790 131.6L795 136.4L800 140.9L805 144.9L810 148.5L815 151.6L820 154.1L825 156.0L830 157.3L835 157.9L840 157.9L845 157.3L850 156.0L855 154.0L860 151.5L865 148.5L870 144.9L875 140.8L880 136.4L885 131.6L890 126.5L895 121.2L900 115.8L905 110.3L910 104.8L915 99.5L920 94.3L925 89.4L930 84.8L935 80.6L940 76.8L945 73.6L950 70.8L955 68.7L960 67.2L965 66.3L970 66.0L975 66.4L980 67.5L985 69.1L990 71.4L995 74.3L1000 77.7L1005 81.5L1010 85.9L1015 90.5L1020 95.5L1025 100.7L1030 106.1L1035 111.6L1040 117.0L1045 122.4L1050 127.7L1055 132.7L1060 137.4L1065 141.8L1070 145.8L1075 149.2L1080 152.2L1085 154.6L1090 156.3L1095 157.5L1100 158.0L1105 157.8L1110 157.0L1115 155.6L1120 153.5L1125 150.9L1130 147.7L1135 144.0L1140 139.9L1145 135.3L1150 130.5L1155 125.3L1160 120.0L1165 114.6L1170 109.1L1175 103.7L1180 98.3L1185 93.2L1190 88.4L1195 83.8L1200 79.7"/></g>
 </svg>
-<button type="button" id="play" aria-label="Pause animation"></button>
+</div>
+<figcaption><span><b>Fig. 1</b> Organ to gene: kidney, tissue, cell, RNA, DNA. Drawn, not to scale.</span><button type="button" id="play" aria-label="Pause animation"></button></figcaption>
 </figure>
-</header>
+</section>
+<ul class="stats wrap" aria-label="The handbook in numbers"><li><b>62</b><span>chapters</span></li><li><b>24</b><span>3D scenes</span></li><li><b>11</b><span>interactive widgets</span></li><li><b>24</b><span>example scripts in Python and R</span></li><li><b>457</b><span>sources cited</span></li></ul>
+
+<section class="latest wrap" aria-labelledby="latest" data-latest hidden>
+<div class="head">
+<div><p class="kicker">This week in the field</p><h2 id="latest">Latest in spatial omics</h2></div>
+<div class="chips" role="group" aria-label="Show">
+<button type="button" class="chip" aria-pressed="true" data-kind="">All</button><button type="button" class="chip" aria-pressed="false" data-kind="items">Papers</button><button type="button" class="chip" aria-pressed="false" data-kind="releases">Tools</button><button type="button" class="chip" aria-pressed="false" data-kind="posts">Community</button>
+</div>
+</div>
+<ul class="news" id="news"></ul>
+<div class="foot"><p>Quoted from <a href="https://europepmc.org/">Europe PMC</a>, GitHub and community sites. Not reviewed for this handbook. <span id="checked"></span></p><button class="ctl" type="button" id="more">Show more</button></div>
+</section>
+
+<section class="paths wrap" id="paths" aria-labelledby="routes">
+<p class="kicker">Learning paths</p>
+<h2 id="routes">Three ways in</h2>
+<ol class="routes"><li>
+<h3>From biology</h3><p>You know cells and tissue; pick up the instruments and the maths.</p>
+<ol class="steps"><li><a href="02-twenty-minutes.html"><span class="n">2</span>Spatial omics in 20 minutes</a></li><li><a href="05-microscopy.html"><span class="n">5</span>Microscopy and fluorescence</a></li><li><a href="06-sequencing.html"><span class="n">6</span>Sequencing and barcodes</a></li><li><a href="08-maths.html"><span class="n">8</span>The maths you need</a></li><li><a href="13-smfish.html"><span class="n">13</span>From smFISH to combinatorial barcodes</a></li></ol>
+</li><li>
+<h3>From computing</h3><p>You know code and statistics; pick up the biology first.</p>
+<ol class="steps"><li><a href="02-twenty-minutes.html"><span class="n">2</span>Spatial omics in 20 minutes</a></li><li><a href="03-cells-tissues.html"><span class="n">3</span>Cells, tissues, histology</a></li><li><a href="04-molecules.html"><span class="n">4</span>The molecules</a></li><li><a href="05-microscopy.html"><span class="n">5</span>Microscopy and fluorescence</a></li><li><a href="06-sequencing.html"><span class="n">6</span>Sequencing and barcodes</a></li><li><a href="07-single-cell.html"><span class="n">7</span>Single-cell omics</a></li><li><a href="13-smfish.html"><span class="n">13</span>From smFISH to combinatorial barcodes</a></li></ol>
+</li><li>
+<h3>Planning a study</h3><p>You are about to run an experiment and need to choose well.</p>
+<ol class="steps"><li><a href="02-twenty-minutes.html"><span class="n">2</span>Spatial omics in 20 minutes</a></li><li><a href="10-metrics.html"><span class="n">10</span>Metrics</a></li><li><a href="11-tissue-handling.html"><span class="n">11</span>Tissue handling</a></li><li><a href="12-study-design.html"><span class="n">12</span>Study design</a></li></ol>
+</li></ol>
+<p class="note">Routes from <a href="01-how-to-use.html">chapter 1</a>. Chapter 13 onwards covers the methods; skip anything you already know.</p>
+</section>
 <section class="parts wrap" aria-labelledby="inside">
+<p class="kicker">The book</p>
 <h2 id="inside">What is inside</h2>
 <ol class="grid"><li>
 <a href="01-how-to-use.html">Start here</a>
@@ -83,26 +125,10 @@
 <span class="count">10 chapters</span>
 <p>iss-nf · PIPEFISH · Sopa · spacemake · MCMICRO · openDVP · msiFlow and METASPACE · Spatial ATAC code · MAGPIE · Pipelines compared</p>
 </li><li>
-<a href="53-choosing-reading.html">Practice</a>
-<span class="count">2 chapters</span>
-<p>Choosing and critical reading · Projects and glossary</p>
-</li><li>
-<a href="55-comparing-conditions.html">Further topics</a>
-<span class="count">2 chapters</span>
-<p>Comparing conditions · Newer and specialist areas</p>
+<a href="53-choosing-reading.html">Practice and further topics</a>
+<span class="count">4 chapters</span>
+<p>Choosing and critical reading · Projects and glossary · Comparing conditions · Newer and specialist areas</p>
 </li></ol>
-</section>
-
-<section class="latest wrap" aria-labelledby="latest" data-latest hidden>
-<div>
-<h2 id="latest">Latest in spatial omics</h2>
-<p>Quoted from <a href="https://europepmc.org/">Europe PMC</a>, GitHub and community sites. Not reviewed for this handbook.</p>
-<p id="checked"></p>
-</div>
-<div>
-<ul class="news" id="news"></ul>
-<button class="ctl" type="button" id="more">Show more</button>
-</div>
 </section>
 </main>
 <footer class="wrap"><p class="meta">Written with AI assistance and not reviewed by a subject expert. Check the cited sources before relying on any statement.</p><p class="meta">Text and drawings: CC BY 4.0. Code: MIT. Data and software shown or linked keep their own licences. <a href="assets/licences/NOTICES.txt">Notices</a>.</p></footer>

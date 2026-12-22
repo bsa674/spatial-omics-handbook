@@ -51,6 +51,8 @@ const TAGS = { peer: "peer-reviewed", preprint: "preprint", vendor: "vendor clai
 const search = [];
 const links = json("research/links.json"); // repository and documentation links per chapter
 let totalWords = 0;
+// counted from what this copy actually contains, for the front page's numbers
+const shown = { scenes: new Set(), widgets: new Set(), refs: new Set() };
 
 function nav(current) {
   // only the part holding this page starts open, so the current chapter is near the top of a 60-chapter list
@@ -208,6 +210,9 @@ function chapter(c) {
   }
   if (!/^<h1>/.test(html.trim())) problems.push(`${c.file}: must start with a # title`);
 
+  for (const [, kind, name] of html.matchAll(/data-(scene|widget)="([\w-]+)"/g)) shown[kind + "s"].add(name);
+  for (const [, name] of html.matchAll(/id="(decoder|rates)"/g)) shown.widgets.add(name);
+  used.forEach((k) => shown.refs.add(k));
   const at = written.indexOf(c);
   const link = (x, label) => (x ? `<a href="${x.file}.html">${label}: ${x.n}. ${esc(x.title)}</a>` : "<span></span>");
   if (!c.done) html = html.replace("</h1>", '</h1>\n<p class="box">Draft: written but not yet reviewed. Facts, figures and layout have not had a second check.</p>');
@@ -264,7 +269,13 @@ if (lintOnly) {
 <p class="lede">How to measure molecules in tissue without losing track of where they were, for readers new to the field.</p>
 <p>${written.length === chapters.length ? `${chapters.length} chapters.` : `${written.length} of ${chapters.length} chapters are written.`} New here? Start with <a href="${written[0].file}.html">chapter 1</a>.</p>
 ${toc.parts.map((p) => `<h3>${esc(p.title)}</h3><ul>${p.chapters.map((c) => `<li>${written.includes(c) ? `<a href="${c.file}.html">${c.n}. ${esc(c.title)}</a>` : `${c.n}. ${esc(c.title)}`}</li>`).join("")}</ul>`).join("\n")}`));
-  writeFileSync(`${SITE}/index.html`, landing({ notes: PUBLIC ? AI_NOTE + LICENCE_NOTE : "", parts: toc.parts.map((p) => ({ title: p.title, chapters: p.chapters.filter((c) => written.includes(c)) })) }));
+  writeFileSync(`${SITE}/index.html`, landing({
+    notes: PUBLIC ? AI_NOTE + LICENCE_NOTE : "",
+    parts: toc.parts.map((p) => ({ title: p.title, chapters: p.chapters.filter((c) => written.includes(c)) })),
+    chapters: written,
+    counts: { chapters: written.length, scenes: shown.scenes.size, widgets: shown.widgets.size, refs: shown.refs.size,
+      examples: list("examples", ".py").length + list("examples", ".R").length },
+  }));
   for (const f of ["landing.css", "landing.js"]) cpSync(`src/${f}`, `${SITE}/assets/${f}`);
   if (existsSync("news/news.js")) cpSync("news/news.js", `${SITE}/assets/news.js`);
   writeFileSync(`${SITE}/assets/search-index.js`, `window.SEARCH=${JSON.stringify(search)};`);
