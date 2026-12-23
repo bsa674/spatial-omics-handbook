@@ -1,6 +1,78 @@
 window.NEWS={
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "items": [
+  {
+   "title": "GeneSPT: Gene-Conditioned Decoding and Predictable Spatial Program Transfer for Unmeasured Gene Expression Prediction in Spatial Transcriptomics",
+   "date": "2026-12-23",
+   "where": "DNA research : an international journal for rapid publication of reports on genes and genomes",
+   "preprint": false,
+   "summary": "In seqFISH+, GeneSPT achieved the highest overall recovery of the top 20 and top 50 genes with positive cell-type-associated effects among the evaluated methods. These results support reference-informed prediction of held-out genes within the analyzed tissue sections.",
+   "url": "https://doi.org/10.1093/dnares/dsag024"
+  },
+  {
+   "title": "Systematic evaluation of super-resolution methods in spatial transcriptomics",
+   "date": "2026-12-21",
+   "where": "Nature methods",
+   "preprint": false,
+   "summary": "These findings provide an empirical basis for cost-aware HR SRT study design across the evaluated settings. Protocol registration The Stage 1 protocol for this Registered Report was accepted in principle on 10 April 2025.",
+   "url": "https://doi.org/10.1038/s41592-026-03396-0"
+  },
+  {
+   "title": "STITCH: Spatial transcriptomics imputation via flow matching with internal learning",
+   "date": "2026-12-21",
+   "where": "PLoS computational biology",
+   "preprint": false,
+   "summary": "Extensive evaluations across diverse spatial transcriptomics platforms, spanning both single-cell and spot-level technologies, demonstrate that STITCH consistently preserves transcriptomic identities, spatial topologies, and anatomical continuity. STITCH provides a scalable and platform-compatible computational …",
+   "url": "https://doi.org/10.1371/journal.pcbi.1015028"
+  },
+  {
+   "title": "From ion images to concentration maps: quantitative DESI-MSI in spatial metabolomics",
+   "date": "2026-12-21",
+   "where": "Metabolomics : Official journal of the Metabolomic Society",
+   "preprint": false,
+   "summary": "Key scientific concepts of review Defensible quantitative DESI-MSI integrates standardized preanalytical procedures, appropriate normalization, an internal-standard strategy when applicable, matrix-relevant calibration, and validation of selectivity, sensitivity, calibration-model adequacy and range, accuracy, …",
+   "url": "https://doi.org/10.1007/s11306-026-02572-9"
+  },
+  {
+   "title": "SEAReg decodes multi-scale chromatin regulation from spatial epigenomics data across diverse tissues, modalities and developmental stages",
+   "date": "2026-12-21",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Cross-stage integration of spatial chromatin accessibility data reveals spatiotemporal patterns of regulatory elements associated with pallial development in the embryonic mouse brain. Together, SEAReg provides a unified framework for decoding multi-scale chromatin regulation across tissue regions, cellular states and …",
+   "url": "https://doi.org/10.64898/2026.12.18.775202"
+  },
+  {
+   "title": "A Reproducible Protocol for VisiumHD Tissue Microarray Spatial Transcriptomics: From Core Delineation to Clinical and Spatial Structure Analysis",
+   "date": "2026-12-21",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "The workflow can be adapted to other tissue types and disease contexts, with dataset-specific evaluation of quality-control criteria and analytical strategies. It may facilitate more consistent investigation of the cellular and spatial characteristics of complex tissues and support the broader application of Visium HD …",
+   "url": "https://doi.org/10.21203/rs.3.rs-12167854/v1"
+  },
+  {
+   "title": "A quiescent partial-EMT hybrid state in triple-negative breast cancer: integrated single-cell and spatial transcriptomic characterization",
+   "date": "2026-12-21",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "CPTAC corroborated elevated LOXL2 protein and a rare high-expression XAGE2 tail; survival associations were null in both cohorts. Conclusions The quiescent hybrid state is a reproducible, TNBC-enriched entity distinct from proliferative residual EMT populations, spatially restricted to pre-invasive compartments, and a …",
+   "url": "https://doi.org/10.21203/rs.3.rs-12168635/v1"
+  },
+  {
+   "title": "Integrated Single-Cell and Spatial Transcriptomics Reveal cGAS-STING-Associated Macrophage-T Cell Crosstalk and Identify PRKDC as a Key Regulator in Parkinson’s Disease",
+   "date": "2026-12-21",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "Conclusion This study reveals that PRKDC‑mediated aberrant activation of cGAS-STING is a key mechanism driving the pro‑inflammatory phenotypic switch of macrophages in the PD microenvironment. This activation reinforces the pathological interaction network between macrophages and T cells, providing an important target …",
+   "url": "https://doi.org/10.21203/rs.3.rs-12024555/v1"
+  },
+  {
+   "title": "Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME",
+   "date": "2026-12-20",
+   "where": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "preprint": false,
+   "summary": "It preserves coherent developmental trajectories in an eight-donor human hematopoiesis atlas, maintains cortical laminar architecture in dorsolateral prefrontal cortex ST sections, and recovers known drug-target relationships in a perturbation atlas of more than one million cells while suppressing batch-associated …",
+   "url": "https://doi.org/10.1002/advs.79097"
+  },
   {
    "title": "Spatial transcriptomics and hormone reporter imaging characterize adventitious root primordia in poplar",
    "date": "2026-12-19",
@@ -51,7 +123,7 @@ window.NEWS={
   },
   {
    "title": "Spatial transcriptomics revealed different transcriptional burdens of cccDNA and integrated HBV DNA in chronic HBV-infected patients",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "where": "Antiviral research",
    "preprint": false,
    "summary": "The transcriptional burden of HBV cccDNA and integrated HBV DNA varied among patients. Both virus-host chimeric RNA and non-chimeric cps-RNA should be measured to more accurately reflect the transcriptional activity of integrated HBV DNA.",
@@ -210,84 +282,12 @@ window.NEWS={
    "url": "https://doi.org/10.64898/2026.12.12.773555"
   },
   {
-   "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
+   "title": "Spatial Transcriptomic Profiling Identifies Epithelial Heterogeneity and a Potential Lineage-Associated Marker in Breast Mucinous Cystadenocarcinoma",
    "date": "2026-12-11",
-   "where": "Nature methods",
+   "where": "Oncology research",
    "preprint": false,
-   "summary": "Together, our results establish spatiotemporally coordinated RNA interactions as an influential, tightly regulated, yet underexplored layer of post-transcriptional control, a substantial extension beyond the well-studied protein interaction networks. SCRIN thus provides both a generalizable analytical framework and a …",
-   "url": "https://doi.org/10.1038/s41592-026-03366-6"
-  },
-  {
-   "title": "SpatialFuser: a unified framework for integrative analysis of unpaired spatial multi-omics data",
-   "date": "2026-12-11",
-   "where": "Journal of genetics and genomics = Yi chuan xue bao",
-   "preprint": false,
-   "summary": "Cross-resolution integration of weakly correlated modalities by our method further uncovers previously obscured biological variation. The generalizability and versatility of SpatialFuser provide a practical, unified solution for diverse spatial multi-omics analyses, supporting customized analytical workflows and …",
-   "url": "https://doi.org/10.1016/j.jgg.2026.12.003"
-  },
-  {
-   "title": "Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival",
-   "date": "2026-12-11",
-   "where": "Science advances",
-   "preprint": false,
-   "summary": "These findings reveal a context-dependent, tumor-suppressive facet of IDO1 and propose a model of how IDO1i can paradoxically favor cancer viability. Our findings call for reevaluation of IDO1 as a therapeutic target and suggest exploiting the tryptophan starvation-driven GCN2-ISR axis as a potential vulnerability to …",
-   "url": "https://doi.org/10.1126/sciadv.aeb7781"
-  },
-  {
-   "title": "Benchmarking computational methods for spatial multi-omics integration",
-   "date": "2026-12-11",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Moreover, to address the scalability limitations of existing methods, we develop Spatial-OEC, a lightweight strategy successfully applied to a slice containing over 650,000 cells. Together, our study provides a multidimensional assessment of existing spatial multi-omics integration methods, offering valuable insights …",
-   "url": "https://doi.org/10.64898/2026.12.10.772854"
-  },
-  {
-   "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches",
-   "date": "2026-12-10",
-   "where": "Nature medicine",
-   "preprint": false,
-   "summary": "Finally, we illustrate how our atlas can be used to generate high-resolution representations using transfer learning. Overall, our study integrates histopathology, atlas-scale genomics and artificial intelligence to reveal insights into inflammatory disease pathogenesis and provides a rich resource for the community.",
-   "url": "https://doi.org/10.1038/s41591-026-04738-3"
-  },
-  {
-   "title": "SegTraQ: A toolbox to assess segmentation and transcript assignment quality in spatial transcriptomics data",
-   "date": "2026-12-10",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "We used SegTraQ to identify low-quality samples on a CosMx tissue microarray, and to compare alternative segmentation methods on Xenium and Visium HD data. SegTraQ builds on the SpatialData format and can be used to detect outlier samples and systematic technical problems, to select a segmentation method for a given …",
-   "url": "https://doi.org/10.64898/2026.12.08.772380"
-  },
-  {
-   "title": "SpaceMarkers 2: Tissue based cell-cell communication inference from spatial transcriptomic data",
-   "date": "2026-12-09",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "The undirected workflow on a single Visium sample completed in ∼12.4 minutes, and the directed LR workflow on a VisiumHD took ∼7.4 minutes on a MacOS M3 laptop. Compared to other methods, SpaceMarkers explicitly delineates interaction boundaries, and interaction-specific gene programs, elucidating cellular …",
-   "url": "https://doi.org/10.64898/2026.12.01.766586"
-  },
-  {
-   "title": "Integrated pan-cancer and spatial transcriptomic analyses suggest context-dependent roles of the ESCRT-associated protein CHMP2A in cancer",
-   "date": "2026-12-08",
-   "where": "BMC medical genomics",
-   "preprint": false,
-   "summary": "CHMP2A exhibits cancer-dependent expression and associations with prognosis and the tumor immune microenvironment. Together with the invasion phenotypes observed after knockdown, these findings support further investigation of its context-dependent roles in cancer.",
-   "url": "https://doi.org/10.1186/s12920-026-02546-9"
-  },
-  {
-   "title": "PhysiSpatial: simulating drug response on spatial transcriptomics-derived tumour architecture with controlled geometric references",
-   "date": "2026-12-08",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "In simulations initialised from sample-derived endothelial positions, d min was set by the same isolated vessel in all 27 conditions analysed and agreed with the vessel-centred cylinder reference to within approximately one cell diameter (17 µm) in 15 of the 23 conditions compared, and exceeded it at the highest …",
-   "url": "https://doi.org/10.64898/2026.12.04.769117"
-  },
-  {
-   "title": "Systematic Benchmarking of Sequencing-based Spatial Transcriptomics Workflows",
-   "date": "2026-12-08",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Applying targeted hyperparameter optimization over 50,000 parameter trials, we show that results from 88.6% workflows can be improved across various tissues, with pipeline combinations involving SpatialPCA, SpatialLeiden and BANKSY showing the most substantial and consistent performance improvements. Supported by the …",
-   "url": "https://doi.org/10.64898/2026.12.08.772123"
+   "summary": "Conclusions: Spatial transcriptomics identified epithelial heterogeneity within BMCA and highlighted MUC5B as a candidate lineage-associated biomarker. Incorporation of MUC5B immunohistochemistry may aid the differential diagnosis of primary BMCA and metastatic mucinous tumours in routine surgical pathology.",
+   "url": "https://doi.org/10.32604/or.2026.081243"
   }
  ],
  "releases": [
