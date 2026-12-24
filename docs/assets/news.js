@@ -1,6 +1,22 @@
 window.NEWS={
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "items": [
+  {
+   "title": "Computational array reconstruction with accumap for spatial transcriptomics",
+   "date": "2026-12-23",
+   "where": "Bioinformatics (Oxford, England)",
+   "preprint": false,
+   "summary": "We present accumap, which reconstructs bead arrays by fitting a Poisson model of bead-to-bead transfer together with two physical constraints, that beads are deposited at uniform density and that the directions between touching beads are isotropic, and which requires no imaging or calibration data. On the calibrated …",
+   "url": "https://doi.org/10.1093/bioinformatics/btag947"
+  },
+  {
+   "title": "The TransGCN Framework Combines Hybrid Transformer-Graph Convolutional Network Modeling with Monte Carlo Variability for Spatial Transcriptomics Imputation",
+   "date": "2026-12-23",
+   "where": "Cancer research",
+   "preprint": false,
+   "summary": "TransGCN additionally provided a Monte Carlo-based variance score that quantified model responsiveness in imputed genes, enabling principled gene ranking and filtering for downstream analysis. By expanding effective marker gene coverage without additional experimental burden, TransGCN enhances the resolution, …",
+   "url": "https://doi.org/10.1158/0008-5472.can-26-3010"
+  },
   {
    "title": "GeneSPT: Gene-Conditioned Decoding and Predictable Spatial Program Transfer for Unmeasured Gene Expression Prediction in Spatial Transcriptomics",
    "date": "2026-12-23",
@@ -272,22 +288,6 @@ window.NEWS={
    "preprint": true,
    "summary": "Of the 2,086 ion channels in the shipped model, 310 are transfer-supported. Conclusions MetaboCast turns transcriptome-only datasets into testable metabolite hypotheses ranked by per-ion reliability.",
    "url": "https://doi.org/10.21203/rs.3.rs-11851042/v1"
-  },
-  {
-   "title": "ROI Protein Browser: from tissue regions of interest to publication-ready spatial omics figures",
-   "date": "2026-12-13",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "High-content data can be filtered by optional feature metadata (e.g., p-values, log2FC), with the same style maintained across multiple features for batch export. We applied ROI Protein Browser to visualize datasets generated using Deep Visual Proteomics, immunofluorescence-guided phosphoproteomics, and spot-level …",
-   "url": "https://doi.org/10.64898/2026.12.12.773555"
-  },
-  {
-   "title": "Spatial Transcriptomic Profiling Identifies Epithelial Heterogeneity and a Potential Lineage-Associated Marker in Breast Mucinous Cystadenocarcinoma",
-   "date": "2026-12-11",
-   "where": "Oncology research",
-   "preprint": false,
-   "summary": "Conclusions: Spatial transcriptomics identified epithelial heterogeneity within BMCA and highlighted MUC5B as a candidate lineage-associated biomarker. Incorporation of MUC5B immunohistochemistry may aid the differential diagnosis of primary BMCA and metastatic mucinous tumours in routine surgical pathology.",
-   "url": "https://doi.org/10.32604/or.2026.081243"
   }
  ],
  "releases": [
