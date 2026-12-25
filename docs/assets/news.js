@@ -1,12 +1,20 @@
 window.NEWS={
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "items": [
+  {
+   "title": "Integrative Single-Cell and Spatial Transcriptomic Analysis of the Tumor Microenvironment in Hepatocellular Carcinoma: Insights Into AHR-Related Features and Prognostic Signatures",
+   "date": "2026-12-23",
+   "where": "MedComm",
+   "preprint": false,
+   "summary": "These findings characterize the cellular and spatial distribution of AHR-related features in the HCC microenvironment and identify a candidate prognostic signature. The potential biological and clinical implications of these findings warrant further experimental and clinical validation.",
+   "url": "https://doi.org/10.1002/mco2.71252"
+  },
   {
    "title": "Computational array reconstruction with accumap for spatial transcriptomics",
    "date": "2026-12-23",
    "where": "Bioinformatics (Oxford, England)",
    "preprint": false,
-   "summary": "We present accumap, which reconstructs bead arrays by fitting a Poisson model of bead-to-bead transfer together with two physical constraints, that beads are deposited at uniform density and that the directions between touching beads are isotropic, and which requires no imaging or calibration data. On the calibrated …",
+   "summary": "On the calibrated simulation accumap more than halves UMAP's median position error and improves downstream spatial clustering. On all four replicates of the only experimental dataset with imaging ground truth it improves neighborhood recovery and pairwise distances for every UMAP initialization tested, and reduces …",
    "url": "https://doi.org/10.1093/bioinformatics/btag947"
   },
   {
@@ -280,14 +288,6 @@ window.NEWS={
    "preprint": true,
    "summary": "Furthermore, longitudinal spatial transcriptomic profiling of cortical injury in the same mouse revealed temporally distinct injury responses, progressive activation of immune-associated gene programs, and spatially heterogeneous cell-type-specific expression changes. By enabling repeated molecular sampling and …",
    "url": "https://doi.org/10.21203/rs.3.rs-11738693/v1"
-  },
-  {
-   "title": "MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability",
-   "date": "2026-12-14",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "Of the 2,086 ion channels in the shipped model, 310 are transfer-supported. Conclusions MetaboCast turns transcriptome-only datasets into testable metabolite hypotheses ranked by per-ion reliability.",
-   "url": "https://doi.org/10.21203/rs.3.rs-11851042/v1"
   }
  ],
  "releases": [
