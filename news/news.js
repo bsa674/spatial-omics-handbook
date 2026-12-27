@@ -1,6 +1,14 @@
 window.NEWS={
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "items": [
+  {
+   "title": "Integrated single-cell and spatial transcriptomics reveals that modulating microglial efferocytosis promotes functional recovery after spinal cord injury",
+   "date": "2026-12-25",
+   "where": "International journal of biological macromolecules",
+   "preprint": false,
+   "summary": "In vivo, etretinate treatment and microglia-restricted Vim knockdown improved locomotor recovery and electrophysiological conduction, accompanied by reduced microglia-associated efferocytosis-related signals, alterations in inflammatory marker profiles, and improved preservation of axon- and myelin-associated signals. …",
+   "url": "https://doi.org/10.1016/j.ijbiomac.2026.155785"
+  },
   {
    "title": "Integrative Single-Cell and Spatial Transcriptomic Analysis of the Tumor Microenvironment in Hepatocellular Carcinoma: Insights Into AHR-Related Features and Prognostic Signatures",
    "date": "2026-12-23",
@@ -280,14 +288,6 @@ window.NEWS={
    "preprint": true,
    "summary": "IsoFuse unifies composition estimation, multi-tool communication scoring and order-preserving recalibration. It improves composition accuracy and communication ranking in the in-protocol benchmark and enables retrieval updates without changing the existing within-LR order in external semi-synthetic evaluation.",
    "url": "https://doi.org/10.64898/2026.12.13.773661"
-  },
-  {
-   "title": "LIFE-seq: longitudinal spatial transcriptomics of living tissue",
-   "date": "2026-12-14",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "Furthermore, longitudinal spatial transcriptomic profiling of cortical injury in the same mouse revealed temporally distinct injury responses, progressive activation of immune-associated gene programs, and spatially heterogeneous cell-type-specific expression changes. By enabling repeated molecular sampling and …",
-   "url": "https://doi.org/10.21203/rs.3.rs-11738693/v1"
   }
  ],
  "releases": [
