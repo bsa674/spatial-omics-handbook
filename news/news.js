@@ -1,6 +1,14 @@
 window.NEWS={
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "items": [
+  {
+   "title": "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment",
+   "date": "2026-12-26",
+   "where": "Genomics, proteomics & bioinformatics",
+   "preprint": false,
+   "summary": "Among its approaches, GTEM achieved the highest performance. Overall, STIMA provides a robust, flexible, and accurate solution for spot grid and histological image alignment independent of gene expression profiles without deforming tissue structure, supporting downstream analyses while preserving biological …",
+   "url": "https://doi.org/10.1093/gpbjnl/qzag127"
+  },
   {
    "title": "Integrated single-cell and spatial transcriptomics reveals that modulating microglial efferocytosis promotes functional recovery after spinal cord injury",
    "date": "2026-12-25",
@@ -280,14 +288,6 @@ window.NEWS={
    "preprint": true,
    "summary": "In a linear cell-type probe with patient-grouped cross-validation, CentiGraph has the highest mean macro F1 (0.6006, against 0.5764 for the markers and 0.5760 for KRONOS) but is best in only 5 of 9 cohorts. The markers score higher on scGraph (0.8542 vs 0.8113).",
    "url": "https://doi.org/10.64898/2026.12.10.773108"
-  },
-  {
-   "title": "IsoFuse: order-preserving isotonic recalibration of cell–cell communication scores in spatial transcriptomics",
-   "date": "2026-12-14",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "IsoFuse unifies composition estimation, multi-tool communication scoring and order-preserving recalibration. It improves composition accuracy and communication ranking in the in-protocol benchmark and enables retrieval updates without changing the existing within-LR order in external semi-synthetic evaluation.",
-   "url": "https://doi.org/10.64898/2026.12.13.773661"
   }
  ],
  "releases": [
@@ -537,13 +537,6 @@ window.NEWS={
    "where": "scverse forum",
    "summary": "Dear ResolVI developers, Thank you for developing such a great tool as ResolVI! I am trying to use ResolVI on my Visium HD data. My data has undergone cell segmentation with ProSeg, but I find the ResolVI tutorials …",
    "url": "https://discourse.scverse.org/t/request-for-an-end-to-end-resolvi-tutorial-on-visium-hd-cell-segmentation-data/4060"
-  },
-  {
-   "title": "BioC2026 conference recap",
-   "date": "2026-09-30",
-   "where": "Bioconductor blog",
-   "summary": "The North American Bioconductor Conference 2026 ( BioC2026 ) took place from August 10-12, 2026, at the Fred Hutchinson Cancer Center in Seattle, Washington. The conference brought together researchers, developers, …",
-   "url": "https://blog.bioconductor.org/posts/2026-09-30-BioC2026-recap/"
   }
  ]
 };
