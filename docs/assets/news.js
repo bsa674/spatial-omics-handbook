@@ -1,6 +1,22 @@
 window.NEWS={
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "items": [
+  {
+   "title": "SEMGC: Structural enhancement with multi-group consistency for spatial transcriptomics",
+   "date": "2026-12-28",
+   "where": "Bioinformatics (Oxford, England)",
+   "preprint": false,
+   "summary": "Moreover, SEMGC provides molecular and functional evidence supporting the biological plausibility via the marker gene localization and GO enrichment analysis. Furthermore, SEMGC supports biological interpretation by linking ligand-receptor pairs to cell-cell communication signals as well as spatially coherent activity …",
+   "url": "https://doi.org/10.1093/bioinformatics/btag967"
+  },
+  {
+   "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics",
+   "date": "2026-12-28",
+   "where": "Bioinformatics (Oxford, England)",
+   "preprint": false,
+   "summary": "Notably, the model enables cross-species transfer, where representations pretrained on human data can be adapted to mouse tissues while maintaining strong performance. Together, these results establish foundation model-based spatial learning as a scalable and transferable approach for analyzing tissue organization …",
+   "url": "https://doi.org/10.1093/bioinformatics/btag954"
+  },
   {
    "title": "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment",
    "date": "2026-12-26",
@@ -16,6 +32,22 @@ window.NEWS={
    "preprint": false,
    "summary": "In vivo, etretinate treatment and microglia-restricted Vim knockdown improved locomotor recovery and electrophysiological conduction, accompanied by reduced microglia-associated efferocytosis-related signals, alterations in inflammatory marker profiles, and improved preservation of axon- and myelin-associated signals. …",
    "url": "https://doi.org/10.1016/j.ijbiomac.2026.155785"
+  },
+  {
+   "title": "CellDiffusion: a generative model to annotate single-cell and spatial transcriptomics using bulk references",
+   "date": "2026-12-24",
+   "where": "NAR genomics and bioinformatics",
+   "preprint": false,
+   "summary": "These populations supported hypothesis-generating analyses of trajectory-associated transcriptional programmes in intermediate monocytes, tissue-associated expression programmes in adipose-resident myeloid cells, and the spatial distribution of reference-defined immune subtypes in the tumour microenvironment. Overall, …",
+   "url": "https://doi.org/10.1093/nargab/lqag153"
+  },
+  {
+   "title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era",
+   "date": "2026-12-23",
+   "where": "Journal of inflammation research",
+   "preprint": false,
+   "summary": "The CRS omics literature increasingly emphasizes multicellular interactions and translationally oriented questions, but robust independent functional, spatial, and clinical validation remains limited. Spatial approaches can restore tissue context, but their clinical value will depend on integration with orthogonal …",
+   "url": "https://doi.org/10.2147/jir.s667248"
   },
   {
    "title": "Integrative Single-Cell and Spatial Transcriptomic Analysis of the Tumor Microenvironment in Hepatocellular Carcinoma: Insights Into AHR-Related Features and Prognostic Signatures",
@@ -256,38 +288,6 @@ window.NEWS={
    "preprint": true,
    "summary": "Ligand–receptor interaction inference further identified candidate vascular–stromal communication axes, including VIM–CD44, SPARC–ENG, and a collagen–CD44 axis represented by COL1A1–CD44 and COL1A2–CD44. Collectively, this study provides a spatial transcriptomic framework for understanding PWS lesions and suggests …",
    "url": "https://doi.org/10.21203/rs.3.rs-11285469/v1"
-  },
-  {
-   "title": "Single-Cell, Single-Nucleus, and Spatial Transcriptomic Analysis of Stromal- Myeloid Remodeling and Epithelial Invasive Plasticity in Human Colorectal Inflammation, Adenoma, and Metastatic Carcinoma",
-   "date": "2026-12-15",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "Adjusting for clinical group, C11 correlated with epithelial EMP1+/LAMC2 + invasion (partial r = 0.821, FDR = 0.0076) and C4 correlated with epithelial-intrinsic EMP1/LAMC2/TACSTD2 scoring (partial r = 0.808, FDR = 0.0076), with conserved > 75th-percentile C4-macrophage spatial hotspots. Conclusion Provenance-curated …",
-   "url": "https://doi.org/10.21203/rs.3.rs-11965314/v1"
-  },
-  {
-   "title": "Spatial multi-omics of the neonatal cochlea reveals epigenomic gradients patterning cochlear tonotopy in mice",
-   "date": "2026-12-14",
-   "where": "Protein & cell",
-   "preprint": false,
-   "summary": "Single-nucleus RNA sequencing further showed that Eed-deficient inner hair cells aberrantly upregulated developmental gene programs and exhibited enrichment of apoptosis-related signatures, consistent with impaired maturation and low-frequency hearing loss. Together, these data provide a spatial multi-omics framework …",
-   "url": "https://doi.org/10.1093/procel/pwag089"
-  },
-  {
-   "title": "Single-cell and spatial transcriptomics characterize glial stress-defense responses and oligodendrocyte-lineage programs after ischemic stroke",
-   "date": "2026-12-14",
-   "where": "PloS one",
-   "preprint": false,
-   "summary": "Gene overlap, defense weighting, and cellular-context adjustment altered these associations. The data characterize cell-type-specific glial stress-defense responses alongside reduced oligodendrocyte myelin-maintenance transcription, with spatial relationships interpreted within the observed sections and program …",
-   "url": "https://doi.org/10.1371/journal.pone.0364078"
-  },
-  {
-   "title": "CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics",
-   "date": "2026-12-14",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "In a linear cell-type probe with patient-grouped cross-validation, CentiGraph has the highest mean macro F1 (0.6006, against 0.5764 for the markers and 0.5760 for KRONOS) but is best in only 5 of 9 cohorts. The markers score higher on scGraph (0.8542 vs 0.8113).",
-   "url": "https://doi.org/10.64898/2026.12.10.773108"
   }
  ],
  "releases": [
