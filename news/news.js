@@ -1,6 +1,30 @@
 window.NEWS={
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "items": [
+  {
+   "title": "Integrated Network Toxicology, Placental Transcriptomics, and Spatial Metabolomics Identify an IDO1-Associated Tryptophan Depletion Signature Linking PBDE-47 Exposure to Fetal Growth Restriction",
+   "date": "2026-12-29",
+   "where": "Environmental toxicology and pharmacology",
+   "preprint": false,
+   "summary": "In vivo, PBDE-47 exposure impaired fetal growth and induced developmental abnormalities. These findings suggest that PBDE-47 may contribute to trophoblast dysfunction and fetal growth impairment, with IDO1-associated tryptophan metabolism representing a candidate pathway.",
+   "url": "https://doi.org/10.1016/j.etap.2026.105277"
+  },
+  {
+   "title": "Single-cell RNA sequencing and spatial transcriptomics reveal a distinct SPP1 + MMP12 + myeloid subpopulation associated with immune-mediated tissue remodeling and tumor invasiveness in bladder cancer",
+   "date": "2026-12-29",
+   "where": "Oncoimmunology",
+   "preprint": false,
+   "summary": "Bladder cancer progression involves TME remodeling, and emergence of SPP1⁺MMP12⁺ macrophages could be partially responsible for the process. These cells warrant further investigation both as potential biomarkers of muscle invasion and as therapeutic targets.",
+   "url": "https://doi.org/10.1080/2162402x.2026.2783924"
+  },
+  {
+   "title": "Histology-guided modeling of anisotropic diffusion and effective signaling range in spatial transcriptomics",
+   "date": "2026-12-29",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Finally, when applied to lung adenocarcinoma, HistoRange identified an effective signaling range of 53.8 µm (95% upper bound l< 152.2 µm) for the CXCL12–CXCR4 axis. This estimate remained robust against competing ligands and benefited directly from matched tissue histology.",
+   "url": "https://doi.org/10.64898/2026.12.18.775199"
+  },
   {
    "title": "SEMGC: Structural enhancement with multi-group consistency for spatial transcriptomics",
    "date": "2026-12-28",
@@ -264,33 +288,16 @@ window.NEWS={
    "preprint": false,
    "summary": "Building on our work in single-molecule imaging, three-dimensional cell reconstruction, and Raman spectroscopy, we propose four priorities for future research, including establishing standardized yet adaptable experimental and analytical frameworks, constructing a multimodal plant cell atlas, developing a robust …",
    "url": "https://doi.org/10.1111/jipb.70492"
-  },
-  {
-   "title": "Platform-specific count-matrix preprocessing workflows for spatial transcriptomics data analysis",
-   "date": "2026-12-15",
-   "where": "Nature computational science",
-   "preprint": false,
-   "summary": "We developed platform-specific and data-structure-guided recommendations to assist users in selecting the optimal count-matrix preprocessing workflow, validated across a broader range of downstream tasks. Our data-driven recommendations uncovered subtle biologically meaningful spatial patterns in new data that were …",
-   "url": "https://doi.org/10.1038/s43588-026-01086-7"
-  },
-  {
-   "title": "LUMINAS: An accessible spatial proteomics framework for interrogating the nervous system in development and disease",
-   "date": "2026-12-15",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Furthermore, we establish a framework for leveraging existing brain cell atlases to inform antibody panel design and cross-modally assign putative cellular identities. Together, these approaches facilitate the incorporation of spatial proteomics into conventional microscopy experiments to interrogate neural …",
-   "url": "https://doi.org/10.64898/2026.12.10.773089"
-  },
-  {
-   "title": "Spatial transcriptomic profiling suggests endothelial–perivascular–stromal remodeling in port-wine stain lesions",
-   "date": "2026-12-15",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "Ligand–receptor interaction inference further identified candidate vascular–stromal communication axes, including VIM–CD44, SPARC–ENG, and a collagen–CD44 axis represented by COL1A1–CD44 and COL1A2–CD44. Collectively, this study provides a spatial transcriptomic framework for understanding PWS lesions and suggests …",
-   "url": "https://doi.org/10.21203/rs.3.rs-11285469/v1"
   }
  ],
  "releases": [
+  {
+   "title": "harpy: v0.6.1",
+   "date": "2026-12-29",
+   "where": "saeyslab/harpy",
+   "summary": "What's Changed fix(flowsom): use the requested chunks for every image by @vinayakgarg20 in #308 Median, quantiles, IQR and MAD per instance in hp.tb, and a public hp.aggregation by @ArneDefauw in #310 Align multi-region …",
+   "url": "https://github.com/saeyslab/harpy/releases/tag/v0.6.1"
+  },
   {
    "title": "nextflow: Version 26.10.9",
    "date": "2026-12-21",
@@ -430,13 +437,6 @@ window.NEWS={
    "where": "scverse/scanpy",
    "summary": "https://scanpy.scverse.org/en/stable/release-notes/#v1-13-0",
    "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0"
-  },
-  {
-   "title": "harpy: v0.5.4",
-   "date": "2026-11-12",
-   "where": "saeyslab/harpy",
-   "summary": "What's Changed hp.tb.concat, and single-pass per-instance statistics with MomentAggregator by @ArneDefauw in #289 Full Changelog : v0.5.3...v0.5.4",
-   "url": "https://github.com/saeyslab/harpy/releases/tag/v0.5.4"
   },
   {
    "title": "seurat: Version 6.0.0",
