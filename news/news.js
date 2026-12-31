@@ -1,6 +1,46 @@
 window.NEWS={
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "items": [
+  {
+   "title": "Spatial proteomics identifies distinct muscle stem cell niches and altered cellular spatial associations in dermatomyositis and inclusion body myositis",
+   "date": "2026-12-30",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Spatial proteomics resolves MuSC phenotypic heterogeneity and distinct local microenvironments in DM and IBM. These associations link myogenic cell states to fatty degeneration and fibrotic tissue remodeling and identify cellular relationships for functional investigation of impaired muscle regeneration.",
+   "url": "https://doi.org/10.64898/2026.12.26.776792"
+  },
+  {
+   "title": "PA-ConST: Predictability-Aware Gradient Gating and Mean-Decorrelated Localized Conformal Calibration for Virtual Spatial Transcriptomics",
+   "date": "2026-12-30",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Results: We introduce PA-ConST, a closed-loop framework combining leak-free training-fold GMRF-EPS estimation, straight-through EPS gradient gating (Module A), unified detached-aleatoric and pathology-manifold out-of-distribution (OOD) risk scoring (Module B), and morphology-localized weighted conformal calibration …",
+   "url": "https://doi.org/10.64898/2026.12.25.776771"
+  },
+  {
+   "title": "PAST: enhancing pathology foundation models with synthesized spatial transcriptomics in a composable framework",
+   "date": "2026-12-29",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "With approximately 100 training slides per cohort, PAST improves WSI classification and achieves its largest gains in survival prediction, averaging 4.30% and strengthening patient risk stratification. Alignment also reduces tissue-type confusion and improves image retrieval, report generation and visual question …",
+   "url": "https://doi.org/10.64898/2026.12.23.776577"
+  },
+  {
+   "title": "How should sub-cellular spatial transcriptomics be quality controlled? A guideline from a benchmark with injected damage",
+   "date": "2026-12-29",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "From this simulation benchmark, we propose a QC procedure that sets the test and bin size by sequencing depth and expected damage diameter and location. Its settings are starting points to be checked in each study.",
+   "url": "https://doi.org/10.64898/2026.12.23.776539"
+  },
+  {
+   "title": "SODA: Spatial Omics Data Annex, a browser-based platform for multimodal visualization of spatial omics data",
+   "date": "2026-12-29",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "SODA uses a data preprocessing pipeline in the browser, cloud storage, and tile pyramiding so that datasets, including multi-GB images, open quickly; for example, a 14.2 GB PhenoCycler-Fusion scan reached a first view in a median of 4.8 seconds on an emulated 50 Mbit/s connection. Hand-drawn regions of up to 50,000 …",
+   "url": "https://doi.org/10.64898/2026.12.23.770282"
+  },
   {
    "title": "Integrated Network Toxicology, Placental Transcriptomics, and Spatial Metabolomics Identify an IDO1-Associated Tryptophan Depletion Signature Linking PBDE-47 Exposure to Fetal Growth Restriction",
    "date": "2026-12-29",
@@ -40,6 +80,14 @@ window.NEWS={
    "preprint": false,
    "summary": "Notably, the model enables cross-species transfer, where representations pretrained on human data can be adapted to mouse tissues while maintaining strong performance. Together, these results establish foundation model-based spatial learning as a scalable and transferable approach for analyzing tissue organization …",
    "url": "https://doi.org/10.1093/bioinformatics/btag954"
+  },
+  {
+   "title": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
+   "date": "2026-12-27",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "This localized neuroimmune response features interacting interferon-responsive microglia, astrocytes, and oligodendrocytes within focal microenvironments containing sparse T cells. These findings reveal a spatially concentrated immune axis driven by TREM2 modulation on plaque-associated microglia, emphasizing the …",
+   "url": "https://doi.org/10.64898/2026.12.23.776424"
   },
   {
    "title": "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment",
@@ -104,6 +152,38 @@ window.NEWS={
    "preprint": false,
    "summary": "In seqFISH+, GeneSPT achieved the highest overall recovery of the top 20 and top 50 genes with positive cell-type-associated effects among the evaluated methods. These results support reference-informed prediction of held-out genes within the analyzed tissue sections.",
    "url": "https://doi.org/10.1093/dnares/dsag024"
+  },
+  {
+   "title": "iSOV: an out-of-core format and viewer for cross-platform inspection of cell segmentation in high-resolution spatial transcriptomics",
+   "date": "2026-12-22",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "A companion command-line tool exposes the same indexed access with structured JSON output for scripted workflows and automated agents. Across both simulated and vendor datasets, these benchmarks confirm exact count preservation and bounded out-of-core memory usage for interactive visual quality control.",
+   "url": "https://doi.org/10.64898/2026.12.21.775700"
+  },
+  {
+   "title": "Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet",
+   "date": "2026-12-22",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "Integrating complementary single-cell and spatial projection measurements further prioritized infralimbic neurons for unmeasured lateral entorhinal projections, a regional connection supported by independent anatomical evidence. CoProjNet extends spatially resolved neuronal connectivity inference beyond directly …",
+   "url": "https://doi.org/10.64898/2026.12.20.775671"
+  },
+  {
+   "title": "Integrating spatial multi-omics through adaptive microenvironment weighting with SIGMA",
+   "date": "2026-12-21",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "In a mosaic dataset comprising eight mouse embryonic sections profiled across six modalities, SIGMA resolves subdomains in the hindbrain and developing spine. Applied to adult mouse brain spatial RNA–Hi-C data, SIGMA delineates the CA1–CA3 domains of the hippocampal pyramidal cell layer, including both atlas-defined …",
+   "url": "https://doi.org/10.64898/2026.12.14.773525"
+  },
+  {
+   "title": "Unbiased Spatial Proteomics with Transcriptome-Directed Regional Targeting in Breast Cancer Tissue",
+   "date": "2026-12-21",
+   "where": "bioRxiv",
+   "preprint": true,
+   "summary": "We then registered these niches onto a serial tissue section for subsequent LMD and bottom-up LC-MS/MS analysis. This practical framework for unbiased spatial proteomics with transcriptome-directed regional targeting is a resource for studying the key molecular mechanisms underlying disease progression.",
+   "url": "https://doi.org/10.64898/2026.12.18.775288"
   },
   {
    "title": "Systematic evaluation of super-resolution methods in spatial transcriptomics",
@@ -198,7 +278,7 @@ window.NEWS={
    "date": "2026-12-18",
    "where": "bioRxiv",
    "preprint": true,
-   "summary": "Predicting from other regions of the same slide raises this fraction to 47-63% on two of three slides. Prediction from histology can therefore denoise, and not merely imitate, spatial transcriptomics.",
+   "summary": "On the more precise Xenium measurements, the zero-shot prediction still wins for 8% of genes with the 5,000-gene panel and 2% with standard panels. Prediction from histology can therefore denoise, and not merely imitate, spatial transcriptomics.",
    "url": "https://doi.org/10.64898/2026.12.11.773232"
   },
   {
@@ -208,86 +288,6 @@ window.NEWS={
    "preprint": true,
    "summary": "Together, these findings position CoSR as a framework for estimating the magnitude and direction of local spatial change in gene expression from spatial transcriptomic data. By distinguishing where gene programs have high expression levels from where they change most sharply, CoSR adds a quantitative dimension for …",
    "url": "https://doi.org/10.64898/2026.12.09.772460"
-  },
-  {
-   "title": "Multiscale histopathology informed by spatial transcriptomics enables virtual patient and tissue phenotyping",
-   "date": "2026-12-18",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "In primary sclerosing cholangitis liver, macroscale representations recover pathologist-annotated anatomical regions, whereas microscale representations uncover a sparse, hidden cytotoxic infiltrate leaving an interferon-γ footprint on neighboring hepatocytes. By linking histology to single-cell molecular states at …",
-   "url": "https://doi.org/10.64898/2026.12.17.774243"
-  },
-  {
-   "title": "Spatial transcriptomics revealed different transcriptional burdens of cccDNA and integrated HBV DNA in chronic HBV-infected patients",
-   "date": "2026-12-18",
-   "where": "Antiviral research",
-   "preprint": false,
-   "summary": "The transcriptional burden of HBV cccDNA and integrated HBV DNA varied among patients. Both virus-host chimeric RNA and non-chimeric cps-RNA should be measured to more accurately reflect the transcriptional activity of integrated HBV DNA.",
-   "url": "https://doi.org/10.1016/j.antiviral.2026.106601"
-  },
-  {
-   "title": "Spatial multi-omics reveals a spatial-temporal maturation model of cancer nests and stratifies clinical outcomes in triple-negative breast cancer",
-   "date": "2026-12-17",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "We propose a cancer nest maturation model where ILF2 and MIF define structural and immune maturation states. Collectively, our findings establish a spatial-temporal maturation framework that reinterprets pCR-DFS decoupling through an ecological lens, with the ILF2/MIF axis serving as a clinically tractable readout for …",
-   "url": "https://doi.org/10.64898/2026.12.15.774210"
-  },
-  {
-   "title": "Spatial Transcriptomic Profiling Identifies Metabolic, Oxidative, and Neuroimmune Signatures of Tufted Astrocytes in Progressive Supranuclear Palsy",
-   "date": "2026-12-17",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "Histological validation demonstrated increased 4-hydroxynonenal immunoreactivity and evidence of mitochondrial network remodeling in tufted astrocytes, consistent with elevated lipid peroxidation and oxidative damage. The findings presented here provide new insight into the cellular mechanisms associated with …",
-   "url": "https://doi.org/10.21203/rs.3.rs-12037945/v1"
-  },
-  {
-   "title": "spEnhance: trustworthy super-resolution reconstruction across spatial omics modalities",
-   "date": "2026-12-17",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "Moreover, existing methods primarily focus on gene-level expression, with limited capabilities for enhancing other molecular measurements. Here, we introduce spEnhance, a framework for trustworthy spatial super-resolution reconstruction that integrates single-section model selection with uncertainty quantification.",
-   "url": "https://doi.org/10.21203/rs.3.rs-11765483/v1"
-  },
-  {
-   "title": "Spacelab: Scalable cloud native data visualization to enable sharing of large spatial transcriptomics data collections",
-   "date": "2026-12-16",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "Spacelab enables visualization of large galleries of spatial data samples, and scales to more than 1 million cells per sample, all within the user's web browser. Flexible data preparation, local and hosted deployment, and sharing tools make Spacelab a useful tool for collaborative spatial biology.",
-   "url": "https://doi.org/10.64898/2026.12.10.772731"
-  },
-  {
-   "title": "KidneyMorph-Trust Stratifies Histology-Derived Molecular Programs Using Cross-Study Spatial Transcriptomic Evidence",
-   "date": "2026-12-16",
-   "where": "Omics : a journal of integrative biology",
-   "preprint": false,
-   "summary": "All seven also met the criteria using segmentation-derived composition, alongside three additional programs. These profiles distinguish candidates supported across analytic choices from those whose interpretation depends on the tissue comparison.",
-   "url": "https://doi.org/10.1177/15578100261516200"
-  },
-  {
-   "title": "Spatial proteomics identifies FOXP3⁺ regulatory T-cells niches and tertiary lymphoid structure ecosystems associated with immune checkpoint inhibitor response in pulmonary large-cell neuroendocrine carcinoma (LCNEC)",
-   "date": "2026-12-16",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "The spatial organization of Treg-associated immunosuppressive niches, together with differences in mature TLS localization, highlights potentially relevant determinants of ICI response. These findings suggest that the spatial context of regulatory immune cells, rather than their abundance alone, may represent a …",
-   "url": "https://doi.org/10.21203/rs.3.rs-11790408/v1"
-  },
-  {
-   "title": "A skeletal muscle–adapted pipeline for fibre- and nucleus-resolved spatial transcriptomics",
-   "date": "2026-12-16",
-   "where": "Research Square",
-   "preprint": true,
-   "summary": "The results demonstrate that segmentation, quality control, and downstream method selection can have important implications for biological interpretation and highlight the importance of tissue-specific validation. The workflow enables reproducible analysis and provides guidance for selecting computational approaches …",
-   "url": "https://doi.org/10.21203/rs.3.rs-11746053/v1"
-  },
-  {
-   "title": "Plant single-cell and spatial transcriptomics: Technological advances, expanding applications, and future perspectives",
-   "date": "2026-12-16",
-   "where": "Journal of integrative plant biology",
-   "preprint": false,
-   "summary": "Building on our work in single-molecule imaging, three-dimensional cell reconstruction, and Raman spectroscopy, we propose four priorities for future research, including establishing standardized yet adaptable experimental and analytical frameworks, constructing a multimodal plant cell atlas, developing a robust …",
-   "url": "https://doi.org/10.1111/jipb.70492"
   }
  ],
  "releases": [
