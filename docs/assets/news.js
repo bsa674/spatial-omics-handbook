@@ -1,6 +1,14 @@
 window.NEWS={
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "items": [
+  {
+   "title": "Errors of a language model agent in an autonomous analysis of spatial transcriptomics data",
+   "date": "2027-01-01",
+   "where": "Research Square",
+   "preprint": true,
+   "summary": "One coding error produced an apparent doubling of T cell spatial range in metastases (P = 0.0013), which disappeared with matched comparators. In this case, stored rules and repeated review did not replace checking each input and each statement against primary data.",
+   "url": "https://doi.org/10.21203/rs.3.rs-12246708/v1"
+  },
   {
    "title": "Integrated pan-cancer single-cell and spatial transcriptomics uncover TPI1 + cancer-associated fibroblasts contribute to CD8 + T exhaustion via PIAS3-JAK2-STAT3 axis to dampen anti-PD-1 efficacy in lung adenocarcinoma",
    "date": "2027-01-01",
@@ -280,14 +288,6 @@ window.NEWS={
    "preprint": true,
    "summary": "Integrating complementary single-cell and spatial projection measurements further prioritized infralimbic neurons for unmeasured lateral entorhinal projections, a regional connection supported by independent anatomical evidence. CoProjNet extends spatially resolved neuronal connectivity inference beyond directly …",
    "url": "https://doi.org/10.64898/2026.12.20.775671"
-  },
-  {
-   "title": "Integrating spatial multi-omics through adaptive microenvironment weighting with SIGMA",
-   "date": "2026-12-21",
-   "where": "bioRxiv",
-   "preprint": true,
-   "summary": "In a mosaic dataset comprising eight mouse embryonic sections profiled across six modalities, SIGMA resolves subdomains in the hindbrain and developing spine. Applied to adult mouse brain spatial RNA–Hi-C data, SIGMA delineates the CA1–CA3 domains of the hippocampal pyramidal cell layer, including both atlas-defined …",
-   "url": "https://doi.org/10.64898/2026.12.14.773525"
   }
  ],
  "releases": [
